@@ -48,9 +48,9 @@ const puntos=it=>it.ops?(it.r===null?0:it.r===it.ok?it.pts:-it.pen):it.art?it.pt
 // Primera propuesta de corrección por coincidencia de palabras. No entiende el sentido: el estudiante la revisa.
 const raices=t=>new Set((t||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').match(/[a-z]{5,}|\d{2,}/g)?.map(w=>w.slice(0,6)).filter(w=>!/^(cuando|puede|pueden|aunque|porque|person|empres|aplica|identi|explic|distin|conclu|instit|juridi|tiene|misma|mismo)|^(desde|hasta|sobre|entre|otros?)$/.test(w))||[]);
 const detecta=it=>{if(!it.art||it.chk.length||!it.txt.trim())return;const t=raices(it.txt),n=it.txt.trim().split(/\s+/).length,d=it.det||it.rub;
-  const c=s=>{const x=[...raices(s)];return x.length?x.filter(w=>t.has(w)).length/x.length:0},arts=(it.art.match(/\d+/g)||[]).filter(x=>x.length>1);
+  const c=s=>{const x=[...raices(s)];return x.length?x.filter(w=>t.has(w)).length/x.length:0},arts=it.art.replace(/(\d)(\.\d+)+/g,'$1').match(/\d+/g)||[];
   const pl=s=>MANUAL.llano(s);
-  it.chk=[raices(d[0]).size?c(d[0])>=.6:new RegExp('\\b'+pl(d[0])+'\\b').test(pl(it.txt)),n>=25&&c(d[1])>=.22,n>=15&&c(d[2])>=.3,/\bart/i.test(it.txt)&&arts.some(a=>new RegExp('(^|\\D)'+a+'(\\D|$)').test(it.txt))];it.auto=true};
+  it.chk=[raices(d[0]).size?c(d[0])>=.6:new RegExp('\\b'+pl(d[0])+'\\b').test(pl(it.txt)),n>=25&&c(d[1])>=.22,n>=15&&c(d[2])>=.3,/\bart/i.test(it.txt)&&arts.some(a=>new RegExp((a.length>1?'(^|\\D)':'\\bart(?:s|[ií]culos?)?\\.?\\s*(?:\\d+(?:\\.\\d+)*\\s*(?:,|y|a)\\s*)*')+a+'(\\D|$)','i').test(it.txt))];it.auto=true};
 const falta=it=>{if(!it.art)return'';const f=it.rub.filter((_,j)=>!it.chk[j]);return`${f.length?`<b>Te falta para el punto completo:</b><ul>${f.map(x=>`<li>${x}</li>`).join('')}</ul>`:'<b>Tienes todo lo necesario para el punto completo.</b><br>'}${it.chk[3]?'Has citado algún artículo: suma si te faltaba algo.':`No citas artículos, y eso no te resta. Podrías haber añadido: ${it.art}.`}`};
 const hecha=it=>it.ops?it.r!==null:!!it.txt.trim();
 const nota=()=>{const m=S.items.reduce((s,i)=>s+i.pts,0);return Math.max(0,S.items.reduce((s,i)=>s+puntos(i),0))/m*10};

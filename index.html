@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><title>Exámenes de ADE</title>
+<meta name="claude:search" content="App de práctica de exámenes de primer semestre de ADE: derecho de la empresa, microeconomía, introducción a la empresa y fundamentos de matemáticas. Se elige asignatura y nivel, se hacen test, preguntas cortas, de desarrollo, casos y ejercicios, o un simulacro con nota. Derecho monta casos transversales nuevos de 10 preguntas y tiene una batería grande de test y desarrollo, con pistas y explicación de cada opción, y un resumen intensivo de cada uno de sus 8 manuales con buscador, prioridades, trucos de memoria y repaso activo, una chuleta para el 10 con plazos y cifras, y tarjetas con repaso espaciado. Aspecto de hoja de respuestas impresa en magenta. También: simulador de examen, quiz, banco de preguntas.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..100,400..800&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#1b0d14);--ink:light-dark(#1d1519,#f8e9ef);--soft:light-dark(#fde8f0,#2f1623);--line:light-dark(#efa9c5,#74324f);--pk:light-dark(#c4145c,#ff7fb0);--band:light-dark(#c4145c,#7d0e3c);--mut:light-dark(#6c4d5a,#d0a9b9);--on:light-dark(#fff,#1b0d14);--ok:light-dark(#0b6b4f,#6fdcb5)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Archivo,"Arial Narrow",Arial,sans-serif;overflow-x:clip}
+header{background:var(--band);color:#fff;padding:26px max(5vw,16px)}
+header>div,main{max-width:1120px;margin:auto}
+h1{font-size:clamp(32px,5vw,46px);line-height:1.05;margin:0 0 6px;font-weight:800;font-stretch:80%}
+header p{margin:0;max-width:64ch}
+main{padding:24px max(5vw,16px) 64px;max-width:calc(1120px + 10vw)}
+h2{font-size:26px;line-height:1.15;font-stretch:85%;margin:0 0 12px}h3{font-size:18px;margin:0 0 8px}
+p{max-width:70ch}
+button,select{font:inherit;min-height:44px;border-radius:22px;border:1.5px solid var(--pk);background:var(--bg);color:var(--pk);padding:8px 16px;font-weight:600;cursor:pointer}
+button.go{background:var(--pk);color:var(--on)}button:disabled{opacity:.45;cursor:default}
+:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.as{border-bottom:1.5px solid var(--line)}
+.as>summary{display:flex;align-items:center;gap:14px;padding:16px 0;cursor:pointer;list-style:none;font-size:22px;font-weight:700;font-stretch:88%}
+.as>summary::-webkit-details-marker{display:none}
+.as>summary i{flex:none;width:26px;height:26px;border:2px solid var(--pk);border-radius:50%}
+.as[open]>summary i{background:var(--ink);border-color:var(--ink)}
+.as>summary small{margin-left:auto;font-size:14px;font-weight:400;color:var(--mut);text-align:right}
+.in{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:28px;padding:4px 0 28px}
+.lv{padding:12px 0;border-top:1px solid var(--line)}.lv p{margin:0 0 8px;color:var(--mut);font-size:15px}
+.ex{background:var(--soft);padding:20px;border-radius:6px;align-self:start}
+.ex p,.ex li{font-size:15px}.ex p{margin:8px 0}
+.bar{display:flex;height:22px;margin:10px 0 4px;gap:2px}.bar b{background:var(--pk)}.bar b:nth-child(2){opacity:.7}.bar b:nth-child(3){opacity:.45}
+.ex strong{white-space:nowrap}
+.ex ul{list-style:none;padding:0;margin:0 0 10px}.ex li{display:flex;justify-content:space-between;gap:12px}
+.top{position:sticky;top:0;z-index:2;background:var(--bg);padding:10px 0;border-bottom:1.5px solid var(--line);justify-content:space-between}
+.tm{font-size:24px;font-weight:700;font-variant-numeric:tabular-nums}.tm.low{color:var(--pk)}
+.ses{display:grid;grid-template-columns:minmax(0,1fr) 236px;gap:36px;padding-top:22px}
+.hoja{background:var(--soft);padding:16px;border-radius:6px;align-self:start}
+.hoja div{display:grid;grid-template-columns:repeat(auto-fill,minmax(44px,1fr));gap:4px}
+.hoja button{padding:0;width:44px;height:44px;border-radius:50%;font-size:15px}
+.hoja .si{background:var(--ink);border-color:var(--ink);color:var(--bg)}.hoja [aria-current=true]{outline:3px solid var(--pk);outline-offset:-6px}
+.q{font-size:19px;line-height:1.45;font-weight:600;white-space:pre-line;margin:0 0 18px;max-width:64ch}
+.op{display:flex;gap:14px;align-items:center;width:100%;text-align:left;border:0;border-top:1px solid var(--line);border-radius:0;color:var(--ink);font-weight:400;padding:12px 4px;min-height:56px}
+.op>b{flex:none;width:34px;height:34px;border-radius:50%;border:2px solid var(--pk);color:var(--pk);display:grid;place-items:center;font-size:15px}
+.op.sel>b{background:var(--ink);border-color:var(--ink);color:var(--bg)}.op:disabled{opacity:1}
+.op.ok{background:color-mix(in srgb,var(--ok) 14%,var(--bg))}.op.ko{background:var(--soft)}
+.op em{margin-left:auto;font-style:normal;font-weight:700;font-size:14px;flex:none}.ok em{color:var(--ok)}.ko em{color:var(--pk)}
+textarea{width:100%;min-height:220px;font:inherit;padding:14px;border:1.5px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink);resize:vertical}
+.caja{background:var(--soft);padding:16px 18px;border-radius:6px;margin:16px 0;white-space:pre-line}.caja h3{margin:0 0 6px}
+.caja label{display:flex;gap:12px;align-items:center;min-height:44px;white-space:normal}.caja input{width:22px;height:22px;accent-color:var(--pk);flex:none}
+.ctx{max-height:20em;overflow:auto}
+.pi{margin:0 0 8px;white-space:normal}.pi:last-child{margin:0}#pistas{margin-bottom:16px}.caja strong[id]{display:block;margin-top:6px}.lv button{text-align:left}
+.opw{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;column-gap:8px}.pq{width:44px;height:44px;padding:0;border-radius:50%}.pq[aria-expanded=true]{background:var(--pk);color:var(--on)}.por{grid-column:1/-1;background:var(--soft);padding:12px 16px;border-radius:6px;margin:4px 0 12px;font-size:15px}.op{user-select:text}.fa{margin-top:10px;white-space:normal}.fa ul{margin:6px 0;padding-left:20px}
+.mx{display:inline-table;vertical-align:middle;border-inline:2px solid;border-radius:6px;margin:4px 6px;font-weight:400}.mx td{padding:2px 9px;text-align:center}
+.nota{font-size:clamp(64px,13vw,120px);line-height:1;font-weight:800;font-stretch:78%;color:var(--pk)}.nota small{font-size:.3em;color:var(--mut)}
+.it{border-top:1.5px solid var(--line);padding:22px 0}.mut{color:var(--mut);font-size:15px}
+.ctx .ya{color:var(--pk)}
+.blo{border-top:1px solid var(--line)}
+.blo>summary{padding:14px 0;cursor:pointer;font-size:19px;font-weight:700;color:var(--pk)}.blo>summary small{float:right;font-size:14px;font-weight:400;color:var(--mut);line-height:1.9}
+.mans{padding:0 0 24px}.mans>p{margin-top:0}.mans h3{margin:22px 0 8px}
+.bus{display:block;font-weight:600}input[type=search]{display:block;width:100%;max-width:520px;min-height:44px;margin-top:6px;font:inherit;padding:8px 14px;border:1.5px solid var(--pk);border-radius:22px;background:var(--bg);color:var(--ink)}
+.hal{list-style:none;margin:0;padding:0;max-width:640px}.hal button{width:100%;text-align:left;border:0;border-top:1px solid var(--line);border-radius:0;padding:10px 4px}.hal small{display:block;font-weight:400;color:var(--mut)}
+.par{display:grid;grid-template-columns:1fr 1fr;gap:12px}.man{display:flex;gap:14px;align-items:flex-start;text-align:left;border-radius:6px;border-color:var(--line);color:var(--ink);padding:16px}.man:hover{border-color:var(--pk)}
+.man>b{flex:none;width:36px;height:36px;border-radius:50%;background:var(--pk);color:var(--on);display:grid;place-items:center}.man>span{flex:1;line-height:1.35}.man small{display:block;font-weight:400;font-size:14px;color:var(--mut);margin-top:4px}
+.pro{display:block;height:6px;border-radius:3px;background:var(--soft);margin-top:10px;overflow:hidden}.pro i{display:block;height:100%;background:var(--pk)}
+.lec{grid-template-columns:250px minmax(0,1fr)}.lec .hoja{position:sticky;top:84px;max-height:calc(100vh - 104px);overflow:auto}
+.hoja summary{font-weight:700;cursor:pointer;min-height:28px}.hoja nav strong{display:block;margin:14px 0 2px;font-size:14px}
+.hoja nav button{display:flex;gap:9px;align-items:flex-start;width:100%;height:auto;min-height:36px;border:0;border-radius:4px;background:none;color:var(--ink);text-align:left;font-weight:400;font-size:14px;line-height:1.35;padding:7px 4px}
+.hoja nav i,.pri i{flex:none;width:12px;height:12px;border:1.5px solid var(--pk);border-radius:50%}.hoja nav i{margin-top:3px}.hoja nav .si{background:none;color:var(--mut)}.hoja nav .si i,.pri .on{background:var(--pk)}
+article h1{font-size:clamp(30px,4.4vw,42px);margin-bottom:10px;text-wrap:balance}.cap{margin:40px 0 4px;font-size:25px}.cap span{color:var(--pk);margin-right:12px}
+.sec{border-top:1.5px solid var(--line);scroll-margin-top:76px}.sec>summary{padding:14px 0;cursor:pointer;list-style:none}.sec>summary::-webkit-details-marker{display:none}.sec h3{margin:0;font-size:20px;line-height:1.25}.sec h3 span{color:var(--pk);font-stretch:85%}
+.sec>summary p{display:flex;flex-wrap:wrap;gap:4px 16px;margin:6px 0 0;font-size:14px;color:var(--mut)}.pri{display:inline-flex;align-items:center;gap:4px}.pri .on:last-of-type{margin-right:3px}.pri i:last-of-type{margin-right:3px}
+.txt{max-width:74ch}.txt p{margin:0 0 12px}.txt h4{font-size:17px;margin:20px 0 6px}.txt ul,.txt ol{margin:0 0 14px;padding-left:22px}.txt li{margin-bottom:5px}.txt li::marker{color:var(--pk);font-weight:700}
+.def dfn{font-style:normal;font-weight:700;color:var(--pk)}.av,.def,.rep{padding:12px 16px;border-radius:6px;background:var(--soft)}.eje{background:none;border:1px solid var(--line)}.cui{background:var(--ink);color:var(--bg)}.mne{background:none;border:1.5px dashed var(--pk)}.mne strong{color:var(--pk)}
+.tar{background:var(--soft);border-radius:6px;padding:26px 24px;margin:18px 0;min-height:230px;max-width:720px}.tar .f{font-size:23px;line-height:1.3;font-weight:700;font-stretch:90%;margin:6px 0 0}.tar .r{border-top:1.5px solid var(--line);margin:20px 0 0;padding-top:16px;font-size:18px}.extra{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:18px 0 22px}
+.txt .rep{margin:16px 0}.rep p:last-child{margin:12px 0 0}.pie{padding:4px 0 26px}.pie [aria-pressed=true],.top [aria-pressed=true]{background:var(--pk);color:var(--on)}
+.tw{overflow-x:auto;margin:0 0 16px}.tw table{border-collapse:collapse;width:100%;font-size:15px;line-height:1.4}.tw th,.tw td{text-align:left;vertical-align:top;padding:9px 12px 9px 0;border-bottom:1px solid var(--line)}.tw thead th,.tw thead td{border-bottom:2px solid var(--pk);color:var(--pk)}.tw tbody th{font-weight:400;color:var(--ink)}
+.oc .k{background:var(--ink);color:transparent;border-radius:3px;cursor:pointer;-webkit-box-decoration-break:clone;box-decoration-break:clone}.oc .cui .k{background:var(--bg)}.oc .k.v{background:none;color:inherit;text-decoration:underline;text-decoration-color:var(--pk);text-underline-offset:3px}
+.fin{margin-top:40px}
+@media(max-width:760px){.op{flex-wrap:wrap;column-gap:12px}.op>span{flex:1 1 0;overflow-x:auto}.q,.caja{overflow-x:auto}.op em{flex-basis:calc(100% - 46px);margin-left:46px}.in,.ses{grid-template-columns:minmax(0,1fr);gap:20px}.as>summary{flex-wrap:wrap}.as>summary small{margin-left:40px;width:100%;text-align:left}.top .mut{display:none}.par,.extra{grid-template-columns:1fr}.blo>summary small{float:none;display:block;margin-left:18px}.lec .hoja{position:static;max-height:none}.tw table{font-size:14px;line-height:1.35}.tw th,.tw td{padding-right:8px}.tw .c4,.tw .c5{min-width:520px}.lec>.hoja{padding:10px 14px}.barra,.barra .row{flex-wrap:nowrap;gap:6px}.barra button{padding:6px 11px;font-size:14px;white-space:nowrap}}
+</style></head><body>
+<header id="cab"><div><h1>Exámenes de ADE</h1><p>Elige una asignatura, estudia los resúmenes, practica por niveles o haz un simulacro con el formato del examen real.</p></div></header>
+<main id="app"></main>
+<script>const ASIG=[];</script>
+<script src="der1.js"></script><script src="der2.js"></script><script src="guia.js"></script><script src="der3.js"></script><script src="derecho.js"></script><script src="micro.js"></script><script src="empresa.js"></script><script src="mates.js"></script>
+<script src="man1.js"></script><script src="man2.js"></script><script src="man3.js"></script><script src="man4.js"></script><script src="man5.js"></script><script src="man6.js"></script><script src="man7.js"></script><script src="man8.js"></script><script src="man9.js"></script><script src="manual.js"></script>
+<script src="app.js"></script>
+</body></html>

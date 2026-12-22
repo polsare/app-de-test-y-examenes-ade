@@ -151,7 +151,7 @@ Cada acreedor comunica su crédito: importe, origen, vencimiento y clase. La adm
 ### Mayorías
 | Contenido | Pasivo ordinario a favor |
 | Pago íntegro en 3 años como máximo, o pago inmediato de los vencidos con quita inferior al 20 % | **Más a favor que en contra** |
-| Quita de hasta el **50 %** o espera de hasta **5 años** | **50 %** |
+| Quita de hasta el **50 %** o espera de hasta **5 años** | **Más del 50 %** |
 | Más quita o más espera | **65 %** |
 Las adhesiones se hacen por escrito, sin condiciones, en los **2 meses** siguientes a admitirse la propuesta. Una vez admitida, la propuesta **no se puede cambiar**.
 - Puede ofrecer **alternativas** para elegir: por ejemplo, cobrar menos y antes, o todo y más tarde.

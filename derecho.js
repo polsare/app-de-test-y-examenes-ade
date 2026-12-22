@@ -471,6 +471,7 @@ Por tanto, Rosa debe reabrir de inmediato.`,
 ['Identifica el cierre patronal y su diferencia con el derecho de huelga','Explica las tres causas, el plazo de comunicación y los efectos','Aplica la huelga pacífica, la frase de Rosa y los tres días, y concluye que es ilegal'],'arts. 12, 13 y 15 RDLRT; arts. 28.2 y 37.2 CE',
 ['La empresa también tiene una medida de presión, pero no vale lo mismo que la huelga. ¿Cuándo se admite?','RDLRT, art. 12 (tres causas) y art. 13 (plazo para comunicarlo, contado en horas).','1) Concepto. 2) Jerarquía frente a la huelga. 3) Las tres causas: ¿hay alguna? 4) Forma. 5) Quién cobra.'],[8,'6']);
 
+for(const c of CASOS){G={grupo:c.grupo,ctx:c.ctx};for(const x of c.ps)p(...x)}
 G=null;
 p('dm1',1,'El Gobierno aprueba un reglamento sobre etiquetado que contradice una ley vigente. Al mismo tiempo entra en vigor un reglamento de la Unión Europea sobre esa materia, y una empresa dice que no le obliga hasta que España apruebe una ley.\n\n¿Qué norma se aplica en cada caso?',
 `Prevalece la ley sobre el reglamento del Gobierno, y el reglamento europeo se aplica directamente.
@@ -803,7 +804,7 @@ const nuevo=(temas,visto)=>{const cu=temas?{[temas[0]]:5,[temas[1]]:5}:{1:3,2:3,
 ASIG.push({id:'derecho',nuevo,manuales:M,nombre:'Derecho de la empresa',unidad:'Reto',real:true,
 temas:['derecho, empresario y sociedades','contratos, competencia y propiedad industrial','insolvencia y títulos-valor','Seguridad Social y derecho colectivo'],
 examen:{min:0,partes:[{tipo:'caso',n:10,pts:1,grupo:true,txt:'Caso práctico transversal: 10 preguntas de 1 punto'}],
- dado:'Un caso transversal con 10 preguntas de desarrollo, máximo 1 punto cada una. Sin test y sin materiales. Cada simulacro monta un caso nuevo con otra empresa, otro sector y otros problemas.',supuesto:'La duración. Este simulacro cuenta el tiempo, pero no tiene límite.'},
+ dado:'Un caso transversal con 10 preguntas de desarrollo, máximo 1 punto cada una. Sin test y sin materiales. Los primeros simulacros usan ocho casos con una historia seguida. Cuando los hayas hecho todos, la app monta casos nuevos con otra empresa y otros problemas.',supuesto:'La duración. Este simulacro cuenta el tiempo, pero no tiene límite.'},
 criterio:'Identifica la institución jurídica de la que se habla y justifica en derecho tu respuesta. Citar artículos no es obligatorio: suma si aciertas y no resta si no los pones. Contesta cada pregunta por separado: respuesta directa, regla, aplicación a los hechos y conclusión.',
 banco:B});
 }

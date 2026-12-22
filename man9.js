@@ -255,7 +255,7 @@ Las fechas del examen son el **16, el 20 y el 23 de enero de 2027**. Este plan c
 | **29 a 31 de diciembre** | Manuales 5 y 6 | 7 |
 | **2 a 5 de enero** | Manuales 7 y 8 | 9 |
 | **7 a 9 de enero** | Desarrollo: ocho preguntas al día, mezclando manuales, con el método RICA | 6 |
-| **10 a 13 de enero** | Un caso completo de diez preguntas cada día, sin pistas y a mano | 9 |
+| **10 a 13 de enero** | Un caso completo de diez preguntas cada día, sin pistas y a mano. Usa el **simulacro de examen**: hay ocho casos con historia seguida | 9 |
 | **14 y 15 de enero** | Solo fallos, parejas, plazos y tarjetas. Nada nuevo | 3 |
 **Cada día, además:** dos tandas de tarjetas, unos quince o veinte minutos. Así las ves todas antes del examen. La app te enseña cada una justo cuando toca: al día siguiente, a los tres días, a la semana y a las dos semanas.
 ~ **Leer, tapar, contestar.** Releer da sensación de saber. Intentar recordar es lo que fija la memoria.

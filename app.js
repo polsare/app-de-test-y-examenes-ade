@@ -33,8 +33,12 @@ const saca=(a,p,n)=>{n=Math.min(n,p.length);let v=new Set(mem.vistos[a.id]||[]);
 const casoNuevo=(a,t)=>{const v=new Set(mem.vistos[a.id]||[]),its=a.nuevo(t,i=>v.has(i));its.forEach(i=>v.add(i.id));mem.vistos[a.id]=[...v];return its.map(b=>fija(b,1))};
 const examTest=(a,k)=>{const N=NIV.find(n=>n[0]===k);abre(a,'examen',`${N[1]}, examen de test`,saca(a,a.banco.filter(b=>b.tipo==='test'&&enNivel(b,N[2])),30).map(b=>fija(b,1)))};
 const practica=(a,niv,tipo,grupo)=>{const N=NIV.find(n=>n[0]===niv),p=a.banco.filter(b=>b.tipo===tipo&&(!grupo||b.grupo===grupo)&&enNivel(b,N[2]));
+  if(grupo)mem.vistos[a.id]=[...new Set([...(mem.vistos[a.id]||[]),...p.map(b=>b.id)])];
   abre(a,'practica',`${N[1]}, ${grupo?'caso '+grupo:TIPO[tipo].toLowerCase()}`,(grupo?p:tipo==='caso'?p.slice(0,mem.n):saca(a,p,mem.n)).map(b=>fija(b,1)))};
-const examen=a=>{if(a.nuevo)return abre(a,'examen','Simulacro de examen',casoNuevo(a),a.examen.min);const its=[];for(const p of a.examen.partes){let b=a.banco.filter(x=>x.tipo===p.tipo);
+// El simulacro usa primero los casos escritos con historia seguida que aún no se han abierto; cuando se acaban, monta uno nuevo.
+const sinVer=a=>{const v=new Set(mem.vistos[a.id]||[]);return[...new Set(a.banco.filter(b=>b.tipo==='caso').map(b=>b.grupo))].filter(g=>!a.banco.some(b=>b.grupo===g&&v.has(b.id)))};
+const examen=a=>{const g=a.nuevo&&mix(sinVer(a))[0];if(g){const its=a.banco.filter(b=>b.grupo===g);mem.vistos[a.id]=[...(mem.vistos[a.id]||[]),...its.map(b=>b.id)];return abre(a,'examen','Simulacro de examen',its.map(b=>fija(b,1)),a.examen.min)}
+  if(a.nuevo)return abre(a,'examen','Simulacro de examen',casoNuevo(a),a.examen.min);const its=[];for(const p of a.examen.partes){let b=a.banco.filter(x=>x.tipo===p.tipo);
   if(p.grupo){const g=mix([...new Set(b.map(x=>x.grupo))])[0];b=b.filter(x=>x.grupo===g)}else b=mix(b);
   its.push(...b.slice(0,p.n).map(x=>fija(x,p.pts,p.pen)))}
   abre(a,'examen','Simulacro de examen',its,a.examen.min)};
@@ -144,7 +148,7 @@ const sesion=()=>{
   const it=S.items[S.i],ex=S.modo==='examen',ver=!ex&&it.ops&&it.r!==null,ult=S.i===S.items.length-1;
   app.innerHTML=`<div class="top row"><span><strong>${A(S.a).nombre}</strong> <span class="mut">${S.titulo}</span></span><span class="tm" id="tm" role="timer"></span><button data-x>${ex?'Entregar':'Terminar'}</button></div>
   <div class="ses"><section>${it.ctx?`<div class="caja ctx" tabindex="0"><h3>Caso práctico</h3>${it.ctx}</div>`:''}
-  <p class="mut">Pregunta ${S.i+1} de ${S.items.length}. ${uni(A(S.a),it.tema)}.${ex?` Vale ${num(it.pts)} puntos.${it.pen?` Fallar resta ${num(it.pen)}.`:''}`:''}</p><div class="q">${it.q}</div>
+  <p class="mut">Pregunta ${S.i+1} de ${S.items.length}. ${uni(A(S.a),it.tema)}.${ex?` Vale ${num(it.pts)} ${it.pts===1?"punto":"puntos"}.${it.pen?` Fallar resta ${num(it.pen)}.`:''}`:''}</p><div class="q">${it.q}</div>
   ${it.ops?opciones(it,ver)+(ver?`<div class="caja"><h3>${it.r===it.ok?'Correcto':'No es correcto'}</h3>${expli(it)}</div>${alResumen(it)}`:'')+(ex&&it.r!==null?'<p><button data-b>Dejar en blanco</button></p>':'')
    :`${pistas(it)}<label for="txt" class="mut">Tu respuesta</label><textarea id="txt" spellcheck="true"></textarea>${ex?'':it.vis?corr(it,S.i):'<p><button data-v>Ver respuesta modelo</button></p>'}`}
   <div class="row" style="margin-top:22px"><button data-g="${S.i-1}" ${S.i?'':'disabled'}>Anterior</button>${ult?`<button class="go" data-x>${ex?'Entregar':'Ver resultado'}</button>`:`<button class="go" data-g="${S.i+1}">Siguiente</button>`}</div></section>

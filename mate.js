@@ -15,6 +15,7 @@ const MATE=(()=>{
       if(c==='('){i++;const f=fila(')');i++;return`<mrow><mo stretchy="false">(</mo>${f}<mo stretchy="false">)</mo></mrow>`}
       if(c==='"'){const f=s.indexOf('"',i+1),t=s.slice(i+1,f);i=f+1;return`<mtext>${e(t).replace(/ /g,'\u00a0')}</mtext>`}
       if(m=/^\d+(?:\.\d{3})*(?:,\d+)?/.exec(r)){i+=m[0].length;return`<mn>${m[0]}</mn>`}
+      if(m=/^(?:min|máx|max|ln|log)(?![a-z])/.exec(r)){i+=m[0].length;return`<mi>${m[0]}</mi>`}
       if(m=/^[A-ZÁÉÍÓÚ][A-Za-zÁÉÍÓÚáéíóúñ]+/.exec(r)){i+=m[0].length;return`<mi>${m[0]}</mi>`}
       if(/[A-Za-zÁÉÍÓÚáéíóúñεπθαβ]/.test(c)){i++;return`<mi>${c}</mi>`}
       if(c==='Δ'||c==='∂'){i++;return`<mi mathvariant="normal">${c}</mi>`}

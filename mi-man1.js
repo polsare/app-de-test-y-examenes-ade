@@ -186,7 +186,7 @@ El signo es siempre **negativo**, así que se suele dar en valor absoluto (sin e
 1. Que haya muchos y buenos **sustitutivos**.
 2. Que el bien sea **prescindible** (de lujo).
 3. Que pese mucho en el **presupuesto**.
-~ Elástica como una goma: tiras un poco del precio y la cantidad se estira mucho. Los factores son tres S: **s**ustitutivos, **s**uperfluo (se puede prescindir de él) y **s**ueldo (cuánto pesa en tu renta).
+~ Elástica como una goma: tiras un poco del precio y la cantidad se estira mucho. Los factores son tres S: __s__ustitutivos, __s__uperfluo (se puede prescindir de él) y __s__ueldo (cuánto pesa en tu renta).
 ! Elasticidad y pendiente no son lo mismo: una recta tiene la misma pendiente en todos sus puntos, pero su elasticidad **cambia** de infinito (arriba) a cero (abajo).
 ? El precio sube un 5 % y la cantidad cae un 15 %. ¿Qué elasticidad hay? :: 3 en valor absoluto: demanda elástica.
 ? ¿Quién tiene la demanda más elástica: quien pide «50 litros» o quien pide «30 euros» de gasolina? :: Quien pide 30 euros. Si sube el precio compra menos litros (elasticidad 1); el otro compra siempre lo mismo (0).
@@ -206,7 +206,7 @@ Sale lo mismo derivando $IT=100p-2p^2$ e igualando a cero: $100-4p=0$.
 > El Gobierno quiere que el consumo de tabaco baje un 20 % y la elasticidad es 0,4. El precio debe subir 20 / 0,4 = **50 %**.
 > Buenas cosechas que arruinan: si la demanda del producto es inelástica, el aumento de oferta hunde el precio y baja el ingreso. Si la sequía es mundial, el precio sube y el ingreso del sector aumenta; si solo afecta a una zona pequeña, sus agricultores venden menos al mismo precio y pierden.
 ! Ingreso no es beneficio. Al subir la cantidad también suben los costes; para hablar de beneficio hay que restarlos.
-~ Truco **IN-SU**: **in**elástica, **su**bir el precio. Elástica, bajarlo.
+~ Truco IN-SU: __in__elástica, __su__bir el precio. Elástica, bajarlo.
 ? Un hotel llena siete de diez habitaciones a 100 €. ¿Ganará 770 € si sube a 110 €? :: Solo si no pierde ningún cliente. Depende de la elasticidad: si baja más de un 10 % la ocupación, ingresará menos.
 ? ¿Qué debe hacer con el precio quien vende un bien con elasticidad 6 y quiere ingresar más? :: Bajarlo: la cantidad crecerá mucho más, en proporción, que lo que baja el precio.
 

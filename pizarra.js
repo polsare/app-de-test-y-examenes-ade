@@ -5,9 +5,10 @@ const PIZ=(()=>{
   const nuevo=()=>({ex:'q',ey:'p',mx:'',my:'',cu:true,o:[]}),num=v=>(Math.round(v*100)/100).toLocaleString('es-ES');
   const UT=[['r','Recta'],['c','Curva'],['p','Punto'],['a','Zona'],['f','Flecha'],['x','Texto'],['m','Mover']],COL=['Gris','Rosa','Azul','Ocre'];
   const AY={r:'Arrastra de un extremo al otro.',c:'Arrastra de un extremo al otro. Con «Mover» puedes doblarla por el punto central.',p:'Toca donde va el punto. Lleva líneas discontinuas a los ejes.',a:'Toca cada esquina de la zona y pulsa «Cerrar zona».',f:'Arrastra en el sentido de la flecha.',x:'Toca donde quieres escribir.',m:'Toca un elemento para elegirlo y arrastra sus puntos.'};
+  let mk=0;
   const sub=s=>e(s).replace(/_(\w+)/g,'<tspan dy="4" font-size="10">$1</tspan><tspan dy="-4">\u200b</tspan>');
   const cur=p=>{const q=[2*p[1][0]-(p[0][0]+p[2][0])/2,2*p[1][1]-(p[0][1]+p[2][1])/2];return`M${X(p[0][0])},${Y(p[0][1])}Q${X(q[0])},${Y(q[1])} ${X(p[2][0])},${Y(p[2][1])}`};
-  const pinta=(d,sel=-1,tmp)=>{let g='',s='';
+  const pinta=(d,sel=-1,tmp)=>{let g='',s='';const M='pzf'+(++mk);
     if(d.cu)for(let i=1;i<=10;i++)g+=`<path class="pzc" d="M${X(i*10)},${B}V${T}M${L},${Y(i*10)}H${R}"/>`;
     for(const [m,x] of [[+d.mx,1],[+d.my,0]])if(m>0)for(let i=2;i<=10;i+=2)g+=x?`<text x="${X(i*10)}" y="${B+16}" text-anchor="middle" class="gm">${num(m*i/10)}</text>`:`<text x="${L-6}" y="${Y(i*10)+4}" text-anchor="end" class="gm">${num(m*i/10)}</text>`;
     const O=tmp?[...d.o,tmp]:d.o;
@@ -15,11 +16,11 @@ const PIZ=(()=>{
       if(o.t==='a')s=`<polygon class="ga a${o.k}${i===sel?' pzs':''}" points="${p.map(z=>X(z[0])+','+Y(z[1])).join(' ')}"/>`+s;
       else if(o.t==='p')s+=`<path class="gg" d="M${L},${Y(q[1])}H${X(q[0])}V${B}"/>`;
       else if(o.t==='c')s+=`<path class="${c}" d="${cur(p)}"${da}/>`;
-      else if(o.t==='r'||o.t==='f')s+=`<path class="${c}" d="M${X(p[0][0])},${Y(p[0][1])}L${X(q[0])},${Y(q[1])}"${da}${o.t==='f'?' marker-end="url(#pzf)"':''}/>`});
+      else if(o.t==='r'||o.t==='f')s+=`<path class="${c}" d="M${X(p[0][0])},${Y(p[0][1])}L${X(q[0])},${Y(q[1])}"${da}${o.t==='f'?' marker-end="url(#'+M+')"':''}/>`});
     O.forEach((o,i)=>{const p=o.p,q=p.at(-1);let x=X(q[0])+7,y=Y(q[1])-7;if(o.t==='p')s+=`<circle class="gp" cx="${X(q[0])}" cy="${Y(q[1])}" r="5"/>`;if(o.t==='a'){x=p.reduce((u,z)=>u+X(z[0]),0)/p.length;y=p.reduce((u,z)=>u+Y(z[1]),0)/p.length+4}if(o.t==='x'){x=X(q[0]);y=Y(q[1])+4}if(x>R)x=R+4;
       if(o.n||o.t==='x')s+=`<text x="${r1(x)}" y="${r1(Math.max(12,y))}"${o.t==='a'?' text-anchor="middle"':''} font-weight="700">${sub(o.n||'…')}</text>`;
       if(i===sel)for(const z of p)s+=`<circle class="pzp" cx="${X(z[0])}" cy="${Y(z[1])}" r="9"/>`});
-    return`<svg viewBox="0 0 ${W} ${H}" class="pzv"><defs><marker id="pzf" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0L8,4L0,8z" class="gf"/></marker></defs>${g}<path class="ge" d="M${L},${T-10}V${B}H${R+10}"/>${s}<text x="${L-8}" y="${T-12}" text-anchor="end" font-weight="700">${sub(d.ey)}</text><text x="${R+12}" y="${B+32}" text-anchor="end" font-weight="700">${sub(d.ex)}</text></svg>`};
+    return`<svg viewBox="0 0 ${W} ${H}" class="pzv"><defs><marker id="${M}" viewBox="0 0 8 8" refX="7" refY="4" markerUnits="userSpaceOnUse" markerWidth="13" markerHeight="13" orient="auto"><path d="M0,0L8,4L0,8z" class="gf"/></marker></defs>${g}<path class="ge" d="M${L},${T-10}V${B}H${R+10}"/>${s}<text x="${L-8}" y="${T-12}" text-anchor="end" font-weight="700">${sub(d.ey)}</text><text x="${R+12}" y="${B+32}" text-anchor="end" font-weight="700">${sub(d.ex)}</text></svg>`};
   // Dibujo ya hecho, para enseñarlo junto al modelo.
   const ver=(d,pie='Tu gráfico')=>d?.o?.length?`<figure class="gr"><div class="gw" role="img" aria-label="${pie}">${pinta(d)}</div><figcaption>${pie}</figcaption></figure>`:'';
   // Editor dentro de un elemento. cambia(d) se llama tras cada cambio.
@@ -79,7 +80,7 @@ const PIZ=(()=>{
     const tic=()=>{const t=app.querySelector('#ptm');if(!t||fin)return clearInterval(reloj);const s=Math.round(g.min*60-(Date.now()-ini)/1000),v=Math.abs(s);t.textContent=(s<0?'+':'')+String(Math.floor(v/60)).padStart(2,'0')+':'+String(v%60).padStart(2,'0');t.classList.toggle('low',s<30)};tic();reloj=setInterval(tic,1000);
     app.querySelector('#pfin').onclick=ev=>{ev.stopPropagation();if(!dib.o.length){ev.target.textContent='Dibuja algo antes de ver el modelo';return}fin=true;clearInterval(reloj);const mi=Math.max(1,Math.round((Date.now()-ini)/6e4));
       app.querySelector('#pz').hidden=true;ev.target.parentNode.hidden=true;
-      app.querySelector('#pmod').innerHTML=`<p class="mut">Has tardado ${mi} min. Tiempo recomendado: ${g.min} min.</p><div class="pzm">${ver(dib)}${GR[g.fig]()}</div><div class="caja"><h3>Marca lo que tiene tu gráfico</h3>${g.crit.map((c,j)=>`<label><input type="checkbox" data-pc="${j}"><span>${MATE.txt(c)}</span></label>`).join('')}<strong id="pnt">0 de ${g.crit.length}</strong></div>${g.exp?`<div class="caja"><h3>Cómo se explica</h3>${MATE.txt(g.exp)}</div>`:''}<div class="row"><button data-ir="${h}/${g.man[0]}/${g.man[1]}">Leer su apartado</button><button id="prep">Repetir</button>${G[i+1]?`<button class="go" data-ir="${h}/graficos/${i+1}">Siguiente gráfico</button>`:''}</div>`;
+      app.querySelector('#pmod').innerHTML=`<p class="mut">Has tardado ${mi} min. Tiempo recomendado: ${g.min} min.</p><div class="pzm">${ver(dib)}${GR[g.fig](g.pan,g.pie)}</div><div class="caja"><h3>Marca lo que tiene tu gráfico</h3>${g.crit.map((c,j)=>`<label><input type="checkbox" data-pc="${j}"><span>${MATE.txt(c)}</span></label>`).join('')}<strong id="pnt">0 de ${g.crit.length}</strong></div>${g.exp?`<div class="caja"><h3>Cómo se explica</h3>${MATE.txt(g.exp)}</div>`:''}<div class="row"><button data-ir="${h}/${g.man[0]}/${g.man[1]}">Leer su apartado</button><button id="prep">Repetir</button>${G[i+1]?`<button class="go" data-ir="${h}/graficos/${i+1}">Siguiente gráfico</button>`:''}</div>`;
       const cu=()=>{const n=app.querySelectorAll('[data-pc]:checked').length;app.querySelector('#pnt').textContent=`${n} de ${g.crit.length}`;mem[g.id]={n,t:Date.now()};save()};cu();
       app.querySelector('#pmod').onchange=cu;app.querySelector('#prep').onclick=ev=>{ev.stopPropagation();pagina(app,a,i)};scrollTo(0,0)}};
   return{pon,ver,pagina,nuevo}})();

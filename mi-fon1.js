@@ -67,7 +67,7 @@ Una sala de conciertos vende a estudiantes, $q_e=30-p$, y a otros asistentes, $q
 4. Con $p=10$: $Q=70-30=40$ (20 y 20).
 Cuando un ejercicio pide el precio de una empresa que atiende a los dos grupos, se calcula con la demanda del tramo en el que se cree que caerá el precio y, al final, se **comprueba** que el precio obtenido está en ese tramo. Es lo que pide la PEC 2 con una residencia que aloja a estudiantes y turistas.
 ### Consumidores idénticos
-$$ p=45-10q ⟹ q=4,5-0,1p ⟹ Q=2.000·(4,5-0,1p)=9.000-200p
+$$ p=45-10q ⟹ q=4,5-0,1p ;; Q=2.000·(4,5-0,1p)=9.000-200p
 ! Multiplicar $p=45-10q$ por 2.000 daría $2.000p=90.000-20.000q$, que es la misma demanda individual escrita de otra forma. No has sumado nada.
 
 ## 5
@@ -128,7 +128,7 @@ Hay dos formas equivalentes de dibujarlas:
 - La recibe el **productor**: su coste baja y la oferta se desplaza hacia abajo (a la derecha).
 - La recibe el **consumidor**: puede pagar más y la demanda se desplaza hacia arriba.
 El resultado final es el mismo: entre el precio que recibe el vendedor y el que paga el comprador hay una diferencia igual a la subvención.
-> Reparación de bicicletas, oferta horizontal a 30 €, ayuda de 10 € por reparación. Pasan de 1.000 a 1.250 reparaciones. Elasticidad: (250/1.000) : (10/30) = 0,25 / 0,33 = **0,75**. Los usuarios gastan 25.000 € en lugar de 30.000 €; los talleres ingresan 37.500 €; el ayuntamiento paga 12.500 €. El excedente de los usuarios sube 10 · (1.000 + 1.250) / 2 = 11.250 €. La diferencia, **1.250 €**, es la pérdida de eficiencia.
+> Reparación de bicicletas, oferta horizontal a 30 €, ayuda de 10 € por reparación. Pasan de 1.000 a 1.250 reparaciones. Elasticidad: (250/1.000) : (10/30) = **0,75**. Los usuarios gastan 25.000 € en lugar de 30.000 €; los talleres ingresan 37.500 €; el ayuntamiento paga 12.500 €. El excedente de los usuarios sube 10 · (1.000 + 1.250) / 2 = 11.250 €. La diferencia, **1.250 €**, es la pérdida de eficiencia.
 ¿Entonces la medida es mala? Solo si no hay otros beneficios. Si usar más la bici reduce atascos y contaminación, ese beneficio social puede superar los 1.250 €.
 ### Impuestos (ampliación)
 Un impuesto por unidad es lo contrario de una subvención: desplaza la oferta hacia arriba. Si $q_d=4.000-300p$ y $q_s=6.000p-3.000$, el equilibrio es p ≈ 1,111 €. Con un impuesto de 0,01 € por litro, el productor recibe $p-0,01$ y la oferta pasa a $q_s=6.000(p-0,01)-3.000=6.000p-3.060$. El nuevo precio es $p=7.060/6.300≈1,1206$: sube 0,0095 €, es decir, el **95 %** del impuesto lo acaba pagando el consumidor, porque su demanda reacciona muy poco y la oferta mucho.
@@ -238,7 +238,7 @@ Con demanda $q=10.000-4p$:
 Si solo miras los precios de la tabla del manual, el ingreso parece máximo a 1.500 y a 1.000 por igual. El máximo real está justo en medio, donde la elasticidad vale 1.
 ! En esa tabla el manual imprime un ingreso de 1.000.000 a precio 0. No puede ser: si el precio es cero, el ingreso es **cero**.
 ### Consejo a la OPEP
-Demanda $Q=70.000-1.000P$. De 20 a 30 $ el ingreso pasa de 1.000.000 a 1.200.000: conviene. De 30 a 40 $ se queda en 1.200.000. El máximo está en la mitad:
+Demanda $Q=70.000-1.000P$. De 20 a 30 dólares, el ingreso pasa de 1.000.000 a 1.200.000: conviene. De 30 a 40 dólares, se queda en 1.200.000. El máximo está en la mitad:
 $$ IT=70.000P-1.000P^2 ;; [dIT/dP]=70.000-2.000P=0 ⟹ P=35, Q=35.000 ;; IT=35·35.000=1.225.000
 ### El transporte público gratuito o rebajado
 La demanda de transporte diario es inelástica (necesidad, pocos sustitutivos, gasto moderado). Bajar el precio aumenta los viajes menos que en proporción, así que el ingreso de los operadores **cae**; con precio cero, es cero. Por eso la Administración tiene que compensarles.

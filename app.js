@@ -20,7 +20,7 @@ const enNivel=(b,t)=>!t||t.includes(b.tema);
 
 // Congela una pregunta del banco dentro de la sesión, con números y orden de opciones ya fijados.
 const fija=(b,pts,pen=0)=>{
-  let {id,tema,tipo,ctx,q,ops,exp,modelo,rub,art,pistas,rep,det}=b.gd?{...b,...b.gd()}:b,exps=b.exps;
+  b=b.gd?{...b,...b.gd()}:b;let {id,tema,tipo,ctx,q,ops,exp,modelo,rub,art,pistas,rep,det,exps}=b;
   if(b.gen)[q,ops,exp,exps]=b.gen();
   const it={id,tema,tipo,ctx,q,exp,modelo,rub,art,pistas,rep,det,pts,pen,man:b.man,r:null,txt:'',chk:[],vis:false,np:0};
   if(ops){const o=mix([0,1,2,3]);it.ops=o.map(i=>ops[i]);it.ok=o.indexOf(0);if(exps)it.exps=o.map(i=>exps[i])}

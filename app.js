@@ -6,12 +6,12 @@ const mix=a=>{a=[...a];for(let i=a.length;i-->1;){const j=Math.floor(Math.random
 const TIPO={test:'Test',corta:'Preguntas cortas',desarrollo:'Desarrollo',ejercicio:'Ejercicios',caso:'Preguntas de caso'};
 const NIV=[['1','Nivel 1',[1,2]],['2','Nivel 2',[3,4]],['g','Global',null]];
 let mem={};try{mem=JSON.parse(localStorage.getItem('ade1'))||{}}catch{}
-mem.fallos??={};mem.vistos??={};mem.hist??={};mem.n??=10;mem.sabe??=[];mem.blo??=[];mem.tar??={};
+mem.fallos??={};mem.vistos??={};mem.hist??={};mem.n??=10;mem.sabe??=[];mem.blo??=[];mem.tar??={};mem.esq??={};
 const save=()=>{try{localStorage.setItem('ade1',JSON.stringify(mem))}catch{}};
-let S=mem.ses||null, ia=null, cur, V, avisado=false;
-// La dirección guarda dónde estás: #derecho es la asignatura y #derecho/2/13, el apartado 13 del resumen del manual 2.
-const ruta=()=>{const [a,n,i]=location.hash.slice(1).split('/');cur=a;V=ASIG.find(x=>x.id===a)?.manuales?.[n]?{a,n:+n,i:i===undefined?null:+i}:n==='tarjetas'&&ASIG.find(x=>x.id===a)?.manuales?{a,t:i===undefined?0:+i}:null};ruta();
-const ve=h=>{if(location.hash!==h)history.pushState(null,'',h);ruta();pinta();if(!V?.i)scrollTo(0,0)};
+let S=mem.ses||null, ia=null, cur, V, avisado=false, vuelta=null;
+// La dirección guarda dónde estás: #derecho es la asignatura y #derecho/2/13, el apartado 13 del resumen del manual 2. #derecho/esquemas/2/5 es el bloque 5 del esquema 2.
+const ruta=()=>{const [a,n,i,j]=location.hash.slice(1).split('/');cur=a;V=n==='esquemas'&&ASIG.find(x=>x.id===a)?.esquemas?{a,e:i!==undefined&&ESQ[i]?+i:null,i:j===undefined?null:+j}:ASIG.find(x=>x.id===a)?.manuales?.[n]?{a,n:+n,i:i===undefined?null:+i}:n==='tarjetas'&&ASIG.find(x=>x.id===a)?.manuales?{a,t:i===undefined?0:+i}:null};ruta();
+const ve=h=>{if(location.hash!==h)history.pushState(null,'',h);ruta();if(!V||!('n' in V))vuelta=null;pinta();if(V?.i==null)scrollTo(0,0)};
 const A=id=>ASIG.find(a=>a.id===id);
 if(S&&!A(S.a))S=null;
 const enNivel=(b,t)=>!t||t.includes(b.tema);
@@ -92,18 +92,37 @@ const punto=v=>{const c=T.q.shift(),m=mem.tar[c.k]||[0,0],h=hoy();c.vez=(c.vez||
 const bolas=p=>`<span class="pri" title="Estimación a partir de las PEC">${[1,2,3].map(i=>`<i class="${i<=p?'on':''}"></i>`).join('')}${PRI[p]}</span>`;
 const bloque=(a,k,tit,sub,html)=>`<details class="blo" id="${k}-${a.id}" ${mem.blo.includes(k+'-'+a.id)?'open':''}><summary>${tit}<small>${sub}</small></summary>${html}</details>`;
 const manuales=a=>{const u=cuenta(mazo(a)),z=MANUAL.lee(CH);return `<div class="mans"><p>Cada manual tiene un resumen con definiciones, requisitos, plazos, ejemplos, errores típicos y trucos para recordarlo. Donde veas «Explicación completa», ábrela: cuenta el porqué, los matices y más ejemplos. Cada apartado lleva una prioridad, estimada a partir de las cuatro PEC. No garantiza lo que saldrá en el examen.</p>
-  <div class="extra"><button class="man" data-ir="#${a.id}/${CH}"><b>10</b><span>${a.manuales[CH]}<small>Método de respuesta, pistas para reconocer cada figura, parejas que se confunden, plazos, cifras y plan de estudio</small><small>${z.secs.length} apartados, unos ${z.min} min</small></span></button>
+  <div class="extra">${a.esquemas?`<button class="man ancha" data-ir="#${a.id}/esquemas"><b>E</b><span>Esquemas para antes del examen<small>Lo de prioridad alta y media de los ocho manuales, en frases cortas, tablas, árboles de decisión y líneas de tiempo</small><small>${hecho()}</small></span></button>`:''}
+  <button class="man" data-ir="#${a.id}/${CH}"><b>10</b><span>${a.manuales[CH]}<small>Método de respuesta, pistas para reconocer cada figura, parejas que se confunden, plazos, cifras y plan de estudio</small><small>${z.secs.length} apartados, unos ${z.min} min</small></span></button>
   <button class="man" data-ir="#${a.id}/tarjetas"><b>T</b><span>Tarjetas de memoria<small>${u.n} tarjetas con repaso espaciado: vuelven justo cuando toca</small><small>${u.toca?`Hoy te tocan ${u.toca}`:u.nu===u.n?'Sin empezar':'Nada pendiente hoy'}${u.nu&&u.nu<u.n?`, y ${u.nu} sin ver`:''}</small></span></button></div>
   <label class="bus">Buscar en los resúmenes <input type="search" id="bus" data-a="${a.id}" placeholder="Por ejemplo: aval, huelga, consumidor" autocomplete="off"></label><div id="hal" aria-live="polite"></div>
   ${a.temas.map((t,j)=>`<h3>${uni(a,j+1)}</h3><div class="par">${[2*j+1,2*j+2].filter(n=>a.manuales[n]).map(n=>{const x=MANUAL.lee(n),s=sabes(a.id,n);return `<button class="man" data-ir="#${a.id}/${n}"><b>${n}</b><span>${a.manuales[n]}<small>${x.secs.length} apartados${x.fmin?`, ${x.min} min el resumen y ${x.min+x.fmin} min completo`:`, unos ${x.min} min de lectura`}</small><small>${s?`Te sabes ${s} de ${x.secs.length}`:'Sin empezar'}</small><em class="pro"><i style="width:${s/x.secs.length*100}%"></i></em></span></button>`}).join('')}</div>`).join('')}</div>`};
 const busca=(a,q)=>{const w=MANUAL.llano(q).split(/\s+/).filter(x=>x.length>1);if(!w.length||q.trim().length<3)return'';const o=[];
   a.manuales.forEach((_,n)=>{if(n)for(const s of MANUAL.lee(n).secs)if(w.every(x=>s.busca.includes(x)))o.push([w.every(x=>MANUAL.llano(s.tit).includes(x))?1:0,n,s])});o.sort((x,y)=>y[0]-x[0]||y[2].pri-x[2].pri);
   return o.length?`<p class="mut">${o.length===1?'1 apartado':`${o.length} apartados`}${o.length>12?'. Se muestran los 12 más relevantes':''}</p><ul class="hal">${o.slice(0,12).map(([,n,s])=>`<li><button data-ir="#${a.id}/${n}/${s.id}">${esc(s.tit)}<small>${n===CH?'Chuleta':'Manual '+n}, ${/^\d/.test(s.ap)?(/ y | a /.test(s.ap)?'apartados ':'apartado ')+s.ap:s.ap.toLowerCase()}</small></button></li>`).join('')}</ul>`:'<p class="mut">No hay ningún apartado con esas palabras. Prueba con una sola.</p>'};
+// Esquemas: repaso rápido de lo importante. Se guarda el día del último repaso de cada uno.
+const hace=n=>{const d=mem.esq[n];if(d===undefined)return'Sin repasar';const x=hoy()-d;return x<=0?'Repasado hoy':x===1?'Repasado ayer':`Repasado hace ${x} días`};
+const hecho=()=>{const r=ESQ.filter((_,n)=>mem.esq[n]!==undefined).length,m=ESQ.reduce((s,_,n)=>s+MANUAL.esquema(n).min,0);return`${ESQ.length} esquemas, unos ${m} min en total. ${r?`Has repasado ${r} de ${ESQ.length}`:'Sin empezar'}`};
+const esquemas=()=>{$('#cab').hidden=true;const a=A(V.a),n=V.e,base=`#${a.id}/esquemas`;
+  if(n===null){const E=ESQ.map((_,k)=>MANUAL.esquema(k));
+    app.innerHTML=`<div class="top row barra"><button data-ir="#${a.id}">Manuales</button></div><h1 style="margin-top:22px">Esquemas para antes del examen</h1>
+    <p>Para repasar cuando ya has estudiado los manuales. Recogen todos los apartados de prioridad alta y media, en unos ${E.reduce((s,e)=>s+e.min,0)} minutos de lectura.</p>
+    <ol class="uso"><li>Lee un esquema seguido, sin parar a memorizar.</li><li>Vuelve a pasarlo con las claves ocultas y di cada una en voz alta.</li><li>Lo que falles, ábrelo en su manual con el enlace que hay al final de cada bloque.</li></ol>
+    <div class="par esqs">${E.map(e=>`<button class="man${e.n?'':' ancha'}" data-ir="${base}/${e.n}"><b>${e.n||'★'}</b><span>${e.tit}<small>${e.b.length} bloques, ${e.min} min</small><small>${hace(e.n)}</small></span></button>`).join('')}</div>
+    <p class="mut">La prioridad es una estimación a partir de las PEC. Para no alargarlos, los esquemas dejan fuera los apartados de prioridad baja: ${a.manuales.map((_,k)=>k&&k<CH?MANUAL.lee(k).secs.filter(s=>s.pri===1).map(s=>`<a href="#${a.id}/${k}/${s.id}">${s.tit}</a>`).join(', '):'').filter(Boolean).join(', ')}.</p>
+    <p class="mut">Para plazos y cifras sueltos, termina con la <a href="#${a.id}/${CH}">chuleta</a>.</p>`;return}
+  const e=MANUAL.esquema(n);
+  app.innerHTML=`<div class="top row barra"><button data-ir="${base}">Esquemas</button><button data-oc aria-pressed="false"><span class="lg">Ocultar c</span><span class="sm">C</span>laves</button></div>
+  <div class="ses lec"><aside class="hoja"><details ${matchMedia('(min-width:761px)').matches?'open':''}><summary>Índice</summary><nav aria-label="Bloques">${e.b.map(s=>`<button data-is="${s.id}"><span>${s.tit}</span></button>`).join('')}</nav></details></aside>
+  <article class="esq"><h1>${e.tit}</h1><p class="hilo">${e.sub}</p><p class="mut">${n?`Esquema del manual ${n}. `:''}Unos ${e.min} min. <span id="cu">${hace(n)}.</span></p>
+  ${e.b.map(s=>`<section class="blq" id="s${s.id}"><h2 tabindex="-1">${s.tit}</h2>${s.pri<3?`<p class="pr2">${bolas(s.pri)}</p>`:''}<div class="txt">${s.html}</div>${s.de.length?`<p class="mas">Completo en: ${s.de.map(([m,i])=>`<a href="#${a.id}/${m}/${i}" data-le="${s.id}">${MANUAL.lee(m).secs[i].tit}${m!==n?` (manual ${m})`:''}</a>`).join(', ')}</p>`:''}</section>`).join('')}
+  <div class="row fin"><button data-re>${mem.esq[n]===hoy()?'Repasado hoy ✓':'Marcar como repasado'}</button>${n?`<button data-ir="${base}/${n-1}">Anterior</button>`:''}${ESQ[n+1]?`<button class="go" data-ir="${base}/${n+1}">Siguiente: ${MANUAL.esquema(n+1).tit}</button>`:`<button class="go" data-ir="#${a.id}/${CH}">Terminar con la chuleta</button>`}</div></article></div>`;
+  if(V.i!==null)salta(V.i)};
 const practicar=(a,n,i)=>{const b=MANUAL.banco(a,n,i),t=b.filter(x=>x.tipo==='test').length,d=b.length-t,f=(k,c,x)=>c?`<button data-mp="${n},${i??''},${k}">${x} (${c})</button>`:'';return f('t',t,'Test')+f('d',d,'Desarrollo')};
 const lector=()=>{
   $('#cab').hidden=true;
   const a=A(V.a),n=V.n,m=MANUAL.lee(n),si=s=>mem.sabe.includes(clave(a.id,n,s));
-  app.innerHTML=`<div class="top row barra"><button data-ir="#${a.id}">${S?'Volver':'Manuales'}</button><span class="row">${m.fmin?'<button data-fo aria-pressed="false"><span class="lg">Ver e</span><span class="sm">E</span>xplicaciones</button>':''}<button data-oc aria-pressed="false"><span class="lg">Ocultar c</span><span class="sm">C</span>laves</button><button data-pl>Plegar<span class="lg"> todo</span></button></span></div>
+  app.innerHTML=`<div class="top row barra"><button data-ir="${vuelta||'#'+a.id}">${vuelta?'Volver<span class="lg"> al esquema</span>':S?'Volver':'Manuales'}</button><span class="row">${m.fmin?'<button data-fo aria-pressed="false"><span class="lg">Ver e</span><span class="sm">E</span>xplicaciones</button>':''}<button data-oc aria-pressed="false"><span class="lg">Ocultar c</span><span class="sm">C</span>laves</button><button data-pl>Plegar<span class="lg"> todo</span></button></span></div>
   <div class="ses lec"><aside class="hoja"><details ${matchMedia('(min-width:761px)').matches?'open':''}><summary>Índice</summary><nav aria-label="Apartados">${m.caps.map(c=>`<strong>${esc(c.tit)}</strong>${c.secs.map(s=>`<button data-is="${s.id}" class="${si(s)?'si':''}"><i></i><span>${esc(s.tit)}</span></button>`).join('')}`).join('')}</nav></details></aside>
   <article><h1>${a.manuales[n]}</h1><p class="mut">${n===CH?'':`Manual ${n}. `}${m.secs.length} apartados. ${m.fmin?`Resumen: unos ${m.min} min. Con las explicaciones completas: unos ${m.min+m.fmin} min.`:`Unos ${m.min} min de lectura.`} <span id="cu">Te sabes ${sabes(a.id,n)}.</span></p>
   ${n===CH?'':`<p><button data-ir="#${a.id}/tarjetas/${n}">Tarjetas de este manual (${MANUAL.tarjetas(n).length})</button></p>`}
@@ -169,7 +188,7 @@ const resultado=()=>{
   ${S.items.some(i=>i.np)?`<p>Has usado pistas en ${S.items.filter(i=>i.np).length} de ${S.items.length} preguntas. No bajan la nota, pero en el examen real no las tendrás.</p>`:''}
   <div class="row"><button class="go" data-h>${S.man?'Volver al resumen':'Volver a las asignaturas'}</button></div><div style="margin-top:28px">
   ${S.items.map((it,k)=>`<div class="it">${it.ctx&&!k?`<div class="caja ctx" tabindex="0"><h3>Caso práctico</h3>${it.ctx}</div>`:''}<p class="mut">Pregunta ${k+1}. ${uni(A(S.a),it.tema)}: ${A(S.a).temas[it.tema-1]}${it.np?`. Pistas usadas: ${it.np}`:''}</p><div class="q">${it.q}</div>${it.ops?opciones(it,true)+`<div class="caja">${it.r===null?'<strong>En blanco.</strong> ':''}${expli(it)}</div>${alResumen(it)}`:`<div class="caja"><h3>Tu respuesta</h3>${esc(it.txt)||'En blanco'}</div>${corr(it,k)}`}</div>`).join('')}</div>`};
-const pinta=()=>V&&'t' in V?tarjetas():V?lector():S?(S.hecho?resultado():sesion()):inicio();
+const pinta=()=>V&&'e' in V?esquemas():V&&'t' in V?tarjetas():V?lector():S?(S.hecho?resultado():sesion()):inicio();
 
 const reloj=()=>{const e=$('#tm');if(!e||!S||S.hecho)return;
   const s=Math.max(0,Math.round((S.fin?S.fin-Date.now():Date.now()-S.ini)/1000)),p=x=>String(x).padStart(2,'0');
@@ -184,7 +203,10 @@ const corrige=async(k,b)=>{const ses=S,it=S.items[k];b.disabled=true;b.textConte
   if(S===ses)guarda();
   const z=$('#ia'+k);if(S===ses&&z&&(S.hecho||S.i===k))z.innerHTML=iaTxt(m);b.disabled=false;b.textContent='Corregir con Claude'};
 
-app.addEventListener('click',e=>{if(destapa(e))return;const b=e.target.closest('button');if(!b||b.disabled)return;const d=b.dataset;
+app.addEventListener('click',e=>{if(destapa(e))return;
+  // Del esquema al manual: se recuerda el bloque para poder volver a él.
+  const le=e.target.closest('a[href^="#"]');if(le&&!e.ctrlKey&&!e.metaKey){e.preventDefault();vuelta=null;if(le.dataset.le){vuelta=location.hash.split('/').slice(0,3).join('/')+'/'+le.dataset.le;history.replaceState(null,'',vuelta)}return ve(le.getAttribute('href'))}
+  const b=e.target.closest('button');if(!b||b.disabled)return;const d=b.dataset;
   if(d.ir){if(!('t' in (V||{})))T=null;ve(d.ir)}
   else if('tv' in d){T.ver=true;pinta();$('[data-tk="2"]').focus({preventScroll:true})}
   else if(d.tk){punto(+d.tk);$('[data-tv],[data-tm]')?.focus({preventScroll:true})}
@@ -192,6 +214,7 @@ app.addEventListener('click',e=>{if(destapa(e))return;const b=e.target.closest('
   else if('ver' in d){const z=b.nextElementSibling;z.hidden=!z.hidden;b.setAttribute('aria-expanded',!z.hidden);b.textContent=z.hidden?'Ver respuesta':'Ocultar respuesta'}
   else if('oc' in d){const x=$('article'),o=x.classList.toggle('oc');b.setAttribute('aria-pressed',o);x.querySelectorAll('.k').forEach(k=>{k.classList.remove('v');if(o){k.tabIndex=0;k.setAttribute('role','button')}else{k.removeAttribute('tabindex');k.removeAttribute('role')}})}
   else if('fo' in d){const x=[...document.querySelectorAll('.fondo')],o=!x.every(s=>s.open);x.forEach(s=>s.open=o);b.setAttribute('aria-pressed',o);b.innerHTML=(o?'<span class="lg">Cerrar e</span>':'<span class="lg">Ver e</span>')+'<span class="sm">E</span>xplicaciones'}
+  else if('re' in d){mem.esq[V.e]=hoy();save();b.textContent='Repasado hoy ✓';$('#cu').textContent='Repasado hoy.'}
   else if('pl' in d){const x=[...document.querySelectorAll('.sec')],o=!x.some(s=>s.open);x.forEach(s=>s.open=o);b.innerHTML=(o?'Plegar':'Abrir')+'<span class="lg"> todo</span>'}
   else if(d.is){if(innerWidth<761)b.closest('details').open=false;salta(+d.is)}
   else if(d.sa){const s=MANUAL.lee(V.n).secs[d.sa],k=clave(V.a,V.n,s),o=!mem.sabe.includes(k);mem.sabe=o?[...mem.sabe,k]:mem.sabe.filter(x=>x!==k);save();b.setAttribute('aria-pressed',o);b.textContent=o?'Ya me lo sé ✓':'Ya me lo sé';$(`[data-is="${d.sa}"]`).classList.toggle('si',o);$('#cu').textContent=`Te sabes ${sabes(V.a,V.n)}.`;if(o){const x=$('#s'+d.sa);x.open=false;x.scrollIntoView({block:'nearest'});x.firstElementChild.focus({preventScroll:true})}}

@@ -1,7 +1,7 @@
 // Marcas: **clave** se ve en negrita y se tapa con «Ocultar claves»; __énfasis__ solo va en negrita.
 // Convierte los resúmenes (man1.js a man9.js) y las explicaciones completas (fon1.js a fon8.js) en apartados listos para mostrar.
 const MANUAL=(()=>{
-  const esc=s=>s.replace(/[&<>"']/g,c=>'&#'+c.charCodeAt()+';'), inl=t=>esc(t.trim()).replace(/\*\*(.+?)\*\*/g,'<b class="k">$1</b>').replace(/__(.+?)__/g,'<b>$1</b>');
+  const esc=s=>s.replace(/[&<>"']/g,c=>'&#'+c.charCodeAt()+';'), inl=t=>esc(t.trim()).replace(/(\d) (?=[%€])/g,'$1\u00a0').replace(/\*\*(.+?)\*\*/g,'<b class="k">$1</b>').replace(/__(.+?)__/g,'<b>$1</b>');
   const llano=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');
   const may=t=>t.replace(/^[*_]*./,x=>x.toUpperCase()),CAJA={'!':['cui','Cuidado'],'>':['eje','Ejemplo'],'+':['exa','En el examen'],'~':['mne','Para recordarlo']};
   const cuerpo=L=>{let h='',i=0;const lista=(re,tag)=>{const x=[];while(i<L.length&&re.test(L[i]))x.push(`<li>${inl(L[i++].replace(re,''))}</li>`);h+=`<${tag}>${x.join('')}</${tag}>`};
@@ -10,6 +10,10 @@ const MANUAL=(()=>{
       if(l.startsWith('### ')){h+=`<h4>${inl(l.slice(4))}</h4>`;i++}
       else if(l.startsWith('= ')){const p=l.indexOf(': ');h+=`<p class="def"><dfn>${inl(l.slice(2,p))}.</dfn> <span>${inl(may(l.slice(p+2)))}</span></p>`;i++}
       else if(l.startsWith('- '))lista(/^- /,'ul');
+      // Marcas de los esquemas: filas «término: explicación», árboles de decisión y líneas de tiempo.
+      else if(l.startsWith(': ')){h+='<dl class="fil">';for(;i<L.length&&L[i].startsWith(': ');i++){const p=L[i].indexOf(': ',2);h+=`<div><dt>${inl(L[i].slice(2,p))}</dt><dd>${inl(may(L[i].slice(p+2)))}</dd></div>`}h+='</dl>'}
+      else if(l.startsWith('¿ ')){const q=l.slice(2);h+=`<div class="arb"><p>${/\?/.test(q)&&!/¿/.test(q)?'¿':''}${inl(q)}</p><ul>`;for(i++;i<L.length&&L[i].startsWith('→ ');i++){const p=L[i].indexOf(': ');h+=`<li><b>${inl(L[i].slice(2,p))}</b><span>${inl(may(L[i].slice(p+2)))}</span></li>`}h+='</ul></div>'}
+      else if(l.startsWith('% ')){h+=`<ol class="lin">${l.slice(2).split('|').map(x=>{const p=x.indexOf(': ');return`<li><b>${inl(x.slice(0,p))}</b><span>${inl(may(x.slice(p+2).trim()))}</span></li>`}).join('')}</ol>`;i++}
       else if(/^\d+\. /.test(l))lista(/^\d+\. /,'ol');
       else if(c==='|'){const f=[];while(i<L.length&&L[i][0]==='|')f.push(L[i++].trim().slice(1,-1).split('|').map(inl));
         const [t,...r]=f;h+=`<div class="tw" tabindex="0"><table class="c${t.length}"><thead><tr>${t.map(x=>x?`<th scope="col">${x}</th>`:'<td></td>').join('')}</tr></thead><tbody>${r.map(x=>`<tr>${x.map((y,j)=>j?`<td>${y}</td>`:`<th scope="row">${y}</th>`).join('')}</tr>`).join('')}</tbody></table></div>`}
@@ -27,6 +31,14 @@ const MANUAL=(()=>{
     const min=t=>Math.max(1,Math.round(t.split(/\s+/).length/180));
     for(const x of secs){const y=(F[x.id]||[]).join('\n');x.txt=x.L.join('\n').replace(/\*\*|__/g,'');x.busca=llano(x.tit+' '+x.txt+' '+y.replace(/\*\*|__/g,''));x.html=cuerpo(x.L);if(y.trim()){x.fondo=cuerpo(F[x.id]);x.fmin=min(y)}}
     return hechos[n]={n,caps,secs,min:min(MAN[n]),fmin:fon[n]?min(fon[n]):0}};
+  // Esquemas de repaso (esq1.js a esq4.js). Cada bloque indica los apartados que resume, como [manual, apartado].
+  const eh={},esquema=n=>{if(eh[n])return eh[n];const b=[];let tit,sub='',x;
+    for(const l of ESQ[n].split('\n')){
+      if(l.startsWith('# '))tit=l.slice(2);
+      else if(l.startsWith('## ')){const [t,p,r]=l.slice(3).split('|').map(y=>y.trim());x={id:b.length,tit:t,pri:+p,de:(r||'').split(/\s+/).filter(Boolean).map(y=>y.includes('/')?y.split('/').map(Number):[n,+y]),L:[]};b.push(x)}
+      else if(x)x.L.push(l);else if(l.trim())sub+=(sub?' ':'')+l}
+        for(const y of b)y.html=cuerpo(y.L);
+    return eh[n]={n,tit,sub,b,min:Math.max(1,Math.round(b.reduce((s,y)=>s+y.L.join(' ').split(/\s+/).length,0)/180))}};
   // Tarjetas de memoria: definiciones, preguntas de repaso, figuras que hay que reconocer y, en la chuleta, cada fila de las tablas de plazos y cifras.
   const tarjetas=n=>{const t=[],x=lee(n),mete=(s,f,d,r)=>t.push({n,sec:s.id,pri:s.pri,k:n+'|'+f+'|'+d.replace(/__/g,'**'),f,d:inl(d),r:inl(r)});
     for(const s of x.secs){let cab=null;for(const l of s.L){
@@ -53,4 +65,4 @@ const MANUAL=(()=>{
   const de=it=>{const m=/^[tg](\d+)-(\d+)/.exec(it.id);if(m){const f=FIG[m[1]],n=FAM[m[1]];return f?[f[0],...[f[+m[2]+1]].flat()]:n?.sec&&[n.man,...[n.sec[+m[2]]].flat()]}return SUELTAS[it.id]};
   // Preguntas del banco de un apartado. Sin apartado, las de todo el manual.
   const banco=(a,n,i)=>a.banco.filter(b=>{const d=de(b);return d&&d[0]===n&&(i===undefined||d.indexOf(i,1)>0)});
-  return{lee,banco,de,llano,tarjetas}})();
+  return{lee,esquema,banco,de,llano,tarjetas}})();

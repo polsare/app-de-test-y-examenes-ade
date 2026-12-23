@@ -281,7 +281,7 @@ No hay una patente mundial. El tratado PCT permite presentar **una sola solicitu
 ## 4.3.2 | Inventos de los trabajadores | 3
 | Tipo | Cuándo | ¿De quién es? | ¿Compensación? |
 | **De servicio** (art. 15 LP) | Se le contrató para investigar | **Empresa** | No, salvo que su aportación exceda claramente del contrato |
-| **Mixta** (art. 17 LP) | No fue contratado para investigar, pero influyeron conocimientos o medios de la empresa | La empresa **puede** quedársela o usarla | **Sí**, compensación justa |
+| **Mixta** (art. 17 LP) | No fue contratado para investigar, pero el invento tiene relación con su trabajo e influyeron sobre todo conocimientos o medios de la empresa | La empresa **puede** quedársela o usarla | **Sí**, compensación justa |
 | **Libre** (art. 16 LP) | Sin relación con lo anterior | **Trabajador** | No procede |
 - En las de servicio y mixtas, el trabajador debe **informar por escrito**. Si no lo hace, pierde sus derechos. En las mixtas, la empresa dispone de tres meses para decidir.
 - Es **nula** la renuncia anticipada del trabajador a estos derechos.

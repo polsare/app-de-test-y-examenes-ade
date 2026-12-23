@@ -232,7 +232,7 @@ Sirve para que una empresa **viable** negocie a tiempo. Puede usarse en insolven
 - Los **acreedores públicos** pueden seguir ejecutando, con límites.
 - Si termina el plazo sin acuerdo y hay insolvencia actual, **debe pedir el concurso**. No puede repetir la comunicación hasta **1 año** después.
 = Pre-pack: el juez nombra a un experto que busca compradores para la unidad productiva **antes** del concurso.
-~ **3 + 3, y un año sin repetir.**
+~ **Una estación** para negociar, **otra** de prórroga y **un año** sin poder repetirlo: 3 meses + 3 meses y 12 de espera.
 
 ## 9.2 | Planes de reestructuración | 3
 = Plan de reestructuración: acuerdo que cambia deudas, activos, capital o funcionamiento para **evitar o superar** la insolvencia.

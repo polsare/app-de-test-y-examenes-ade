@@ -303,7 +303,7 @@ Protege a quienes pierden ingresos cuando muere una persona trabajadora o pensio
 | **Favor de familiares** | Otros familiares que dependían de la persona fallecida | **20 %** |
 | **Indemnización especial** | Cónyuge e hijos, si la causa fue **profesional** | 6 mensualidades para el cónyuge; 1 para cada huérfano |
 La suma normalmente no puede superar el **100 %** de la base. Tiene preferencia la viudedad.
-~ **500 en 5**: quinientos días cotizados en cinco años, si la causa fue una enfermedad común.
+~ **500 en 5**, dos cincos: quinientos días en cinco años. Solo si la causa fue una **enfermedad común**: un accidente no espera a que cotices.
 ? Un trabajador muere en un accidente en su tercer día de trabajo. ¿Se piden 500 días cotizados para la viudedad? :: No. Si la causa es un accidente de trabajo, no se exige cotización previa.
 
 ## 9.10.2 y 9.10.3 | Viudedad y orfandad | 2
@@ -352,6 +352,6 @@ La suma normalmente no puede superar el **100 %** de la base. Tiene preferencia 
 Se pide en **15 días** desde la situación legal de desempleo. Si se pide tarde, no se pierde todo: se pierden **los días de retraso**.
 **Se suspende**, y se recupera después, si se encuentra un trabajo por cuenta ajena de menos de 12 meses.
 **Se extingue** por agotarse, por trabajar **12 meses o más** por cuenta ajena, por jubilación, por sanción, por renuncia o por ciertos traslados al extranjero.
-~ **360 en 6** para tener derecho. **70 % seis meses, 60 % después**. **15 días** para pedirlo.
+~ **Un año en seis** para tener derecho (360 días). Cada **3 días** cotizados dan **1** de paro. **70 %** seis meses, **60 %** después. **15 días** para pedirlo.
 ? Hugo dimite porque quiere viajar. Inés se va después de cinco meses sin cobrar y un juez le da la razón. ¿Quién puede cobrar el paro? :: Hugo, no: dejó voluntariamente su trabajo. Inés, sí, si cumple los demás requisitos: la extinción se debe a un incumplimiento grave de la empresa.
 `;

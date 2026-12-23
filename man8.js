@@ -173,7 +173,7 @@ Permiten ejercer el cargo **sin miedo a represalias**:
 | 501 a 750 | 35 |
 | 751 o más | 40 |
 ! El cargo **no da impunidad**. Un representante que roba puede ser despedido, siempre que se siga el expediente.
-~ Horas al mes: **15-20-30-35-40**. Y si el despido es improcedente, **elige la persona** representante.
+~ Horas al mes: sube de cinco en cinco, pero **se salta el 25**: 15, 20, 30, 35 y 40. Y si el despido es improcedente, **elige la persona** representante.
 ? Una delegada de personal es despedida sin expediente porque «la falta es evidente». ¿Es correcto? :: No. Antes de sancionarla por falta grave o muy grave, o despedirla, hay que abrir expediente contradictorio y escucharla a ella y a los demás representantes.
 
 # 3.2 y 3.3 | Representación sindical y asamblea
@@ -210,7 +210,7 @@ Si no se cumplen los requisitos, puede haber un **portavoz interno**, pero sin e
 - Se celebra en el centro, si es posible, y **fuera de las horas de trabajo**, salvo pacto.
 - Un acuerdo que afecte a toda la plantilla necesita **la mitad más uno de los trabajadores**, no solo de los asistentes.
 **La empresa solo puede negar el local** si no se cumplen los requisitos, han pasado menos de **2 meses** desde la última, no se han reparado daños anteriores o la empresa está cerrada legalmente. Las reuniones sobre convenios no cuentan para los dos meses.
-~ **33-48-2**: 33 % para convocar, 48 horas de aviso y 2 meses entre asambleas.
+~ «**Un tercio** la pide, avisa **dos días** antes y descansa **dos meses**»: 33 %, 48 horas y 2 meses.
 ? La plantilla pide el local para una asamblea y avisa con 24 horas, sin orden del día. ¿Puede negarse la empresa? :: Sí. Hay que avisar con 48 horas e indicar el orden del día. Si se corrigen los defectos, tendrá que facilitar el local, salvo otra causa legal.
 
 # 3.4 a 3.6 | Otras formas de participación

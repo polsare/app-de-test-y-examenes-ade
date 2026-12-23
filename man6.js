@@ -178,7 +178,7 @@ Se puede reclamar el importe, los intereses (legal del dinero más dos puntos) y
 - **Cruzado** (dos rayas) o **para abonar en cuenta:** se cobra a través de un banco, para saber quién cobra.
 ### Impago
 **No hay acción directa**, porque no hay aceptante. Solo hay **regreso** contra librador, endosantes y avalistas, tras presentarlo a tiempo y probar el impago. Aunque pase el plazo, el tenedor conserva sus derechos contra el **librador**, salvo que después falten los fondos por insolvencia del banco. La acción prescribe a los **6 meses** desde que acaba el plazo de presentación.
-~ Cheque: **15-20-60** días según de dónde venga, y **10 %** de castigo si no hay fondos.
+~ El cheque tarda más cuanto más lejos nació: España, **15** días; Europa, **20**; otro continente, **60**. Sin fondos, castigo del **10 %**.
 ? Hoy es 3 de marzo y te dan un cheque con fecha 30 de abril. ¿Puedes cobrarlo hoy? :: Sí. El cheque siempre vence a la vista. La fecha futura no obliga al banco a esperar, aunque para el cobro tiene que haber fondos.
 
 ## 4.1 y 4.2 | El pagaré | 3

@@ -79,7 +79,7 @@ MAN[2]=String.raw`
 | Quórum de asistencia | No hay | Sí |
 ! **S.L. con menos de 3.000 €:** debe destinar al menos el **20 % del beneficio** a la reserva legal hasta que reserva y capital sumen 3.000 €. Si se liquida sin bienes suficientes, los socios responden solidariamente de la diferencia entre su capital y 3.000 € (art. 4 LSC).
 - **Comanditaria por acciones:** se rige por las normas de la S.A., pero al menos un socio administra y responde personalmente. Casi no se usa.
-~ S.A.: **60-25-6-1** (60.000 €, 25 %, 6 años de cargo, 1 mes de convocatoria). S.L.: **1-100-15** (1 €, 100 %, 15 días).
+~ La S.A. es una comida cara: **60.000 €** de cuenta, pagas **un cuarto** al sentarte, ocupas la silla hasta **6 años** y reservas con **un mes**. La S.L. es un café: **1 €**, se paga **entero** y se avisa con **15 días**.
 
 ## 3.3.1 y 3.3.2 | Constitución: escritura y estatutos | 2
 Dos pasos: **escritura pública** ante notario e **inscripción** en el Registro Mercantil.
@@ -210,7 +210,7 @@ Los estatutos pueden excluir este derecho con el consentimiento de todos los soc
 **Causas de exclusión en la S.L. (art. 350 LSC):** no cumplir prestaciones accesorias; y, si es administrador, competir sin permiso o ser condenado en firme a indemnizar a la sociedad. En la S.A., las que fijen los estatutos con el acuerdo de todos los socios.
 **Consecuencia común:** el socio cobra el **valor razonable** de su parte. Si no hay acuerdo, lo fija un experto independiente. Sus participaciones se amortizan o las compra la sociedad.
 ! No hay separación por falta de dividendos si el socio olvida protestar o si actúa de mala fe: el Tribunal Supremo la negó a quien rechazó el dividendo que después se le ofreció (sentencia de 25 de enero de 2022).
-~ Me **separo** yo; me **excluyen** ellos. Para los dividendos, **5-25-3-1**: cinco ejercicios, 25 %, tres años con beneficios y un mes para irse.
+~ Me **separo** yo; me **excluyen** ellos. Para los dividendos, una frase: «Esperé **cinco** ejercicios, pedí **un cuarto**, ganasteis dinero **tres** años y tengo **un mes** para irme».
 
 ## 3.8.1 | Causas de disolución | 3 | PEC 1
 - **Automáticas (arts. 360 y 361 LSC):** fin del plazo de duración, un año con el capital por debajo del mínimo por una reducción legal sin corregirlo, o apertura de la liquidación en el concurso.

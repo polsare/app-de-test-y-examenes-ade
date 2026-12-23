@@ -291,7 +291,7 @@ Pueden coincidir o no. Elementos: riesgo (sin riesgo el contrato es nulo), inter
 - **Mora:** interés legal más el 50 % los dos primeros años; después, mínimo el **20 %** (art. 20 LCS). El juez lo impone aunque no se pida, salvo que el retraso esté justificado.
 - No hay cobertura si el asegurado causa el siniestro de **mala fe**. Hay excepciones que protegen a otros, como a la víctima en la responsabilidad civil.
 - **Prueba:** el asegurado debe probar qué bienes existían; la póliza es un indicio a su favor. Si no hay acuerdo sobre la cantidad, deciden peritos (art. 38 LCS) o el juez.
-~ **7-40-3**: siete días para avisar, cuarenta para el pago mínimo y tres meses antes de la mora.
+~ **Una semana, una cuarentena y una estación**: 7 días para avisar, 40 para el pago mínimo y 3 meses antes de la mora.
 
 ## 7.5 | Seguros de daños | 3
 **Dos principios:**

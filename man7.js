@@ -259,7 +259,7 @@ Compensa al progenitor que **reduce su jornada al menos un 50 %** para cuidar a 
 - **Cotización previa:** no se exige en accidente, sea o no laboral, ni en enfermedad profesional. En **enfermedad común** depende de la edad: antes de los 31 años, un tercio del tiempo pasado desde los 16; desde los 31, un cuarto del tiempo pasado desde los 20, con un mínimo de 5 años. Para la parcial, 1.800 días en los últimos 10 años.
 - Sin estar de alta puede reconocerse la absoluta o la gran incapacidad con **15 años** cotizados.
 - La declara el **INSS**. Puede **revisarse** por mejoría o empeoramiento, hasta la edad ordinaria de jubilación.
-- La **total** es compatible con otra profesión. La **absoluta** permite actividades compatibles con el estado de la persona.
+- La **total** es compatible con otra profesión. La **absoluta** permite actividades compatibles con el estado de la persona. Desde mayo de 2025, si ese trabajo obliga a darse de alta, la pensión se **suspende** mientras dura.
 ! **Dos cambios de la Ley 2/2025** posteriores al manual: la gran invalidez pasa a llamarse **gran incapacidad**, y el contrato **ya no se extingue de forma automática** al reconocer una incapacidad permanente. Antes, si la persona quiere seguir, la empresa debe intentar adaptar el puesto o cambiarla a otro compatible, salvo que sea una carga excesiva.
 - **Paga:** el INSS o, si hubo accidente de trabajo, la mutua cuando la empresa la eligió.
 > Una violinista pierde movilidad en dos dedos. No puede tocar profesionalmente, pero sí trabajar en administración. Encaja en la incapacidad permanente **total**.

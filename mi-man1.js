@@ -15,10 +15,10 @@ Todo tiene un coste, aunque sea gratis: el dinero que pagas, el que **dejas de g
 = Utilidad total: satisfacción que da todo lo consumido de un bien.
 = Utilidad marginal: satisfacción que añade la **última unidad** consumida.
 La clave es que el precio que estamos dispuestos a pagar depende de la utilidad **marginal**, no de la total. Como hay mucha agua, el último litro (el de regar) vale poco. Como hay pocos diamantes, el último vale mucho.
-| Explicación | Quién | Qué aporta |
-| Por la demanda | Escolásticos; después Walras, Jevons y Menger (**revolución marginalista**, finales del XIX) | Se paga según la utilidad de la última unidad |
-| Por la oferta | Smith, Ricardo, Marx | Se paga según lo que cuesta producir |
-| Por las dos a la vez | **Alfred Marshall**, 1890 | Oferta y demanda son las dos hojas de unas **tijeras** |
+Durante siglos se discutió de dónde sale el precio. Hubo tres respuestas:
+- __De la demanda.__ Pagamos según lo que nos aporta la última unidad. Lo intuyeron los escolásticos y lo desarrollaron Walras, Jevons y Menger a finales del XIX: es la **revolución marginalista**.
+- __De la oferta.__ El precio depende de lo que cuesta producir. Lo defendían Smith, Ricardo y Marx.
+- __De las dos a la vez.__ Lo explicó **Alfred Marshall** en 1890: oferta y demanda son las dos hojas de unas **tijeras**, y ninguna corta sola.
 + Respuesta completa: el agua tiene más utilidad total, pero menos utilidad marginal porque abunda; y además cuesta poco producirla. El diamante es escaso y caro de extraer. El precio sale de **las dos cosas**.
 ! «El agua es barata porque es poco útil» es falso: es barata porque su utilidad **marginal** es baja.
 ~ Tijeras de Marshall: no corta una hoja sola; tampoco fija el precio una curva sola.
@@ -40,10 +40,10 @@ Es una **simplificación**: la gente también es altruista, se equivoca o actúa
 1. **Sustitución:** el bien se ha encarecido frente a los demás y buscamos otros que cubran la misma necesidad.
 2. **Poder adquisitivo:** con la misma renta podemos comprar menos.
 ### Tres formas de expresarla
-| Forma | Ejemplo |
-| Tabla | A 10 € compro 40; a 20 €, 20 |
-| Gráfico | Precio en el eje **vertical** y cantidad en el **horizontal** |
-| Función | $q_d=60-2p$ |
+La misma demanda se puede contar de tres maneras:
+- __Con una tabla:__ una lista de precios y cantidades. A 10 € compro 40; a 20 €, 20.
+- __Con un gráfico:__ esos puntos unidos. El precio va en el eje **vertical** y la cantidad en el **horizontal**.
+- __Con una función:__ una fórmula que da la cantidad para cualquier precio, como $q_d=60-2p$. Con $p=10$ sale $60-2·10=40$, igual que en la tabla.
 Para dibujar una recta bastan los dos cortes. En $q_d=60-2p$: si $p=0$, $q=60$; si $q=0$, $p=30$. El corte con el eje de precios es el **precio máximo** al que alguien compraría.
 ! La función suele venir como $q=f(p)$, pero el gráfico pone $p$ en vertical. Si necesitas la pendiente dibujada, despeja: $p=30-q/2$ (función **inversa** de demanda).
 ? En $q_d=60-2p$, ¿a partir de qué precio nadie compra? :: A partir de 30 €: con q = 0 sale p = 30.
@@ -86,12 +86,15 @@ Si las funciones vienen como $p=f(q)$, se igualan los precios y se despeja prime
 ? Demanda $q=19-p$ y oferta $q=2p-5$. ¿Cuál es el equilibrio? :: 19 − p = 2p − 5; p = 8 y q = 11.
 
 ## 3.1 b | Exceso de demanda y exceso de oferta | 3 | PEC 1 y 3
-| | **Exceso de demanda** | **Exceso de oferta** |
-| Cuándo aparece | El precio está por **debajo** del equilibrio | El precio está por **encima** |
-| Cálculo | $q_d-q_s$ | $q_s-q_d$ |
-| Quién queda insatisfecho | Compradores que no encuentran el bien | Vendedores que no venden todo |
-| Qué ocurre | Compiten por comprar y el precio **sube** | Compiten por vender y el precio **baja** |
-| Ajuste | Baja la cantidad demandada y sube la ofrecida | Sube la demandada y baja la ofrecida |
+Una frutería vende cajas de fresas y el precio de equilibrio es 12 €.
+### Falta producto: exceso de demanda
+Pasa cuando el precio está por **debajo** del equilibrio. A 9 € mucha gente quiere fresas y pocos agricultores las traen. Hay **compradores** que se quedan sin ellas.
+- Se calcula así: $q_d-q_s$.
+- Como los compradores compiten por las cajas que hay, el precio **sube**. Al subir, algunos dejan de comprar y los agricultores traen más. La falta se reduce hasta llegar a 12 €.
+### Sobra producto: exceso de oferta
+Pasa cuando el precio está por **encima**. A 15 € se traen muchas cajas y pocas se venden. Hay **vendedores** con fresas sin vender.
+- Se calcula así: $q_s-q_d$.
+- Como los vendedores compiten por los clientes, el precio **baja**. Al bajar, se compra más y se trae menos, hasta volver a 12 €.
 > Con $q_d=60-2p$ y $q_s=4p-12$, a $p=9$ se demandan 42 y se ofrecen 24: faltan **18**. A $p=15$ se demandan 30 y se ofrecen 48: sobran **18**.
 ! Cuando hay exceso de demanda, lo que se compra es lo que se **ofrece** (24), no lo que se demanda. Con exceso de oferta, lo que se compra es lo que se demanda (30).
 + La pregunta «¿cómo se llega al equilibrio?» pide el mecanismo: quién presiona, hacia dónde va el precio y qué hacen las dos cantidades.
@@ -101,11 +104,10 @@ Si las funciones vienen como $p=f(q)$, se igualan los precios y se despeja prime
 # 3 | Intervención y bienestar
 ## 3.1.4 | Precios máximos, precios mínimos, prohibiciones y subvenciones | 3 | PEC 1 y 3
 @ a-int
-| Medida | A quién protege | Dónde se fija para que tenga efecto | Consecuencia | Ejemplos |
-| **Precio máximo** | Al comprador | Por **debajo** del equilibrio | Escasez, colas, mercado negro, peor calidad | Tope al alquiler |
-| **Precio mínimo** | Al vendedor | Por **encima** del equilibrio | Sobra producto | Precios agrarios, salario mínimo |
-| **Prohibición** | A la sociedad | Oferta legal igual a cero | Mercado negro con precios muy altos si la demanda sigue | Ley Seca (1920-1933) |
-| **Subvención** | A comprador y vendedor | Paga parte del coste o del precio | Baja el precio que paga el usuario y sube la cantidad; cuesta dinero público | Coche eléctrico, transporte |
+- __Precio máximo:__ una ley dice «de aquí no se puede pasar». Protege al **comprador**. Solo tiene efecto si se fija por **debajo** del equilibrio. Ejemplo: un tope al alquiler. Al ser barato, más gente busca piso y menos dueños lo ofrecen: hay **escasez**, colas, mercado negro y peor calidad.
+- __Precio mínimo:__ una ley dice «no se puede vender por menos». Protege al **vendedor**. Solo tiene efecto si se fija por **encima** del equilibrio. Ejemplos: precios agrarios y salario mínimo. Se quiere vender más de lo que se compra: **sobra** producto.
+- __Prohibición:__ se quiere proteger a la **sociedad** y la oferta legal pasa a ser cero. Si la gente lo sigue queriendo, aparece un mercado negro con precios muy altos. Ejemplo: el alcohol durante la Ley Seca (1920-1933).
+- __Subvención:__ el Estado paga **una parte** del coste o del precio. Ayuda a comprador y vendedor: el usuario paga menos y se vende más. A cambio, cuesta **dinero público**. Ejemplos: coche eléctrico y transporte.
 ### Tres detalles que se preguntan
 - Un precio máximo **por encima** del equilibrio, o un mínimo **por debajo**, no hace nada.
 - El tope al alquiler aumenta la **cantidad demandada**, no la demanda: es un movimiento a lo largo de la curva. Por el otro lado, algunos propietarios venden o cambian de uso.
@@ -132,27 +134,25 @@ $p_{"máx"}$ es el corte de la demanda con el eje de precios y $p_{"mín"}$ el d
 ? Con precio máximo, ¿qué cantidad se usa para calcular los excedentes? :: La que de verdad se vende, que es la ofrecida a ese precio.
 
 ## 4 | ¿Mercado o Estado? Neoliberales y keynesianos | 1
-| | **Visión neoliberal** | **Visión keynesiana** |
-| Idea | El mercado se regula solo si los precios son **flexibles** | El mercado puede quedarse atascado; el Estado debe actuar |
-| Crisis de 1929 | Exceso de oferta: esperar a que bajen precios y salarios | **Falta de demanda**: que el Estado gaste, aunque se endeude |
-| Culpables del desajuste | Rigideces, como salarios que no bajan | Incertidumbre y falta de gasto |
-| Nombres | Friedman, Thatcher, Reagan (años ochenta) | John Maynard Keynes; estado del bienestar |
+Las dos escuelas miran la misma crisis y dan consejos opuestos:
+- __Visión neoliberal__ (Friedman; Thatcher y Reagan en los años ochenta). El mercado se arregla **solo** si los precios pueden subir y bajar. En la crisis de 1929 había demasiada oferta: bastaba con esperar a que bajaran precios y salarios. Si no se arregla, es porque algo está **rígido**, como un salario que no puede bajar.
+- __Visión keynesiana__ (John Maynard Keynes; estado del bienestar). El mercado puede quedarse **atascado**: con miedo al futuro nadie gasta, las empresas no venden y despiden, y se gasta aún menos. En 1929 **faltaba demanda**. El Estado debe gastar para romper ese círculo, aunque se endeude.
 La crisis del petróleo de los setenta trajo inflación y déficit, y debilitó el modelo keynesiano. Desde los ochenta ganan peso las políticas de oferta (I+D, flexibilidad laboral) y la liberalización. El debate sigue por la desigualdad.
 ? ¿Cómo interpreta Keynes la crisis de 1929? :: Como una insuficiencia de demanda que el Estado debe cubrir con gasto público.
 
 # 4 | De qué depende la demanda
 ## 5.1 | La función de demanda y el ceteris paribus | 2
 $$ q_i=f(p_i, p_j, m, g)
-| Símbolo | Factor | Qué provoca en la curva |
-| $p_i$ | Precio del **propio** bien | Movimiento a lo largo de ella |
-| $p_j$ | Precio de **otros** bienes | Desplazamiento |
-| $m$ | **Renta** | Desplazamiento |
-| $g$ | **Gustos** (moda, publicidad, sostenibilidad) | Desplazamiento |
+La fórmula dice que la cantidad que se compra de un bien depende de cuatro cosas. Con billetes de tren:
+- __$p_i$, el precio del propio bien.__ Si sube el billete, se viaja menos. Es un **movimiento** a lo largo de la curva.
+- __$p_j$, el precio de otros bienes.__ Si sube la gasolina, más gente coge el tren, aunque el billete cueste lo mismo. La curva se **desplaza**.
+- __$m$, la renta.__ Si la gente gana más, viaja más. La curva se desplaza.
+- __$g$, los gustos__ (moda, publicidad, sostenibilidad). Si viajar en tren se ve como algo ecológico, se viaja más. La curva se desplaza.
 = Ceteris paribus: suponer que todo lo demás permanece constante para estudiar el efecto de un solo factor.
-| Relación que se estudia | Nombre de la curva | Eje vertical |
-| $q_i$ con $p_i$ | Curva de **demanda** | $p_i$ |
-| $q_i$ con $p_j$ | Curva de **relación** | $p_j$ |
-| $q_i$ con $m$ | Curva de **Engel** | $m$ |
+Para dibujar se deja mover solo **un** factor. Según cuál sea, la curva tiene un nombre y un eje vertical distintos:
+- __Curva de demanda:__ cuánto se compra según el precio **del propio bien**. En vertical va $p_i$.
+- __Curva de relación:__ cuánto se compra según el precio **de otro bien**. En vertical va $p_j$.
+- __Curva de Engel:__ cuánto se compra según la **renta**. En vertical va $m$.
 La cantidad va siempre en el eje **horizontal**; lo que cambia es el vertical.
 > Los impuestos al coche de gasolina encarecen un sustitutivo y aumentan la demanda de coches eléctricos. La subvención, en cambio, abarata el propio coche eléctrico.
 ? ¿Qué relaciona la curva de Engel? :: La cantidad demandada de un bien con la renta del consumidor.
@@ -160,10 +160,9 @@ La cantidad va siempre en el eje **horizontal**; lo que cambia es el vertical.
 
 ## 5.1.7 | Formas especiales de la demanda | 2
 @ a-esp
-| Curva | Significado | Elasticidad precio | Ejemplo aproximado |
-| **Vertical** | Se compra lo mismo a cualquier precio | 0 | Un medicamento imprescindible |
-| **Horizontal** | Se compra cualquier cantidad a ese precio y nada si sube | Infinita | Lo que afronta un productor de trigo entre miles |
-| **Creciente** | Al subir el precio se compra más | Signo contrario al normal | Bien **Giffen**: patatas en la Irlanda pobre del XIX |
+- __Vertical__ (elasticidad __0__): se compra lo mismo a cualquier precio. Se acerca un medicamento imprescindible: aunque suba, se necesita la misma dosis.
+- __Horizontal__ (elasticidad **infinita**): a ese precio se compra cualquier cantidad y, si sube un céntimo, nada. Es lo que le pasa a un productor de trigo entre miles: si pide más que los demás, le compran a otro.
+- __Creciente__ (signo **contrario** al normal): al subir el precio, se compra **más**. Es el caso raro del bien **Giffen**, como las patatas en la Irlanda pobre del XIX.
 = Bien Giffen: bien inferior y muy básico cuyo consumo **aumenta** cuando se encarece, porque el comprador, más pobre, renuncia a alimentos más caros.
 ! Un artículo de lujo que se compra más por ser caro no es un bien Giffen. El Giffen es un bien **inferior** que ocupa buena parte del presupuesto de una familia pobre.
 ? ¿Por qué subía el consumo de patata al encarecerse? :: Porque la familia, empobrecida por la subida, dejaba de comprar alimentos más caros y llenaba el plato con más patatas.
@@ -179,6 +178,7 @@ El signo es siempre **negativo**, así que se suele dar en valor absoluto (sin e
 | 1 | **Unitaria** | Un 20 % |
 | Más de 1 | **Elástica** | Más del 20 % |
 | Infinito | Totalmente elástica (horizontal) | Todo |
+La elasticidad **multiplica** el cambio del precio. Si el precio sube un 20 %, con elasticidad 0,5 la cantidad baja un 10 % y con elasticidad 2 baja un 40 %.
 ### Dos maneras de calcularla
 - **Entre dos puntos:** porcentajes sobre el valor **inicial**. Si p pasa de 40 a 44 y q de 60 a 48: −20 % / +10 % = −2. Es elástica.
 - **En un punto de una función:** derivada por $p/q$. En $q=60-2p$ con $p=12$ y $q=36$: $ε=-2·12/36=-0,67$. Es inelástica.
@@ -198,6 +198,8 @@ $$ IT=p·q
 | **Inelástica** (menos de 1) | El ingreso **sube** | El ingreso baja |
 | **Unitaria** (1) | No cambia | No cambia |
 | **Elástica** (más de 1) | El ingreso **baja** | El ingreso sube |
+Por qué ocurre: al subir el precio ganas más por cada unidad, pero vendes menos. Gana el cambio más fuerte.
+> Un café a 1 € vende 100 al día: 100 €. Lo subes a 1,10 € (+10 %). Si la demanda es inelástica y vendes 95, ingresas 104,50 €. Si es elástica y vendes 80, ingresas 88 €.
 @ a-it
 ### Precio que hace máximo el ingreso
 Es el punto donde la elasticidad vale **1**. En una demanda lineal cae en la mitad del tramo de precios.
@@ -214,10 +216,9 @@ Sale lo mismo derivando $IT=100p-2p^2$ e igualando a cero: $100-4p=0$.
 = Elasticidad cruzada: tanto por ciento que varía la cantidad demandada de un bien cuando el precio de **otro** varía un 1 %.
 $$ ε_{ij}=[Δq_i/q_i]:[Δp_j/p_j]=[Δq_i/Δp_j]·[p_j/q_i]
 Aquí lo que decide es el **signo**.
-| Signo | Tipo | Qué pasa si sube $p_j$ | Ejemplos |
-| **Positivo** | Sustitutivos | Se compra más del bien $i$ | Mantequilla y margarina, autobús y metro |
-| **Negativo** | Complementarios | Se compra menos del bien $i$ | Café y azúcar, coche y gasolina |
-| **Cero** | Independientes | Nada | Sal y entradas de cine |
+- __Signo positivo: sustitutivos.__ Sube el precio de uno y se compra más **del otro**, porque la gente se cambia. Ejemplos: mantequilla y margarina, autobús y metro.
+- __Signo negativo: complementarios.__ Sube el precio de uno y se compra menos **de los dos**, porque se usan juntos. Ejemplos: café y azúcar, coche y gasolina.
+- __Cero: independientes.__ Lo que le pase a uno **no afecta** al otro. Ejemplo: la sal y las entradas de cine.
 @ a-cruz
 > El precio de los conos sube un 10 % y la demanda de helado baja un 8 %. Elasticidad cruzada: −8 / 10 = **−0,8**. Son complementarios.
 - Señal de sustitutivos: si desapareciera uno, usarías el otro. Señal de complementarios: se usan **juntos** o uno forma parte del otro.
@@ -230,10 +231,10 @@ Aquí lo que decide es el **signo**.
 = Elasticidad renta: tanto por ciento que varía la cantidad demandada cuando la renta varía un 1 %.
 $$ ε_m=[Δq/q]:[Δm/m]=[Δq/Δm]·[m/q]
 Aquí importan el **signo** y el **valor**.
-| Elasticidad renta | Tipo de bien | Cuando sube la renta | Ejemplos |
-| Mayor que 1 | **Normal de lujo** | Se compra mucho más, en proporción | Joyas, cruceros |
-| Entre 0 y 1 | **Normal de primera necesidad** | Se compra algo más | Pan, leche, ropa básica |
-| Menor que 0 | **Inferior** | Se compra **menos** | Marca blanca más barata, viajes largos en autobús |
+Imagina que te suben el sueldo un 10 %:
+- __Normal de lujo__ (elasticidad **mayor que 1**): compras mucho más, por encima del 10 %. Ejemplos: joyas, cruceros.
+- __Normal de primera necesidad__ (entre **0 y 1**): compras algo más, pero menos del 10 %. Ejemplos: pan, leche, ropa básica. Ya comías pan antes de la subida.
+- __Inferior__ (**menor que 0**): compras **menos**, porque ahora puedes pagar algo que te gusta más. Ejemplos: la marca blanca más barata, los viajes largos en autobús.
 @ a-engel
 - Un mismo bien puede ser de lujo para una persona y de primera necesidad para otra, y cambiar con la renta: el cava puede ser de lujo con renta baja, de primera necesidad con renta media e inferior cuando se pasa al champán.
 - Un bien es inferior por cómo **reacciona a la renta**, no por ser malo.
@@ -245,11 +246,11 @@ Aquí importan el **signo** y el **valor**.
 # 5 | De qué depende la oferta
 ## 5.2 | La función de oferta | 2
 $$ q_i=f(p_i, T, f_p, e)
-| Factor | Si ocurre esto | La oferta |
-| $T$, **tecnología** | Mejora | Va a la derecha |
-| $f_p$, **precio de los factores** (salarios, materias primas, energía) | Suben | Va a la izquierda |
-| $e$, **expectativas** | Se espera que el precio suba mañana | Va a la izquierda hoy: se guarda producto |
-| $p_i$, precio del propio bien | Cambia | No se mueve: hay movimiento a lo largo de ella |
+La cantidad que se ofrece depende de cuatro cosas. Con una panadería:
+- __$T$, la tecnología.__ Compra un horno que hace el doble de pan en el mismo tiempo. Producir sale más barato y la oferta va a la **derecha**.
+- __$f_p$, el precio de los factores__ (salarios, materias primas, energía). Sube la harina o la luz. Producir sale más caro y la oferta va a la **izquierda**.
+- __$e$, las expectativas.__ Quien vende algo que se puede guardar, como el aceite, espera que mañana suba el precio. Hoy **guarda** producto y la oferta de hoy va a la **izquierda**.
+- __$p_i$, el precio del propio bien.__ Sube el pan. La curva **no se mueve**: la panadería se desplaza a lo largo de ella y hornea más.
 > Aceite de oliva hacia 2023: se temían cosechas escasas, se retuvo producto y el precio subió antes de que faltara. La OPEP hace algo parecido a propósito cuando limita la extracción de petróleo.
 ### Inteligencia artificial y oferta
 La IA abarata producir y empuja la oferta a la derecha. A favor: costes menores, productos nuevos, empleos nuevos. En contra: riesgo de producir más de lo que se demanda, puestos sustituidos, dependencia de chips y materias primas, impacto ambiental y acceso desigual.
@@ -267,6 +268,7 @@ Es siempre **positiva**, porque precio y cantidad ofrecida van en el mismo senti
 | 1 | Unitaria | Un 50 % |
 | Más de 1 | Elástica | Un 75 %, por ejemplo |
 | Infinito | Totalmente elástica (horizontal) | Cualquier cantidad a ese precio |
+Los extremos se entienden mejor con un caso. En un estadio lleno no caben más asientos: por mucho que suba la entrada, se ofrecen los mismos (0). En el otro extremo, si se puede producir siempre al mismo coste, se ofrece lo que se pida a ese precio (infinito).
 @ a-ofe
 $$ q=20.000p ⟹ ε=20.000·[p/(20.000p)]=1 ;; q=40.000+20.000p ⟹ ε=[20.000p/(40.000+20.000p)]<1
 Suele ser más elástica cuanto más **tiempo** hay para adaptarse y más fácil es conseguir factores.
@@ -275,18 +277,17 @@ Suele ser más elástica cuanto más **tiempo** hay para adaptarse y más fácil
 # 6 | Cuando el mercado se mueve
 ## 5.3 | Moverse por la curva o desplazar la curva | 3 | PEC 1 y 3
 @ a-mov
-| | **Movimiento a lo largo** | **Desplazamiento** |
-| Qué cambia | El **precio del propio bien** | Cualquier **otro** factor |
-| Qué se dice | Cambia la **cantidad demandada** (u ofrecida) | Cambia la **demanda** (o la oferta) |
-| En el gráfico | De un punto a otro de la misma curva | Curva nueva |
+Las dos cosas hacen que se compre más o menos, pero por causas distintas:
+- __Movimiento a lo largo:__ cambia el **precio del propio bien**. Pasas de un punto a otro de la **misma** curva. Se dice que cambia la **cantidad demandada** (u ofrecida).
+- __Desplazamiento:__ cambia cualquier **otro** factor. A cada precio se compra más o menos que antes, así que hay que dibujar una curva **nueva**. Se dice que cambia la **demanda** (o la oferta).
 ¿Más gente en el cine? Si es porque baja la entrada, movimiento. Si es por una campaña de publicidad, desplazamiento a la derecha.
-| Qué ocurre | Efecto en la demanda de cine |
-| Sube el precio del teatro (sustitutivo) | Derecha |
-| Sube el aparcamiento de al lado (complementario) | Izquierda |
-| Baja la entrada de cine | No se mueve: movimiento a lo largo |
-| Sube la renta y el cine es normal | Derecha |
-| Sube la renta y el cine es inferior | Izquierda |
-| Se pone de moda salir | Derecha |
+| Qué ocurre | La demanda de cine y por qué |
+| Sube el precio del teatro (sustitutivo) | Va a la **derecha**: parte del público del teatro se pasa al cine |
+| Sube el aparcamiento de al lado (complementario) | Va a la **izquierda**: la salida completa cuesta más |
+| Baja la entrada de cine | **No se mueve**: hay movimiento a lo largo |
+| Sube la renta y el cine es normal | Va a la derecha: la gente puede ir más |
+| Sube la renta y el cine es inferior | Va a la izquierda: la gente se pasa a planes más caros |
+| Se pone de moda salir | Va a la derecha: han cambiado los gustos |
 + Regla: ¿la variable que cambia está en los **ejes** del gráfico? Si está, movimiento. Si no está, desplazamiento.
 ! Si se desplaza la demanda, la oferta **no** se desplaza: hay un movimiento a lo largo de la oferta hasta el nuevo equilibrio, y al revés.
 ? Se abarata el café. ¿Aumenta la demanda de café? :: No; aumenta la cantidad demandada. La curva no se mueve.
@@ -298,12 +299,16 @@ Suele ser más elástica cuanto más **tiempo** hay para adaptarse y más fácil
 | **Demanda a la izquierda** | Baja | Baja | Menos renta, baja un sustitutivo, sube un complementario |
 | **Oferta a la derecha** | Baja | Sube | Mejor tecnología, factores más baratos, buena cosecha, subvención |
 | **Oferta a la izquierda** | Sube | Baja | Factores más caros, sequía, huelga, impuesto al productor |
+Un ejemplo de cada curva:
+- __Se mueve la demanda.__ Se ponen de moda las bicis. Al precio de siempre faltan bicis, el precio sube y las tiendas traen más. Suben **los dos**.
+- __Se mueve la oferta.__ Una sequía arruina la cosecha de tomate. Al precio de siempre faltan tomates y el precio sube, pero se venden **menos**. Precio y cantidad van al revés.
 ### Si se mueven las dos
 | Movimiento | Seguro | Depende de cuál se mueva más |
 | Las dos a la derecha | **Sube la cantidad** | El precio |
 | Las dos a la izquierda | **Baja la cantidad** | El precio |
 | Demanda derecha y oferta izquierda | **Sube el precio** | La cantidad |
 | Demanda izquierda y oferta derecha | **Baja el precio** | La cantidad |
+Se entiende comparando los dos efectos por separado. Si la demanda y la oferta van a la derecha, **las dos** empujan la cantidad hacia arriba: eso es seguro. En cambio, la demanda empuja el precio hacia arriba y la oferta hacia abajo. Gana la que se mueva más.
 ### Receta de respuesta
 1. ¿Afecta a compradores (demanda) o a productores (oferta)?
 2. ¿Hacia la derecha (más) o hacia la izquierda (menos)?
@@ -337,10 +342,10 @@ Es una ciencia por su método: usa hipótesis, modelos y datos. Como experimenta
 
 ## 8.1.2 | Escasez, factores y frontera de posibilidades de producción | 2
 La escasez existe en todas las sociedades, también en las ricas, porque las necesidades crecen con la renta.
-| Factor productivo | Qué es | Ejemplos |
-| **Recursos naturales** | Lo que da la naturaleza | Agua, tierra, petróleo |
-| **Trabajo** | Tiempo y capacidades de las personas | Horas de una enfermera |
-| **Capital** | Bienes duraderos que sirven para producir otros | Máquinas, edificios, programas |
+Para producir hacen falta tres cosas. En un viñedo:
+- __Recursos naturales:__ lo que da la **naturaleza**. La tierra y el agua. En otros sectores, el petróleo.
+- __Trabajo:__ el **tiempo y las capacidades** de las personas. Las horas de quien poda y vendimia.
+- __Capital:__ bienes duraderos que sirven para **producir otros**. El tractor, la bodega o el programa de facturación.
 = Frontera de posibilidades de producción: combinaciones máximas de bienes que puede producir una sociedad con sus recursos y su tecnología.
 @ a-fpp
 - Es **decreciente** por el coste de oportunidad: para producir más de un bien hay que renunciar a parte del otro.
@@ -352,10 +357,9 @@ La escasez existe en todas las sociedades, también en las ricas, porque las nec
 
 ## 8.1.3 | Quién decide qué se produce: planificación, mercado y flujo circular | 1
 Toda sociedad responde a tres preguntas: **qué**, **cómo** y **para quién** producir.
-| | **Planificación central** | **Mercado** |
-| Quién decide | El Estado, dueño del capital | Millones de compradores y vendedores |
-| Qué orienta | El plan | Los **precios** |
-| Base | La autoridad | El intercambio **voluntario** |
+Hay dos formas extremas de responder:
+- __Planificación central:__ decide el **Estado**, que es dueño del capital. Un plan fija cuántos zapatos se fabrican y para quién. Funciona por **autoridad**.
+- __Mercado:__ deciden **millones** de compradores y vendedores. Nadie da la orden: si faltan zapatos, sube su precio y a más empresas les compensa fabricarlos. Los **precios** orientan y el intercambio es **voluntario**.
 = Mano invisible: idea de Adam Smith (1776) de que cada persona, buscando su propio interés, contribuye sin proponérselo al interés general, guiada por los precios.
 - **Del trueque al dinero.** El trueque exige que cada uno quiera justo lo que tiene el otro. El dinero lo evita: debe ser divisible, transportable y duradero. Pasó de mercancías a metales, después a recibos con oro detrás y hoy se apoya solo en la **confianza**.
 - **Especialización.** Cada uno hace lo que mejor sabe y se produce más. Su límite es el **tamaño del mercado**: por eso la UE o la globalización amplían la división del trabajo.

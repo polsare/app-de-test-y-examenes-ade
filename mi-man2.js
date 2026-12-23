@@ -3,10 +3,9 @@ MAN[12]=String.raw`
 # 1 | Qué quiere el consumidor
 ## 0 | El problema del consumidor y sus tres hipótesis | 1
 El consumidor reparte su renta entre bienes para estar lo mejor posible. El problema se divide en tres preguntas:
-| Pregunta | Herramienta |
-| ¿Qué **quiere** comprar? | Curvas de indiferencia (gustos) |
-| ¿Qué **puede** comprar? | Recta de balance (renta y precios) |
-| ¿Qué **elige**? | Equilibrio del consumidor (las dos juntas) |
+- __¿Qué quiere comprar?__ Depende de sus gustos. Se dibujan con **curvas de indiferencia**.
+- __¿Qué puede comprar?__ Depende de su renta y de los precios. Se dibuja con la **recta de balance**.
+- __¿Qué elige?__ Lo que más le gusta de lo que puede pagar. Se juntan los dos dibujos y sale el **equilibrio del consumidor**.
 ### Hipótesis para simplificar
 1. **No ahorra:** gasta toda su renta.
 2. Elige solo entre **dos bienes**. Así cabe en un gráfico.
@@ -25,13 +24,13 @@ El consumidor reparte su renta entre bienes para estar lo mejor posible. El prob
 ## 1.1.1 | Curva de indiferencia y sus propiedades | 3 | PEC 1
 = Curva de indiferencia: conjunto de cestas que dan al consumidor la **misma utilidad**. Le da igual cualquiera de ellas.
 @ b-ci
-| Propiedad | Por qué |
-| **Decreciente** | Si quitas de un bien, hay que compensar con más del otro |
-| **Convexa** | Cuanto menos tienes de algo, más te cuesta renunciar a otra unidad |
-| **Continua** | Se supone que los bienes se pueden dividir |
-| Por cada cesta pasa **una sola** | Una cesta da un único nivel de utilidad |
-| **No se cortan** | Si se cortaran, habría una contradicción |
-| Más **lejos** del origen, mejor | Contiene más de los dos bienes |
+Piensa en cestas de pan y queso:
+- __Es decreciente.__ Si te quitan pan, solo te quedas **igual** de satisfecho si te dan más queso.
+- __Es convexa__ (curvada hacia el origen). Con diez panes cambias uno por muy poco queso. Con un solo pan, pides mucho queso a cambio. Cuanto **menos** tienes de algo, más te cuesta soltarlo.
+- __Es continua.__ Se supone que los bienes se pueden **dividir**: medio pan, 100 gramos de queso. Por eso la línea no tiene huecos.
+- __Por cada cesta pasa una sola.__ Una cesta te da **un único** nivel de satisfacción, no dos.
+- __No se cortan.__ Si se cortaran, una misma cesta tendría dos niveles y habría una **contradicción** (se demuestra más abajo, en 1.1.1 c).
+- __Cuanto más lejos del origen, mejor.__ En las curvas de más afuera hay cestas con más pan __y__ más queso.
 + Para dibujarla bien: ejes con el nombre de los **bienes** (no precio y cantidad), dos o tres curvas convexas que no se toquen y una flecha hacia fuera con «más utilidad».
 ! En una curva de indiferencia no se gasta lo mismo: se está igual de **satisfecho**. Lo que cuesta lo mismo está en la recta de balance.
 ? ¿Qué tienen en común todos los puntos de una curva de indiferencia? :: El nivel de utilidad, no el gasto.
@@ -41,11 +40,16 @@ El consumidor reparte su renta entre bienes para estar lo mejor posible. El prob
 = Sustitutivos perfectos: bienes entre los que al consumidor le da **igual** uno que otro, en una proporción fija. Sus curvas de indiferencia son **rectas**.
 = Complementarios perfectos: bienes que solo sirven **juntos** y en una proporción fija. Sus curvas de indiferencia tienen forma de __L__ (ángulo recto).
 @ b-esp
-| | Sustitutivos perfectos | Complementarios perfectos |
-| Función | $U=ax+by$ | $U=min(ax, by)$ |
-| Ejemplo | Dos marcas de agua que te saben igual | Bici eléctrica y carril seguro; zapato izquierdo y derecho |
-| RMS | **Constante**: $a/b$ | Infinita, cero o sin definir en el vértice |
-| Señal en el enunciado | «Le da igual», «solo cuenta el total» | «Siempre a la vez», «uno por cada dos» |
+### Sustitutivos perfectos: uno u otro
+Dos marcas de agua que te saben igual. Solo te importa el **total** de botellas.
+- Función: $U=ax+by$. Los números $a$ y $b$ dicen cuánto aporta cada unidad.
+- RMS **constante**: $a/b$. Siempre cambias una botella por otra al mismo ritmo, tengas las que tengas.
+- Se reconoce por frases como «le da igual» o «solo cuenta el total».
+### Complementarios perfectos: juntos o nada
+El zapato izquierdo y el derecho. Tres izquierdos y un derecho son __un__ par: los otros dos no sirven.
+- Función: $U=min(ax, by)$. «min» quiere decir «el más pequeño de los dos»: manda el bien que falta.
+- RMS infinita en el tramo vertical, cero en el horizontal y sin definir en el vértice.
+- Se reconoce por frases como «siempre a la vez» o «uno por cada dos».
 > «Cada tortilla lleva 6 huevos y 1 kg de patatas»: complementarios perfectos, $U=min(H/6, P)$. Con 12 huevos y 1 kg solo sale una tortilla.
 ! La forma depende de los **gustos** de esa persona. Café y té son sustitutivos perfectos para quien no distingue entre ellos, pero no para todo el mundo.
 ? ¿Qué forma tienen las curvas de indiferencia de la impresora y su cartucho, si solo sirven juntos? :: De L: son complementarios perfectos.
@@ -122,9 +126,8 @@ $$ "Recta tangente: " f(x)≈f(a)+f'(a)(x-a) ;; "Taylor de grado 2: " f(x)≈f(a
 El aire limpio, el silencio o un paisaje **no tienen precio de mercado**, pero sí dan utilidad. Hay dos formas de ponerles valor:
 = Disposición a pagar: lo máximo que alguien pagaría por una **mejora** ambiental.
 = Disposición a ser compensado: lo mínimo que alguien pediría para **aceptar** un empeoramiento.
-| Método | En qué se fija | Ejemplo |
-| Preferencias **reveladas** | En lo que la gente **hace** | Kilómetros y dinero que gasta en ir a un parque |
-| Preferencias **declaradas** | En lo que la gente **dice** | Encuestas con situaciones imaginarias |
+- __Preferencias reveladas:__ se mira lo que la gente **hace**. Por ejemplo, los kilómetros y el dinero que gasta en ir a un parque. Si paga por llegar, es que le da valor.
+- __Preferencias declaradas:__ se pregunta y se anota lo que la gente **dice**. Por ejemplo, una encuesta con una situación imaginaria: «¿cuánto pagarías por tener menos ruido?».
 > Utilidad $U=Q·S$ (calidad del aire por horas de silencio). Con Q = 5, una obra que sube el silencio de 2 a 4 horas lleva U de 10 a 20: 10 unidades más. Si cada unidad vale 30 €, la disposición a pagar es 10 · 30 = **300 €**.
 ~ Re-**ve**-ladas: lo que se __ve__. De-**clar**-adas: lo que se __declara__.
 ? Un ayuntamiento pregunta en una encuesta cuánto pagarías por menos ruido. ¿Qué método es? :: Preferencias declaradas.
@@ -156,6 +159,7 @@ $$ p_x·x+p_y·y=m ;; y=[m/p_y]-[p_x/p_y]·x
 | Baja la renta | Se desplaza hacia dentro en paralelo | Igual |
 | Suben **los dos precios** igual (%) | Hacia dentro en paralelo: es como perder renta | Igual |
 | Suben precios __y__ renta igual (%) | **No se mueve** | Igual |
+De dónde sale: los cortes son $m/p_x$ y $m/p_y$. Si baja $p_x$, cambia solo el primero, porque con todo tu dinero compras más x. El otro corte se queda quieto y la recta **gira**. Si sube la renta, crecen los dos cortes a la vez y la recta se mueve **en paralelo**.
 ~ Precio gira, renta desplaza. El corte que no se mueve es el del bien cuyo precio **no** ha cambiado.
 ! Un impuesto sobre un solo bien gira la recta; un impuesto sobre la renta la desplaza en paralelo.
 ? Sube un 10 % la renta y también los dos precios. ¿Qué pasa con la recta de balance? :: Nada: los cortes m/p no cambian.
@@ -168,9 +172,8 @@ Los dos son métodos de preferencias reveladas: se basan en gastos reales.
 @ b-parque
 > Una familia tiene 200 € al mes: 20 € la excursión al parque y 10 € el cine. $20P+10C=200$. Si una ayuda baja la excursión a 10 €, queda $10P+10C=200$: el máximo de excursiones pasa de 10 a 20 y cada una cuesta un cine en lugar de dos.
 ### ¿Es buena política subvencionar la entrada?
-| A favor | En contra |
-| Más gente accede a un bien ambiental | **Congestión** y deterioro del parque |
-| Efectos positivos en salud y educación | **Coste fiscal** que hay que financiar |
+- __A favor:__ más gente puede disfrutar del parque y eso mejora la **salud** y la educación.
+- __En contra:__ si va demasiada gente, hay **congestión** y el parque se estropea. Además, la ayuda **cuesta dinero** público que hay que sacar de algún sitio.
 Conviene más una ayuda **dirigida** a rentas bajas, junto con control de aforo y mantenimiento, que una para todo el mundo.
 ? Un piso junto a un parque vale 20.000 € más que otro igual lejos de él. ¿Qué método usa ese dato? :: El de los precios hedónicos.
 
@@ -208,10 +211,10 @@ Si te dan la cesta óptima, usa primero la tangencia para sacar el precio que fa
 ## 3.1.1 b | Ley de las utilidades marginales ponderadas | 2
 = Ley de igualdad de las utilidades marginales ponderadas: en el óptimo, el **último euro** gastado en cada bien aporta la misma utilidad.
 $$ [UMg_x/p_x]=[UMg_y/p_y]
-| Si ocurre… | Conviene |
-| $UMg_x/p_x > UMg_y/p_y$ | Comprar **más x** y menos y |
-| $UMg_x/p_x < UMg_y/p_y$ | Comprar menos x y **más y** |
-| Son iguales | No cambiar nada: es la cesta óptima |
+Se calcula cuánta utilidad da el último euro en cada bien y se comparan:
+- Si $UMg_x/p_x > UMg_y/p_y$, el euro rinde más en x. Compra **más x** y menos y.
+- Si $UMg_x/p_x < UMg_y/p_y$, rinde más en y. Compra **más y** y menos x.
+- Si son iguales, mover un euro de un bien a otro no mejora nada. Ya estás en la **cesta óptima**.
 > Una entrada de 10 € te da 40 de utilidad y un libro de 20 € te da 60. Por euro: 4 frente a 3. Compensa pasar gasto de los libros a las entradas.
 ! No se compara la utilidad marginal a secas, sino **por euro**. El bien que más gusta puede no ser el que más compensa.
 ? UMgx = 30 con px = 5 y UMgy = 48 con py = 12. ¿Qué bien conviene aumentar? :: El x: 6 por euro frente a 4.
@@ -277,6 +280,11 @@ Cuando **baja** el precio de x:
 | **Normal** | + | + | + | Decreciente |
 | **Inferior** (no Giffen) | + | − (más pequeño) | + | Decreciente |
 | **Giffen** | + | − (**mayor**) | __−__ | **Creciente** |
+Cómo leerla. Al bajar el precio pasan dos cosas:
+1. x sale más barato que los demás bienes y te cambias a él. Ese efecto **siempre** es +.
+2. Te sobra dinero, como si fueras algo más rico. Con un bien **normal** compras más (+). Con uno **inferior** compras menos (−), porque pasas a algo mejor.
+
+En el inferior corriente gana el primero. En el Giffen gana el segundo.
 @ b-inf
 = Bien Giffen: bien inferior cuyo efecto renta, de signo contrario, **supera** al efecto sustitución. Al subir su precio se compra más.
 - Todo Giffen es inferior; **no todo inferior** es Giffen.
@@ -307,11 +315,9 @@ Pierden **las dos partes**: quien vende bueno no vende y quien compraría bueno 
 - **La garantía es creíble** porque a quien vende un coche malo le saldría carísima: tendría que pagar las reparaciones y perdería reputación. Por eso solo la ofrece quien vende bueno.
 - Con señales vuelve a haber **dos precios**: uno para los coches buenos y otro para los malos.
 - También ayudan las revisiones de un taller independiente, las marcas y las certificaciones.
-| | Selección adversa | Riesgo moral |
-| Cuándo | **Antes** de firmar | **Después** de firmar |
-| Qué se oculta | Una **característica** (cómo es) | Un **comportamiento** (qué hace) |
-| Ejemplo | Solo se asegura quien ya conduce mal | Aparca en cualquier sitio porque tiene seguro a todo riesgo |
-| Remedio | Señales, garantías, revisiones | Franquicias, descuentos por no dar partes |
+### Cómo distinguirlos con un seguro de coche
+- __Selección adversa, antes de firmar.__ Quien conduce mal sabe que tendrá accidentes y corre a asegurarse. La aseguradora no lo sabe. Se oculta una **característica**: cómo es la persona. Se combate con señales, garantías y revisiones.
+- __Riesgo moral, después de firmar.__ Ya tiene seguro a todo riesgo y aparca en cualquier sitio. Se oculta un **comportamiento**: lo que hace. Se combate con **franquicias** (los primeros euros del daño los paga el cliente) y descuentos por no dar partes.
 ~ Selección = a quién **eliges** (antes). Moral = cómo se **porta** (después).
 ! La garantía arregla la selección adversa, pero puede crear riesgo moral: el dueño cuida menos el coche.
 ? «Como el móvil está asegurado, lo llevo sin funda». ¿Qué problema es? :: Riesgo moral: el seguro cambia el comportamiento.

@@ -4,10 +4,12 @@ MAN[13]=String.raw`
 ## 2 | Qué es una empresa y qué tipos hay | 1
 = Empresa: unidad que compra factores, los transforma y vende bienes o servicios para obtener **beneficio**.
 Existe porque usar el mercado para todo **cuesta**: buscar, negociar y firmar cada tarea sale más caro que organizarla dentro.
-| Tipo | Propietarios | Quién responde de las deudas |
-| **Unipersonal** | Uno | Él, también con sus bienes personales |
-| **Sociedad** (de personas) | Dos o más | Los socios, por igual |
-| **Corporación** o sociedad anónima | Accionistas | La empresa: es una persona legal **distinta** de sus dueños |
+La diferencia importante es quién paga si la empresa no puede:
+- __Unipersonal:__ tiene **un** dueño. Una persona abre su peluquería. Si debe dinero, responde también con sus bienes **personales**, como su coche.
+- __Sociedad de personas:__ tiene dos o más dueños. Tres arquitectos montan un estudio. Responden de las deudas **los socios**, por igual.
+- __Corporación o sociedad anónima:__ sus dueños son los **accionistas**. Es una persona legal **distinta** de ellos. Si quiebra, el accionista pierde lo que pagó por sus acciones, pero no su casa.
+
+Dos datos sobre la corporación:
 - La corporación consigue dinero vendiendo **acciones**. Lo que se negocia a diario en bolsa es, sobre todo, reventa de acciones que ya existen: ese dinero no llega a la empresa.
 - Los beneficios se reparten como **dividendos** o se quedan dentro (**no distribuidos**) para invertir o pagar deudas.
 ? ¿Por qué hay empresas si todo se podría comprar en el mercado? :: Porque usar el mercado tiene costes y organizar muchas tareas dentro sale más barato.
@@ -38,11 +40,11 @@ Costes de oportunidad que la contabilidad no recoge:
 = Balance: lo que la empresa tiene (activo) y debe (pasivo) en un **momento** concreto. Es una foto.
 = Flujo de caja: dinero que **entra** menos el que **sale** en un periodo. Una empresa rentable puede tener poca caja si los clientes tardan en pagar.
 = Depreciación: valor que pierden las máquinas y edificios por el uso durante el periodo.
-| Cuestión | Qué se cuenta como coste del año |
-| Facturas sin cobrar o sin pagar | Cuentan en el año en que se hace la **actividad**, no cuando se pagan |
-| Máquinas compradas | Solo la **depreciación**, no el precio de compra |
-| Existencias | El coste de lo **vendido**, no el de lo producido |
-| Préstamos | Los **intereses** |
+¿Qué se anota como coste de este año? Lo que se ha **gastado** en la actividad del año, que no siempre es lo que se ha pagado:
+- __Facturas sin cobrar o sin pagar.__ Cuentan en el año en que se hace la **actividad**. Si vendes en diciembre y cobras en febrero, el ingreso es de diciembre.
+- __Máquinas compradas.__ Solo cuenta la **depreciación**, es decir, el valor que han perdido este año. La máquina sigue siendo tuya.
+- __Existencias.__ Cuenta el coste de lo **vendido**. Lo que se queda en el almacén aún no es un coste del año.
+- __Préstamos.__ Cuentan los **intereses**. Devolver el dinero prestado no es un coste.
 > Compras 4 hornos de 2.000 € que a final de año valen 1.700 €. El coste del año es 4 · 300 = **1.200 €**, no 8.000 €.
 En el balance, activo = pasivo + **neto patrimonial** (lo que es de los dueños).
 ? Produces 500 unidades y vendes 460. ¿Sobre cuántas calculas los costes? :: Sobre las 460 vendidas; las 40 restantes pasan a existencias.
@@ -51,11 +53,11 @@ En el balance, activo = pasivo + **neto patrimonial** (lo que es de los dueños)
 = Análisis coste-beneficio: compara todos los costes y beneficios de un proyecto **para la sociedad**, también los que no pasan por el mercado.
 = Precio sombra: valor **social** que se asigna a un recurso cuando su precio de mercado no existe o no refleja su verdadero coste de oportunidad.
 = Valor económico total: suma de los valores de uso y de no uso de un bien ambiental.
-| Valor | Qué es | En un bosque |
-| **Uso directo** | Lo consumes | Madera, setas |
-| **Uso indirecto** | Te beneficia sin consumirlo | Regula el clima, frena la erosión |
-| **No uso: existencia** | Satisfacción de saber que existe | Que haya osos aunque no los veas |
-| **No uso: legado** | Conservarlo para otros | Que lo disfruten tus nietos |
+Un bosque puede valer por cuatro motivos distintos:
+- __Uso directo:__ te llevas algo o lo **consumes**. Madera, setas.
+- __Uso indirecto:__ te **beneficia** sin que consumas nada. Regula el clima y frena la erosión.
+- __Existencia, sin usarlo:__ te alegra **saber** que está ahí. Que haya osos, aunque nunca los veas.
+- __Legado, sin usarlo:__ quieres que quede **para otros**. Que lo disfruten tus nietos.
 > Una fábrica paga muy poco por el agua. Su precio sombra incluye lo que valdría regando campos o manteniendo el río.
 > Contratar a personas en paro: el salario es el mismo, pero el precio sombra de su trabajo es **menor**, porque no dejan de producir otra cosa.
 ~ **Directo** lo tocas, **indirecto** te protege, **existencia** te alegra, **legado** lo dejas.
@@ -84,10 +86,10 @@ Nora restaura sillas. Su coste es $CT=30+12q$ y, para vender más, tiene que baj
 = Ingreso marginal: lo que aumenta el ingreso total al vender **una unidad más**. Es la derivada de IT.
 = Coste marginal: lo que aumenta el coste total al producir **una unidad más**. Es la derivada de CT.
 $$ IMg=[ΔIT/Δq]=[dIT/dq] ;; CMg=[ΔCT/Δq]=[dCT/dq] ;; "Beneficio máximo: " IMg=CMg
-| Situación | Qué hacer |
-| $IMg > CMg$ | Producir **más** |
-| $IMg < CMg$ | Producir **menos** |
-| $IMg = CMg$ | Quedarse: beneficio máximo (o pérdida mínima) |
+Compara siempre lo que entra y lo que cuesta **la siguiente unidad**:
+- Si $IMg > CMg$, esa unidad deja más de lo que cuesta. Conviene producir **más**.
+- Si $IMg < CMg$, cuesta más de lo que deja. Conviene producir **menos**.
+- Si $IMg = CMg$, ya no se gana nada con cambiar. Es el **beneficio máximo** (o la pérdida mínima).
 @ c-img
 ### Cálculo paso a paso
 $$ IT=(44-4q)q=44q-4q^2 ⟹ IMg=44-8q ;; CMg=12 ;; 44-8q=12 ⟹ q=4 ;; p=44-4·4=28 ;; B=28·4-(30+12·4)=112-78=34
@@ -102,11 +104,11 @@ $$ IT=(44-4q)q=44q-4q^2 ⟹ IMg=44-8q ;; CMg=12 ;; 44-8q=12 ⟹ q=4 ;; p=44-4·4
 
 ## 4.1.1 b | Qué pasa si cambian los costes o la demanda | 2
 @ c-desp
-| Cambio | Curva que se mueve | Cantidad |
-| Suben las materias primas | CMg hacia **arriba** | Baja |
-| Mejora la tecnología | CMg hacia abajo | Sube |
-| Aumenta la demanda | D e IMg hacia la **derecha** | Sube |
-| Sube el alquiler (coste **fijo**) | **Ninguna** de las dos | **No cambia** |
+Pregunta si el cambio afecta a **la siguiente unidad**. Con el taller de sillas de Nora:
+- __Sube la madera__ (materia prima). Cada silla cuesta más: CMg va hacia **arriba** y la cantidad **baja**.
+- __Compra una lijadora mejor__ (tecnología). Cada silla cuesta menos: CMg va hacia abajo y la cantidad sube.
+- __Se ponen de moda las sillas antiguas__ (demanda). D e IMg van hacia la **derecha** y la cantidad sube.
+- __Sube el alquiler__ (coste **fijo**). Hacer una silla más cuesta lo mismo que antes: no se mueve **ninguna** curva y la cantidad **no cambia**.
 ! Un cambio del coste fijo altera el beneficio, no la cantidad óptima: no aparece en el coste marginal. Solo cambia la decisión si obliga a cerrar.
 ? Sube el alquiler del local. ¿Cambia la cantidad que maximiza el beneficio? :: No, porque el coste marginal es el mismo. Baja el beneficio y, si hay pérdidas a largo plazo, puede cerrar.
 
@@ -167,6 +169,7 @@ Iguala los costes. Entre B y C: $5r+4w=2r+8w$, luego $3r=4w$. Se prefiere B si $
 | Fijo medio | $CFMe=CF/q$ | $20/q$ |
 | Variable medio | $CVMe=CV/q$ | 5 |
 | Marginal | $CMg=[dCT/dq]=[dCV/dq]$ | 5 |
+> Un puesto de zumos paga 20 € al día de alquiler y gasta 5 € en fruta por jarra. Si hace 10 jarras, el coste total es 20 + 50 = 70 €. Cada jarra sale a 7 €: 2 € de alquiler repartido (CFMe) y 5 € de fruta (CVMe). Hacer una jarra más cuesta solo la fruta, 5 € (CMg).
 @ c-cf
 $$ CTMe=CFMe+CVMe
 ~ Total se **suma**, medio se **divide** entre q, marginal se **deriva**.
@@ -250,11 +253,10 @@ $$ CMg=[w/PMg_L]
 
 ## 5.3 b | Las cuatro curvas de costes a corto plazo | 3 | PEC 3
 @ c-corto
-| Curva | Forma | Clave |
-| **CFMe** | Siempre baja | CF repartido entre más unidades |
-| **CVMe** | U | Mínimo en B, donde la corta CMg |
-| **CTMe** | U, por encima de CVMe | Mínimo en A, más a la **derecha** que B |
-| **CMg** | Baja y luego sube | Corta a CVMe y a CTMe en sus **mínimos** |
+- __CFMe__ (fijo medio): **siempre baja**. El mismo alquiler se reparte entre más unidades.
+- __CVMe__ (variable medio): tiene forma de **U**. Al principio el equipo se organiza mejor y cada unidad sale más barata. Después se estorban y sale más cara. Su mínimo es B, donde la corta CMg.
+- __CTMe__ (total medio): también es una U y va **por encima** de CVMe, porque le suma el fijo. Su mínimo, A, está más a la **derecha** que B.
+- __CMg__ (marginal): baja y luego sube. Corta a CVMe y a CTMe justo en sus **mínimos**.
 + Orden para dibujarlas: 1) CMg; 2) CVMe con el mínimo sobre CMg; 3) CTMe por encima, con su mínimo también sobre CMg y más a la derecha; 4) CFMe bajando. La distancia entre CTMe y CVMe se estrecha.
 ! CMg **no** corta a CFMe en ningún punto especial.
 ? ¿Por qué se acercan CTMe y CVMe al producir más? :: Porque su diferencia es CFMe, que baja sin parar.
@@ -266,6 +268,7 @@ A corto plazo el coste fijo se paga **aunque se cierre**. Por eso se comparan lo
 | $P = CTMe$ | Cero | Produce | Sigue |
 | $CVMe < P < CTMe$ | Pérdida **menor** que CF | **Produce** | Sale |
 | $P < CVMe$ | Perdería más que CF | **Cierra** (pierde CF) | Sale |
+La fila que más cuesta es la tercera. Si produces, cobras lo suficiente para pagar lo variable y **sobra algo** para el alquiler. Si cierras, tienes que pagar el alquiler entero. Por eso compensa abrir, aunque pierdas.
 @ c-dec
 > CF = 256, P = 39 y q = 7: IT = 273, CV = 7 · 25 = 175. Cubre los 175 y sobran 98 para el coste fijo. Pierde 256 − 98 = **158**; si cierra, pierde 256. Produce.
 = Punto de cierre: mínimo del coste **variable medio**. Por debajo de ese precio no se produce a corto plazo.
@@ -280,10 +283,11 @@ A corto plazo el coste fijo se paga **aunque se cierre**. Por eso se comparan lo
 = Ley de Say: «toda oferta crea su propia demanda»: lo que se paga por producir es la renta con la que se compra lo producido.
 = Economía ecológica: enfoque que ve la economía como un sistema **abierto** dentro de un ecosistema **cerrado**: toma materia y energía y devuelve residuos y calor.
 = Entropía: medida del desorden o de la dispersión de la energía. La segunda ley de la termodinámica dice que siempre **aumenta**: la energía útil se degrada.
-| Visión clásica | Economía ecológica |
-| Flujo **circular** que se repite sin fin | Flujo que **se gasta**: entra energía útil y sale calor |
-| Importa la eficiencia | Importa también la **escala** (el tamaño total) |
-| Los daños se corrigen con impuestos | Hacen falta además **límites físicos** |
+- __La economía como un círculo o como una vela.__ La visión clásica dibuja un flujo **circular**: el dinero y los bienes dan vueltas sin fin. La ecológica responde que la energía **se gasta**: entra útil y sale como calor, igual que una vela.
+- __Hacerlo mejor o hacer menos.__ A la clásica le importa la **eficiencia**: no desperdiciar. La ecológica añade la **escala**: por muy eficiente que seas, el tamaño total no puede superar lo que aguanta el planeta.
+- __Cómo corregir los daños.__ La clásica usa **impuestos** que encarecen contaminar. La ecológica dice que hacen falta además **límites físicos**, como un máximo de emisiones.
+
+Qué significa en la práctica:
 - **No hay reciclaje perfecto:** el plástico pierde calidad en cada vuelta y reciclarlo gasta energía nueva.
 - Medidas que propone: topes a la extracción y a las emisiones, energía renovable, menos materiales y productos que **duren más**.
 ? ¿Por qué no se puede reciclar sin fin? :: Porque cada ciclo pierde calidad de los materiales y gasta energía útil: la entropía aumenta.
@@ -291,19 +295,18 @@ A corto plazo el coste fijo se paga **aunque se cierre**. Por eso se comparan lo
 ## 5.4 b | Efecto rebote y paradoja de Jevons | 2
 = Efecto rebote: parte del ahorro de una mejora de eficiencia se pierde porque se **consume más**.
 = Paradoja de Jevons: las máquinas de vapor más eficientes no redujeron el consumo de carbón: lo **aumentaron**, porque abarataron su uso y se extendieron a más sectores.
-| Tipo | Qué pasa | Ejemplo |
-| **Directo** | Se usa más ese mismo producto | El coche gasta menos y se conduce más |
-| **Indirecto** | Lo ahorrado se gasta en otra cosa que también consume | Con el ahorro de luz pagas un vuelo |
-| **Agregado** | La economía entera crece y pide más energía | La industria se abarata y produce más |
+Cambias tu coche por uno que gasta la mitad. El ahorro se puede perder de tres maneras:
+- __Directo:__ usas más **ese mismo** producto. Como cada viaje sale más barato, conduces más.
+- __Indirecto:__ gastas lo ahorrado en **otra cosa** que también consume. Con el dinero de la gasolina pagas un vuelo.
+- __Agregado:__ ocurre en **toda la economía**. El transporte se abarata, las empresas producen más y se acaba pidiendo más energía.
 Consecuencia: la eficiencia por sí sola **no garantiza** la sostenibilidad. Hay que controlar también la cantidad total.
 ? Pones bombillas de bajo consumo y ahora dejas la luz encendida todo el día. ¿Qué es? :: Efecto rebote directo.
 
 ## 6 | La innovación como barrera de entrada | 2
 = Economía industrial: estudia cómo se organizan los mercados y cómo se comportan las empresas que compiten en ellos.
 = Barrera de entrada: obstáculo que dificulta la llegada de nuevas empresas a un sector.
-| Tipo | De dónde sale | Ejemplos |
-| **Natural** o inocente | De la situación, sin que nadie la busque | Costes más bajos, producto único |
-| **Estratégica** | De decisiones de las empresas instaladas | Innovar sin parar, patentes, publicidad |
+- __Natural o inocente:__ sale de la **situación**, sin que nadie la busque. La empresa instalada tiene costes más bajos o un producto único.
+- __Estratégica:__ la **levantan** las empresas que ya están. Innovan sin parar, registran patentes o gastan mucho en publicidad para que otra no pueda entrar.
 La innovación es una barrera **estratégica** con doble efecto:
 1. Da a quien innova un **monopolio temporal**, protegido por la patente o por la dificultad de copiar.
 2. Exige mucho **dinero**, y eso frena a quien no lo tiene.
@@ -311,9 +314,9 @@ Israel, el ejemplo de la lectura, dedicaba cerca del 5 % de su PIB a investigaci
 ? ¿Es la innovación una barrera natural o estratégica? :: Estratégica: depende de decisiones de la empresa.
 
 ## 6 b | Quién financia la innovación y ciclos económicos | 2
-| | Business angels | Capital riesgo |
-| De quién es el dinero | **Propio** | De **otras personas** (terceros) |
-| Qué financian | Empresas nuevas | Empresas nuevas con posibilidades de crecer |
+Una persona con una buena idea y sin dinero puede acudir a dos tipos de inversor:
+- __Business angel:__ alguien que invierte **su propio** dinero en empresas nuevas.
+- __Capital riesgo:__ un fondo que reúne dinero de **otras personas** y lo invierte en empresas nuevas con posibilidades de crecer.
 Muchos proyectos fracasan, pero los pocos que triunfan compensan. El Estado aporta sobre todo infraestructuras, ayudas y normas; la iniciativa **privada** es la clave en la mayoría de los casos.
 ### Los ciclos
 @ c-ciclo

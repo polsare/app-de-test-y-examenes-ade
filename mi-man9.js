@@ -175,24 +175,24 @@ Practícalos en la pizarra, sin ayuda y con tiempo, y compara al terminar.
 ~ Antes de entregar: __E__jes, __C__urvas, __P__untos, __F__lechas. __ECPF__.
 
 ## Parejas 1 | Se parecen, pero no son lo mismo | 3
-| Esto | No es esto | Diferencia |
-| **Demanda** | Cantidad demandada | Toda la curva o un solo punto |
-| **Bien inferior** | Bien Giffen | El Giffen, además, se compra más cuando sube su precio |
-| **Curva de indiferencia** | Recta de balance | Gustos o presupuesto |
-| **Coste fijo** | Coste hundido | El fijo puede evitarse cerrando a largo plazo; el hundido ya no se recupera |
-| **Rendimientos decrecientes** | Deseconomías de escala | Un factor fijo a corto plazo o todos variables a largo |
-| **Beneficio contable** | Beneficio económico | Sin o con costes de oportunidad |
-| **Selección adversa** | Riesgo moral | Antes o después de firmar |
+| Esto | No es esto | Cómo se separan |
+| **Demanda** | Cantidad demandada | La demanda es toda la curva. La cantidad demandada, un solo punto |
+| **Bien inferior** | Bien Giffen | Los dos se compran menos al subir la renta. El Giffen, además, se compra más cuando sube su precio |
+| **Curva de indiferencia** | Recta de balance | La curva muestra los gustos. La recta, lo que se puede pagar |
+| **Coste fijo** | Coste hundido | El fijo puede evitarse cerrando a largo plazo. El hundido ya no se recupera |
+| **Rendimientos decrecientes** | Deseconomías de escala | Los rendimientos, a corto plazo y con un factor fijo. Las deseconomías, a largo y con todos variables |
+| **Beneficio contable** | Beneficio económico | El económico resta también los costes de oportunidad |
+| **Selección adversa** | Riesgo moral | La selección, antes de firmar. El riesgo moral, después |
 
 ## Parejas 2 | Mercados que se confunden | 3
-| Esto | No es esto | Diferencia |
-| **Cierre** | Salida | Corto plazo (CVMe) o largo plazo (CMe) |
-| **Eficiencia técnica** | Eficiencia económica | Sin precios o con precios de los factores |
-| **Cournot** | Bertrand | Eligen cantidad o precio |
-| **Segundo grado** | Tercer grado | Según cantidad o según grupo |
-| **Diferenciación vertical** | Horizontal | Todos coinciden o depende del gusto |
-| **Barrera inocente** | Estratégica | Surge sola o se pone a propósito |
-| **Oligopolio** | Competencia monopolística | Hay interdependencia o no |
+| Esto | No es esto | Cómo se separan |
+| **Cierre** | Salida | El cierre es a corto plazo (P < CVMe). La salida, a largo (P < CMe) |
+| **Eficiencia técnica** | Eficiencia económica | La técnica no mira precios: no derrocha factores. La económica elige lo más barato |
+| **Cournot** | Bertrand | En Cournot eligen cantidad. En Bertrand, precio |
+| **Segundo grado** | Tercer grado | El segundo depende de cuánto compras. El tercero, del grupo al que perteneces |
+| **Diferenciación vertical** | Horizontal | En la vertical todos coinciden en cuál es mejor. En la horizontal depende del gusto |
+| **Barrera inocente** | Estratégica | La inocente surge sola. La estratégica se pone a propósito |
+| **Oligopolio** | Competencia monopolística | En el oligopolio son pocas y se vigilan. En la monopolística son muchas y no están pendientes unas de otras |
 
 ## Falsos | Frases que suenan bien y son falsas | 3
 | Frase | Por qué es falsa |

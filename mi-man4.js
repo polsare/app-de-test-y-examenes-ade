@@ -4,11 +4,13 @@ MAN[14]=String.raw`
 ## Intro | Industria, estructura y las cuatro preguntas | 2 | PEC 3
 = Industria: conjunto de empresas que producen bienes iguales o muy parecidos. Su producción es la suma de la de todas.
 = Estructura de mercado: cómo se organizan y se comportan los compradores y vendedores de una industria.
-| Pregunta | Hacia más competencia | Hacia menos competencia |
-| ¿El producto es igual? | **Homogéneo** | Diferenciado |
-| ¿Cuántos hay? | Muchos compradores y vendedores | **Pocos** o uno |
-| ¿Hay información? | **Perfecta** | Incompleta |
-| ¿Se puede entrar y salir? | Libremente | Hay **barreras** |
+Para saber cuánta competencia hay, hazte cuatro preguntas:
+- __¿El producto es igual?__ Si es **homogéneo**, como el trigo, al cliente le da igual a quién comprar y hay mucha competencia. Si es diferenciado, como un perfume, cada marca tiene sus clientes fieles.
+- __¿Cuántos hay?__ Con muchos compradores y vendedores nadie manda. Con **pocos** o uno, sí.
+- __¿Hay información?__ Si se conocen todos los precios, nadie puede cobrar de más. Si es incompleta, sí se puede.
+- __¿Se puede entrar y salir?__ Si es fácil, cualquier ganancia atrae rivales. Si hay **barreras**, quien está dentro vive tranquilo.
+
+Cuántas empresas caben depende de los costes:
 - Costes altos en relación con el tamaño del mercado: cabe **una** empresa o pocas. Costes bajos: caben muchas.
 - **Cuatro determinantes** de la estructura: número de empresas, demanda, tecnología (costes) y condiciones de acceso.
 ? ¿Cuáles son los cuatro determinantes de la estructura de mercado? :: Número de empresas, condiciones de la demanda, tecnología y costes, y condiciones de acceso.
@@ -16,21 +18,18 @@ MAN[14]=String.raw`
 ## 1.1 | Precio aceptante y precio determinante | 3 | PEC 3
 = Empresa precio aceptante: la que no puede influir en el precio. Su demanda es **horizontal**.
 = Empresa precio determinante: la que **fija** su precio porque su demanda tiene pendiente negativa. Tiene poder de mercado.
-| | Precio aceptante | Precio determinante |
-| Demanda de la empresa | Horizontal: perfectamente **elástica** | Con pendiente **negativa** |
-| Ingreso marginal | $IMg=P$ | $IMg<P$ |
-| Para vender más | No baja el precio | Tiene que **bajarlo** |
-| Dónde se da | Competencia perfecta | Monopolio, oligopolio, competencia monopolística |
+- __Precio aceptante:__ un agricultor entre miles. Vende todo el trigo que quiera al precio del mercado y, si pide un céntimo más, no vende nada. Su demanda es horizontal, es decir, perfectamente **elástica**. Como no tiene que rebajar para vender más, cada kilo ingresa el precio: $IMg=P$. Solo ocurre en competencia perfecta.
+- __Precio determinante:__ una heladería conocida. Si sube el precio, pierde algunos clientes, pero no todos. Su demanda tiene pendiente **negativa** y para vender más tiene que **bajar** el precio. Esa rebaja afecta también a los helados que ya vendía, así que $IMg<P$. Ocurre en monopolio, oligopolio y competencia monopolística.
 ! En competencia perfecta la demanda **de cada empresa** es horizontal; la **del mercado** sigue bajando.
 ? ¿Por qué en competencia perfecta IMg = P? :: Porque la empresa vende cada unidad más al mismo precio, sin rebajar las anteriores.
 
 ## 1.1 b | Medir la concentración y el poder de mercado | 3 | PEC 3
 = Cuota de mercado: parte de las ventas de la industria que hace una empresa.
 $$ C_k=s_1+s_2+…+s_k ;; HHI=s_1^2+s_2^2+…+s_n^2 ;; "Lerner"=[(P-CMg)/P]
-| Índice | Qué mira | Valores |
-| **C_k** | Suma de las k mayores cuotas | De 0 a 1 |
-| **Hirschman-Herfindahl (HHI)** | **Todas** las empresas; pesan más las grandes | De casi 0 a 1 (monopolio) |
-| **Lerner** | Cuánto supera el precio al coste marginal | 0 en competencia perfecta |
+Los tres responden a preguntas distintas:
+- __C_k: ¿cuánto venden las más grandes?__ Suma las k mayores cuotas. C₂ son las dos primeras; C₄, las cuatro. Va de 0 a 1.
+- __Hirschman-Herfindahl (HHI): ¿cómo se reparte todo el mercado?__ Usa **todas** las cuotas y las eleva al cuadrado, para que pesen más las grandes. Va de casi 0 a 1 (monopolio).
+- __Lerner: ¿cuánto puede cobrar de más una empresa?__ Mira qué parte del precio es margen sobre el **coste marginal**. Vale 0 en competencia perfecta, porque allí el precio es igual al coste marginal.
 > Cuotas 40 %, 30 %, 20 % y 10 %. C₂ = 0,70. HHI = 0,16 + 0,09 + 0,04 + 0,01 = **0,30**.
 > Con esas cuotas en porcentaje, HHI = 1.600 + 900 + 400 + 100 = 3.000. Es lo mismo en otra escala (de 0 a 10.000).
 > P = 36 y CMg = 12: Lerner = 24/36 = **0,67**.
@@ -45,10 +44,9 @@ $$ C_k=s_1+s_2+…+s_k ;; HHI=s_1^2+s_2^2+…+s_n^2 ;; "Lerner"=[(P-CMg)/P]
 = Escala mínima eficiente (EME): nivel de producción en que el coste medio a largo plazo **deja de bajar**.
 La estructura depende de comparar la **EME** con el **tamaño del mercado**.
 @ d-eme
-| EME respecto al mercado | Caben | Estructura probable |
-| Muy pequeña | Muchas | Competencia perfecta o monopolística |
-| Grande | Pocas | Oligopolio |
-| Casi todo el mercado | Una | Monopolio |
+- __EME muy pequeña:__ una peluquería ya es eficiente con pocos clientes. Caben **muchas** empresas: competencia perfecta o monopolística.
+- __EME grande:__ una fábrica de coches necesita vender muchísimos para tener costes bajos. Caben **pocas**: oligopolio.
+- __EME casi igual al mercado:__ la red de agua de una ciudad. Dos redes costarían casi el doble para los mismos clientes. Cabe **una**: monopolio.
 > Si la EME es de 20.000 unidades y se demandan 100.000, caben unas **5** plantas eficientes.
 - Si baja la demanda o suben los costes fijos (EME mayor), caben **menos** empresas.
 ? ¿Qué pasa con el número de empresas si aumenta la EME? :: Disminuye: cada una necesita producir más para tener costes bajos.
@@ -56,11 +54,18 @@ La estructura depende de comparar la **EME** con el **tamaño del mercado**.
 ## 1.4 | Barreras de entrada | 3 | PEC 3
 = Barrera de entrada: obstáculo que impide o dificulta la llegada de nuevas empresas.
 = Competencia potencial: empresas que aún no están, pero **entrarían** si vieran beneficios extraordinarios.
-| Barreras **inocentes** (naturales) | Barreras **estratégicas** |
-| No dependen de una decisión tomada para frenar rivales | Se levantan **a propósito** para que no entren |
-| Diferenciación del producto | Exceso de capacidad instalada |
-| Ventaja absoluta en costes | Publicidad masiva, muchas marcas propias |
-| Economías de escala | Innovación y patentes para bloquear |
+### Inocentes o naturales
+Están ahí, sin que nadie las haya puesto para frenar rivales:
+- __Diferenciación del producto:__ los clientes ya son fieles a una marca.
+- __Ventaja absoluta en costes:__ la instalada produce más barato, por ejemplo porque tiene la mejor mina.
+- __Economías de escala:__ hay que ser muy grande para tener costes bajos.
+### Estratégicas
+Se levantan **a propósito** para que no entre nadie:
+- __Exceso de capacidad:__ construir más fábrica de la necesaria. Avisa de que puede inundar el mercado y hundir el precio si alguien entra.
+- __Publicidad masiva y muchas marcas propias:__ no dejan hueco para una marca nueva.
+- __Innovación y patentes para bloquear:__ se patenta para que otro no pueda usarlo.
+
+Dos ideas que se preguntan:
 - **Economías de escala como barrera:** si la EME es grande, quien entra pequeño tiene costes altos, y quien entra grande hunde el precio. En los dos casos pierde. (El manual dice que «podrá introducirse»: falta el «no».)
 - Si las barreras son **bajas**, las instaladas tienen dos salidas: aceptar precios cercanos a los competitivos o **levantar** barreras estratégicas.
 + Aparte están las barreras **legales** (licencias, concesiones, patentes): las pone la ley.
@@ -76,6 +81,11 @@ La estructura depende de comparar la **EME** con el **tamaño del mercado**.
 | Precio y coste marginal | $P=CMg$ | $P>CMg$ | $P>CMg$ (salvo Bertrand) | $P>CMg$ |
 | Beneficio a largo plazo | **Cero** | **Cero** | Puede ser positivo | Puede ser positivo |
 | Ejemplos | Trigo, puestos de fruta | Restaurantes, peluquerías, ropa | Coches, aviones, telefonía | Agua o electricidad locales |
+Para fijarla, imagina a quién le compras:
+- __Competencia perfecta:__ patatas en un mercado mayorista. Hay cientos de puestos con la misma patata. Nadie puede cobrar más.
+- __Competencia monopolística:__ un restaurante. Hay muchos, pero **ninguno es igual** a otro. Si te encanta uno, le pagas un poco más.
+- __Oligopolio:__ la compañía de móvil. Son pocas y se **vigilan**: si una baja la tarifa, las otras responden.
+- __Monopolio:__ el agua del grifo. Solo hay una y no puedes cambiar.
 ~ Dos preguntas bastan: ¿cuántas empresas? ¿producto igual o distinto?
 ! La diferencia entre competencia perfecta y monopolística es el **producto**, no el número de empresas. La diferencia entre monopolística y oligopolio es la **interdependencia**.
 ? Muchas empresas, producto diferenciado y libre entrada. ¿Qué estructura es? :: Competencia monopolística.
@@ -104,10 +114,10 @@ $$ IMg=60-4Q ;; CMg=2Q+6 ;; 60-4Q=2Q+6 ⟹ Q=9 ;; P=60-18=42 ;; B=42·9-(81+54+9
 @ d-inel
 $$ IMg=P·(1-[1/"|ε|"])
 - Un monopolio nunca produce en el tramo **inelástico**: ahí IMg es negativo y el coste marginal no. Reduciendo ventas ingresaría más y gastaría menos.
-| Cambio | Cantidad | Precio |
-| Suben los costes marginales | Baja | **Sube** |
-| Aumenta la demanda (desplazamiento paralelo) | Sube | Sube |
-| Sube el coste **fijo** | Igual | **Igual** (baja el beneficio) |
+Qué pasa si cambia algo:
+- __Suben los costes marginales:__ la última unidad ya no compensa. Vende **menos** y el precio **sube**.
+- __Aumenta la demanda__ (desplazamiento paralelo): vende más y **más caro**.
+- __Sube el coste fijo:__ la siguiente unidad cuesta lo mismo que antes. Cantidad y precio **no cambian**; solo baja el beneficio.
 ### No tiene curva de oferta
 @ d-ofe
 La cantidad depende de **toda** la demanda, no solo del precio. Con el mismo precio puede ofrecer cantidades distintas.
@@ -133,10 +143,9 @@ Con P = 60 − 2Q y CMg = 12 constante, sin costes fijos:
 ## 3 d | Discriminación de precios | 3 | PEC 2
 = Discriminación de precios: cobrar precios **distintos** por el mismo producto cuando el coste es el mismo.
 **Condiciones:** 1) poder de mercado; 2) distinguir a los clientes o las cantidades; 3) que **no puedan revender**.
-| Grado | En qué se basa | Ejemplo |
-| **Primero** o perfecta | Lo máximo que paga **cada persona** por cada unidad | Regateo con quien conoces bien |
-| **Segundo** o por bloques | La **cantidad** comprada | Tarifa que baja a partir de cierta cantidad, abonos |
-| **Tercero** | **Grupos** con distinta elasticidad | Estudiantes, mayores, negocios y turistas |
+- __Primer grado o perfecta:__ a **cada persona** se le cobra lo máximo que pagaría por cada unidad. Es casi imposible. Se parece un regateo con alguien a quien conoces muy bien.
+- __Segundo grado o por bloques:__ el precio depende de **cuánto** compras. Una tarifa que baja a partir de cierta cantidad, un abono de diez viajes.
+- __Tercer grado:__ el precio depende del **grupo** al que perteneces, porque cada grupo reacciona distinto al precio. Estudiantes, mayores, negocios y turistas.
 @ d-dis
 - **Primer grado:** IMg coincide con la demanda, se vende la cantidad de **competencia** y no hay PIE, pero el excedente del consumidor es **cero**.
 - **Segundo grado:** se aprovecha que las primeras unidades se valoran más.
@@ -155,10 +164,10 @@ $$ 100-4q_1=20 ⟹ q_1=20, P_1=60 ;; 60-2q_2=20 ⟹ q_2=20, P_2=40
 ## 4 | Interdependencia: competir o cooperar | 3 | PEC 3
 = Oligopolio: pocas empresas cuyos resultados dependen también de lo que hagan **las demás**. Con dos se llama duopolio.
 = Interdependencia estratégica: cada empresa decide **pensando** en la reacción de sus rivales. Se estudia con la teoría de juegos.
-| Modelo | Qué decide cada una | Precio |
-| **Cartel** (cooperan) | Juntas, la cantidad de monopolio | El más alto |
-| **Cournot** | Su **cantidad**, dada la de la otra | Intermedio |
-| **Bertrand** | Su **precio**, dado el de la otra | $P=CMg$ con producto homogéneo y costes iguales |
+Dos empresas de agua mineral pueden comportarse de tres maneras:
+- __Cartel:__ **se ponen de acuerdo** y venden entre las dos la cantidad de un monopolio. Es el precio más **alto**.
+- __Cournot:__ no pactan. Cada una decide **cuántas botellas** fabrica, suponiendo que la otra no cambia las suyas. El precio queda **en medio**.
+- __Bertrand:__ no pactan. Cada una decide **a qué precio** vende. Si el agua es igual, todos compran la más barata, así que se van rebajando hasta llegar al coste: $P=CMg$, con producto homogéneo y costes iguales.
 @ d-oli
 = Demanda residual: la que le queda a una empresa después de restar lo que venden las demás.
 = Colusión: acuerdo entre empresas para actuar como un monopolio. Si se organiza formalmente es un **cartel**. Las leyes de competencia lo **prohíben**.
@@ -171,6 +180,7 @@ Beneficios (Ana, Beto), en miles de euros:
 | | Beto coopera | Beto compite |
 | **Ana coopera** | 50, 50 | 10, 70 |
 | **Ana compite** | 70, 10 | 25, 25 |
+En cada casilla, el primer número es lo que gana Ana y el segundo, lo que gana Beto. «Cooperar» es respetar el pacto de precios altos; «competir», bajarlos para quitar clientes.
 ### Cómo se resuelve
 1. Fija lo que hace Beto y elige lo mejor para Ana: si coopera, 70 > 50; si compite, 25 > 10.
 2. Ana compite en los dos casos: es su estrategia **dominante**. Con Beto ocurre igual.
@@ -208,11 +218,9 @@ $$ P=IMg=IMe ;; "Óptimo: " P=CMg
 ? ¿Qué cuatro condiciones definen la competencia perfecta? :: Muchos agentes, producto homogéneo, información perfecta y libre entrada y salida.
 
 ## 5 b | Corto y largo plazo: entran y salen empresas | 3 | PEC 3
-| | Corto plazo | Largo plazo |
-| Número de empresas | **Fijo** | Cambia: entran y salen |
-| Beneficio | Positivo, cero o negativo | **Cero** (normal) |
-| Precio | Donde se cortan oferta y demanda | $P=CMg="CMe mínimo"$ |
-| Cuándo deja de producir | $P<CVMe$ mínimo: cierra | $P<CMe$ mínimo: sale |
+La diferencia es si da **tiempo** a que entren y salgan empresas:
+- __A corto plazo__ no da tiempo: el número de empresas es **fijo**. El precio sale de cortar oferta y demanda. Cada una puede ganar, quedarse a cero o perder. Cierra si $P<CVMe$ mínimo.
+- __A largo plazo__ sí da tiempo. Si se gana dinero, **entran** otras y el precio baja. Si se pierde, **salen** algunas y el precio sube. Todo para cuando el beneficio es **cero** (normal) y el precio llega a $P=CMg="CMe mínimo"$. Sale quien no cubre el CMe mínimo.
 = Beneficio normal: el que cubre justo el coste de oportunidad. El beneficio **económico** es cero.
 ### Crece la demanda
 @ d-lp
@@ -231,9 +239,9 @@ $$ P=IMg=IMe ;; "Óptimo: " P=CMg
 **Corto plazo:** suma horizontal de las ofertas de las empresas que hay. Cada una empieza a producir desde su precio de **cierre**.
 @ d-ofi
 **Largo plazo:** más **horizontal** que la de corto, por dos razones: cada empresa ajusta todos sus factores y además **entran** otras.
-| Oferta a largo plazo | Cuándo |
-| **Horizontal** | Todas (y las que pueden entrar) tienen los **mismos** costes, y crecer no encarece los factores |
-| **Creciente** (lo normal) | Los costes son distintos, o al crecer la industria suben los precios de los factores |
+Su forma depende de si crecer encarece las cosas:
+- __Horizontal:__ todas las empresas, también las que pueden entrar, tienen los **mismos** costes, y crecer no encarece los factores. Si hace falta más producto, entran más al mismo precio.
+- __Creciente, lo normal:__ los costes son **distintos** o, al crecer la industria, suben los precios de los factores. Si se planta mucha más viña, la tierra buena se encarece y el vino también.
 = Empresa marginal: la última que puede sobrevivir: con el precio a largo plazo **apenas cubre** sus costes.
 @ d-marg
 ! La competencia perfecta **no** exige que todas las empresas tengan los mismos costes. Las más eficientes ganan más.
@@ -245,10 +253,9 @@ $$ P=IMg=IMe ;; "Óptimo: " P=CMg
 = Competencia monopolística: **muchas** empresas pequeñas, producto **diferenciado** y libre entrada y salida.
 Cada empresa es «monopolista» de su propia marca, pero con sustitutivos cercanos. Por eso su demanda baja, aunque es **bastante elástica**.
 @ d-cm
-| | Corto plazo | Largo plazo |
-| Regla | IMg = CMg | IMg = CMg |
-| Beneficio | Puede haberlo | **Cero** |
-| Qué ocurre | Entran marcas y a cada una le quedan menos clientes | La demanda es **tangente** al coste medio |
+En los dos plazos la regla es la misma: **IMg = CMg**. Cambia el beneficio:
+- __A corto plazo__ puede haberlo. Abres la única cafetería vegana del barrio y ganas dinero.
+- __A largo plazo__ es **cero**. Al ver que ganas, abren otras y te quitan clientes. Tu demanda se encoge hasta que solo **toca** a la curva de coste medio (es tangente a ella): el precio cubre justo el coste.
 ### Dos consecuencias a largo plazo
 1. **Exceso de capacidad:** produce menos que en el mínimo del coste medio.
 2. **P > CMg:** conserva algo de poder. Por eso le interesa tanto captar clientes nuevos.
@@ -257,23 +264,26 @@ Cada empresa es «monopolista» de su propia marca, pero con sustitutivos cercan
 | Precio y coste marginal | $P=CMg$ | $P>CMg$ |
 | Coste medio | **Mínimo** | Por encima del mínimo |
 | Variedad | Ninguna | **Mucha** |
+En las dos se acaba sin beneficio ($P=CMe$). La diferencia es que en la monopolística cada local trabaja con mesas vacías y sale algo más caro. A cambio, el cliente puede **elegir**.
 **Comercio entre países parecidos:** Francia vende Peugeot a Suecia y le compra Volvo. Cada uno fabrica pocos modelos en grandes cantidades (economías de escala) y el consumidor tiene más variedad.
 ! Si las economías de escala son grandes respecto al mercado, habrá pocas empresas: es **oligopolio**, aunque el producto esté diferenciado (coches).
 ? ¿Qué es el exceso de capacidad? :: Producir por debajo de la cantidad que hace mínimo el coste medio.
 ? ¿Por qué a largo plazo no hay beneficio en competencia monopolística? :: Porque la libre entrada quita clientes hasta que el precio iguala al coste medio.
 
 ## 6 b | Diferenciación y modelo de Hotelling | 2
-| Diferenciación | Todos coinciden en cuál es mejor | Ejemplo |
-| **Vertical** (calidad) | **Sí**, a igual precio | Restaurante con estrella y sin ella |
-| **Horizontal** (características) | **No**: depende del gusto | Mexicano o italiano, rojo o azul |
+Pregunta: si costaran lo mismo, ¿elegiría todo el mundo lo mismo?
+- __Sí: diferenciación vertical.__ Es una diferencia de **calidad**. A igual precio, casi todos prefieren el restaurante con estrella.
+- __No: diferenciación horizontal.__ Es una diferencia de **características** y depende del gusto. Mexicano o italiano, rojo o azul.
 = Modelo de Hotelling: los clientes están repartidos por una calle y cada empresa elige **dónde** ponerse. La calle representa también la gama de variedades.
 @ d-hot
 $$ "Precio efectivo"=p_0+t·d ;; u=v-t·d-p
 v es lo que valoras tu variedad ideal, d la distancia hasta la que hay y t lo que te cuesta cada paso.
-| Situación | Dónde se ponen | Principio |
-| Lo mejor para los clientes | En ¼ y ¾ | Distancia mínima |
-| Precio **fijo**, eligen sitio | Las dos en el **centro** | **Mínima** diferenciación |
-| Compiten también en **precios** | Lejos, en los extremos | **Máxima** diferenciación |
+Dos puestos de helados en una playa de 1 km, con bañistas por toda la arena:
+- __Lo mejor para los clientes:__ uno en **¼** y otro en **¾**. Nadie anda más de 250 metros. Es la distancia mínima.
+- __Si el precio es fijo y solo eligen sitio:__ los dos acaban en el **centro**. Es la **mínima** diferenciación.
+- __Si compiten también en precios:__ se van a los **extremos**. Es la **máxima** diferenciación.
+
+Por qué:
 - Con precio fijo, moverse hacia la otra quita clientes; en el centro ninguna gana moviéndose: equilibrio de **Nash**.
 - Con competencia en precios, estar juntas lleva a la guerra de Bertrand; separarse permite cobrar más.
 > Precio 8 €, t = 2 € por km y vives a 1,5 km: precio efectivo 8 + 3 = **11 €**.
@@ -283,9 +293,9 @@ v es lo que valoras tu variedad ideal, d la distancia hasta la que hay y t lo qu
 # 6 | Amenaza de entrada y conclusiones
 ## 7 | Mercados contestables | 2 | PEC 3
 = Mercado contestable: el que tiene **pocas** empresas (incluso una), pero se comporta casi como competitivo porque se puede entrar y salir **sin coste**.
-| Condición | Qué significa |
-| **Libre entrada** | Quien entra tiene la misma tecnología y los mismos costes |
-| **Libre salida** | No hay **costes hundidos**: al irse recupera lo invertido |
+Tienen que cumplirse dos condiciones:
+- __Libre entrada:__ quien llega tiene la **misma** tecnología y los mismos costes que quien ya está.
+- __Libre salida:__ no hay **costes hundidos**. Si se va, recupera lo que invirtió, por ejemplo vendiendo sus máquinas.
 Si la empresa sube el precio, otra entra, gana dinero un tiempo y **se va** (entrada transitoria). Para evitarlo, mantiene precios bajos.
 > Una ruta de autobús atendida por una sola compañía. Los autobuses se pueden llevar a otra ruta: el coste hundido es muy pequeño.
 ! Ver una sola empresa **no** demuestra que haya poder de mercado. Hay que mirar si otras pueden entrar y salir.

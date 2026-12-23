@@ -231,7 +231,7 @@ Todos los factores variables, sin costes fijos.
 
 ## Empresa y planeta | 2 | 18 19
 : Economía ecológica: sistema abierto dentro de un planeta cerrado; entra energía útil y sale calor (**entropía**).
-: No hay reciclaje perfecto. Importa la **escala**, no solo la eficiencia.
+: Límite del reciclaje: nunca es perfecto. Importa la **escala**, no solo la eficiencia.
 : Efecto rebote: la eficiencia abarata el uso y se consume más. **Directo**, **indirecto** y **agregado**. Si se consume más que antes, es la paradoja de **Jevons**.
 
 ## Innovación y ciclos | 2 | 20 21
@@ -278,9 +278,9 @@ $$ P=CMg
 ## Monopolio | 3 | 6 7 19
 1. Despeja P. 2. IMg con el doble de pendiente. 3. IMg = CMg. 4. P en la **demanda**. 5. Beneficio.
 @ d-mono
-: Nunca en el tramo **inelástico**.
-: No tiene curva de **oferta**.
-: Puede tener beneficios a largo plazo… y también **pérdidas**.
+: Dónde produce: nunca en el tramo **inelástico** de la demanda.
+: Curva de oferta: **no tiene**, porque elige el precio según la demanda.
+: Beneficios: puede mantenerlos a largo plazo. También puede tener **pérdidas**.
 
 ## Monopolio o competencia | 3 | 8
 | | Competencia | Monopolio |

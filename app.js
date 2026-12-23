@@ -42,6 +42,8 @@ const examen=a=>{const g=a.nuevo&&mix(sinVer(a))[0];if(g){const its=a.banco.filt
   if(p.grupo){const g=mix([...new Set(b.map(x=>x.grupo))])[0];b=b.filter(x=>x.grupo===g)}else b=mix(b);
   its.push(...b.slice(0,p.n).map(x=>fija(x,p.pts,p.pen)))}
   abre(a,'examen','Simulacro de examen',its,a.examen.min)};
+// Examen de supuestos breves e independientes, con tiempo.
+const corto=a=>abre(a,'examen',`Examen de ${a.corto.n} supuestos`,saca(a,a.banco.filter(b=>a.corto.re.test(b.id)),a.corto.n).sort((x,y)=>x.tema-y.tema).map(b=>fija(b,1)),a.corto.min);
 const repaso=a=>abre(a,'practica','Repaso de fallos',mix(a.banco.filter(b=>mem.fallos[a.id]?.includes(b.id))).slice(0,mem.n).map(b=>fija(b,1)));
 
 // Derecho: identificar, justificar y aplicar suman el punto entero; citar artículos es un plus que no pasa del máximo.
@@ -124,7 +126,7 @@ const inicio=()=>{
   <div class="lv"><h3>Repasar fallos</h3><p>${F?`Tienes ${F} por repasar. Salen de la lista cuando las aciertas.`:'Aquí aparecerán las preguntas que falles.'}</p><button data-f="${a.id}" ${F?'':'disabled'}>Repasar fallos</button></div></div>
   <div class="ex"><h3>Simulacro de examen</h3><div class="bar">${E.partes.map(p=>`<b style="width:${p.n*p.pts/tot*100}%"></b>`).join('')}</div><ul>${E.partes.map(p=>`<li><span>${p.txt}</span><strong>${num(p.n*p.pts/tot*100)} %</strong></li>`).join('')}</ul>
   <p><strong>Formato:</strong> ${E.dado}</p><p><strong>Por confirmar:</strong> ${E.supuesto}</p><p><strong>Cómo responder:</strong> ${a.criterio}</p>
-  <button class="go" data-e="${a.id}">Empezar simulacro</button>${h.length?`<p class="mut">Últimos resultados: ${h.slice(0,3).map(e=>`${e.s} ${num(e.n)}`).join('; ')}</p>`:''}</div></div>`;
+  <div class="row"><button class="go" data-e="${a.id}">Empezar simulacro</button>${a.corto?`<button data-cs="${a.id}">Examen de ${a.corto.n} supuestos (${a.corto.min/60} h)</button>`:''}</div>${h.length?`<p class="mut">Últimos resultados: ${h.slice(0,3).map(e=>`${e.s} ${num(e.n)}`).join('; ')}</p>`:''}</div></div>`;
   return `<details class="as" id="as-${a.id}" ${a.id===cur?'open':''}><summary><i></i>${a.nombre}<small>${x.length?`Mejor simulacro: ${num(Math.max(...x.map(e=>e.n)))}`:'Sin simulacros todavía'}</small></summary>
   ${a.manuales?bloque(a,'man','Manuales',`Te sabes ${sabes(a.id)} de ${total(a)} apartados`,manuales(a))+bloque(a,'tes','Test, preguntas y exámenes',`${a.banco.length.toLocaleString('es-ES',{useGrouping:'always'})} preguntas`,prac):prac}</details>`}).join('')}
   <p class="mut" style="margin-top:24px">Derecho: resúmenes, historias y preguntas escritos para esta app a partir de los manuales de la asignatura. No los sustituyen ni son material oficial. Los nombres, sectores e importes cambian al azar. El reparto de puntos de cada respuesta es una estimación, no la rúbrica oficial, y el examen real no tiene test: aquí sirve para memorizar. Microeconomía, Introducción a la empresa y Matemáticas todavía tienen preguntas de muestra, que no proceden del temario, y sus nombres de temas son provisionales.</p>`;
@@ -199,7 +201,7 @@ app.addEventListener('click',e=>{if(destapa(e))return;const b=e.target.closest('
   else if(d.ct){const [a,k]=d.ct.split(',');examTest(A(a),k)}
   else if(d.cn){const [a,k]=d.cn.split(','),N=NIV.find(n=>n[0]===k);abre(A(a),'practica',`${N[1]}, caso nuevo`,casoNuevo(A(a),N[2]))}
   else if('pq' in d){const z=b.nextElementSibling;z.hidden=!z.hidden;b.setAttribute('aria-expanded',!z.hidden)}
-  else if(d.e)examen(A(d.e));else if(d.f)repaso(A(d.f));
+  else if(d.e)examen(A(d.e));else if(d.cs)corto(A(d.cs));else if(d.f)repaso(A(d.f));
   else if(d.g){S.i=+d.g;avisado=false;guarda();pinta();scrollTo(0,0)}
   else if(d.o){const it=S.items[S.i];it.r=+d.o;if(S.modo==='practica')marca(it);guarda();pinta();app.querySelector(S.modo==='practica'?'.go':`[data-o="${d.o}"]`)?.focus({preventScroll:true})}
   else if('pi' in d){const it=S.items[S.i];it.np++;guarda();$('#pistas').outerHTML=pistas(it);($('[data-pi]')||$('#txt')).focus({preventScroll:true})}

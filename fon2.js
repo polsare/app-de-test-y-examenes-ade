@@ -330,7 +330,21 @@ Se puede atacar un acuerdo contrario a la ley, a los estatutos o al reglamento d
 | Plazo | **Un año**. No hay plazo si el acuerdo es contrario al orden público |
 | Qué no permite impugnar | Fallos de forma sin importancia o votos inválidos que no cambiaron el resultado |
 Quien no llega al 1 % puede reclamar una indemnización (arts. 204 a 206 LSC).
-
+### La página web de la sociedad
+Mucha gente cree que si una sociedad tiene una página en internet ya puede convocar la junta en ella. No es así. La **página web corporativa** es un canal con efectos legales y hay que crearlo.
+| Paso | Quién o dónde |
+| 1. Incluir la creación, de forma expresa, en el orden del día | Administradores |
+| 2. Acordar la creación | **Junta general** |
+| 3. Inscribir el acuerdo | Registro Mercantil |
+| 4. Publicarlo, gratis | BORME. **Desde aquí** tiene efectos |
+| Modificarla, trasladarla o suprimirla | Administradores, salvo que los estatutos digan otra cosa |
+- Es **obligatoria** para las sociedades cotizadas y voluntaria para las demás.
+- Debe ser segura, de acceso **gratuito** y permitir descargar e imprimir.
+- La sociedad tiene que **probar** qué publicó y cuándo. Si la página se cae más de dos días seguidos o cuatro alternos, la junta no puede celebrarse, salvo que el anuncio haya estado visible el tiempo que exige la ley (art. 11 ter LSC).
+> Una S.A. vende muebles por internet y anuncia la junta en su tienda. Nadie acordó crear una página corporativa. La convocatoria no es válida: tenía que publicarla en el BORME y en un diario de la provincia.
+! Si la página corporativa existe, el anuncio va **ahí**. Si no existe, va al BORME y a un diario. Los estatutos pueden sustituir las dos vías por una comunicación individual y escrita a cada socio.
+### Representación en la junta
+Un socio puede enviar a otra persona. En la S.L., la ley solo admite al cónyuge, a ascendientes o descendientes, a otro socio o a quien tenga un poder general en documento público, salvo que los estatutos lo amplíen (art. 183 LSC).
 ## 13
 ### Qué forma elegir
 | Forma | Ventaja | Riesgo |

@@ -153,7 +153,7 @@ Hay **dos obligados** a contribuir, pero **la empresa es la responsable** de ing
 ### In itinere: comprueba cuatro cosas
 1. Va o vuelve entre su **domicilio habitual y el trabajo**.
 2. Usa el **trayecto habitual**.
-3. No lo ha **interrumpido** por motivos personales.
+3. No lo ha **interrumpido** por motivos personales. Una parada **breve y normal** de camino, como comprar el pan, no rompe la relación.
 4. Usa un **medio de transporte adecuado**.
 ### No lo son
 - El debido a **fuerza mayor extraña** al trabajo. Un rayo o una insolación no cuentan como tal.
@@ -203,6 +203,7 @@ Los porcentajes se aplican a la **base reguladora**, que se calcula con la base 
 - En contingencias profesionales, la base incluye también la media de **horas extra** del último año.
 - **Durante la baja se sigue cotizando.**
 - Durante la huelga no se tiene derecho a este subsidio.
+- **Recaída:** otra baja por la misma enfermedad, o una similar, en los **180 días** siguientes al alta es el **mismo proceso**. Los días se suman.
 ### Situaciones especiales
 | Situación | Regla principal |
 | Menstruación incapacitante | Sin cotización previa |

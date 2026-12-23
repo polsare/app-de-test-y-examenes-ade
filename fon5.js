@@ -88,7 +88,16 @@ Siguen vivos. Una cláusula que diga «el contrato termina si entras en concurso
 | Nadie del todo | Se sigue cumpliendo, y lo que deba el concursado se paga **contra la masa** |
 Si interesa al concurso, se puede pedir al juez que termine un contrato, con indemnización. También se pueden recuperar algunos contratos que ya se habían perdido por impago.
 > Un proveedor entregó tela antes del concurso y no cobró: a la lista. Sigue sirviendo tela durante el concurso: esas nuevas facturas se cobran a su vencimiento, contra la masa.
-
+### Terminar o recuperar un contrato
+| Situación | Qué se puede hacer |
+| El concursado incumple **después** del concurso | La otra parte puede pedir la resolución (art. 161 TRLC) |
+| Incumplió **antes** y el contrato es de entregas periódicas | La otra parte puede pedirla, pero el juez puede mantenerlo por interés del concurso (arts. 160 y 164 TRLC) |
+| Incumplió **antes** y era de una sola entrega | No se puede resolver por eso. El crédito va a la lista |
+| Nadie incumple, pero el contrato perjudica al concurso | Puede pedirse al juez que lo termine. La indemnización es crédito **concursal** (art. 165 TRLC) |
+| Un préstamo o una compra a plazos se perdió por impago en los **tres meses** anteriores | La administración concursal puede **rehabilitarlo**: lo recupera pagando lo debido (arts. 166 y 167 TRLC) |
+| Hay un desahucio en marcha del local | Puede pararse pagando las rentas pendientes con cargo a la masa (art. 168 TRLC) |
+### Sobre la persona
+Si el concursado es una persona física, el juez puede limitar su libertad de residencia y su correspondencia cuando haga falta. También debe comparecer, colaborar e informar. En una sociedad, ese deber recae sobre sus administradores, también los de los **dos años** anteriores (art. 135 TRLC).
 ## 4
 ### Cómo se forma la masa activa: tres movimientos
 1. **Se cuenta** lo que hay el día de la declaración y lo que entre después.
@@ -230,7 +239,18 @@ Pide algo concreto: que se **incluya** un crédito, que se cambie su **importe**
 > A Pinturas Sol le han puesto su factura de 9.000 € como subordinada por llegar tarde. Ella tiene el correo que prueba que la envió dentro del mes. Impugna la lista y pide que la clasifiquen como ordinaria.
 ### Las listas pueden cambiar después
 Es habitual que un banco **venda** su crédito a un fondo o que un fiador pague y ocupe su lugar. Como regla se mantiene la clase del crédito original.
-
+### Quién puede ser administración concursal
+La nombra el juez en el auto de declaración. Como regla la forma **un solo miembro**, que puede ser una persona o una sociedad.
+| Requisito | Persona natural | Sociedad |
+| Profesión | Abogado en ejercicio, o economista, titulado mercantil o auditor | Al menos **un abogado y un economista, titulado mercantil o auditor** |
+| Experiencia | **Cinco años** efectivos | La de quien la represente |
+| Formación | Especialización **concursal** | La de quien la represente |
+| Además | No ser incompatible | Garantizar independencia y dedicación, y decir **quién la representa** |
+> Candidatos a representar a la sociedad nombrada: una abogada con diez años y un curso de especialización concursal (**sí**); un economista con cinco años dedicado solo a impuestos (**no**: le falta la especialización); una abogada con dos años y un máster concursal (**no**: le falta experiencia).
+**No pueden serlo**, entre otros: quien no puede administrar sociedades; quien prestó servicios al deudor en los **tres años** anteriores; quien tiene una relación especial con él (arts. 64 y 65 TRLC).
+**Lo que va a cambiar.** Los artículos 60 y 61 TRLC ya prevén un **examen de aptitud** y la inscripción en el Registro público concursal. Esa parte espera un reglamento. Al revisar este texto, en diciembre de 2026, no lo hemos encontrado aprobado, y mientras tanto rigen los requisitos de la tabla, que vienen del art. 27 de la Ley Concursal de 2003.
+### Retribución, auxiliares y cese
+Cobra según un **arancel**, con cargo a la masa. En concursos complejos puede ayudarle un **auxiliar delegado**, autorizado por el juez. Puede ser separado del cargo si hay causa justa. Si se rechazan sus cuentas, no podrá ser nombrado en otros concursos durante un tiempo de entre seis meses y dos años (art. 480 TRLC).
 ## 11
 ### Entender la negociación
 Cada acreedor se pregunta: ¿cobraré **más** si acepto o si se liquida? Un convenio razonable ofrece más que el reparto de la venta.
@@ -325,7 +345,8 @@ Los administradores pueden responder por varias vías: por **daños** a la socie
 - **Persona física:** **sigue debiendo** lo que no pagó. Por eso es tan importante la exoneración.
 ### Reabrir
 Si aparece una cuenta olvidada de la sociedad, se puede reabrir para repartirla.
-
+En la **sociedad**, la reapertura exige que aparezcan bienes nuevos. Cualquier acreedor puede pedirla durante el año siguiente al cierre, si señala qué bienes o acciones hay que perseguir o hechos que harían culpable el concurso. En la **persona física**, cabe dentro de los cinco años. Pasado ese tiempo sería un concurso nuevo (arts. 504 y 505 TRLC).
+> Una constructora termina su concurso sin bienes. A los siete meses, un acreedor descubre que era dueña de un garaje. Puede pedir la reapertura para venderlo y repartir el dinero.
 ## 15
 ### Por qué existe
 Una sociedad muere y sus deudas con ella. Una persona, no: sin este mecanismo cargaría con ellas toda la vida, trabajaría a escondidas o no volvería a emprender. La ley le da una **segunda oportunidad** si ha sido honrada.
@@ -407,7 +428,11 @@ Si gana, como regla el plan no le afecta **a él**, pero sigue para los demás.
 | Cómo se vota | Por **clases** | Por el pasivo ordinario |
 | ¿Hay administrador concursal? | No. Puede haber experto | Sí, hasta que se aprueba |
 | Si se incumple | No reaparece la deuda antigua. Si hay insolvencia, concurso | Desaparecen las quitas y se liquida |
-
+### El dinero nuevo
+Una empresa en apuros necesita financiación, y nadie presta si cree que lo perderá en un concurso posterior. Por eso la ley protege dos clases:
+- **Financiación interina:** la que se concede **mientras se negocia** el plan, para mantener viva la empresa.
+- **Nueva financiación:** la **prevista en el plan**, necesaria para cumplirlo.
+Si el plan está homologado y afecta al menos al **51 % del pasivo** total, en un concurso posterior la mitad de ese crédito se paga **contra la masa** (art. 242 TRLC). Además, como regla, la operación no se puede rescindir, salvo fraude (art. 667 TRLC).
 ## 18
 ### Por qué un proceso aparte
 Un concurso normal era tan caro y lento que devoraba lo poco que tenía un negocio pequeño. Este se hace por **internet**, con **formularios** y, muchas veces, **sin** administrador concursal.

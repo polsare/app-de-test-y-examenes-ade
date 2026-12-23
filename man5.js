@@ -136,6 +136,7 @@ Cada acreedor comunica su crédito: importe, origen, vencimiento y clase. La adm
 
 ## 5.1 | Fase común y administración concursal | 2
 = Administración concursal: profesional nombrado por el juez, **imparcial e independiente**, que vigila o sustituye al deudor y protege el interés del concurso. Cobra de la masa y responde de su actuación.
+- **Quién puede serlo:** una persona o una sociedad. Hacen falta **5 años** de experiencia **y** formación concursal, como abogado, economista, titulado mercantil o auditor. La sociedad necesita al menos **un abogado y un economista o auditor**, y la representa alguien que cumpla los requisitos.
 - Presenta su **informe** en **2 meses** (ampliables). Incluye **inventario** y **lista de acreedores**.
 - Quien no esté conforme puede impugnarlos por el **incidente concursal**: por ejemplo, para cambiar la clasificación de su crédito.
 - Si al terminar no hay propuesta de convenio, se abre la **liquidación**.

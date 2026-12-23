@@ -245,7 +245,16 @@ Poner precios es libre, también bajo coste. Solo es desleal en tres casos: si h
 ### Códigos de conducta
 Las empresas pueden comprometerse voluntariamente a reglas más exigentes. Un organismo independiente vigila que se cumplan. Acudir a él **no impide** ir después al juez.
 + Un hecho puede encajar en varios actos. Trata cada uno por separado: requisitos, hechos del caso y conclusión.
-
+### Publicidad verde: el ecopostureo
+Es el ejemplo más actual de **acto de engaño**. Una empresa se presenta como ecológica o sostenible sin serlo, o sin poder probarlo.
+| Frase del anuncio | Problema |
+| «Algodón 100 % orgánico», y es poliéster | Es **falsa**: engaño (art. 5 LCD) |
+| «Respetuoso con el planeta», sin más datos | Es **genérica**: no se puede comprobar y puede inducir a error |
+| «Envase reciclable», y calla que el producto contamina mucho | **Omisión** engañosa (art. 7 LCD) |
+| Un sello verde inventado por la propia empresa | Distintivo **sin autorización**: siempre desleal (art. 21 LCD) |
+| «Un 40 % de plástico reciclado, certificado por un laboratorio», y es verdad | Correcto: concreto y comprobable |
+La Directiva (UE) 2024/825 refuerza estas reglas: prohíbe, por ejemplo, las afirmaciones ambientales genéricas que no se puedan demostrar. Debía aplicarse desde el 27 de septiembre de 2026. Al revisar este texto, en diciembre de 2026, no hemos encontrado publicada la ley española que la incorpora. No cambia tu respuesta: el engaño ya es ilícito con la Ley de Competencia Desleal.
++ Si quien engaña es una persona famosa que vende **su propio** producto, es empresaria y responde como tal. Si anuncia el de otro cobrando y no lo dice, hay además publicidad **encubierta**.
 ## 10
 ### Un monopolio permitido
 La ley persigue los monopolios y, a la vez, concede algunos. No es una contradicción: son **premios** por hacer algo útil al mercado. Pero la razón cambia, y eso explica la duración.
@@ -336,7 +345,17 @@ El procedimiento extrajudicial exige demostrar **tres cosas a la vez**:
 Suele durar en torno a un mes y medio y permite que el dominio se transfiera. No concede indemnización: para eso hay que ir al juez.
 ### Denominaciones de origen
 Protegen productos cuya calidad se debe al **lugar**: vinos, quesos, aceites. No son de una empresa, sino de todas las de la zona que cumplen el reglamento. Tampoco se puede decir «tipo» o «estilo» seguido del nombre protegido, aunque se indique el verdadero origen.
-
+### Cambiar de nombre comercial, paso a paso
+1. Comprobar que no exista una marca o un nombre **anterior** parecido para actividades semejantes.
+2. Solicitar el nuevo en la **Oficina Española de Patentes y Marcas**, indicar las actividades por clases y pagar la tasa.
+3. Esperar el **registro**: desde ahí hay derecho exclusivo, por diez años renovables.
+4. Decidir qué hacer con el antiguo: conservarlo, venderlo o dejar que caduque.
+¿Y la **denominación social**? Puede quedarse igual. Muchas sociedades operan con un nombre que no es el suyo. Si los socios quieren cambiarla, el camino es otro: certificado de que está libre, acuerdo de la junta para modificar los estatutos, escritura e inscripción en el Registro Mercantil.
+| | Nombre comercial | Denominación social |
+| Para qué sirve | Presentarse ante los clientes | Identificar a quien firma y responde |
+| Dónde consta | Oficina de Patentes y Marcas | Estatutos y Registro Mercantil |
+| ¿Es obligatorio tenerlo? | No | Sí |
+| Quién decide cambiarlo | Quien administra | La junta |
 ## 13
 ### El trato que hay detrás
 El inventor **cuenta** su invento al mundo y, a cambio, tiene veinte años para explotarlo en exclusiva. Después puede usarlo cualquiera.
@@ -378,7 +397,19 @@ El Estado puede llegar más lejos y **expropiar** la patente, para que la use cu
 2. ¿De quién es? Mira si hay un trabajador.
 3. ¿El otro la explota sin permiso? ¿Hay algún límite?
 4. Acciones: que pare, indemnización, embargo, quedarse con lo fabricado o destruirlo.
-
+### La patente también obliga
+El trato con la sociedad tiene dos caras. A cambio de la exclusiva, el titular asume **tres cargas**:
+| Obligación | Qué pasa si no se cumple |
+| **Describir** bien el invento, para que un experto lo pueda repetir | La patente puede ser nula |
+| **Pagar** una anualidad cada año | La patente **caduca** y el invento queda libre |
+| **Explotarlo** lo suficiente para atender el mercado español | Cualquiera puede pedir una **licencia obligatoria** |
+El plazo para explotar es de **cuatro años** desde la solicitud o **tres** desde que se publica la concesión. Se aplica el que acabe más tarde.
+> Dídac pidió la patente el 1 de marzo de 2027 y la concesión se publica el 1 de junio de 2029. Cuatro años desde la solicitud: 1 de marzo de 2031. Tres desde la concesión: 1 de junio de 2032. Tiene hasta el **1 de junio de 2032**.
+Explotar no significa fabricar en persona: vale conceder una licencia. También vale como excusa una dificultad técnica o legal ajena al titular. Si dos años después de la primera licencia obligatoria sigue sin explotarse, la patente puede caducar.
+### Otras figuras que cita el manual
+- **Topografía de semiconductores:** protege el dibujo de las capas de un chip durante diez años.
+- **Obtención vegetal:** protege una variedad nueva de planta. Su titular se llama **obtentor**. No es una patente: tiene su propia ley.
+- **Acuerdo ADPIC:** tratado de la Organización Mundial del Comercio que fija una protección mínima común para casi todos los países.
 ## 14
 ### El hermano pequeño de la patente
 El **modelo de utilidad** protege mejoras prácticas de objetos: un cubo que escurre mejor, una percha que no deja marca. Pide **menos** inventiva: basta con que la solución no sea **muy** evidente. La novedad es la misma que en la patente: mundial.

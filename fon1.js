@@ -158,7 +158,9 @@ Médicos, abogados o arquitectos quedaron tradicionalmente fuera del derecho mer
 ### Cómo encaja el emprendedor
 Imagina dos círculos, uno dentro del otro. El pequeño son los empresarios. El grande, los emprendedores, que incluye también a los profesionales. Todo empresario es emprendedor, pero no todo emprendedor es empresario. La palabra solo tiene efectos cuando una ley los prevé, como la posibilidad de proteger la vivienda.
 + Para contestar «¿es empresario?», no recites la definición sin más. Escribe cada nota y, al lado, el dato del enunciado que la cumple.
-
+### Economía colaborativa: usar una aplicación no decide nada
+Las plataformas ponen en contacto a personas que comparten, alquilan o venden. Lo que cuenta es lo que hace **cada persona**: si es algo puntual o una actividad organizada y habitual. Decir «aquí todos somos particulares» no cambia la realidad. Antes de contratar, la plataforma debe avisar de si quien ofrece es empresario o no (art. 97 bis LGDCU).
+> Rubén vende su sofá en una aplicación: es algo ocasional y no es empresario. Lía compra sofás viejos y revende cuatro cada semana en la misma aplicación: hay habitualidad y organización, así que sí lo es. Quien le compra a Lía está protegido como consumidor.
 ## 6
 ### Dos preguntas distintas
 1. **¿Puede** serlo? Se mira la capacidad y las prohibiciones.

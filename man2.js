@@ -148,6 +148,7 @@ Decide lo más importante (art. 160 LSC): cuentas y resultado, nombrar y cesar a
 | **Extraordinaria** | Cualquier otra |
 | **Universal** | Está presente **todo el capital** y todos aceptan celebrarla. No necesita convocatoria |
 - **Convocan** los administradores, por iniciativa propia o si lo pide el **5 % del capital**. El anuncio debe incluir sociedad, fecha, hora, orden del día y quién convoca. Se publica en la web inscrita de la sociedad o, si no la hay, en el BORME y en un diario; los estatutos pueden prever una comunicación individual. La junta puede ser solo telemática si lo permiten los estatutos.
+- **Página web corporativa:** la **crea la junta**, se inscribe en el Registro Mercantil y se publica en el BORME. Hasta entonces, un anuncio en ella no vale. Una tienda en internet no lo es por sí sola (art. 11 bis LSC).
 - **Quórum en la S.A.:** 25 % en primera convocatoria y cualquiera en segunda. Para asuntos importantes, **50 %** en primera y **25 %** en segunda.
 | Mayorías | S.L. (sobre **todos** los votos) | S.A. (sobre los **presentes**) |
 | Ordinaria | Más votos a favor que en contra y al menos **1/3** del total | Más a favor que en contra |

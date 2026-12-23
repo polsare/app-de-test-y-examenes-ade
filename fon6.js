@@ -53,7 +53,18 @@ Un cuaderno del que hay muchas copias. Para añadir una línea, los participante
 | **Agencia de valores** | Solo por cuenta ajena |
 | **Gestora de carteras y asesor** | Gestionan o aconsejan. No pueden tener el dinero del cliente |
 > Irene compra 300 acciones de una empresa cotizada a través de su banco. No recibe ningún papel. Para votar en la junta, pide un **certificado de legitimación**. No puede vender ese certificado: solo demuestra que es la dueña.
-
+### Tres tecnologías en una
+La tecnología de registro distribuido combina **redes entre iguales** (muchos ordenadores conectados, llamados **nodos**, sin uno que mande), **criptografía** (cada operación va firmada y no se puede alterar sin que se note) y un **mecanismo de consenso** (la regla con la que los nodos se ponen de acuerdo para añadir un dato).
+### ¿Valor negociable o criptoactivo?
+| | Acción representada en blockchain | Criptomoneda |
+| Qué es | Un **valor negociable** con otra forma | Un criptoactivo que no es un valor |
+| Qué ley se aplica | Ley 6/2023, de los Mercados de Valores | Reglamento europeo **MiCA** (2023/1114) |
+Cambiar el soporte no cambia la naturaleza: una acción sigue siendo una acción.
+### Proteger al inversor
+- **Clasificar al cliente:** el minorista recibe más protección que el profesional. Se le pregunta por sus conocimientos y su situación antes de aconsejarle.
+- **Abuso de mercado:** está prohibido usar **información privilegiada**, que es la concreta, no pública y capaz de mover el precio. También comunicarla o manipular el precio.
+- **Fondo de Garantía de Inversiones:** devuelve hasta **100.000 €** si la empresa de inversión no puede entregar el dinero o los valores que guardaba. No cubre las pérdidas por una mala inversión.
+> El director financiero de una sociedad cotizada sabe que mañana se anunciará una fusión y hoy compra acciones. Usa información privilegiada.
 ## 2
 ### Una letra, contada como una historia
 > **Aceites Roca** vende aceite a la cadena **Bon Menjar** por 8.000 €. A su vez, Roca debe 8.000 € a **Envases Lin**. Roca redacta una letra: «Bon Menjar, pague 8.000 € a Envases Lin el 30 de junio».
@@ -288,7 +299,14 @@ Una persona acepta para ayudar a otra a obtener dinero del banco, sin deberle na
 4. **Directa:** contra Bon Menjar y Julia. Se conserva.
 5. **Regreso:** contra Roca y Lin. **Perdida** por no protestar.
 6. **Aceite en mal estado:** Bon Menjar no puede oponerlo a Oria. Pagará y reclamará a Roca.
-
+### Firmar por hacer un favor
+En la **letra de favor**, alguien la acepta sin deber nada, para que el librador consiga dinero en un banco. Puede negarse a pagar al amigo al que ayudó, porque los dos conocen el trato. Al **banco** debe pagarle: es un tercero.
+Si el librador pasa la letra a un **testaferro**, una persona que la cobra en realidad para él, el deudor puede demostrarlo y defenderse como si reclamara el librador. Es la **exceptio doli**.
+### Acciones que no nacen de la letra
+| Acción | Contra quién | De dónde nace |
+| **Causal** | La otra parte del contrato | Del negocio: la venta, el servicio, el préstamo |
+| **De enriquecimiento** | Librador, aceptante o endosante que se quedó con el dinero | De la ley, cuando se han perdido la cambiaria y la causal. Prescribe a los **tres años** (art. 65 LCCh) |
+Se llaman **extracambiarias**.
 ## 11
 ### Qué es, comparado con lo que ya sabes
 El cheque es una orden a tu **banco**. No sirve para aplazar: sirve para pagar **ahora**. Por eso siempre vence a la vista.
@@ -316,7 +334,9 @@ Se cuentan **todos** los días, desde la fecha que figura en el cheque. Si el ú
 | **Al portador** | Lo cobra quien lo lleve. Si se pierde, es peligroso |
 ### Quién responde
 **El banco nunca**, frente a ti, con acciones del cheque. Aunque haya fondos y se niegue, tu acción cambiaria va contra el **librador**, los endosantes y los avalistas. El librador podrá reclamar a su banco por no cumplir el contrato de cuenta.
-
+### El cheque sin fondos, con cuentas
+Que falte dinero en la cuenta **no** hace nulo el cheque. La **provisión de fondos** es un deber de quien lo firma, no un requisito del documento.
+> Cheque de 10.000 €. En la cuenta hay 4.000 €. El banco debe entregar los 4.000 €. El librador debe los 6.000 € restantes, más el 10 % de esa parte, **600 €**, y los daños (art. 108 LCCh).
 ## 12
 ### Dos personas y una promesa
 > Gimnasio Titán compra bicicletas a Ciclos Vega por 7.500 €. Firma: «Pagaré a Ciclos Vega 7.500 € el 1 de octubre». **Titán** es el firmante. **Vega**, el tomador.

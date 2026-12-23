@@ -241,7 +241,16 @@ Una depresión causada **solo** por el acoso en el trabajo puede ser accidente d
 | Desde el segundo | 75 % | Nada hasta el cuarto |
 | Horas extra en la base | Sí | No |
 | ¿Protege sin alta? | Sí | No de forma automática |
-
+### El trayecto con parada, resuelto
+Es una pregunta clásica: dos situaciones casi iguales y una parada de diferencia.
+> **a)** Gema sale del taller, coge el metro y se cae al frenar el tren. **b)** Gema sale del taller, compra fruta durante diez minutos enfrente, coge el mismo metro y se cae igual.
+En **a)** es accidente in itinere. En **b)**, también: la compra fue corta, normal y apenas la desvió. Cuando se cayó ya iba hacia casa por su ruta. El Tribunal Supremo lo aceptó en un caso de compra en un supermercado antes de volver a casa (sentencia de 17 de abril de 2018).
+| Lo que ayuda a mantenerlo | Lo que lo rompe |
+| Minutos | Horas |
+| De camino | En otra zona |
+| Gestión cotidiana: pan, farmacia, recoger a un hijo | Ocio, una segunda actividad, una visita larga |
+| El accidente ocurre al **retomar** la ruta | El accidente ocurre **durante** la gestión |
+La última fila importa: si se cae **dentro** de la tienda, es mucho más difícil sostener que volvía del trabajo.
 ## 10
 ### El árbol de decisión
 1. ¿Es un **accidente** o una **enfermedad**?
@@ -308,7 +317,14 @@ Muchos convenios obligan a la empresa a **completar** hasta el 100 %. Eso no lo 
 ### Qué pasa con el contrato
 Está **suspendido**: ni trabaja ni cobra salario, y le guardan el puesto. Despedir a alguien **porque está enfermo** puede ser discriminatorio.
 + En una respuesta completa van cuatro cosas: **causa**, **requisitos**, **cuánto por tramos** y **quién lo paga de verdad**.
-
+### Recaída: ¿una baja o dos?
+Hay que mirar dos cosas: **motivo** y **tiempo**.
+| Motivo | Tiempo desde el alta | Resultado |
+| La misma enfermedad o una similar | Hasta **180 días** | **Recaída**: un solo proceso. Los días se suman |
+| La misma | Más de 180 días | Proceso nuevo |
+| Otra distinta | El que sea | Proceso nuevo |
+> Iker estuvo 300 días de baja por una hernia. A los cuatro meses recae. Le quedan **65 días** hasta los 365, no otros 365. A cambio, no vuelve a pasar tres días sin cobrar.
+La ley hace una excepción con la menstruación incapacitante: cada baja se cuenta por separado (art. 169.2 LGSS).
 ## 13
 ### Qué se protege
 El contrato se suspende para **cuidar** y, en la madre, también para recuperarse. La empresa no paga: paga el **INSS**, directamente y al **100 %** de la base.

@@ -215,6 +215,7 @@ Puede prohibir a terceros sin permiso:
 | **Nombre de dominio** | La dirección web | No, ante las entidades de dominios |
 - El empresario **firma los contratos** con su nombre o su razón social, no con el nombre comercial.
 - El titular de una marca puede exigir que se cambie una denominación social que cause confusión.
+- **Cambiar de nombre comercial** exige registrar el nuevo en la OEPM. No obliga a cambiar la denominación social, que además necesita modificar los estatutos.
 - **Dominio:** se da al **primero que lo pide** y es único en el mundo. No sigue la especialidad ni la territorialidad.
 = Ciberocupación (cybersquatting): registrar como dominio el nombre o la marca de otro para vendérselo. Se combate con el procedimiento arbitral de la ICANN, más rápido que un juicio. También puede ser competencia desleal o infracción de marca.
 - Dominios **.es**: los gestiona Red.es. Dominios **.eu**: EURid.
@@ -234,6 +235,10 @@ Puede prohibir a terceros sin permiso:
 - Puede prohibir **fabricar, ofrecer, vender, usar o importar** el producto o utilizar el procedimiento.
 - **Acciones (art. 71 LP):** cesación, indemnización, embargo, atribución en propiedad, destrucción o transformación y, excepcionalmente, publicación de la sentencia.
 - **No alcanza** al uso privado sin fin comercial, los experimentos ni la preparación de medicamentos con receta en farmacias.
+### Obligaciones del titular
+- **Describir** el invento de forma que un experto pueda realizarlo.
+- **Pagar** cada año la anualidad. Si no, la patente caduca.
+- **Explotarlo** en **4 años** desde la solicitud o **3** desde la publicación de la concesión: cuenta el plazo que termine más tarde (art. 90 LP).
 ### Licencias
 | Tipo | Cuándo |
 | **Voluntaria** | La pacta el titular. Se presume **no exclusiva** |
@@ -298,6 +303,7 @@ No hay una patente mundial. El tratado PCT permite presentar **una sola solicitu
 - La **subliminal**: no se percibe de forma consciente.
 - La que incumple normas especiales: medicamentos, juego, alcohol. Por ejemplo, anunciar en televisión bebidas de más de 20 grados fuera del horario de 1 a 5 de la madrugada.
 - La **engañosa, desleal o agresiva**, que es también competencia desleal.
+= Ecopostureo o greenwashing: presumir de ser ecológico o sostenible sin serlo o sin poder probarlo. Es **publicidad engañosa** y competencia desleal (arts. 5 y 7 LCD).
 Se combate con las **mismas acciones** que la competencia desleal. El consumidor engañado puede pedir además la **anulación del contrato** y que le devuelvan el dinero. Si es discriminatoria con la mujer, también pueden actuar organismos públicos, asociaciones de mujeres y el Ministerio Fiscal.
 ~ Es ilícita la publicidad que **ofende, presiona a menores, se esconde o miente**.
 ? Un anuncio de juguetes dice a los niños: «Pide a tus padres que te lo compren hoy». ¿Es lícito? :: No. Es publicidad ilícita dirigida a menores, porque les anima directamente a pedir la compra a sus padres. También puede ser competencia desleal.

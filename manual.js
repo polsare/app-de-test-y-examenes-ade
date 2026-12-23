@@ -1,7 +1,7 @@
 // Marcas: **clave** se ve en negrita y se tapa con «Ocultar claves»; __énfasis__ solo va en negrita.
-// Convierte los resúmenes (man1.js a man9.js) y las explicaciones completas (fon1.js a fon8.js) en apartados listos para mostrar.
+// Convierte los resúmenes (man y mi-man) y las explicaciones completas (fon y mi-fon) en apartados listos para mostrar.
 const MANUAL=(()=>{
-  const esc=s=>s.replace(/[&<>"']/g,c=>'&#'+c.charCodeAt()+';'), inl=t=>esc(t.trim()).replace(/(\d) (?=[%€])/g,'$1\u00a0').replace(/\*\*(.+?)\*\*/g,'<b class="k">$1</b>').replace(/__(.+?)__/g,'<b>$1</b>');
+  const esc=s=>s.replace(/[&<>"']/g,c=>'&#'+c.charCodeAt()+';'), inl=t=>MATE.en(esc(t.trim())).replace(/(\d) (?=[%€])/g,'$1\u00a0').replace(/\*\*(.+?)\*\*/g,'<b class="k">$1</b>').replace(/__(.+?)__/g,'<b>$1</b>');
   const llano=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');
   const may=t=>t.replace(/^[*_]*./,x=>x.toUpperCase()),CAJA={'!':['cui','Cuidado'],'>':['eje','Ejemplo'],'+':['exa','En el examen'],'~':['mne','Para recordarlo']};
   const cuerpo=L=>{let h='',i=0;const lista=(re,tag)=>{const x=[];while(i<L.length&&re.test(L[i]))x.push(`<li>${inl(L[i++].replace(re,''))}</li>`);h+=`<${tag}>${x.join('')}</${tag}>`};
@@ -10,6 +10,9 @@ const MANUAL=(()=>{
       if(l.startsWith('### ')){h+=`<h4>${inl(l.slice(4))}</h4>`;i++}
       else if(l.startsWith('= ')){const p=l.indexOf(': ');h+=`<p class="def"><dfn>${inl(l.slice(2,p))}.</dfn> <span>${inl(may(l.slice(p+2)))}</span></p>`;i++}
       else if(l.startsWith('- '))lista(/^- /,'ul');
+      // «$$ a = b ;; b = c» es un bloque de fórmulas y «@ nombre», una figura de las que hay en GR.
+      else if(l.startsWith('$$ ')){h+=MATE.bloque(l.slice(3));i++}
+      else if(l.startsWith('@ ')){h+=GR[l.slice(2).trim()]();i++}
       // Marcas de los esquemas: filas «término: explicación», árboles de decisión y líneas de tiempo.
       else if(l.startsWith(': ')){h+='<dl class="fil">';for(;i<L.length&&L[i].startsWith(': ');i++){const p=L[i].indexOf(': ',2);h+=`<div><dt>${inl(L[i].slice(2,p))}</dt><dd>${inl(may(L[i].slice(p+2)))}</dd></div>`}h+='</dl>'}
       else if(l.startsWith('¿ ')){const q=l.slice(2);h+=`<div class="arb"><p>${/\?/.test(q)&&!/¿/.test(q)?'¿':''}${inl(q)}</p><ul>`;for(i++;i<L.length&&L[i].startsWith('→ ');i++){const p=L[i].indexOf(': ');h+=`<li><b>${inl(L[i].slice(2,p))}</b><span>${inl(may(L[i].slice(p+2)))}</span></li>`}h+='</ul></div>'}
@@ -44,7 +47,7 @@ const MANUAL=(()=>{
     for(const s of x.secs){let cab=null;for(const l of s.L){
       if(l.startsWith('= ')){const p=l.indexOf(': ');mete(s,'Define',l.slice(2,p),may(l.slice(p+2)))}
       else if(l.startsWith('? ')){const [q,r]=l.slice(2).split('::');mete(s,'Contesta',q.trim(),r)}
-      if(/^(Plazos|Cifras)/.test(s.ap)&&l[0]==='|'){const [a,b]=l.trim().slice(1,-1).split('|');if(cab)mete(s,/^P/.test(s.ap)?'¿Qué plazo?':'¿Qué cifra?',a.trim(),b);cab=true}}}
+      if(/^(Plazos|Cifras|Fórmulas)/.test(s.ap)&&l[0]==='|'){const [a,b]=l.trim().slice(1,-1).split('|');if(cab)mete(s,{P:'¿Qué plazo?',C:'¿Qué cifra?',F:'¿Qué fórmula?'}[s.ap[0]],a.trim(),b);cab=true}}}
     // Identificar la figura a partir de su señal: lo que pide el examen.
     FAM.forEach((f,i)=>{if(f.man===n)f.figs.forEach((g,j)=>{const d=de({id:`t${i}-${j}`});mete(x.secs[d[1]],`¿Qué figura es? Tema: ${f.titulo}`,may(g[2])+'.',`**${g[0]}** (${g[4]}). ${g[3]}`)})});
     return t};
@@ -62,7 +65,7 @@ const MANUAL=(()=>{
     dH1:[1,10],dH2:[2,12],dH3:[2,5,15],dH4:[3,10],dH5:[3,1],dH6:[4,9],dH7:[5,17,16],dH8:[6,11],dH9:[7,14],dH10:[8,3],
     dC1:[4,4,3],dC2:[2,11],dC3:[2,17],dC4:[3,20,21],dC5:[4,9,17],dC6:[3,15],dC7:[6,7,12],dC8:[5,15],dC9:[7,21],dC10:[8,26]};
   // Manual y apartados donde se explica una pregunta. Las familias de der3.js ya llevan su apartado.
-  const de=it=>{const m=/^[tg](\d+)-(\d+)/.exec(it.id);if(m){const f=FIG[m[1]],n=FAM[m[1]];return f?[f[0],...[f[+m[2]+1]].flat()]:n?.sec&&[n.man,...[n.sec[+m[2]]].flat()]}return SUELTAS[it.id]};
+  const de=it=>{if(it.man)return it.man;const m=/^[tg](\d+)-(\d+)/.exec(it.id);if(m){const f=FIG[m[1]],n=FAM[m[1]];return f?[f[0],...[f[+m[2]+1]].flat()]:n?.sec&&[n.man,...[n.sec[+m[2]]].flat()]}return SUELTAS[it.id]};
   // Preguntas del banco de un apartado. Sin apartado, las de todo el manual.
   const banco=(a,n,i)=>a.banco.filter(b=>{const d=de(b);return d&&d[0]===n&&(i===undefined||d.indexOf(i,1)>0)});
   return{lee,esquema,banco,de,llano,tarjetas}})();

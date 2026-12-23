@@ -187,7 +187,7 @@ El hilo: qué es ganar de verdad, cuánto producir, con qué método, a qué cos
 ## Cuánto producir | 3 | 4 5 6
 $$ IMg=CMg
 : IMg mayor: produce más. IMg menor: produce menos.
-: El máximo ingreso no es el máximo beneficio.
+: Máximo ingreso: está en IMg = 0. No es el máximo **beneficio**, que está en IMg = CMg.
 @ c-img
 : Sube CMg: menos cantidad. Sube la demanda: más cantidad. Sube el coste **fijo**: la misma.
 

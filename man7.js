@@ -13,11 +13,13 @@ __Evolución en cinco pasos:__
 
 ## 2 | El artículo 41 de la Constitución | 3 | PEC 4
 La Constitución ordena mantener un régimen __público__ de Seguridad Social para **todos los ciudadanos**, con prestaciones **suficientes** ante situaciones de necesidad, sobre todo en caso de desempleo. La protección complementaria es __libre__.
-| Principio | Qué exige | Cómo se reconoce en un caso |
-| __Publificación__ | Los poderes públicos la regulan, gestionan y financian | «¿Y si la llevase solo una aseguradora privada?» |
-| __Universalidad subjetiva__ | Llega a **todas las personas** | Alguien que nunca ha cotizado |
-| __Generalidad objetiva__ | Cubre **cualquier necesidad**, venga de donde venga | Una necesidad que no viene del trabajo |
-| __Suficiencia__ | La prestación debe __bastar__ | Una ayuda demasiado baja |
+De ahí salen cuatro principios. Cada uno contesta a una pregunta:
+- __Publificación: ¿quién se encarga?__ Los **poderes públicos**. Ellos la regulan, la gestionan y la financian. No se podría entregar entera a una aseguradora privada.
+- __Universalidad subjetiva: ¿a quién protege?__ A **todas las personas**, también a quien nunca ha cotizado.
+- __Generalidad objetiva: ¿ante qué protege?__ Ante **cualquier necesidad**, venga de donde venga. Da igual que la causa sea el trabajo, una enfermedad o la falta de ingresos.
+- __Suficiencia: ¿cuánto da?__ Lo que haga falta para **cubrir la necesidad**. Una ayuda tan baja que no permita vivir no cumple.
+
+Además:
 - Es un **derecho de configuración legal**: la ley concreta quién cobra, cuánto y con qué requisitos.
 - La norma principal es la **Ley General de la Seguridad Social (LGSS)**, de 2015.
 - Lo completan otros artículos de la Constitución: salud (43), discapacidad (49) y tercera edad (50).
@@ -27,11 +29,12 @@ La Constitución ordena mantener un régimen __público__ de Seguridad Social pa
 
 # 3 | Los tres niveles de protección
 ## 3 | Contributivo, no contributivo y complementario | 3 | PEC 4
-| | Contributivo | No contributivo | Complementario |
-| ¿A quién? | A quien ha trabajado y **cotizado** | A quien no ha cotizado, o no lo suficiente, y **tiene necesidad** | A quien lo contrata |
-| ¿Carácter? | Público y obligatorio | Público | **Privado y voluntario** |
-| ¿Cómo se paga? | Básicamente, con **cotizaciones** | Con **aportaciones del Estado** | Con aportaciones privadas |
-| Ejemplos | Jubilación, incapacidad, desempleo | Pensión no contributiva, ingreso mínimo vital, subsidio de desempleo | Plan de pensiones |
+La protección se reparte en tres niveles:
+- __Contributivo:__ para quien ha trabajado y **cotizado**. Es público y obligatorio, y se paga básicamente con **cotizaciones**. Son la jubilación, la incapacidad o el paro.
+- __No contributivo:__ para quien no ha cotizado, o no lo suficiente, y **está en situación de necesidad**. También es público, pero se paga con **dinero del Estado**. Son la pensión no contributiva, el ingreso mínimo vital o el subsidio por desempleo.
+- __Complementario:__ para quien quiere ahorrar aparte y lo contrata. Es **privado y voluntario** y lo paga cada uno. El ejemplo típico es un plan de pensiones.
+
+Alrededor de esos niveles:
 - Las comunidades autónomas pueden crear además sus propias **rentas mínimas**, dentro de la asistencia social.
 - Las ayudas a la **dependencia** no son propiamente Seguridad Social, pero completan la protección.
 ! El plan de pensiones __complementa__ la pensión pública. No la sustituye ni forma parte de la Seguridad Social.
@@ -45,22 +48,21 @@ La Constitución ordena mantener un régimen __público__ de Seguridad Social pa
 - __Regímenes especiales:__ **autónomos**, trabajadores del mar, minería del carbón, ciertos funcionarios y estudiantes.
 - El régimen **no se elige**: depende de la actividad. Si cambias de actividad, puede cambiar el régimen.
 - **Sistemas especiales:** particularidades __dentro__ de un régimen, como empleados de hogar o trabajadores agrarios.
-| | Pluriempleo | Pluriactividad |
-| Qué ocurre | Varios trabajos en el __mismo__ régimen | Trabajos en **regímenes distintos** |
-| Ejemplo | Camarero por la mañana y dependiente por la tarde | Contable contratada y, además, autónoma |
+### Dos trabajos a la vez
+- __Pluriempleo:__ varios trabajos en el **mismo régimen**. Camarero por la mañana y dependiente por la tarde: los dos por cuenta ajena, los dos en el Régimen General.
+- __Pluriactividad:__ trabajos en **regímenes distintos**. Contable contratada (Régimen General) y, además, diseñadora por su cuenta (autónomos).
 Ante dos trabajos, no preguntes primero __cuántos son__, sino **a qué régimen pertenece cada uno**.
 ~ Pluri__empleo__: varios __empleos__ iguales ante el sistema. Pluri__actividad__: __actividades__ de distinto tipo.
 ? Sara trabaja por la mañana en una farmacia y por la tarde en un cine, con contrato en ambos. Su hermano es contable contratado y diseñador autónomo. ¿Cómo se llama cada situación? :: Sara está en pluriempleo: dos trabajos en el Régimen General. Su hermano está en pluriactividad: Régimen General y autónomos.
 
 # 5 | Quién gestiona el sistema
 ## 5.1 | Entidades públicas | 2
-| Entidad | Qué hace |
-| __INSS__ | Reconoce y paga las **prestaciones económicas**, en general |
-| __TGSS__ (Tesorería) | **Cobra las cotizaciones**, inscribe empresas, afilia, da altas y bajas y paga. Es la **caja única** |
-| __SEPE__ | Gestiona el **desempleo** |
-| __IMSERSO__ | Servicios sociales y personas mayores |
-| __INGESA__ | Sanidad en Ceuta y Melilla |
-| __ISM__ | Trabajadores del mar |
+- __INSS__ (Instituto Nacional de la Seguridad Social): decide si tienes derecho a las **prestaciones económicas** y las reconoce, en general. Aquí se pide la jubilación o la viudedad.
+- __TGSS__ (Tesorería General): es **la caja**. Cobra las cotizaciones, hace los pagos, inscribe empresas, afilia y da altas y bajas. Todo el dinero pasa por ella, y por eso se habla de **caja única**.
+- __SEPE__ (Servicio Público de Empleo Estatal): gestiona el **desempleo**.
+- __IMSERSO:__ se ocupa de los servicios sociales y de las personas mayores.
+- __INGESA:__ lleva la sanidad en Ceuta y Melilla.
+- __ISM:__ se ocupa de los trabajadores del mar.
 La sanidad la gestionan las comunidades autónomas. El Estado conserva la **gestión económica**.
 ~ El __INSS__ reconoce, la __Tesorería__ recauda y el __SEPE__ paga el paro.
 ? ¿A qué entidad acudirías para dar de alta a un trabajador, pedir la jubilación y cobrar el paro? :: El alta, en la Tesorería General. La jubilación, en el INSS. El desempleo, en el SEPE.
@@ -80,19 +82,20 @@ Las empresas con más de 250 trabajadores y medios sanitarios propios pueden asu
 # 6 | Obligaciones al contratar
 ## 6 | Inscripción, afiliación, alta y baja | 3 | PEC 4
 La relación con la Seguridad Social nace **por ley**, al empezar a trabajar. No depende de que las partes quieran.
-| Trámite | ¿De quién? | ¿Cuándo? | ¿Cuántas veces? |
-| __Inscripción__ | De la **empresa** | Antes de contratar a su primer trabajador | __Una__ |
-| __Afiliación__ | Del **trabajador** | La primera vez que trabaja en su vida | __Una__ |
-| __Alta__ | Del trabajador en __ese empleo__ | __Antes__ de empezar, como máximo 60 días antes | **Cada empleo** |
-| __Baja__ | Del trabajador | En los **3 días naturales** siguientes al cese | Cada cese |
+Son cuatro trámites. Con una historia: Clara abre una papelería y contrata a Nil, que nunca ha trabajado.
+- __Inscripción:__ Clara apunta a **su empresa** antes de contratar a la primera persona. Se hace **una vez**.
+- __Afiliación:__ Nil entra en el sistema y recibe su número. Se hace **una vez en la vida**, con su primer trabajo.
+- __Alta:__ se comunica que Nil trabaja **en esa papelería**. Se hace __antes__ de que empiece (como mucho, 60 días antes) y se repite **en cada empleo**.
+- __Baja:__ cuando Nil se va, se comunica en los **3 días naturales** siguientes. También se repite cada vez.
+
+¿Y si no se hace?
 - La obligación es de __la empresa__. Si no cumple, puede pedirlo el **trabajador** o actuar la Administración **de oficio**.
 - No inscribirse, no afiliar o no dar de alta es **infracción grave**. No comunicar la baja es **leve**.
 - Comunicar la baja no sirve de nada si la persona __sigue trabajando__.
 ### Tres clases de alta
-| Clase | Situación |
-| __Real__ | La persona trabaja y se ha comunicado |
-| __Asimilada__ | No trabaja, pero la ley la mantiene protegida. Por ejemplo, mientras cobra el paro, en una excedencia forzosa o durante la huelga (con límites) |
-| __Presunta o de pleno derecho__ | Trabaja y **la empresa no la dio de alta** |
+- __Real:__ lo normal. La persona trabaja y la empresa lo comunicó.
+- __Asimilada:__ la persona **no trabaja, pero la ley la sigue protegiendo** como si estuviera de alta. Pasa, por ejemplo, mientras cobra el paro, en una excedencia forzosa o durante una huelga (con límites).
+- __Presunta o de pleno derecho:__ la persona trabaja y **la empresa no la dio de alta**. La ley hace como si lo estuviera, para que el fallo de la empresa no la perjudique.
 __Alta de pleno derecho:__ protege aunque falte el alta en **accidente de trabajo y enfermedad profesional, desempleo y asistencia sanitaria**. La empresa puede tener que pagar la prestación.
 ! No vale para todo: una baja por **enfermedad común** queda fuera de esa protección automática.
 + Error típico: «no estaba de alta, luego no tiene derecho a nada». Primero mira __qué contingencia__ ha ocurrido.
@@ -103,9 +106,9 @@ __Alta de pleno derecho:__ protege aunque falte el alta en **accidente de trabaj
 ## 7.1 | Financiación | 2
 - Se nutre sobre todo de **cotizaciones** y **aportaciones del Estado**.
 - **Separación de fuentes:** lo contributivo se paga básicamente con cotizaciones; lo no contributivo, con dinero del Estado.
-| Sistema | Cómo funciona |
-| __Reparto__ (el español) | Quienes cotizan __hoy__ pagan las prestaciones de __hoy__. Hay solidaridad |
-| __Capitalización__ | Cada uno acumula __su propio__ fondo para el futuro |
+Hay dos maneras de organizar el dinero de las pensiones:
+- __Reparto__ (el español): quienes trabajan __hoy__ pagan las pensiones de __hoy__. Es una cadena de **solidaridad** entre generaciones.
+- __Capitalización:__ cada persona guarda en __su propio__ fondo y lo recupera cuando se jubila. Así funciona un plan de pensiones privado.
 = Fondo de reserva: excedentes que se guardan para necesidades futuras del sistema.
 ! No hay una hucha personal. Cotizar no da derecho a recuperar exactamente lo pagado, aunque influye en la cuantía y duración de la prestación.
 ? Una trabajadora cree que sus cotizaciones están guardadas a su nombre para su pensión. ¿Es así? :: No. El sistema es de reparto: lo que cotiza hoy paga las prestaciones de hoy. Sus cotizaciones influyen en su derecho, pero no son una hucha.
@@ -114,15 +117,12 @@ __Alta de pleno derecho:__ protege aunque falte el alta en **accidente de trabaj
 **Cuota = base de cotización × tipo**, menos bonificaciones.
 - **Base:** la remuneración mensual, con la parte de pagas extra. Tiene un mínimo y un máximo.
 - __Tipo:__ el porcentaje. Cambia según el concepto.
-| Concepto | ¿Quién paga? |
-| __Contingencias comunes__ | Empresa y trabajador |
-| __Contingencias profesionales__ | **Solo la empresa**. Más riesgo, más tipo |
-| __Desempleo__ | Empresa y trabajador |
-| __Formación profesional__ | Empresa y trabajador |
-| __Fondo de Garantía Salarial__ | **Solo la empresa** |
-| __Horas extra__ | Empresa y trabajador |
-| __Mecanismo de equidad intergeneracional__ | Empresa y trabajador |
-| __Cotización de solidaridad__ | Empresa y trabajador, por el salario que supera la base máxima |
+Casi todo se paga **entre los dos**. Lo más fácil es aprender las dos excepciones:
+- __Solo paga la empresa:__ las **contingencias profesionales** (accidentes de trabajo y enfermedades profesionales; cuanto más peligrosa es la actividad, más alto es el tipo) y el **Fondo de Garantía Salarial**, que cubre salarios cuando una empresa no puede pagarlos.
+- __Pagan empresa y trabajador:__ las **contingencias comunes** (enfermedad común, jubilación y demás), el desempleo, la formación profesional, las horas extra y el mecanismo de equidad intergeneracional, un pequeño porcentaje para el fondo de reserva de las pensiones.
+- __También los dos, pero solo con sueldos altos:__ la **cotización de solidaridad**, por la parte del salario que supera la base máxima.
+
+Otras reglas:
 - Las **horas extra** no cuentan en la base de contingencias **comunes**, pero sí en la de **profesionales**.
 - Los porcentajes cambian cada año. Entiende __quién paga__ antes que memorizar cifras.
 ### ¿Quién es responsable?
@@ -158,19 +158,19 @@ __Presunción:__ si la lesión ocurre **en el lugar y durante el tiempo** de tra
 ### No lo son
 - El debido a **fuerza mayor extraña** al trabajo. Un rayo o una insolación no cuentan como tal.
 - El debido a **dolo** o **imprudencia temeraria** del trabajador.
-| Imprudencia __profesional__ | Imprudencia **temeraria** |
-| Confianza por hacer siempre la misma tarea | Desprecio grave y claro del riesgo |
-| __Sigue siendo__ accidente de trabajo | **Deja de serlo** |
+### Dos imprudencias muy distintas
+- **Imprudencia profesional:** el exceso de **confianza** de quien hace siempre la misma tarea. Se descuida, pero no busca el peligro. **Sigue siendo** accidente de trabajo.
+- **Imprudencia temeraria:** un **desprecio grave y claro** del riesgo, que cualquiera habría visto. Por ejemplo, conducir la carretilla con los ojos tapados por una apuesta. **Deja de ser** accidente de trabajo.
 > Un operario veterano se quita un guante «porque siempre lo hace así» y se corta. Es, en principio, una imprudencia __profesional__: hay accidente de trabajo.
 ~ In itinere, __DoTIM__: __do__micilio, __t__rayecto habitual, sin __i__nterrupción y __m__edio adecuado.
 
 ## 8.2 y 8.3 | Enfermedad profesional y contingencias comunes | 3
 = Enfermedad profesional: la causada por el trabajo __y__ que figura en la **lista oficial**, según la actividad y la sustancia o elemento que la provoca.
-| ¿Qué ha pasado? | Calificación |
-| Enfermedad del trabajo __en la lista__ | Enfermedad **profesional** |
-| Enfermedad causada solo por el trabajo, __fuera de la lista__ | **Accidente de trabajo** |
-| Lesión sin relación con el trabajo | Accidente **no laboral** |
-| Otra enfermedad | Enfermedad **común** |
+Pregunta primero si es enfermedad o lesión y después de dónde viene:
+- __Enfermedad que viene del trabajo y está en la lista:__ enfermedad **profesional**. Un minero con silicosis.
+- __Enfermedad causada solo por el trabajo, pero fuera de la lista:__ **accidente de trabajo**. Suena raro llamar accidente a una enfermedad, pero así la protege la ley. Una depresión causada únicamente por el acoso de un jefe.
+- __Lesión que no tiene que ver con el trabajo:__ accidente **no laboral**. Te rompes una pierna esquiando.
+- __Cualquier otra enfermedad:__ enfermedad **común**. Una gripe.
 __Por qué importa:__ en las contingencias profesionales la protección es mayor. No se exige cotización previa y suele cobrarse más y antes.
 + Pasos ante cualquier caso: 1) ¿qué situación es?; 2) ¿profesional o común?; 3) ¿alta?; 4) ¿cotización previa?; 5) ¿cuánto?; 6) ¿quién paga?
 ~ ¿Está en la __lista__? Enfermedad __profesional__. ¿Viene del trabajo, pero no está en la lista? __Accidente__ de trabajo.
@@ -197,6 +197,7 @@ __Por qué importa:__ en las contingencias profesionales la protección es mayor
 | Días | Accidente de trabajo o enfermedad profesional | ¿Quién lo asume? |
 | Día del accidente | **Salario completo** | __La empresa__ |
 | Desde el siguiente | **75 %** | **INSS o mutua** |
+> Una persona está de baja 25 días por gripe y su base reguladora es de 50 € al día. Días 1 a 3: nada. Días 4 a 15: 12 días × 30 € = 360 €, que pone la empresa. Días 16 a 20: 5 × 30 € = 150 €, del INSS o la mutua. Días 21 a 25: 5 × 37,50 € = 187,50 €, también suyos. En total cobra 697,50 €.
 Los porcentajes se aplican a la **base reguladora**, que se calcula con la base de cotización de **dos meses antes** de la baja (el mes anterior al mes previo). Si la persona acaba de entrar en la empresa, se usa la del mes anterior o la de los días trabajados.
 ! __Quién paga en mano__ y __quién asume el coste__ no es lo mismo. Desde el día 16 la empresa puede seguir ingresando el dinero, pero lo __recupera__ (pago delegado). Del día 4 al 15 **no recupera nada**.
 - Si la empresa no paga los días 4 a 15, responde después la entidad gestora.
@@ -205,13 +206,11 @@ Los porcentajes se aplican a la **base reguladora**, que se calcula con la base 
 - Durante la huelga no se tiene derecho a este subsidio.
 - __Recaída:__ otra baja por la misma enfermedad, o una similar, en los **180 días** siguientes al alta es el **mismo proceso**. Los días se suman.
 ### Situaciones especiales
-| Situación | Regla principal |
-| Menstruación incapacitante | Sin cotización previa |
-| Interrupción del embarazo | Sin cotización previa |
-| Desde la semana 39 de embarazo | Puede exigir cotización según la edad |
-| Donación de órganos o tejidos | Sin cotización previa. Se cobra el **100 %** |
-| Trastorno limitante de la menopausia | Sin cotización previa |
-| Lesiones por violencia de género | Sin cotización previa. Hace falta un documento oficial que la acredite |
+Hay bajas con reglas más favorables, porque la ley quiere que nadie las pierda por no haber cotizado:
+- __No piden cotización previa:__ la menstruación incapacitante, la interrupción del embarazo, la donación de órganos o tejidos, los trastornos limitantes de la menopausia y las lesiones por violencia de género.
+- __Embarazo desde la semana 39:__ aquí **sí** puede exigirse cotización, según la edad.
+- __Donación de órganos o tejidos:__ además se cobra el **100 %**.
+- __Lesiones por violencia de género:__ hace falta un documento oficial que acredite la situación.
 En todas, **el día de la baja lo paga la empresa** con el salario completo y **desde el día siguiente paga el INSS o la mutua**. No hay tres días sin cobrar.
 ! __Dato que ha cambiado:__ las dos últimas situaciones y esta regla común están en vigor desde el **1 de diciembre de 2026** (RDL 31/2026). El manual es anterior.
 **Al agotarse el plazo** se valora si hay **incapacidad permanente**. Si no la hay, pero la persona no puede hacer su trabajo, la empresa debe intentar ajustes razonables, incluido un cambio de puesto, antes de plantear un despido.
@@ -251,11 +250,11 @@ Compensa al progenitor que **reduce su jornada al menos un 50 %** para cuidar a 
 # 9.7 y 9.8 | Incapacidad permanente y lesiones
 ## 9.7 | Incapacidad permanente | 3
 = Incapacidad permanente: reducción **grave y previsiblemente definitiva** de la capacidad de trabajar, después del tratamiento.
-| Grado | Qué no puede hacer | Prestación |
-| __Parcial__ | Pierde al menos un **33 %** de rendimiento, pero hace lo esencial de su trabajo | **24 mensualidades**, una sola vez |
-| __Total__ | **Su profesión habitual**, pero sí otra | Pensión del **55 %**, o **75 %** si le cuesta encontrar empleo por sus circunstancias |
-| __Absoluta__ | **Cualquier profesión** | Pensión del **100 %** |
-| __Gran incapacidad__ (antes, gran invalidez) | Necesita a **otra persona** para actos esenciales: comer, vestirse, desplazarse | **100 %** más un complemento |
+Los cuatro grados van de menos a más. Con una misma persona, un albañil:
+- __Parcial:__ pierde al menos un **33 %** de rendimiento, pero puede seguir haciendo lo esencial de su oficio. Cobra **24 mensualidades** de una sola vez, no una pensión.
+- __Total:__ ya **no puede ser albañil**, pero sí trabajar en otra cosa, por ejemplo en una oficina. Pensión del **55 %**, o del **75 %** si por su edad u otras circunstancias le cuesta encontrar empleo.
+- __Absoluta:__ no puede ejercer **ninguna profesión**. Pensión del **100 %**.
+- __Gran incapacidad__ (antes, gran invalidez): además necesita a **otra persona** para lo esencial, como comer, vestirse o desplazarse. Pensión del **100 %** más un complemento para pagar esa ayuda.
 __Cómo distinguirlas:__ ¿puede hacer su trabajo? ¿Puede hacer otro? ¿Necesita a alguien para vivir?
 - __Cotización previa:__ no se exige en accidente, sea o no laboral, ni en enfermedad profesional. En **enfermedad común** depende de la edad: antes de los 31 años, un tercio del tiempo pasado desde los 16; desde los 31, un cuarto del tiempo pasado desde los 20, con un mínimo de 5 años. Para la parcial, 1.800 días en los últimos 10 años.
 - Sin estar de alta puede reconocerse la absoluta o la gran incapacidad con **15 años** cotizados.
@@ -280,12 +279,12 @@ __Requisitos de la jubilación ordinaria:__
 4. **Solicitarla**. Nunca se concede de oficio.
 __Cuantía:__ con 15 años se cobra el **50 %** de la base reguladora. Sube por cada mes adicional hasta el **100 %**, que desde 2027 exige **37 años**. Retrasarla da un incentivo. La base reguladora es una media de las bases de cotización de los **últimos años**: por eso importa cuánto se cotizó al final de la carrera.
 **Compatible** también con un trabajo por cuenta propia si los ingresos anuales no superan el salario mínimo.
-| Modalidad | Idea clave |
-| __Anticipada voluntaria__ | Hasta **2 años** antes, con 35 cotizados y pensión reducida |
-| __Anticipada involuntaria__ | Hasta **4 años** antes, con 33 cotizados. Por ejemplo, tras un despido colectivo |
-| __Parcial__ | Cobra parte de la pensión y trabaja menos horas. Antes de la edad, exige un **contrato de relevo** |
-| __Flexible__ | Ya jubilado, __vuelve__ a trabajar a tiempo parcial |
-| __Prejubilación__ | **No es jubilación.** Es un pacto con la empresa hasta poder jubilarse |
+### Otras formas de jubilarse
+- __Anticipada voluntaria:__ la persona **quiere** irse antes. Hasta **2 años** antes, con 35 cotizados. La pensión se reduce.
+- __Anticipada involuntaria:__ la **echan** cerca de la edad, por ejemplo en un despido colectivo. Hasta **4 años** antes, con 33 cotizados. También se reduce.
+- __Parcial:__ cobra **parte** de la pensión y sigue trabajando menos horas. Si aún no tiene la edad, la empresa debe contratar a alguien que cubra el resto, con un **contrato de relevo**.
+- __Flexible:__ ya estaba jubilada y **vuelve** a trabajar a tiempo parcial.
+- __Prejubilación:__ **no es jubilación**. Es un pacto con la empresa: deja de trabajar y cobra de ella hasta que pueda jubilarse.
 ! **15 años** dan derecho a pensión, pero no al 100 %.
 ~ Voluntaria: __2 y 35__. Involuntaria: __4 y 33__. Quien no eligió irse puede adelantar más con menos años cotizados.
 ? En febrero de 2027, Rosa tiene 65 años y 36 cotizados. ¿Puede acceder ya a la jubilación ordinaria? :: No. A los 65 necesita 38 años y 6 meses cotizados. Con 36 debe esperar a los 67, o valorar una jubilación anticipada con reducción de la pensión, si cumple los requisitos.
@@ -297,12 +296,12 @@ Protege a quienes pierden ingresos cuando muere una persona trabajadora o pensio
 - **Accidente de trabajo o enfermedad profesional:** sin cotización previa.
 - **No estaba de alta:** 15 años cotizados.
 - Si la persona fallecida tenía una incapacidad absoluta o gran incapacidad **por accidente de trabajo o enfermedad profesional**, se considera que murió por esa causa, sin prueba en contra.
-| Prestación | Para quién | Cuantía básica |
-| __Auxilio por defunción__ | Quien pagó el entierro | 46,50 € |
-| __Viudedad__ | Cónyuge o pareja de hecho | **52 %**; hasta 60 % o 70 % en ciertos casos |
-| __Orfandad__ | Hijos | **20 %** por cada uno |
-| __Favor de familiares__ | Otros familiares que dependían de la persona fallecida | **20 %** |
-| __Indemnización especial__ | Cónyuge e hijos, si la causa fue **profesional** | 6 mensualidades para el cónyuge; 1 para cada huérfano |
+Las prestaciones son estas. Los porcentajes se aplican a la base reguladora:
+- __Auxilio por defunción:__ una ayuda de 46,50 € para **quien pagó el entierro**.
+- __Viudedad:__ para el cónyuge o la pareja de hecho. En general, el **52 %**; en ciertos casos sube al 60 % o al 70 %.
+- __Orfandad:__ para los hijos. El **20 %** por cada uno.
+- __Favor de familiares:__ para otros familiares que **vivían a cargo** de la persona fallecida, como una madre mayor. El **20 %**.
+- __Indemnización especial:__ solo si la causa fue **profesional**. Se cobra una vez: 6 mensualidades para el cónyuge y 1 para cada huérfano.
 La suma normalmente no puede superar el **100 %** de la base. Tiene preferencia la viudedad.
 ~ __500 en 5__, dos cincos: quinientos días en cinco años. Solo si la causa fue una __enfermedad común__: un accidente no espera a que cotices.
 ? Un trabajador muere en un accidente en su tercer día de trabajo. ¿Se piden 500 días cotizados para la viudedad? :: No. Si la causa es un accidente de trabajo, no se exige cotización previa.

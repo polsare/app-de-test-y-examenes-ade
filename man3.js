@@ -1,10 +1,10 @@
 MAN[3]=String.raw`
 # 1 | Reglas generales de la contratación
 ## 1.1 | Tipos de contratos y plazos de pago | 3
-| Contrato | Entre quiénes | Régimen |
-| __B2B__ | Dos empresarios | Amplia libertad de pactos |
-| __B2C__ | Empresario y consumidor | Normas **imperativas** que protegen al consumidor |
-| __C2C__ | Dos particulares | Libertad de pactos; no se aplica el derecho de consumo |
+Lo primero es mirar quién contrata, porque de ahí sale qué normas se aplican:
+- __B2B__ (business to business): **dos empresarios**. Un bar compra café a un mayorista. Se supone que los dos saben negociar, así que pueden pactar casi lo que quieran.
+- __B2C__ (business to consumer): **un empresario y un consumidor**. Compras un móvil en una tienda. Hay normas **imperativas** que te protegen y que el contrato no puede quitarte.
+- __C2C__ (consumer to consumer): **dos particulares**. Vendes tu bici a un vecino. Hay libertad de pactos y no se aplica el derecho de consumo, por ejemplo la garantía de tres años.
 La división clásica entre contratos civiles y mercantiles pierde importancia: las leyes modernas suelen regular cada contrato una sola vez.
 ### Morosidad entre empresas (Ley 3/2004)
 - Plazo general: **30 días naturales** desde que se reciben los bienes o servicios. Se puede ampliar por pacto hasta un máximo de **60 días**.
@@ -60,12 +60,12 @@ Se aplica a contratos **a distancia** (internet, teléfono) y **fuera del establ
 - **Evicción:** si un tercero con mejor derecho le quita la cosa al comprador por sentencia, el vendedor devuelve el precio e indemniza.
 - **Vicios:** el vendedor responde de los defectos.
 ### Defectos: elige bien la acción
-| Situación | Plazo | Qué se puede pedir |
-| __Defecto visible__ | Al recibirlo. En la venta mercantil con mercancía embalada, **4 días** (art. 336 CCom) | Rechazarlo o reclamar |
-| __Vicio oculto, venta mercantil__ | **30 días** desde la entrega (art. 342 CCom) para denunciarlo | Deshacer la compra o rebajar el precio |
-| __Vicio oculto, venta civil__ | **6 meses** desde la entrega (art. 1490 CC) | Lo mismo |
-| __Cosa distinta__ (aliud pro alio) | **5 años** (art. 1964 CC) | Cumplimiento o resolución, más daños (art. 1124 CC) |
-| __Venta a consumidor__ | Garantía de **3 años** | Reparar o sustituir; después, rebaja o resolución |
+Pregunta primero qué ha pasado con lo comprado:
+- __Se ve al recibirlo__ (defecto visible). Una caja llega rota. Hay que rechazarla o reclamar en el momento. En la venta mercantil, si venía embalada y no se podía ver, hay **4 días** (art. 336 CCom).
+- __No se ve, y la venta es mercantil__ (vicio oculto). El defecto aparece al usarla. Hay que denunciarlo en **30 días** desde la entrega (art. 342 CCom). Se puede deshacer la compra o pedir una rebaja del precio.
+- __No se ve, y la venta es civil__ (vicio oculto). Le compras a un vecino un coche con el motor dañado. Se puede pedir lo mismo, pero el plazo es de **6 meses** desde la entrega (art. 1490 CC).
+- __Te han dado otra cosa__ (**aliud pro alio**, «una cosa por otra»). Pediste cemento y llega yeso, o llega algo que no sirve para nada. Ya no es un defecto, es un incumplimiento: puedes exigir que cumplan o resolver el contrato, y además los daños (art. 1124 CC). El plazo es de **5 años** (art. 1964 CC).
+- __Compras como consumidor en una tienda.__ Tienes la garantía legal de **3 años**. Primero se pide reparar o sustituir. Si no funciona, rebaja del precio o devolución.
 = Vicio oculto: defecto **grave, no visible y anterior a la entrega**.
 = Entrega de cosa distinta: se entrega otra cosa o una **totalmente inútil** para su fin. Ya no es un vicio, sino un incumplimiento.
 ! Los plazos de vicios ocultos son de **caducidad**: no se detienen por reclamar informalmente. Si ya pasaron, estudia si el bien es del todo inservible y cabe la vía de la cosa distinta.
@@ -97,9 +97,10 @@ Se aplica a contratos **a distancia** (internet, teléfono) y **fuera del establ
 # 3 | Propiedad intelectual e industrial en los contratos
 ## 3.1 | Propiedad intelectual | 2
 = Propiedad intelectual: derechos del autor sobre una **obra original**. Nace **por crearla**, sin necesidad de registro. Protege la forma de expresar una idea, **no la idea**.
-| Derechos | Contenido | Duración | ¿Se pueden ceder? |
-| __Morales__ | Ser reconocido como autor y que no se altere la obra | Algunos, para siempre | **No** |
-| __De explotación__ | Reproducir, distribuir, comunicar al público y transformar | Vida del autor más **70 años** | Sí, **por escrito** |
+El autor tiene dos grupos de derechos:
+- __Morales:__ protegen su relación personal con la obra. Que se reconozca que es suya y que nadie la altere. **No se pueden ceder** ni vender, y algunos duran para siempre.
+- __De explotación:__ son los que dan dinero: reproducir, distribuir, comunicar al público y transformar. Duran toda la vida del autor más **70 años** y se pueden ceder **por escrito**.
+> Una novelista cede a una editorial los derechos de explotación. La editorial puede vender el libro, pero no puede quitar el nombre de la autora ni cambiarle el final.
 - La cesión puede limitarse por facultades, tiempo y territorio. En principio, el autor cobra en proporción a los ingresos; el tanto alzado solo cabe en algunos casos.
 | Facultad de explotación | Ejemplo |
 | **Reproducción** | Hacer copias o digitalizar |
@@ -125,10 +126,10 @@ El manual 4 desarrolla estos derechos.
 
 # 4 | Contratos de servicios
 ## 4.1 | Contratos de intermediación | 3 | PEC 2
-| Contrato | Qué hace el intermediario | ¿Encargo o relación estable? |
-| __Comisión__ (o mandato) | Busca al cliente **y firma** el contrato | Encargo concreto |
-| __Corretaje__ (mediación) | **Solo pone en contacto** a las partes | Encargo concreto |
-| __Agencia__ | Promueve contratos, o los promueve y firma | **Estable y continuada** |
+Los tres sirven para vender a través de otro. Se distinguen por **qué hace** el intermediario y por **cuánto dura** la relación:
+- __Comisión__ (o mandato): busca al cliente **y firma** el contrato. Es para un encargo concreto. Ejemplo: encargas a alguien que venda tu cuadro y lo vende él mismo.
+- __Corretaje__ (mediación): **solo pone en contacto** a las partes, que firman entre ellas. También es un encargo concreto. Ejemplo: una inmobiliaria te presenta a un comprador.
+- __Agencia:__ consigue contratos para el empresario de forma **estable y continuada**. Puede firmarlos o no. Ejemplo: alguien visita cada mes las farmacias de su zona para vender los productos de un laboratorio.
 ### Comisión: ¿en nombre de quién actúa?
 - En **nombre ajeno:** el contrato vincula al **principal** y al tercero.
 - En **nombre propio:** vincula al **comisionista** y al tercero (arts. 246 y 247 CCom).
@@ -146,11 +147,10 @@ Si no se pactó otra cosa, el corredor cobra cuando el contrato **llega a celebr
 ## 4.2 | Distribución, concesión y franquicia | 3 | PEC 2
 = Distribución o concesión: un empresario independiente **compra y revende por su cuenta y riesgo** productos de otro de forma estable.
 = Franquicia: un empresario independiente explota un negocio con la **marca, la imagen y el saber hacer** del franquiciador, bajo su control y asistencia. Puede ser de distribución, industrial o de servicios.
-| | Agente | Distribuidor o franquiciado |
-| ¿Compra la mercancía? | No | **Sí** |
-| ¿Quién asume el riesgo de no vender? | El empresario | **El distribuidor** |
-| ¿Cómo gana dinero? | Comisión | Margen de reventa |
-| ¿Tiene ley propia? | Sí, Ley 12/1992 | **No**, rige lo pactado |
+### Agente o distribuidor
+Los dos venden productos de otro de forma estable. La diferencia es **de quién es la mercancía** mientras se vende:
+- __El agente__ no la compra. Consigue pedidos para el empresario y cobra una **comisión**. Si no se vende, pierde el empresario. Tiene ley propia, la Ley 12/1992.
+- __El distribuidor o franquiciado__ **la compra** y la revende más cara. Gana el **margen de reventa** y, si no vende, se la queda él. **No tiene ley propia:** rige lo que se haya pactado.
 __Cuando termina una distribución:__ si es indefinida, puede terminar avisando con **antelación razonable**. No hay indemnización por clientela automática: el Tribunal Supremo la admite **por analogía** con la agencia si se prueba que el distribuidor aportó clientela que el fabricante aprovecha.
 __Competencia (Reglamento UE 2022/720):__ estos contratos limitan la competencia, pero están **exentos** de la prohibición si cumplen unas condiciones, porque sus ventajas compensan.
 - **Prohibido** imponer el precio de reventa. Sí se puede recomendar o fijar un **máximo**.
@@ -160,15 +160,16 @@ __Competencia (Reglamento UE 2022/720):__ estos contratos limitan la competencia
 ? Un distribuidor vende durante diez años y le cortan el contrato sin aviso. ¿Qué puede pedir? :: Daños por falta de preaviso y, si prueba que dejó clientela aprovechable, una compensación aplicando por analogía la ley de agencia.
 
 ## 4.3 | Publicidad y servicios informáticos | 2
-| Contrato | Objeto |
-| **Creación publicitaria** | Diseñar un logo, un cartel, un anuncio |
-| __Publicidad__ | Preparar y ejecutar una campaña completa |
-| **Difusión publicitaria** | Emitirla en un medio |
-| **Patrocinio** | Ayudar económicamente a una actividad deportiva, cultural o similar a cambio de colaborar en la publicidad |
-| **Licencia de software** | Usar un programa sin ser su propietario |
-| **Housing / hosting** | Alojar el servidor / alojar y además mantenerlo |
-| **Escrow** | Depositar el código fuente en un tercero, por si el proveedor desaparece |
-| **Back-up** | Copias periódicas en otros servidores |
+### Contratos de publicidad
+- **Creación publicitaria:** alguien diseña un logo, un cartel o un anuncio.
+- __Contrato de publicidad:__ una agencia prepara y ejecuta la campaña completa.
+- **Difusión publicitaria:** un medio (una radio, un periódico, una web) emite el anuncio.
+- **Patrocinio:** se ayuda con dinero a una actividad deportiva, cultural o similar, y esta colabora a cambio en la publicidad.
+### Contratos informáticos
+- **Licencia de software:** pagas por usar un programa, pero no eres su dueño. Es lo normal en un programa de contabilidad.
+- **Housing:** tu servidor es tuyo, pero lo guardas en las instalaciones de otro. **Hosting:** otro aloja tus datos y además se encarga de mantener el servicio.
+- **Escrow:** el código fuente se deja depositado en un tercero. Si el proveedor desaparece, puedes recuperarlo y seguir usando el programa.
+- **Back-up:** otra empresa guarda copias periódicas de tus datos en sus servidores.
 ? Una marca de zapatillas paga a un club de baloncesto para que lleve su nombre en la camiseta. ¿Qué contrato es? :: Patrocinio publicitario. La marca da una ayuda económica a una actividad deportiva a cambio de que colabore en su publicidad.
 
 ## 4.4 | Transporte terrestre de mercancías | 3 | PEC 2
@@ -213,15 +214,14 @@ __Regla:__ el porteador __responde__ de la pérdida, la avería y el retraso (ar
 ~ Lea__sing__ viene de «lease», arrendar: uso el bien y puedo comprarlo al final. __Factor__ing: alguien se ocupa de mis __facturas__.
 
 ## 5.5 | Contratos bancarios | 3 | PEC 2
-| Operaciones | Quién presta | Ejemplos |
-| **Activas** | El banco presta al cliente | Préstamo, apertura de crédito, descuento |
-| **Pasivas** | El cliente entrega dinero al banco | Depósitos a la vista y a plazo |
-| **Neutras** | Nadie presta; hay un servicio | Transferencia, caja de seguridad, asesoramiento |
+El nombre se pone **desde el punto de vista del banco**:
+- **Activas:** el banco **presta** al cliente y pasa a ser acreedor. Son el préstamo, la apertura de crédito y el descuento.
+- **Pasivas:** el cliente entrega dinero al banco, y el banco pasa a **deberlo**. Son los depósitos a la vista (cuenta corriente) y a plazo.
+- **Neutras:** nadie presta a nadie; el banco da un servicio. Son la transferencia, la caja de seguridad o el asesoramiento.
 ### Préstamo y apertura de crédito
-| | Préstamo | Apertura de crédito |
-| Dinero | Se __entrega__ todo al inicio | Queda **a disposición** hasta un límite |
-| Intereses | Sobre todo el capital | Solo sobre lo **dispuesto** |
-| Comisiones habituales | Apertura | Apertura y **no disponibilidad**: un porcentaje sobre lo **no usado** |
+- __Préstamo:__ el banco te **entrega** todo el dinero al principio. Pagas intereses por todo el capital que aún debes, lo uses o no. Encaja cuando sabes cuánto necesitas, por ejemplo para comprar una máquina.
+- __Apertura de crédito__ (o póliza de crédito): el banco deja el dinero **a tu disposición** hasta un límite y sacas lo que te haga falta. Pagas intereses solo por lo que has **dispuesto**. Encaja cuando los cobros y los pagos no coinciden.
+- __Comisiones:__ en los dos suele haber comisión de apertura. En el crédito se añade a menudo la de **no disponibilidad**: un porcentaje sobre lo que **no** has usado.
 > Una empresa firma una póliza de crédito de 80.000 € y no la usa. No debe intereses, pero sí la comisión de disponibilidad si se pactó: remunera que el banco le reserve el dinero.
 ### Otros contratos
 - __Cuenta corriente:__ servicio de caja. **Mancomunada**: firman varios. **Indistinta**: basta uno. Poder disponer **no significa ser propietario** del dinero.
@@ -253,11 +253,11 @@ La regula la Ley 6/2023 y la supervisa la **CNMV**.
 - **Mercado secundario:** se revenden valores ya emitidos (bolsa). El particular actúa a través de un intermediario, que suele contratar en nombre propio y garantiza que la operación se cumple.
 - **Contratos de la emisión:** dirección, colocación, aseguramiento y calificación (rating).
 - __Inversor minorista:__ el que no es profesional (bancos, fondos, grandes empresas). Está más protegido: la entidad debe conocerlo e informarle, y evaluar si el producto es adecuado (tests de idoneidad y conveniencia). **No es lo mismo que consumidor**: una pequeña empresa puede ser minorista.
-| Intermediario | Qué puede hacer |
-| **Sociedad de valores** | Todo, por cuenta propia y ajena |
-| **Agencia de valores** | Solo por cuenta ajena; no asegura emisiones ni da créditos |
-| **Gestora de carteras** | Gestionar carteras y asesorar |
-| **Empresa de asesoramiento** | Solo asesorar |
+Quién puede intermediar en la inversión, de más a menos funciones:
+- **Sociedad de valores:** puede hacerlo todo. Compra y vende para sus clientes y también con su propio dinero.
+- **Agencia de valores:** trabaja **solo para sus clientes**. No invierte por cuenta propia, no asegura emisiones y no da créditos.
+- **Gestora de carteras:** decide las inversiones del cliente en su nombre y le asesora.
+- **Empresa de asesoramiento:** solo **recomienda**. No mueve el dinero.
 - También pueden actuar los bancos autorizados.
 - **Información privilegiada:** concreta, no pública y capaz de influir en el precio. Está prohibido usarla o revelarla.
 - __OPA obligatoria:__ quien alcanza el **control** de una cotizada (**30 %** de los votos) debe ofrecer comprar a todos los accionistas. Precio mínimo: el más alto que pagó en los **12 meses** anteriores.
@@ -267,11 +267,11 @@ La regula la Ley 6/2023 y la supervisa la **CNMV**.
 # 7 | El contrato de seguro
 ## 7.1 a 7.3 | Concepto, sujetos y cláusulas | 3
 = Seguro (art. 1 LCS): el asegurador cobra una **prima** y, si ocurre el hecho cubierto, indemniza dentro de lo pactado o paga lo convenido. Es un contrato **aleatorio**: no se sabe si habrá siniestro.
-| Sujeto | Quién es |
-| __Asegurador__ | La compañía autorizada |
-| __Tomador__ | Firma el contrato y **paga la prima** |
-| __Asegurado__ | Titular del bien o persona expuesta al riesgo |
-| __Beneficiario__ | Quien __cobra__ |
+Hay cuatro papeles. Una empresa contrata un seguro de vida para su empleado Iván, a favor de la hija de este:
+- __Asegurador:__ la compañía autorizada que cubre el riesgo.
+- __Tomador:__ quien firma el contrato y **paga la prima**. Aquí, la empresa.
+- __Asegurado:__ la persona expuesta al riesgo o el titular del bien. Aquí, Iván.
+- __Beneficiario:__ quien **cobra**. Aquí, su hija.
 Pueden coincidir o no. Elementos: riesgo (sin riesgo el contrato es nulo), interés (valor del bien), suma asegurada y prima.
 ### Cláusulas (art. 3 LCS)
 - **Lesivas** (desproporcionadas): nulas siempre.
@@ -281,10 +281,12 @@ Pueden coincidir o no. Elementos: riesgo (sin riesgo el contrato es nulo), inter
 
 ## 7.4 | Declarar el riesgo, pagar e indemnizar | 3
 - **Cuestionario (art. 10 LCS):** el tomador responde con verdad a lo que le preguntan. Si no le preguntan, no debe avisar.
-| Si declaró mal | Consecuencia |
-| El asegurador lo descubre antes del siniestro | Puede rescindir en **1 mes** |
-| Siniestro, sin dolo ni culpa grave | Paga una **parte proporcional** a la prima que cobró |
-| Siniestro, con __dolo o culpa grave__ | **No paga** |
+¿Y si el tomador declaró mal el riesgo?
+- __El asegurador lo descubre antes del siniestro:__ tiene **1 mes** para rescindir el contrato.
+- __Ya hubo siniestro y fue un error sin mala fe:__ paga solo una **parte proporcional**. Ejemplo: la prima era de 300 € y con los datos reales habría sido de 400 €. Paga tres cuartos de la indemnización.
+- __Ya hubo siniestro y mintió a propósito o con un descuido grave__ (dolo o culpa grave): **no paga nada**.
+
+¿Y si el tomador no paga?
 - __Impago de la prima (art. 15 LCS):__ si es la __primera__ y hay siniestro, el asegurador no paga, salvo pacto. Si es una **siguiente**, hay un mes de gracia con cobertura y después queda suspendida. El manual remite al artículo.
 - __Siniestro:__ el asegurado debe comunicarlo en **7 días** (art. 16 LCS).
 - __Pago:__ importe mínimo en **40 días** y el resto en **3 meses**.
@@ -297,18 +299,18 @@ Pueden coincidir o no. Elementos: riesgo (sin riesgo el contrato es nulo), inter
 __Dos principios:__
 - **Indemnizatorio:** se paga el daño real; el seguro no puede enriquecer.
 - **Subrogación (art. 43 LCS):** el asegurador que paga puede reclamar al causante del daño.
-| Situación | Ejemplo | Qué paga |
-| __Seguro pleno__ | Vale 100, asegurado por 100 | El daño real |
-| __Sobreseguro__ | Vale 100, asegurado por 150 | Como máximo, el valor real: 100 |
-| __Infraseguro__ | Vale 100, asegurado por 70 | El **70 %** del daño (regla proporcional) |
+¿Cuánto se cobra? Se compara lo que **vale** el bien con lo que se **aseguró**. Un bien vale 100:
+- __Seguro pleno:__ asegurado por 100. Se cobra el daño real.
+- __Sobreseguro:__ asegurado por 150. Se cobra como máximo lo que vale, 100, porque el seguro no puede hacerte ganar dinero.
+- __Infraseguro:__ asegurado por 70. Se cobra solo el **70 %** de cualquier daño, aunque el daño sea pequeño. Es la **regla proporcional**: si pagaste prima por el 70 %, estás cubierto al 70 %.
 > Un almacén vale 200.000 € y está asegurado por 120.000 € (60 %). Un incendio causa 50.000 € de daños. Sin pacto en contra, se cobran 30.000 €.
-| Tipo | Qué cubre |
-| __Robo__ | Sustracción por terceros; el hurto suele excluirse |
-| __Lucro cesante__ | Ganancias que se dejan de obtener |
-| __Caución__ | El **incumplimiento** de una obligación del tomador |
-| __Crédito__ | La **insolvencia definitiva** de los deudores |
-| __Responsabilidad civil__ | Los daños que el asegurado causa a terceros. El perjudicado tiene **acción directa** contra el asegurador (art. 76 LCS) |
-| __Defensa jurídica__ | Abogados y procedimientos, pero no las multas |
+### Tipos de seguros de daños
+- __Robo:__ cubre que un tercero se lleve tus bienes con fuerza o violencia. El **hurto** (sin ellas, como un descuido) suele quedar excluido.
+- __Lucro cesante:__ cubre **lo que dejas de ganar**. Un restaurante se quema y pasa dos meses cerrado: paga los beneficios perdidos, no los muebles.
+- __Caución:__ el tomador asegura que **él mismo cumplirá**. Una constructora la contrata y, si no termina la obra, la compañía indemniza al dueño y luego se lo reclama a ella.
+- __Crédito:__ el tomador se protege de que **sus clientes no le paguen**. Cubre la **insolvencia definitiva** de sus deudores.
+- __Responsabilidad civil:__ cubre los daños que tú causas a otros. La víctima puede reclamar **directamente a la aseguradora** (acción directa, art. 76 LCS).
+- __Defensa jurídica:__ paga abogados y procedimientos, pero no las multas.
 También están el de incendios y el de transportes terrestres. El de **automóviles** es un seguro de responsabilidad civil obligatorio.
 ~ Infraseguro: si aseguras el __70 %__, cobras el __70 %__ del daño.
 

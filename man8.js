@@ -2,11 +2,9 @@ MAN[8]=String.raw`
 # 1 | La libertad sindical
 ## 1 | De dónde viene y qué lugar ocupa | 1
 Un trabajador solo tiene menos fuerza que la empresa. Por eso surgen las organizaciones colectivas, que buscan **equilibrar** la negociación. Primero se prohibieron, después se toleraron y al final se reconocieron como derecho.
-| Derecho | Dónde está en la Constitución | Protección |
-| __Libertad sindical__ | Artículo 28.1 | Máxima: es derecho **fundamental** |
-| __Huelga__ | Artículo 28.2 | Máxima: es derecho **fundamental** |
-| __Negociación colectiva__ | Artículo 37.1 | Inferior |
-| __Conflicto colectivo y cierre patronal__ | Artículo 37.2 | Inferior |
+La Constitución no protege igual todos los derechos colectivos:
+- __Con la máxima protección__ (artículo 28), porque son derechos **fundamentales**: la **libertad sindical** (28.1) y la **huelga** (28.2). La Constitución exige una ley orgánica para regularlos y permite defenderlos en amparo ante el Tribunal Constitucional.
+- __Con una protección inferior__ (artículo 37): la **negociación colectiva** (37.1), el **conflicto colectivo** y el **cierre patronal** (37.2).
 ? ¿Tiene la negociación colectiva la misma protección que la huelga? :: No. La huelga y la libertad sindical son derechos fundamentales (artículo 28). La negociación está en el artículo 37, con una protección menor.
 
 ## 1.1 | Qué incluye la libertad sindical | 3 | PEC 4
@@ -20,17 +18,15 @@ Los sindicatos **no tienen el monopolio** de la representación: también existe
 ? ¿Puede una empresa impedir que un sindicato pequeño convoque reuniones porque no es de los más representativos? :: No. La actividad sindical básica forma parte del contenido esencial y corresponde a todos los sindicatos. Los más representativos solo tienen ventajas añadidas.
 
 ## 1.2.1 | Libertad sindical individual | 3 | PEC 4
-| Vertiente | Qué permite | Ejemplo de vulneración |
-| __Positiva__ | Fundar un sindicato, afiliarse y participar | Negar un ascenso por afiliarse |
-| __Negativa__ | **No** afiliarse o **darse de baja** | Contratar solo a personas afiliadas |
+La libertad sindical de cada persona tiene dos caras:
+- __Positiva: poder entrar.__ Fundar un sindicato, afiliarse al que se quiera y participar en él. Se vulnera, por ejemplo, si te niegan un ascenso por estar afiliado.
+- __Negativa: poder quedarse fuera.__ **No** afiliarse o **darse de baja** cuando se quiera. Se vulnera si una empresa contrata solo a personas afiliadas.
 ### Quién puede ejercerla
-| Colectivo | Situación |
-| Trabajadores por cuenta ajena | Libertad plena, también las personas extranjeras |
-| Autónomos sin empleados, desempleados, jubilados | Pueden **afiliarse**, pero no fundar un sindicato para sus intereses propios |
-| Funcionarios | Sí, con particularidades |
-| Policía | Sí, con límites |
-| Militares, Guardia Civil, jueces y fiscales en activo | **Excluidos** |
-| Empresarios | No forman sindicatos, sino **asociaciones empresariales** |
+- __Trabajadores por cuenta ajena:__ libertad plena, también las personas extranjeras.
+- __Autónomos sin empleados, desempleados y jubilados:__ pueden **afiliarse** a un sindicato que ya existe, pero no fundar uno para defender sus intereses propios.
+- __Funcionarios:__ sí, con particularidades. La policía también, con límites.
+- __Militares, Guardia Civil, jueces y fiscales en activo:__ están **excluidos**, para garantizar su neutralidad.
+- __Empresarios:__ no forman sindicatos, sino **asociaciones empresariales**.
 ### Crear un sindicato
 1. Acta de constitución y **estatutos**. No hace falta autorización previa.
 2. **Depósito** en la oficina pública.
@@ -64,11 +60,11 @@ Es la libertad __del sindicato__ ya creado:
 
 ## 1.2.2 | Sindicatos más representativos | 3 | PEC 4
 Hay muchos sindicatos. La ley da más funciones a los que tienen más **audiencia**, es decir, más representantes __elegidos__ en las empresas. **No cuenta el número de afiliados.**
-| Tipo | Requisito |
-| __Más representativo estatal__ | **10 %** de los representantes elegidos en España |
-| __Más representativo autonómico__ | **15 %** en la comunidad, al menos **1.500** representantes y no estar unido a uno estatal |
-| __Por irradiación__ | Pertenece a una organización que **ya es** más representativa. No necesita alcanzar el porcentaje por sí mismo |
-| __Simplemente representativo__ | **10 %** en un territorio __y__ sector concretos |
+Se puede llegar a tener ese peso de cuatro maneras:
+- __Más representativo estatal:__ tiene al menos el **10 %** de todos los representantes elegidos en España.
+- __Más representativo autonómico:__ tiene el **15 %** en su comunidad y al menos **1.500** representantes. Además, no puede estar integrado en uno estatal.
+- __Por irradiación:__ es un sindicato pequeño que pertenece a una organización que **ya es** más representativa. La grande le «contagia» la condición, aunque él solo no llegue al porcentaje.
+- __Simplemente representativo:__ tiene el **10 %** en un territorio __y__ un sector concretos. Por ejemplo, en la hostelería de Málaga.
 __Ventajas de los más representativos:__ participar ante la Administración, negociar convenios de eficacia general, promover elecciones, usar inmuebles públicos e intervenir en la solución de conflictos.
 __Límite del simplemente representativo:__ en principio no tiene representación institucional ni cesión de inmuebles públicos.
 ! La **irradiación** se limita al territorio y sector propios de quien la recibe.
@@ -78,27 +74,26 @@ __Límite del simplemente representativo:__ en principio no tiene representació
 # 2 | Las asociaciones empresariales
 ## 2 | Régimen y representatividad | 2 | PEC 4
 Defienden los intereses de los __empresarios__. Se crean libremente y deben ser democráticas, pero **no son sindicatos**.
-| | Sindicatos | Asociaciones empresariales |
-| Derecho en que se basan | **Libertad sindical** (art. 28) | **Derecho de asociación** (art. 22) |
-| Quiénes las forman | Trabajadores | **Solo empresarios** |
-| Cómo se mide su fuerza | Por **elecciones** en las empresas | Por las __empresas asociadas__ y sus trabajadores |
-| Precisión | Alta | Menor: faltan censos fiables |
+En qué se distinguen de un sindicato:
+- __El derecho en que se apoyan.__ El sindicato, en la **libertad sindical** (art. 28). La patronal, en el **derecho de asociación** (art. 22), que es más general.
+- __Quién las forma.__ Solo **empresarios**, no trabajadores.
+- __Cómo se mide su fuerza.__ La del sindicato, por las **elecciones** en las empresas, que dan un número claro. La de la patronal, por las __empresas asociadas__ y los trabajadores que emplean. Es menos precisa, porque faltan censos fiables.
+### Cuánto tiene que representar una patronal
+Siempre se miran **dos cosas a la vez**, empresas y trabajadores:
+- __Más representativa estatal:__ **10 %** de las empresas __y__ de los trabajadores de España.
+- __Más representativa autonómica:__ **15 %** de las empresas __y__ de los trabajadores de la comunidad, sin estar integrada en una estatal.
+- __Suficientemente representativa:__ **10 %** de los empresarios del ámbito, siempre que empleen también al 10 % de sus trabajadores.
 
-| Tipo | Requisito |
-| __Más representativa estatal__ | **10 %** de empresas __y__ trabajadores |
-| __Más representativa autonómica__ | **15 %** de empresas __y__ trabajadores, sin estar integrada en una estatal |
-| __Suficientemente representativa__ | **10 %** de empresarios que ocupen al mismo porcentaje de trabajadores en ese ámbito |
+
 Para negociar un **convenio sectorial**, la representatividad se mira **en ese ámbito** y cuando se constituye la comisión negociadora. Quien la niega debe probarlo.
 ~ Sindicatos: se cuentan __representantes elegidos__. Patronales: __empresas y trabajadores__, los dos a la vez.
 ? Una patronal reúne al 12 % de las empresas de un sector, que emplean al 6 % de los trabajadores. ¿Puede negociar el convenio sectorial como suficientemente representativa? :: Con esos datos, no. Necesita el 10 % de los empresarios y que ocupen al mismo porcentaje de trabajadores. Cumple el primer requisito, pero no el segundo.
 
 # 3.1 | Representación unitaria: delegados y comité
 ## 3 | Las dos representaciones en la empresa | 3 | PEC 4
-| | Unitaria | Sindical |
-| A quién representa | A **toda la plantilla** | Al **sindicato y a sus afiliados** |
-| Órganos | **Delegados de personal** y **comité de empresa** | **Sección sindical** y **delegado sindical** |
-| Cómo surge | Por **elecciones** de todos los trabajadores | Por decisión de los __afiliados__ |
-| Norma principal | Estatuto de los Trabajadores | Ley Orgánica de Libertad Sindical |
+En una empresa puede haber dos tipos de representantes:
+- __Representación unitaria:__ habla por **toda la plantilla**, esté afiliada o no. La eligen todos en unas **elecciones**. Son los **delegados de personal** (centros pequeños) y el **comité de empresa** (desde 50 trabajadores). La regula el Estatuto de los Trabajadores.
+- __Representación sindical:__ habla por **un sindicato y sus afiliados**. La deciden los propios afiliados, sin elecciones generales. Son la **sección sindical** (el grupo de afiliados en la empresa) y el **delegado sindical** (su portavoz). La regula la Ley Orgánica de Libertad Sindical.
 Pueden __existir a la vez__. Una misma persona puede ocupar ambos cargos.
 ! **Delegado de personal** y **delegado sindical** no son lo mismo. El primero representa a toda la plantilla de un centro pequeño. El segundo representa a un sindicato.
 ~ Delegado de __personal__: habla por todo el __personal__. Delegado __sindical__: habla por su __sindicato__.
@@ -138,11 +133,11 @@ Se mira el **centro de trabajo**, no solo el total de la empresa.
 ? Una trabajadora de 17 años lleva dos meses en la empresa. ¿Puede votar y ser candidata en las elecciones? :: Puede votar: tiene más de 16 años y un mes de antigüedad. No puede ser candidata: hacen falta 18 años y seis meses.
 
 ## 3.1.3 | Qué pueden hacer | 3 | PEC 4
-| Competencia | Qué debe hacer la empresa | Ejemplos |
-| __Información__ | **Comunicar** datos | Situación económica, contratos, sanciones muy graves, subcontratas, algoritmos que afecten al trabajo |
-| __Consulta__ | **Dialogar antes** de decidir | Despido colectivo, cambio colectivo de condiciones, reorganización |
-| __Informe previo__ | Pedir su opinión. Tienen **15 días** | Reducciones de jornada, traslados de instalaciones, sistemas de control |
-| __Vigilancia__ | Permitir su control | Normas laborales, seguridad, igualdad |
+Hay cuatro niveles, de menos a más participación:
+- __Información:__ la empresa solo tiene que **contarlo**. Situación económica, contratos, sanciones muy graves, subcontratas o los algoritmos que afectan al trabajo.
+- __Consulta:__ la empresa tiene que **dialogar antes** de decidir. En un despido colectivo, un cambio de condiciones de un grupo o una reorganización.
+- __Informe previo:__ la empresa tiene que **pedir su opinión** por escrito y esperar. Tienen **15 días**. En reducciones de jornada, traslados de instalaciones o sistemas de control.
+- __Vigilancia:__ pueden **comprobar** que la empresa cumple las normas laborales, de seguridad y de igualdad.
 También pueden negociar convenios, convocar huelga, plantear conflictos, reunir a la asamblea y acudir a los tribunales. Tienen derecho a local, si es posible, y tablón.
 ! **Consultar no es pedir permiso.** La empresa debe escuchar y responder, pero normalmente conserva la decisión final.
 ~ Información: __me lo cuentan__. Consulta: __lo hablamos__. Informe: __opino__. Vigilancia: __compruebo__.
@@ -234,33 +229,30 @@ La Directiva europea de 2024 refuerza la representación en empresas como las de
 # 4 | El conflicto colectivo
 ## 4.1 | Tipos de conflicto | 3 | PEC 4
 ### Individual, plural o colectivo
-| Conflicto | Qué está en juego |
-| __Individual__ | El interés de **una persona** |
-| __Plural__ | La **suma** de varios intereses individuales |
-| __Colectivo__ | El **interés general de un grupo** |
+Pregunta qué está en juego:
+- __Individual:__ el interés de **una persona**. A Julia no le pagan sus horas extra.
+- __Plural:__ la **suma** de varios intereses individuales. A Julia y a otras nueve personas no les pagan las suyas. Cada una tiene su cuenta.
+- __Colectivo:__ el **interés general de un grupo**. Se discute si el plus de nocturnidad corresponde a todo el turno de noche, sea quien sea.
 No decide **el número**, sino **el tipo de interés**. Diez personas que reclaman cada una sus propias horas tienen, en principio, un conflicto plural. Y la queja de __una sola__ persona puede ser colectiva si discute una regla que afecta a todo el grupo.
 El conflicto **jurídico** puede ser individual o colectivo. El **de intereses** es siempre colectivo.
 ### Jurídico o de intereses
-| | Jurídico | De intereses o económico |
-| Qué se discute | Cómo **interpretar o aplicar** una norma que __ya existe__ | **Crear o cambiar** una norma |
-| Ejemplo | «El plus del convenio incluye también a los temporales» | «Queremos un plus nuevo» |
-| ¿Puede resolverlo un juez? | **Sí** | **No** |
-| Vías | Comisión paritaria, mediación, arbitraje, juzgado | Negociación, mediación, arbitraje, huelga |
+- __Conflicto jurídico:__ la norma __ya existe__ y se discute cómo se **interpreta o aplica**. «El plus del convenio incluye también a los temporales». **Un juez puede resolverlo**, porque hay una regla con la que decidir. También sirven la comisión paritaria, la mediación y el arbitraje.
+- __Conflicto de intereses o económico:__ se quiere **crear o cambiar** una norma. «Queremos un plus nuevo». **Un juez no puede resolverlo**, porque no le toca a él inventar la regla. Se arregla negociando, con mediación, con arbitraje o con una huelga.
 + Pregúntate: ¿piden que __se cumpla__ una regla o que __se cambie__?
 ~ Jurídico: que se __cumpla__. De intereses: que se __cambie__.
 
 ## 4.2 | Cómo se resuelve | 3 | PEC 4
-| Procedimiento | Qué hace la tercera persona | ¿Quién decide? |
-| __Conciliación__ | Ayuda a **dialogar** | Las partes |
-| __Mediación__ | **Propone** soluciones | Las partes |
-| __Arbitraje__ | **Resuelve** con un laudo obligatorio | El **árbitro** |
+Las tres vías usan a una tercera persona. Cambia cuánto poder tiene:
+- __Conciliación:__ solo ayuda a que las partes **hablen**. Deciden **ellas**.
+- __Mediación:__ da un paso más y **propone** soluciones. También deciden **ellas**: pueden decir que no.
+- __Arbitraje:__ el árbitro **resuelve**. Su decisión se llama **laudo** y es obligatoria.
 ### Vía judicial, solo para conflictos jurídicos
 1. Si se discute un __convenio__, pasa antes por su **comisión paritaria**.
 2. Hay que __intentar__ la conciliación o mediación.
 3. Se presenta la demanda. El proceso es **urgente y preferente**. Normalmente la sentencia aclara cómo se interpreta la norma; a veces, además, condena.
-| Ámbito | Por los trabajadores | Por la empresa |
-| __Empresa o inferior__ | Representantes unitarios o sindicales, o sindicatos con implantación | El __empresario__ |
-| __Superior a la empresa__ | **Sindicatos** de ese ámbito o de uno más amplio | **Asociaciones empresariales** de ese ámbito o de uno más amplio |
+¿Quién puede demandar? Depende de a quién afecte el conflicto:
+- __A una empresa o a una parte de ella:__ por los trabajadores, sus representantes unitarios o sindicales, o un sindicato con implantación. Por la otra parte, el __empresario__.
+- __A más de una empresa__ (un sector, una provincia): por los trabajadores, los **sindicatos** de ese ámbito o de uno más amplio. Por la otra parte, las **asociaciones empresariales** de ese ámbito o de uno más amplio.
 ### Vías extrajudiciales
 - __Ante la autoridad laboral.__ Mientras los trabajadores usan esta vía, **no pueden hacer huelga**. No sirve para cambiar un convenio vigente. Si no hay acuerdo en un conflicto jurídico, pasa al juez; si es de intereses, se archiva.
 - __Organismos creados por acuerdos entre sindicatos y empresarios.__ El acuerdo estatal que cita el manual (ASAC VI) cubre conflictos que superan una comunidad autónoma. Las comunidades tienen los suyos.
@@ -286,9 +278,9 @@ La huelga se hace, en principio, **sin ocupar** los locales. Pero quedarse pací
 - Se puede __convencer__, pero no amenazar, bloquear ni usar violencia.
 - Si algunos actúan con violencia, **responden ellos**. La huelga no se vuelve ilegal solo por eso.
 ### Deber de paz
-| | Relativo | Absoluto |
-| Qué impide | Hacer huelga para **cambiar el convenio vigente** | __Cualquier__ huelga durante el convenio |
-| ¿Hay que pactarlo? | **No**, va incluido en todo convenio | **Sí**, expresamente y con una compensación |
+Mientras un convenio está vigente, los trabajadores aceptan cierta paz. Hay dos grados:
+- __Relativo:__ no se puede hacer huelga **para cambiar ese convenio**. Por otros motivos, sí. Va incluido en todo convenio, **sin que haga falta pactarlo**.
+- __Absoluto:__ no se puede hacer __ninguna__ huelga mientras dure el convenio. **Hay que pactarlo** de forma expresa y a cambio de una compensación.
 ~ Deber de paz relativo: «__este__ convenio no se toca». Absoluto: «__ninguna__ huelga».
 ? Un contrato de trabajo dice: «El trabajador renuncia a la huelga a cambio de 100 € al mes». ¿Vale? :: No. La renuncia en un contrato individual es nula. Un convenio colectivo sí puede incluir un deber de paz absoluto, temporal y con compensación.
 
@@ -303,37 +295,38 @@ __La comunicación incluye:__ objetivos, gestiones hechas para evitarla, fecha d
 Solo se admite no avisar por **fuerza mayor o necesidad**, y hay que probarlo.
 = Comité de huelga: grupo que __negocia__ y garantiza los servicios de **seguridad y mantenimiento**. El máximo es de **12 personas**, elegidas entre las afectadas.
 ### Dos servicios que no debes confundir
-| | Seguridad y mantenimiento | Esenciales |
-| Qué protegen | Personas, instalaciones y **reanudar la actividad después** | Derechos básicos de la __comunidad__: salud, transporte, seguridad |
-| Cuándo | En cualquier empresa | Si se afecta a necesidades vitales |
-| Quién los fija | **Empresa y comité de huelga** | La **autoridad gubernativa**, que debe motivarlos |
-| Qué garantizan | Evitar daños graves | Un **mínimo**, no el funcionamiento normal |
+- __Servicios de seguridad y mantenimiento:__ protegen a las personas y las instalaciones, para **poder volver a trabajar después**. En una fundición, que alguien mantenga encendido el horno. Existen en cualquier empresa y los acuerdan **la empresa y el comité de huelga**.
+- __Servicios esenciales:__ protegen a **los ciudadanos**: su salud, su transporte, su seguridad. En una huelga de metro, que circulen algunos trenes. Solo se fijan si la huelga afecta a necesidades vitales. Los fija la **autoridad gubernativa**, que debe explicar por qué. Son un **mínimo**, no el servicio normal.
 ! La empresa **no puede imponer** por sí sola los servicios mínimos esenciales. En los de **seguridad y mantenimiento**, si no hay acuerdo ni mediación, los tribunales han admitido que los fije la empresa, con control posterior del juez.
 - Si el **comité de huelga** no garantiza la seguridad y el mantenimiento, la huelga puede ser **abusiva**. Si falla solo un __trabajador__ designado, responde él.
 ### Sustituir a huelguistas
-| Esquirolaje | Qué es | ¿Se permite? |
-| __Externo__ | Contratar a personas nuevas, contratas o ETT | **No**, salvo que no se cumplan servicios obligatorios |
-| __Interno__ | Mover a empleados de otros puestos, turnos o centros | **No**, si busca vaciar la huelga |
-| __Tecnológico__ | Usar medios técnicos que ya existen para seguir funcionando | **Ya no basta con que el medio existiera.** Vulnera la huelga si sustituye el trabajo que dejan de hacer los huelguistas (STC 24/2026) |
+Esquirolaje es cubrir el trabajo de los huelguistas para que la huelga no se note. Hay tres formas:
+- __Externo:__ traer gente **de fuera**, con contratos nuevos, contratas o empresas de trabajo temporal. **Prohibido**, salvo que no se cumplan los servicios obligatorios.
+- __Interno:__ mover a empleados **de otros puestos, turnos o centros**. **Prohibido** si busca vaciar la huelga.
+- __Tecnológico:__ usar **máquinas o programas** en lugar de personas. Antes se admitía si la empresa ya tenía esos medios. **Ya no basta con eso:** vulnera la huelga si sustituye el trabajo que dejan de hacer los huelguistas (STC 24/2026).
 ! __Ha cambiado después del manual.__ El manual cita la STC 17/2017, que admitió que una televisión emitiera un partido con medios que ya tenía. La **STC 24/2026**, de 12 de marzo, sobre el Metro de Sevilla, precisa esa doctrina: usar la tecnología para suplir el servicio de los huelguistas lesiona el derecho de huelga. Tuvo cuatro votos particulares, tres de ellos en contra. En el examen, cita las dos.
 > En una panadería industrial en huelga, la empresa lleva a administrativos a la línea de envasado. Es esquirolaje __interno__ y vulnera el derecho de huelga.
 ~ __5 días, el doble en servicios públicos y 12 personas__ como máximo en el comité de huelga.
 ? Un comité avisa el lunes de una huelga que empieza el viernes en una fábrica de muebles. ¿Es suficiente? :: No. Hacen falta cinco días naturales de preaviso, salvo fuerza mayor o necesidad probada. En servicios públicos serían diez.
 
 ## 5.3.3 | Cuándo es ilícita o abusiva | 3
-| Motivo | Regla | Matiz importante |
-| __Política__ | Ilícita si es **ajena** al interés profesional | Es válida si protesta contra medidas que afectan a los trabajadores, como las pensiones |
-| __Solidaridad__ | Ilícita si no afecta __nada__ a quienes la hacen | Es válida si les afecta, aunque sea de forma indirecta |
-| __Novatoria__ | Ilícita si quiere **cambiar el convenio vigente** | Es válida para exigir que se cumpla o se interprete, o pedir algo que el convenio no trata |
-| __Sin respetar el procedimiento__ | Por ejemplo, sin preaviso | No todo defecto la vuelve ilegal |
+Cuatro motivos pueden hacer ilícita una huelga. Todos tienen su matiz, y es lo que suele preguntarse:
+- __Política:__ es ilícita si **no tiene nada que ver** con el interés profesional. Es válida si protesta contra medidas que afectan a los trabajadores, como un recorte de las pensiones.
+- __De solidaridad:__ es ilícita si apoya a otros y **no afecta en nada** a quienes la hacen. Es válida si les afecta, aunque sea de forma indirecta.
+- __Novatoria:__ es ilícita si quiere **cambiar el convenio vigente** («novar» es cambiar). Es válida para exigir que se cumpla, para que se interprete o para pedir algo que el convenio no trata.
+- __Sin respetar el procedimiento:__ por ejemplo, sin preaviso. Pero no cualquier defecto la vuelve ilegal.
+
+Sobre el convenio:
 - **Al terminar la vigencia pactada** del convenio, acaba el deber de paz: ya se puede hacer huelga para negociar otro, aunque sus condiciones se sigan aplicando un tiempo.
 **También es lícita durante el convenio** si la empresa lo ha **incumplido** o si las circunstancias han cambiado de forma radical.
 ### Huelgas abusivas
-| Tipo | En qué consiste | ¿Quién prueba? |
-| __Rotatoria__ | Paran por turnos distintos grupos | Se presume abusiva: deben defenderse los **trabajadores** |
-| __Estratégica__ | Para solo un sector clave que bloquea todo | Igual |
-| __De celo o reglamento__ | No paran: cumplen las normas con lentitud extrema | Igual |
-| __Intermitente__ | Alterna paros y trabajo | Se presume lícita: debe probar el abuso la __empresa__ |
+Son legales por su motivo, pero hacen un daño exagerado por **la forma de parar**:
+- __Rotatoria:__ paran por turnos distintos grupos. Hoy una sección, mañana otra: la empresa no arranca nunca, pero cada persona pierde poco salario.
+- __Estratégica:__ para solo **un sector clave** que bloquea todo lo demás, como el personal de la centralita eléctrica de la fábrica.
+- __De celo o reglamento:__ nadie para. Cumplen las normas con una lentitud extrema.
+- __Intermitente:__ se alternan ratos de paro y ratos de trabajo.
+
+¿Quién tiene que probar? Las tres primeras **se presumen abusivas**, y son los **trabajadores** quienes deben defenderse. La intermitente **se presume lícita**, y es la __empresa__ quien debe probar el abuso.
 Es abusiva si el daño es **grave**, **desproporcionado** y **buscado**. Toda huelga causa daño: eso no basta.
 ~ Ilícitas: __PoSoNo__, __po__lítica, __so__lidaridad y __no__vatoria, siempre con sus matices. En las abusivas, solo la __intermitente__ se presume lícita.
 
@@ -344,15 +337,20 @@ Es abusiva si el daño es **grave**, **desproporcionado** y **buscado**. Toda hu
 ? ¿Puede el Gobierno terminar una huelga con un arbitraje obligatorio cuando quiera? :: No. Es excepcional: exige un árbitro imparcial, una huelga larga o de consecuencias graves y un perjuicio serio para la economía.
 
 ## 5.3.5 | Efectos para quien participa | 3 | PEC 4
-| Aspecto | Qué ocurre en una huelga **legal** |
-| __Contrato__ | Se **suspende**, no se extingue |
-| __Salario__ | **No se cobra** por el tiempo de huelga, tampoco la parte proporcional de pagas extra y descanso semanal |
-| __Vacaciones__ | **No se reducen** |
-| __Festivos__ | Solo se pierden si coinciden con la huelga |
-| __Antigüedad__ | **Sigue contando** |
-| __Seguridad Social__ | **Alta especial**, sin cotizar |
-| __Desempleo o baja__ | No se cobran, salvo que empezaran __antes__ |
-| __Despido o sanción por la huelga__ | **Nulos** |
+En una huelga **legal** el contrato queda en pausa: no se trabaja y no se cobra, pero sigue vivo.
+
+__Lo que se pierde:__
+- __El salario__ del tiempo de huelga, con su parte de pagas extra y de descanso semanal.
+- __Los festivos__, solo si coinciden con la huelga.
+- __El paro o la baja médica:__ no se cobran, salvo que empezaran __antes__ de la huelga.
+
+__Lo que se conserva:__
+- __El puesto:__ el contrato se **suspende**, no se extingue.
+- __Las vacaciones__, que **no se reducen**.
+- __La antigüedad__, que **sigue contando**.
+- __La Seguridad Social:__ la persona queda en **alta especial**, aunque sin cotizar.
+
+Un despido o una sanción por hacer huelga legal son **nulos**.
 - Sumarse no exige ningún trámite. Si alguien no acude, se entiende que participa; si no era así, le toca probarlo.
 - La empresa solo descuenta a quien __participó__. No puede descontar a todos ni usar la lista de afiliados.
 - **Tampoco puede castigar a todos** por lo que hizo un grupo. Cada responsabilidad es __individual__ y debe probarse.
@@ -372,11 +370,9 @@ __No equivale a la huelga.__ La huelga equilibra a la parte débil. El cierre da
 ### Cómo se hace
 - Se comunica a la autoridad laboral en **12 horas desde el cierre**. **No hace falta autorización previa**.
 - Dura **lo imprescindible**. Si la autoridad ordena reabrir, la empresa debe obedecer.
-| | Cierre **legal** | Cierre **ilegal** |
-| Contrato | Suspendido | La empresa incumple |
-| Salario | No se paga | **Debe pagar** todo el periodo |
-| Cotización | Suspendida | **Debe cotizar** |
-| Sanción | No | Posible sanción administrativa |
+### Consecuencias
+- __Si el cierre es legal:__ el contrato queda **suspendido**. No se paga salario ni se cotiza mientras dura.
+- __Si el cierre es ilegal:__ la empresa está incumpliendo. **Debe pagar** los salarios y **cotizar** por todo el periodo, y puede recibir una sanción administrativa.
 ! Que la huelga sea **ilegal** no permite cerrar automáticamente. Tiene que darse uno de los tres casos.
 > Una empresa cierra una semana «para que aprendan», después de una huelga pacífica. Es un cierre __ofensivo__ e ilegal: debe pagar salarios y cotizaciones.
 ~ El cierre legal necesita __VOI__: __v__iolencia, __o__cupación o __i__rregularidades graves. Y aviso en __12 horas__.

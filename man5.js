@@ -2,16 +2,16 @@ MAN[5]=String.raw`
 # 0 | El mapa: empieza por aquí
 ## Visión general | Qué solución toca en cada caso | 3
 Cuando alguien no puede pagar a todos, se evita que cobre solo el más rápido. Todos entran en un procedimiento **ordenado e igualitario** (par conditio creditorum). Si la empresa es viable, se intenta salvar; si no lo es, se liquida de forma ordenada.
-| Situación | Vía |
-| Problemas que se prevén, pero la empresa es viable | **Preconcurso:** negociar un plan de reestructuración |
-| No puede pagar y no es microempresa | **Concurso de acreedores** |
-| __Microempresa__ (menos de 10 trabajadores y poca cifra) | **Procedimiento especial**, no el concurso ordinario |
-| Persona física de __buena fe__ que no puede pagar lo que queda | **Exoneración** (segunda oportunidad) |
+Qué camino toca según la situación:
+- __La empresa aún paga, pero ve venir problemas.__ Si el negocio es viable, usa el **preconcurso**: negocia con sus acreedores un plan de reestructuración antes de que sea tarde.
+- __No puede pagar y no es una microempresa.__ Va al **concurso de acreedores**, ante el juez.
+- __No puede pagar y es una microempresa__ (menos de 10 trabajadores y cifras pequeñas). Tiene su propio **procedimiento especial**, más sencillo, y no el concurso ordinario.
+- __Es una persona física de buena fe y le quedan deudas que no puede pagar.__ Puede pedir la **exoneración**, conocida como segunda oportunidad: el juez le perdona buena parte de lo que falta.
 ### Los tres estados de insolvencia
-| Estado | Definición | ¿Qué se puede o debe hacer? |
-| __Probable__ | Es previsible que no pueda pagar lo que venza en **2 años** sin un plan | Preconcurso. Todavía no concurso |
-| __Inminente__ | Prevé no poder pagar en los próximos **3 meses** | **Puede** pedir concurso |
-| __Actual__ | **Ya no puede** cumplir regularmente lo exigible | **Debe** pedirlo en **2 meses** |
+Insolvencia no es deber mucho: es **no poder pagar**. Hay tres estados según lo cerca que esté ese momento:
+- __Probable:__ hoy paga, pero es previsible que no pueda cumplir lo que venza en los próximos **2 años** si no hace un plan. Puede usar el preconcurso; todavía no el concurso.
+- __Inminente:__ hoy paga, pero prevé que no podrá en los próximos **3 meses**. **Puede** pedir el concurso, sin estar obligado.
+- __Actual:__ **ya no puede** pagar con regularidad lo que vence. **Debe** pedirlo en **2 meses**.
 La norma es el texto refundido de la Ley Concursal (TRLC), muy reformado por la Ley 16/2022.
 + Empieza por comprobar el tamaño de la empresa y su estado de insolvencia. De eso depende el resto.
 ~ Un semáforo. Verde, __2 años__: probable, negocia. Ámbar, __3 meses__: inminente, puedes pedirlo. Rojo, __hoy__: actual, tienes __2 meses__ para pedirlo.
@@ -22,10 +22,11 @@ La norma es el texto refundido de la Ley Concursal (TRLC), muy reformado por la 
 = Concurso de acreedores: procedimiento ante el **juez de lo mercantil** que reúne el patrimonio y las deudas de un deudor insolvente para llegar a un convenio o liquidar.
 - __Requisito objetivo:__ insolvencia **actual o inminente**. Deber mucho dinero no basta; hay que **no poder pagar** con regularidad.
 - **Requisito subjetivo:** cualquier persona física o jurídica, empresaria o no. No, las administraciones públicas.
-| | Concurso **voluntario** | Concurso **necesario** |
-| Quién lo pide | El **deudor** | Un **acreedor** |
-| Insolvencia | Actual o inminente | Actual |
-| Administración de los bienes (regla general; el juez puede cambiarla de forma motivada) | El deudor sigue, **intervenido** | El deudor queda __suspendido__ y le sustituye la administración concursal |
+Según quién lo pide, el concurso tiene dos nombres. Eso cambia quién maneja la empresa después:
+- __Voluntario:__ lo pide el propio **deudor**, con insolvencia actual o inminente. Como ha dado la cara, sigue al frente, pero **intervenido**: necesita el visto bueno de la administración concursal para pagar o vender.
+- __Necesario:__ lo pide un **acreedor**, y solo si la insolvencia es actual. El deudor queda **suspendido**: la administración concursal le sustituye y decide en su lugar.
+
+Es la regla general; el juez puede cambiarla si lo razona. Además:
 - __Plazo del deudor:__ **2 meses** desde que conoció **o debió conocer** su insolvencia actual.
 - __Documentos:__ memoria, inventario, lista de acreedores, plantilla y contabilidad.
 ### Qué debe demostrar el acreedor
@@ -48,16 +49,19 @@ El juez dicta un **auto** que dice si el concurso es voluntario o necesario, qu�
 ? ¿Qué se le exige a quien compra una unidad productiva con una oferta presentada junto a la solicitud de concurso? :: Mantener la actividad al menos tres años. Además, otros interesados pueden ofrecer más.
 
 ## 1.2 | Qué cambia al declararse el concurso | 3 | PEC 3
-| Afecta a | Efecto |
-| __El deudor__ | Sigue con su __actividad__, pero intervenido o suspendido. Debe colaborar |
-| __Actos sin autorización__ | La administración concursal puede confirmarlos o pedir su **anulación** |
-| __Demandas nuevas__ | Las patrimoniales van al **juez del concurso**. Los juicios declarativos ya empezados suelen seguir |
-| __Embargos y ejecuciones__ | **No se inician** nuevas y las empezadas se **suspenden** |
-| __Hipotecas y prendas__ | Si el bien es **necesario** para la actividad, no se ejecutan durante **1 año** como máximo |
-| __Intereses__ | Se **suspenden**, salvo los de salarios y los garantizados con bien concreto (hasta el valor de la garantía) |
-| __Compensar deudas__ | Prohibido, salvo que ya se cumplieran los requisitos __antes__ del concurso |
-| __Contratos__ | **Continúan**. El concurso no los termina. Si las dos partes tienen algo pendiente, lo que deba el concursado se paga **contra la masa**. Pueden resolverse en interés del concurso |
-| __Administradores de la sociedad__ | El juez puede reducir o quitar su sueldo, y **embargar sus bienes** por precaución si parece que serán condenados |
+### Qué le pasa al deudor y a su empresa
+- __La actividad sigue.__ El deudor continúa intervenido o suspendido y debe colaborar.
+- __Si hace algo sin autorización,__ la administración concursal puede confirmarlo o pedir que se **anule**.
+- __Los administradores de la sociedad__ pueden ver reducido o suprimido su sueldo. Si parece que serán condenados, el juez puede **embargar sus bienes** por precaución.
+### Qué les pasa a los acreedores
+- __Demandas nuevas:__ las que afectan al patrimonio van todas al **juez del concurso**. Los juicios declarativos que ya habían empezado suelen seguir donde estaban.
+- __Embargos y ejecuciones:__ **no se inician** nuevos, y los empezados se **suspenden**. Así nadie cobra antes que los demás.
+- __Hipotecas y prendas:__ si el bien es **necesario** para trabajar, como la nave de la fábrica, no se puede ejecutar durante **1 año** como máximo.
+- __Intereses:__ las deudas **dejan de generar intereses**. Se salvan los salarios y los créditos con garantía sobre un bien, hasta el valor de esa garantía.
+- __Compensar deudas:__ si tú me debes 100 y yo te debo 60, ya **no podemos** cruzarlas y pagar solo 40. Solo vale si los requisitos se cumplían __antes__ del concurso.
+### Qué les pasa a los contratos
+**Continúan.** El concurso no los termina por sí solo. Si a las dos partes les queda algo por hacer, lo que deba el concursado se paga **contra la masa**, es decir, antes que las deudas antiguas. El juez puede resolver un contrato si conviene al concurso.
+> El casero de una tienda en concurso no puede echarla solo por estar en concurso. El alquiler de los meses siguientes se paga contra la masa.
 ! El concurso **no cierra la empresa**. La actividad continúa salvo que el juez decida otra cosa.
 ! Los **avalistas y deudores solidarios** no están protegidos: el acreedor puede reclamarles.
 ! Tras el concurso, el deudor **no puede pagar por su cuenta una deuda antigua**, aunque el proveedor insista. Rompería la igualdad y el acto sería anulable.
@@ -71,12 +75,10 @@ El juez dicta un **auto** que dice si el concurso es voluntario o necesario, qu�
 - **No se puede vender ni gravar** sin permiso del juez hasta el convenio o la liquidación. Excepciones: lo necesario para seguir la actividad, pagar gastos del concurso o ventas de bienes no necesarios por su valor de inventario.
 = Reducción de la masa activa: se devuelven a sus dueños los bienes ajenos que tenía el deudor.
 = Reintegración de la masa activa: se recuperan bienes que salieron de forma **perjudicial** en los **2 años** anteriores a la solicitud. **No hace falta fraude**, basta el perjuicio.
-| Acto | ¿Se presume el perjuicio? |
-| **Regalo** o acto gratuito | Siempre, sin prueba en contra |
-| __Pagar antes de tiempo__ una deuda que vencía después del concurso | Siempre, sin prueba en contra. Si tenía garantía real, cabe prueba en contra |
-| Venta a **persona vinculada** (familia, socio importante, grupo) | Sí, salvo prueba en contra |
-| Dar una **garantía** por una deuda antigua | Sí, salvo prueba en contra |
-| Otros actos | Hay que probarlo |
+¿Quién tiene que probar que el acto perjudicó a los acreedores? Depende de lo sospechoso que sea:
+- __Se da por hecho y no se admite prueba en contra:__ los **regalos** y otros actos gratuitos, y **pagar antes de tiempo** una deuda que vencía después del concurso. En este segundo caso, si la deuda tenía garantía real, sí cabe prueba en contra.
+- __Se da por hecho, pero se puede demostrar lo contrario:__ vender algo a una **persona vinculada** (familia, socio importante, empresa del grupo) o dar una **garantía** nueva por una deuda antigua.
+- __Hay que probarlo:__ cualquier otro acto, como vender una máquina a un desconocido demasiado barata.
 > Una sociedad cede gratis una furgoneta al hermano del administrador 14 meses antes del concurso. La administración concursal puede pedir la rescisión: es gratuito, está dentro de los dos años y el perjuicio se presume.
 = Unidad productiva: conjunto de medios organizados para una actividad económica, como una fábrica o una línea de negocio.
 ### Venta de la empresa o de una parte (unidad productiva)
@@ -150,10 +152,10 @@ __Orden para pagar:__
 - Debe llevar un **plan de pagos** y un **plan de viabilidad**. La administración concursal lo evalúa.
 - **No puede** cambiar la cuantía o clase de los créditos ni ser una liquidación total encubierta.
 ### Mayorías
-| Contenido | Pasivo ordinario a favor |
-| Pago íntegro en 3 años como máximo, o pago inmediato de los vencidos con quita inferior al 20 % | **Más a favor que en contra** |
-| Quita de hasta el __50 %__ o espera de hasta __5 años__ | **Más del 50 %** |
-| Más quita o más espera | **65 %** |
+Solo cuenta el **pasivo ordinario**. Cuanto más se pide a los acreedores, más apoyo hace falta:
+- __Se les pide poco__ (cobrarlo todo en 3 años como máximo, o cobrar ya lo vencido con una quita inferior al 20 %): basta con **más a favor que en contra**.
+- __Se les pide un esfuerzo medio__ (quita de hasta el __50 %__ o espera de hasta __5 años__): **más del 50 %** a favor.
+- __Se les pide mucho__ (más quita o más espera): **65 %** a favor.
 Las adhesiones se hacen por escrito, sin condiciones, en los **2 meses** siguientes a admitirse la propuesta. Una vez admitida, la propuesta **no se puede cambiar**.
 - Puede ofrecer **alternativas** para elegir: por ejemplo, cobrar menos y antes, o todo y más tarde.
 - Quien no se adhirió puede __oponerse__ ante el juez por motivos legales o porque el plan no es viable.
@@ -177,13 +179,19 @@ Las adhesiones se hacen por escrito, sin condiciones, en los **2 meses** siguien
 # 7 y 8 | Responsabilidad y final
 ## 7 | Calificación: fortuito o culpable | 3 | PEC 3
 Se analiza si la insolvencia se __creó o agravó__ con dolo o culpa grave.
-| Culpable en todo caso | Se presume culpable, salvo prueba en contra |
-| Ocultar bienes o impedir embargos | No pedir el concurso __en plazo__ |
-| Sacar bienes con fraude en los 2 años anteriores | No __colaborar__ |
-| Simular una situación económica falsa | No **formular, auditar o depositar** cuentas en alguno de los tres últimos ejercicios |
-| Contabilidad inexistente o con irregularidad relevante | |
-| Documentos falsos o con inexactitud grave | |
-| Incumplir el convenio por causa imputable | |
+### Es culpable en todo caso
+La ley considera estas conductas tan graves que no admite excusas:
+- Ocultar bienes o impedir embargos.
+- Sacar bienes con fraude en los **2 años** anteriores.
+- Aparentar una situación económica que no es la real.
+- No llevar contabilidad, llevar una doble o tener irregularidades importantes.
+- Presentar documentos falsos o con errores graves.
+- Incumplir el convenio por culpa propia.
+### Se presume culpable, pero puede defenderse
+Aquí el deudor puede demostrar que su conducta no creó ni agravó la insolvencia:
+- No pedir el concurso **en plazo** (los dos meses).
+- No **colaborar** con el juez o con la administración concursal.
+- No **formular, auditar o depositar** las cuentas en alguno de los tres últimos ejercicios.
 ### Consecuencias
 La sentencia puede:
 1. Señalar a las **personas afectadas**, por ejemplo administradores de hecho o de derecho.
@@ -208,14 +216,15 @@ __Dos vías:__
 - Quien fue condenado por ciertos delitos económicos o sancionado por infracciones muy graves en los **10 años** anteriores.
 - Quien no colaboró, mintió o se endeudó de forma **temeraria**.
 ### Deudas que NO se perdonan
-| Deuda | Detalle |
-| __Alimentos__ | A hijos u otros familiares |
-| __Daños__ a personas, accidentes de trabajo y responsabilidad por delito | |
-| __Salarios__ de los últimos __60 días__ | Si no los pagó el Fogasa |
-| __Hacienda y Seguridad Social__ | Solo se perdona una parte, hasta **10.000 €** cada una: los primeros 5.000 enteros y la mitad de lo que siga |
-| __Multas__ penales y administrativas muy graves | |
-| __Costas__ del trámite de exoneración | |
-| __Hipoteca__ y otras garantías reales | Hasta el valor del bien |
+- __Alimentos:__ la pensión de los hijos u otros familiares.
+- __Daños a personas:__ indemnizaciones por lesiones o muerte, por accidentes de trabajo y por delitos.
+- __Salarios:__ los de los últimos **60 días**, si no los pagó el Fogasa.
+- __Hacienda y Seguridad Social:__ solo se perdona una parte, hasta **10.000 €** cada una. Son los primeros 5.000 € enteros y la mitad de lo que siga. Si debes 9.000 € a Hacienda, se perdonan 7.000 €.
+- __Multas:__ las penales y las administrativas muy graves.
+- __Costas:__ los gastos del propio trámite de exoneración.
+- __Hipoteca y otras garantías reales:__ hasta el valor del bien. Si debes 120.000 € y la garantía cubre 90.000 €, solo pueden perdonarse los 30.000 € que quedan sin cubrir.
+
+Después de conseguirla:
 - __Revocación:__ durante **3 años**, si ocultó bienes, mejoró mucho por herencia, donación o juego, o fue condenado.
 - __Repetir:__ tras 2 años si hubo plan de pagos, o 5 si hubo liquidación. La segunda vez no se perdona crédito público.
 - __Si incumple el plan de pagos__, se revoca la exoneración provisional y se liquidan sus bienes.
@@ -243,9 +252,9 @@ __Efectos de comunicar que se negocia:__
 - __Mayoría en cada clase:__ más de **dos tercios** del pasivo; con garantía real, **tres cuartos**.
 ### Homologación judicial
 Hace falta para **obligar a quienes votaron en contra** o a los socios, resolver contratos o proteger la financiación nueva.
-| Plan | Cuándo se aprueba |
-| **Consensual** | Lo aceptan __todas__ las clases |
-| **No consensual** | Lo acepta la mayoría de las clases, con al menos una privilegiada; o una clase que hubiera cobrado algo según el valor de la empresa en marcha |
+¿Cuándo aprueba el juez el plan?
+- **Plan consensual:** lo han aceptado **todas** las clases de acreedores.
+- **Plan no consensual:** alguna clase ha votado en contra, y aun así se le impone. Basta una de estas dos cosas: que lo acepte **la mayoría de las clases** y al menos una sea privilegiada, o que lo acepte **una sola clase que habría cobrado algo** según el valor de la empresa en marcha.
 Tras homologar un plan, hay que esperar **1 año** para pedir otra homologación. Los perjudicados pueden **impugnarla**; si ganan, en general el plan deja de afectarles a ellos, pero sigue para los demás.
 __Frenos al abuso:__ el acreedor no puede quedar **peor que en una liquidación**. En los no consensuales, los socios o acreedores de peor rango no pueden cobrar por delante de otra clase perjudicada.
 | | Plan de reestructuración | Convenio |
@@ -261,11 +270,11 @@ Es el «concurso» obligatorio para ellas: más rápido, electrónico y con **fo
 - Procede en insolvencia probable, inminente o actual. Si es actual, debe pedirse en **2 meses**.
 - El deudor __conserva__ la administración, con límites. Necesita abogado y procurador.
 - La negociación previa dura **3 meses, sin prórroga**.
-| | Continuación | Liquidación |
-| Para qué | Seguir con un plan de quitas o esperas | Vender los bienes o la empresa |
-| Plazo | El plan se presenta con la solicitud o en **10 días** | Plan en **20 días hábiles** y ejecución en **3 meses** más uno |
-| Votación | Por clases. La **abstención cuenta a favor**. Mayoría del pasivo, o dos tercios si hay garantía real | No hay |
-| Si falla | Pasa a liquidación si hay insolvencia **actual** | La persona física puede pedir la exoneración |
+Tiene dos caminos:
+- __Continuación:__ el negocio **sigue** con un plan de quitas o esperas. El plan se presenta con la solicitud o en **10 días**. Se vota por clases y hace falta la mayoría del pasivo, o dos tercios si hay garantía real. Atención: **quien no vota cuenta a favor**. Si el plan falla y la insolvencia es **actual**, se pasa a liquidación.
+- __Liquidación:__ se **venden** los bienes o la empresa entera. El plan se hace en **20 días hábiles** y se ejecuta en **3 meses** más uno. No se vota. Si es una persona física, después puede pedir la exoneración.
+
+Otras reglas:
 - Si nadie pide la homologación en **10 días**, el plan aprobado se considera homologado, con excepciones: por ejemplo, si incluye créditos públicos.
 - Si el **85 %** o más de los créditos son públicos, va directamente a liquidación.
 - La **calificación abreviada** solo se abre si la pide alguien legitimado, como acreedores con el 10 % del pasivo.

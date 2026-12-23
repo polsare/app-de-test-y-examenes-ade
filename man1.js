@@ -5,9 +5,11 @@ MAN[1]=String.raw`
 ## 1.1 a 1.3 | Qué es el derecho y tipos de normas | 1
 = Derecho objetivo: conjunto ordenado de normas que regulan las relaciones entre las personas y que se pueden imponer por la fuerza (por ejemplo, el Código Civil).
 = Derecho subjetivo: facultad de una persona para actuar sobre una cosa o exigir a otra una conducta (por ejemplo, el derecho a cobrar el precio del coche que vendes).
-| Rama | Qué regula | Ejemplos |
-| Derecho público | Los poderes públicos y su relación con los particulares | Fiscal, administrativo, penal, procesal |
-| Derecho privado | Las relaciones de los particulares entre sí | Civil, **mercantil**, internacional privado |
+El derecho se divide en dos grandes ramas:
+- **Derecho público:** regula los poderes públicos y su relación con las personas. Una de las partes manda. Por ejemplo, Hacienda te cobra un impuesto (fiscal) o el ayuntamiento te deniega una licencia (administrativo). También son públicos el penal y el procesal.
+- **Derecho privado:** regula las relaciones entre particulares, que están en pie de igualdad. Por ejemplo, dos hermanos se reparten una herencia (civil) o una tienda compra a un mayorista (**mercantil**).
+
+También hay normas de dos tipos según se puedan cambiar o no:
 - **Norma imperativa:** se aplica siempre, aunque las partes pacten otra cosa. Pista: «es nulo el pacto en contrario».
 - **Norma dispositiva:** solo se aplica si las partes no han pactado nada. Pista: «salvo pacto en contrario».
 + Esta diferencia resuelve muchos casos: antes de decir si vale una cláusula, pregúntate si la norma permite pactar otra cosa.
@@ -16,16 +18,19 @@ MAN[1]=String.raw`
 ## 1.4 | Las fuentes del derecho y su jerarquía | 3 | PEC 1
 = Fuente en sentido formal: la forma en que se manifiesta la norma (ley, decreto, costumbre…). En sentido material, son las fuerzas que la crean (Estado, comunidades autónomas, sociedad).
 Según el __art. 1.1 CC__, las fuentes son **la ley, la costumbre y los principios generales del derecho**. «Ley» se entiende en sentido amplio: también incluye la Constitución, los tratados y el derecho de la UE. Una norma inferior __no puede contradecir__ a una superior.
-| Fuente | Quién la crea | Clave |
-| __Constitución__ | Poder constituyente | Norma suprema. Reforma con mayorías especiales (arts. 166 a 169 CE). La vigila el Tribunal Constitucional |
-| __Tratados internacionales__ | España, al ratificarlos | Integran el derecho interno cuando se publican (art. 96 CE). Están por encima de la ley ordinaria y no pueden contradecir la Constitución |
-| __Ley orgánica__ | Cortes Generales, con **mayoría absoluta** del Congreso | Derechos fundamentales, estatutos de autonomía y régimen electoral (art. 81 CE) |
-| __Ley ordinaria__ | Cortes Generales o parlamentos autonómicos, por mayoría simple | Las demás materias |
-| __Decreto legislativo__ | Gobierno, por **delegación** previa de las Cortes | Rango de ley. Sirve sobre todo para refundir textos dispersos, como la ley de consumidores (RDLeg. 1/2007) |
-| __Decreto ley__ | Gobierno, por **urgencia** y sin encargo previo | Rango de ley. Necesita convalidación posterior (art. 86 CE: el Congreso, en 30 días) |
-| __Reglamento__ (decretos y órdenes ministeriales) | Gobierno y Administración | **Sin rango de ley**. Desarrolla una ley y no puede contradecirla |
-| __Costumbre__ | La práctica social | Conducta reiterada que se considera obligatoria (**opinio iuris**). En el comercio se llama **uso de comercio**. Quien la alega debe probarla, salvo que sea muy conocida |
-| __Principios generales__ | Convicciones básicas del sistema | Solo se aplican si no hay ley ni costumbre: buena fe, prohibición del abuso del derecho o del enriquecimiento injusto |
+De más a menos fuerza:
+1. __Constitución.__ Es la norma suprema y todas las demás tienen que respetarla. El **Tribunal Constitucional** anula las leyes que la contradicen. Para reformarla hacen falta mayorías más altas que para una ley normal (arts. 166 a 169 CE).
+2. __Tratados internacionales.__ Acuerdos de España con otros países. Obligan aquí **desde que se publican** (art. 96 CE). Si una ley española dice lo contrario, se aplica el tratado, pero un tratado no puede contradecir la Constitución.
+3. __Leyes y normas con rango de ley.__ Son cuatro y valen lo mismo entre ellas. Cambia quién las hace y para qué.
+4. __Reglamentos__ (decretos y órdenes ministeriales). Los dicta el Gobierno o la Administración para explicar cómo se aplica una ley. **No tienen rango de ley** y no pueden contradecirla.
+### Las cuatro normas con rango de ley
+- __Ley orgánica.__ La aprueban las Cortes con **mayoría absoluta** del Congreso, es decir, más de la mitad de todos los diputados. Se reserva para lo más delicado: derechos fundamentales, estatutos de autonomía y régimen electoral (art. 81 CE).
+- __Ley ordinaria.__ La aprueban las Cortes o un parlamento autonómico por mayoría simple: más votos a favor que en contra. Sirve para todo lo demás.
+- __Decreto legislativo.__ Lo escribe el Gobierno porque las Cortes **se lo encargan antes** (delegación). Casi siempre es para reunir en un solo texto normas que estaban repartidas, lo que se llama refundir. Así nació la ley de consumidores (RDLeg. 1/2007).
+- __Decreto ley.__ Lo aprueba el Gobierno por **urgencia**, sin encargo previo. Vale desde el principio, pero el Congreso tiene **30 días** para confirmarlo (convalidación) o tumbarlo (art. 86 CE).
+### Si no hay ley que resuelva el caso
+- __Costumbre.__ Lo que se hace siempre en un sector porque se considera obligatorio (**opinio iuris**), no por simple hábito. Por ejemplo, que en una lonja el trato quede cerrado de palabra. En el comercio se llama **uso de comercio**. Quien la alega debe probarla, salvo que sea muy conocida.
+- __Principios generales.__ Ideas básicas de justicia del sistema: actuar de **buena fe**, no abusar de un derecho o no enriquecerse a costa de otro sin causa. Se usan cuando no hay ley ni costumbre.
 ! La **jurisprudencia no es fuente del derecho** en España. Los jueces interpretan y aplican, no crean normas. La doctrina reiterada del Tribunal Supremo __complementa__ el ordenamiento (art. 1.6 CC) y orienta a los tribunales inferiores. En los países de common law, el precedente judicial sí es fuente.
 > En una sociedad limitada se aplican a la vez la Constitución (libertad de empresa), la Ley de Sociedades de Capital (que es un decreto legislativo), el Reglamento del Registro Mercantil y, como pacto entre socios, los estatutos.
 ### La constitución económica
@@ -48,11 +53,11 @@ Según el __art. 1.1 CC__, las fuentes son **la ley, la costumbre y los principi
 - **Acuerdos internacionales** con otros países: de asociación, de cooperación y comerciales.
 - **Principios generales:** derechos fundamentales, proporcionalidad, buena fe y confianza legítima.
 - Las __competencias__ de la UE son **exclusivas** (solo actúa ella), **compartidas** con los Estados o **de apoyo** a lo que ellos hacen.
-| Acto (art. 288 TFUE) | ¿Obliga? | Cómo se aplica |
-| __Reglamento__ | Sí, en todos sus elementos | Alcance general. **Directamente aplicable** en todos los Estados, sin ley nacional. Entra en vigor en la fecha que fija o a los 20 días de publicarse |
-| __Directiva__ | Sí, **en cuanto al resultado** | Se dirige a los Estados, que eligen forma y medios. Necesita **transposición** dentro de plazo |
-| __Decisión__ | Sí, en todos sus elementos | Solo para sus destinatarios, si los señala |
-| __Recomendación y dictamen__ | No | Orientan |
+Los actos que dictan las instituciones están en el art. 288 TFUE:
+- __Reglamento.__ Es como una ley para toda la UE. Obliga entero y es **directamente aplicable**: ningún país tiene que aprobar nada para que valga. Ejemplo: el Reglamento de Protección de Datos. Entra en vigor en la fecha que fija o a los 20 días de publicarse.
+- __Directiva.__ Obliga a los Estados a conseguir un **resultado** y deja que cada uno elija cómo. Cada país debe aprobar su propia norma dentro de un plazo, lo que se llama **transposición**. Ejemplo: los 14 días para devolver una compra por internet vienen de una directiva que España llevó a su ley de consumidores.
+- __Decisión.__ Obliga entera, pero **solo a su destinatario**, si lo señala. Ejemplo: la Comisión multa a una empresa concreta.
+- __Recomendación y dictamen.__ Orientan, pero **no obligan**.
 Dentro del derecho derivado hay un orden: **actos legislativos** (Parlamento y Consejo), **actos delegados** (la Comisión completa detalles no esenciales) y **actos de ejecución** (fijan condiciones uniformes de aplicación).
 ! En la UE la **costumbre no es fuente** en sentido estricto. En España sí lo es.
 ~ __Re-Di-De__. El __re__glamento __re__ge directamente. La __di__rectiva __di__ce la meta y cada Estado elige el camino. La __de__cisión va a su __de__stinatario.
@@ -92,9 +97,9 @@ El Código de Comercio habla de «comerciante» (art. 1), un término anticuado.
 - __Actividad económica:__ con criterios económicos. **No exige ánimo de lucro**: una fundación o una asociación puede ser empresaria.
 - __Organización__ de medios dirigida __al mercado__, no al consumo propio. Basta con tener un solo cliente.
 - **En nombre propio:** es empresario quien soporta las consecuencias, aunque gestione otro. Por eso el administrador no es el empresario: lo es la sociedad.
-| Clase | Quién es | Requisito |
-| __Empresario individual__ | Persona física | Capacidad legal y ejercicio habitual en nombre propio |
-| __Empresario social__ | Sociedad, y también otras personas jurídicas (fundaciones, asociaciones) | S.A. y S.L. son mercantiles **por su forma**, sea cual sea su objeto |
+Hay dos clases de empresario:
+- __Empresario individual:__ una **persona física** con capacidad legal que ejerce el negocio de forma habitual y en su propio nombre. Por ejemplo, quien lleva su frutería como autónomo.
+- __Empresario social:__ una **persona jurídica**. El empresario es la sociedad, no sus socios. La S.A. y la S.L. son mercantiles **por su forma**, hagan lo que hagan: una S.L. que gestiona una guardería es empresaria. También pueden serlo una fundación o una asociación.
 ### Emprendedor no es lo mismo que empresario
 La Ley 14/2013 llama **emprendedor** a quien desarrolla una actividad económica, **empresarial o profesional**, sea persona física o jurídica. Es un concepto más amplio: incluye a los profesionales liberales y a quien no actúa en nombre propio.
 ### ¿Es empresario? Cinco casos típicos
@@ -119,9 +124,9 @@ La Ley 14/2013 llama **emprendedor** a quien desarrolla una actividad económica
 
 ## 4.3.2 | Deberes del empresario: contabilidad | 3 | PEC 1
 __Todo empresario__, también el individual, debe llevar una contabilidad ordenada (art. 25 CCom). Interesa a socios, acreedores, trabajadores y Hacienda, pero es **secreta**, salvo los casos que marca la ley (art. 32 CCom).
-| Libros obligatorios | Qué recogen |
-| **Libro diario** | Las operaciones día a día. Se admiten anotaciones conjuntas de hasta tres meses |
-| **Libro de inventarios y cuentas anuales** | Balance inicial, balances de comprobación trimestrales, inventario de cierre y cuentas anuales |
+Hay dos libros obligatorios:
+- **Libro diario:** el relato del negocio, operación a operación. «Hoy compro harina por 300 €» se anota ese día. Se admiten anotaciones conjuntas de hasta tres meses.
+- **Libro de inventarios y cuentas anuales:** la foto del negocio en momentos concretos. Se abre con el balance inicial, recoge al menos cada tres meses un balance de comprobación (que las cuentas cuadran) y se cierra con el inventario final y las cuentas anuales.
 Requisitos formales:
 - __Legalizarlos__ en el Registro Mercantil en los cuatro meses siguientes al cierre, por vía telemática.
 - **Claridad:** por fechas, sin huecos, tachaduras ni raspaduras.
@@ -183,10 +188,11 @@ La persona física puede proteger su **vivienda habitual** frente a las deudas d
 - **No sirve** frente a deudas con Hacienda o la Seguridad Social, ni frente a deudas anteriores a la inscripción.
 ### Empresario casado
 Primero mira el régimen económico del matrimonio.
-| Bienes | Gananciales (**régimen vigente**) | Separación de bienes |
-| Propios del empresario | Responden | Responden |
-| Comunes | Responden __todos__, sin que el cónyuge pueda oponerse | No hay bienes comunes |
-| Privativos del cónyuge | Solo con su **consentimiento** | Solo con su **consentimiento** |
+En **gananciales**, lo que cualquiera de los dos gana durante el matrimonio es de ambos. En **separación de bienes**, cada uno tiene lo suyo y no hay bienes comunes. Con el régimen vigente:
+- __Bienes propios del empresario__ (los que tenía antes de casarse, o que heredó): **responden**.
+- __Bienes comunes__ (solo existen en gananciales): responden **todos**, y el cónyuge no puede oponerse.
+- __Bienes propios del cónyuge__ (se llaman privativos): solo responden si dio su **consentimiento**.
+> Ana debe 20.000 € de su frutería y está casada en gananciales. Pueden embargarle el piso que heredó y el coche que compró con su sueldo ya casada. No pueden tocar el apartamento que su cónyuge tenía desde antes de la boda, salvo que consintiera.
 ! Los dos manuales se contradicen. El manual 1 (2022) explica los arts. 6 a 12 CCom, donde el resto de bienes comunes necesitaba el consentimiento del cónyuge, que podía presumirse. El **manual 4, apartado 3.2.2**, aclara que la **Ley 16/2022 derogó** esos artículos y que ahora se aplican los arts. 1362, 1365 y 1367 CC. Usa el régimen vigente.
 + Orden para razonar: 1) ¿persona física o sociedad?; 2) si es persona física, art. 1911 CC; 3) ¿es ERL inscrito?; 4) ¿está casado y en qué régimen?
 ~ Empresario casado: __lo mío y lo nuestro, sí; lo tuyo, solo si firmas__.
@@ -199,10 +205,11 @@ Primero mira el régimen económico del matrimonio.
 - **Materiales e inmateriales:** maquinaria, locales, marcas, patentes, secretos y datos.
 - **Relaciones jurídicas:** alquiler del local, licencias, contratos.
 La empresa puede venderse, arrendarse o hipotecarse en conjunto. Vender la marca no es vender la empresa.
-| Concepto | ¿Tiene personalidad jurídica? | Quién responde |
-| __Establecimiento__ | No | El empresario. Es solo el lugar donde se ejerce |
-| __Sucursal__ | **No** | La empresa a la que pertenece |
-| __Filial__ | **Sí**, es otra sociedad | La propia filial, aunque la controle la matriz |
+### Tres palabras que se confunden con la empresa
+Una cadena italiana de ropa llega a España. Puede hacerlo de tres maneras:
+- __Establecimiento:__ alquila un local y vende. Es solo **un lugar**. Las deudas son de la cadena.
+- __Sucursal:__ abre una oficina en Madrid con cierta autonomía y un representante. Sigue siendo **la misma empresa**, sin personalidad propia. Si la sucursal no paga, responde la cadena italiana.
+- __Filial:__ funda una S.L. española y controla su capital. Es **otra persona jurídica**. Como regla, responde la filial con sus bienes y no la matriz italiana.
 ~ __Filial__ viene de «hijo» en latín: es otra persona, aunque dependa de su madre. La __sucursal__ es un brazo de la misma empresa.
 ? Una empresa francesa abre en Sevilla una sucursal y otra funda una filial. ¿Quién responde de las deudas en cada caso? :: En la sucursal, la propia empresa francesa, porque la sucursal no tiene personalidad jurídica. En la filial responde la filial, porque es otra sociedad.
 

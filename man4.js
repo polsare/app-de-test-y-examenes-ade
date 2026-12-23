@@ -27,13 +27,12 @@ Una __ley__ puede regular estos derechos, pero siempre debe respetar su contenid
 Nadie «es» consumidor siempre: se __actúa como__ consumidor en un contrato concreto.
 __Por qué se le protege:__ sabe menos del producto que el empresario (**asimetría de información**) y casi nunca puede negociar.
 ### Normas que debes reconocer
-| Tema | Idea clave |
-| __Información previa__ | Clara y completa antes de contratar |
-| __Cláusulas abusivas__ | No obligan al consumidor |
-| __Venta a distancia o fuera del establecimiento__ | Desistimiento de **14 días** |
-| __Productos defectuosos__ | Fabricante e importador responden **sin necesidad de culpa** si el producto es inseguro |
-| __Viajes combinados__ | Derechos mínimos cuando se juntan transporte, alojamiento u otros servicios |
-| __Crédito al consumo__ | Contrato por escrito, información de la TAE y desistimiento de 14 días |
+- __Información previa.__ Antes de firmar tienen que explicarte lo esencial de forma clara y completa: qué compras, el precio total y cómo se cancela.
+- __Cláusulas abusivas.__ Una cláusula que nadie negoció y que te perjudica mucho **no te obliga**. El resto del contrato sigue en pie si puede funcionar sin ella.
+- __Venta a distancia o fuera del establecimiento.__ Si compras por internet, por teléfono o en la puerta de tu casa, tienes **14 días** para devolverlo sin dar motivos. Se llama **desistimiento**.
+- __Productos defectuosos.__ Si un producto inseguro causa un daño, el fabricante y el importador responden **sin necesidad de culpa**. No hace falta probar que fueron descuidados, solo que el producto era defectuoso y causó el daño.
+- __Viajes combinados.__ Si te venden juntos, por ejemplo, el vuelo y el hotel, tienes derechos mínimos frente a quien lo organiza.
+- __Crédito al consumo.__ Si financias una compra, el contrato va por escrito y debe decir la **TAE**, el coste total del crédito al año. También puedes desistir en 14 días.
 > Un juguete cumple todas las normas técnicas, pero una pieza se suelta y ahoga a un niño. Es un producto defectuoso: lo decisivo es que no ofrecía la seguridad esperable.
 ~ No preguntes quién compra. Pregunta __para qué__.
 ? Una dentista compra una cafetera para su cocina y otra para la sala de espera de su clínica. ¿Es consumidora? :: En la primera compra, sí, porque es ajena a su profesión. En la segunda, no, porque la hace para su actividad profesional.
@@ -79,9 +78,10 @@ La transparencia se logra con:
 Además, la **propiedad industrial** anima a investigar: sin patente, cualquiera copiaría el invento sin haber pagado su coste.
 | | Defensa de la competencia (libre) | Competencia desleal (leal) |
 | Ley | Ley 15/2007 (LDC) | Ley 3/1991 (LCD) |
-| Qué protege | El **interés público** en que haya competencia | La **buena fe** al competir |
+| Qué protege | El **interés público** en que haya varias empresas compitiendo | Que se compita **de buena fe**, sin trampas |
+| Ejemplo | Tres fabricantes pactan subir el precio a la vez | Una marca copia el envase de otra |
 | Quién decide | **CNMC**, autoridad administrativa | **Jueces** |
-| Resultado típico | **Multa** y orden de cesar | Cesación, rectificación, indemnización |
+| Resultado típico | **Multa** y orden de dejar de hacerlo | Dejar de hacerlo, rectificar e indemnizar al perjudicado |
 ~ Competencia __libre__: la vigila la __CNMC__. Competencia __leal__: la juzga un __juez__.
 ? ¿En qué se distinguen una multa de la CNMC a un cártel y una demanda por imitar un envase? :: El cártel daña la libre competencia y lo persigue la autoridad administrativa por interés público. La imitación desleal rompe la buena fe al competir y se reclama ante un juez.
 
@@ -127,21 +127,23 @@ Competir bien es ganar clientes **por los propios méritos**. La ley se aplica a
 ~ La cláusula general es el __último cajón__: se abre cuando los demás no sirven.
 
 ## 4.2.2 | Competencia desleal: los actos concretos | 3
-| Acto | En qué consiste | Pista |
-| __Engaño__ (art. 5) | Información falsa, o verdadera pero presentada para inducir a error | «100 % natural» y no lo es |
-| __Confusión__ (art. 6) | Hacer creer que producto o empresa son de otro | Copiar el envase del líder |
-| __Omisión engañosa__ (art. 7) | Ocultar información necesaria o darla de forma confusa | Un cargo que solo aparece al pagar |
-| __Prácticas agresivas__ (art. 8) | Acoso, coacción o influencia indebida | No dejar marchar al cliente |
-| __Denigración__ (art. 9) | Desacreditar a otro, salvo que lo dicho sea **exacto, verdadero y pertinente** | «Sus motores se rompen», sin pruebas |
-| __Comparación__ (art. 10) | **Permitida** si es objetiva y entre productos comparables | Comparar precio y peso reales |
-| __Imitación__ (art. 11) | __Libre__, salvo derecho exclusivo, asociación o aprovechamiento indebido evitable | Copiar algo con diseño registrado |
-| __Explotar reputación ajena__ (art. 12) | Aprovechar la fama de otro | «Tipo» o «estilo» más una marca famosa |
-| __Violación de secretos__ (art. 13) | Remite a la Ley 1/2019 | Llevarse la base de clientes |
-| __Inducir a incumplir__ (art. 14) | Empujar a trabajadores, proveedores o clientes a romper deberes contractuales básicos | Pagar la penalización para que rompan |
-| __Violación de normas__ (art. 15) | Lograr una **ventaja significativa** incumpliendo leyes. También incumplir de forma **reiterada** las normas contra la morosidad | Ahorrar costes sin licencias |
-| __Discriminación y dependencia__ (art. 16) | Discriminar a consumidores sin causa o abusar de quien depende de ti | Romper sin **6 meses** de preaviso, o amenazar con romper para lograr mejores precios |
-| __Venta a pérdida__ (art. 17) | Libre, salvo que engañe sobre los precios, desacredite a otro o busque eliminar a un competidor | Vender bajo coste para hundir a otro |
-| __Publicidad ilícita__ (art. 18) | La prohibida por la Ley General de Publicidad | Anuncio vejatorio |
+### Los que engañan o presionan al cliente
+- __Engaño__ (art. 5): dar información falsa, o verdadera pero presentada para que te equivoques. «Zumo 100 % natural», y lleva azúcar añadido.
+- __Omisión engañosa__ (art. 7): **callarse** algo necesario para decidir, o decirlo de forma confusa. Un gasto de gestión que solo aparece al pagar.
+- __Prácticas agresivas__ (art. 8): acoso, coacción o influencia indebida. No dejar que el cliente se vaya de la reunión hasta que firme.
+- __Discriminación y dependencia__ (art. 16): tratar peor a unos consumidores sin causa, o **abusar de una empresa que depende de ti**. Romper con un proveedor que solo te vende a ti sin avisar con **6 meses**, o amenazarle con romper para que baje el precio.
+- __Publicidad ilícita__ (art. 18): la que prohíbe la Ley General de Publicidad. Un anuncio que presenta a las mujeres de forma vejatoria.
+### Los que se aprovechan de otra empresa
+- __Confusión__ (art. 6): hacer creer que tu producto o tu empresa **son de otro**. Copiar los colores y la forma del envase del líder.
+- __Imitación__ (art. 11): copiar un producto es **libre** en principio. Deja de serlo si el otro tiene un derecho exclusivo (una patente, un diseño), si hace que el público los asocie o si te aprovechas sin necesidad de su esfuerzo o su fama.
+- __Explotar reputación ajena__ (art. 12): colgarte de la fama de otro. Vender un bolso «estilo» seguido de una marca famosa.
+- __Violación de secretos__ (art. 13): usar o contar secretos de otra empresa. Marcharse con la base de datos de clientes. Lo regula la Ley 1/2019.
+- __Inducir a incumplir__ (art. 14): empujar a trabajadores, proveedores o clientes de otro a **romper sus deberes básicos**. Pagar a un proveedor la penalización para que deje tirado a tu competidor.
+### Los que atacan al competidor o hacen trampas en el mercado
+- __Denigración__ (art. 9): hablar mal de otro para hundir su imagen. Solo se permite si lo que dices es **exacto, verdadero y pertinente**. «Sus motores se rompen», sin pruebas, es desleal.
+- __Comparación__ (art. 10): compararte con otro está **permitido** si es objetivo y entre productos comparables. Vale comparar precios y pesos reales.
+- __Violación de normas__ (art. 15): saltarse una ley para lograr una **ventaja significativa**. Un taller que cobra menos porque no paga las licencias. También cuenta incumplir de forma **reiterada** las normas contra la morosidad.
+- __Venta a pérdida__ (art. 17): vender por debajo de lo que cuesta es **libre**. Es desleal si engaña sobre los precios del resto de la tienda, si desacredita el producto de otro o si busca **echar a un competidor** del mercado.
 ! Atraer clientes o trabajadores de un competidor es **lícito**. Lo desleal es inducirles a __incumplir__ su contrato, o provocar su salida con engaño o para quedarse secretos.
 ! **Engaño y confusión** no son lo mismo. El engaño recae sobre las características de lo que vendes; la confusión, sobre __de quién__ es.
 ! Un mismo hecho puede encajar en __varios__ actos (engaño y confusión, por ejemplo). Hay que comprobar los requisitos de __cada uno__ por separado.
@@ -207,12 +209,14 @@ Puede prohibir a terceros sin permiso:
 ~ Prohibición __absoluta__: el signo es malo por sí mismo. Prohibición __relativa__: es malo en __relación__ con otro.
 
 ## 4.3.1 | Nombre comercial, dominio y origen geográfico | 2
-| Signo | Qué identifica | ¿Se registra en la OEPM? |
-| __Marca__ | Productos o servicios | Sí |
-| **Nombre comercial** | La empresa en el mercado | Sí |
-| **Rótulo** | El local | No. Se protege por competencia desleal |
-| **Denominación social** | La sociedad como persona jurídica | No, va al Registro Mercantil |
-| **Nombre de dominio** | La dirección web | No, ante las entidades de dominios |
+Un mismo negocio puede tener varios signos. Una panadería, por ejemplo:
+- __Marca:__ distingue sus **productos o servicios**. Es el nombre impreso en las bolsas de pan. Se registra en la OEPM.
+- **Nombre comercial:** identifica a **la empresa** frente a otras. Es el nombre con el que se anuncia. También se registra en la OEPM.
+- **Rótulo:** el cartel de la puerta. Identifica **el local**. No se registra; se protege con las normas de competencia desleal.
+- **Denominación social:** el nombre oficial de **la sociedad**, como «Panes Aurora, S.L.». Va al Registro Mercantil, no a la OEPM.
+- **Nombre de dominio:** la **dirección web**. Se pide a las entidades que gestionan los dominios.
+
+Reglas que se preguntan:
 - El empresario __firma los contratos__ con su nombre o su razón social, no con el nombre comercial.
 - El titular de una marca puede exigir que se cambie una denominación social que cause confusión.
 - **Cambiar de nombre comercial** exige registrar el nuevo en la OEPM. No obliga a cambiar la denominación social, que además necesita modificar los estatutos.
@@ -240,10 +244,10 @@ __Tres requisitos (art. 4 LP):__
 - __Pagar__ cada año la anualidad. Si no, la patente caduca.
 - **Explotarlo** en **4 años** desde la solicitud o **3** desde la publicación de la concesión: cuenta el plazo que termine más tarde (art. 90 LP).
 ### Licencias
-| Tipo | Cuándo |
-| __Voluntaria__ | La pacta el titular. Se presume **no exclusiva** |
-| __Obligatoria__ | Se impone por **falta o insuficiencia de explotación**, dependencia entre patentes, exportación o **interés público** |
-| __De pleno derecho__ | El titular ofrece por escrito licencia a cualquiera que la pida |
+Una licencia es un permiso para usar la patente de otro, normalmente pagando. Hay tres tipos:
+- __Voluntaria:__ la **pacta** el titular con quien quiere. Si no se dice nada, se entiende que **no es exclusiva**: puede dar otras.
+- __Obligatoria:__ se le **impone** al titular aunque no quiera. Ocurre si no explota la patente o lo hace de forma insuficiente, si otra patente no se puede usar sin la suya, para exportar o por **interés público**, como en una emergencia sanitaria.
+- __De pleno derecho:__ el titular **ofrece por escrito** la licencia a cualquiera que la pida.
 > Una empresa patenta un filtro de agua y lo guarda sin fabricarlo ni licenciarlo. Un competidor no puede copiarlo sin más, pero puede pedir una __licencia obligatoria por falta de explotación__. El titular sigue siendo dueño y tiene derecho a una compensación.
 - Una licencia exclusiva impide dar otras. El titular solo puede seguir explotándola si se lo __reservó__. No se puede sublicenciar sin pacto.
 - El Estado puede **expropiar** una patente por utilidad pública, pagando una indemnización.
@@ -252,10 +256,12 @@ No hay una patente mundial. El tratado PCT permite presentar **una sola solicitu
 ~ La patente pide __NAI__: __n__ovedad, __a__ctividad inventiva y aplicación __i__ndustrial.
 
 ## 4.3.2 | Modelo de utilidad y diseño | 2
-| | Patente | Modelo de utilidad | Diseño industrial |
-| Qué protege | Producto o procedimiento | Forma o estructura con **ventaja práctica** | **Apariencia** |
-| Requisitos | Novedad, actividad inventiva y aplicación industrial | Los mismos, con menos exigencia inventiva: basta que no sea __muy__ evidente | Novedad y **carácter singular** |
-| Duración | 20 años | 10 años | Hasta 25 años |
+Los tres pueden convivir en un mismo objeto, porque cada uno protege algo distinto:
+- __Patente:__ un **producto o procedimiento nuevo**. Tiene que ser nuevo, no evidente para un experto y con aplicación industrial. Dura 20 años.
+- __Modelo de utilidad:__ una **mejora práctica** en la forma o la estructura de un objeto. Es la hermana pequeña de la patente: pide lo mismo, pero con menos exigencia inventiva (basta con que no sea __muy__ evidente). Dura 10 años.
+- __Diseño industrial:__ solo la **apariencia**: líneas, colores, forma. Tiene que ser nuevo y tener **carácter singular**. Dura hasta 25 años.
+
+Otras diferencias:
 - El modelo de utilidad no sirve para procedimientos, materia biológica ni sustancias farmacéuticas.
 - **Carácter singular:** el usuario informado percibe una impresión general distinta.
 - El reglamento europeo protege también el diseño **no registrado** durante **3 años** desde que se hizo público en la UE.
@@ -267,10 +273,19 @@ No hay una patente mundial. El tratado PCT permite presentar **una sola solicitu
 ## 4.3.2 | Secretos empresariales | 3 | PEC 2
 = Secreto empresarial (art. 1 Ley 1/2019): información técnica o comercial que cumple __tres requisitos__: 1) es **secreta**; 2) tiene __valor__ por ser secreta; 3) su titular ha tomado **medidas razonables** para protegerla.
 - Ejemplos: fórmulas, algoritmos, listas de clientes, costes, planes comerciales, invenciones sin patentar.
-| Obtención lícita (art. 2) | Obtención, uso o revelación ilícitos (art. 3) |
-| Llegar a ello __por cuenta propia__ | Acceder o copiar **sin permiso** |
-| Desmontar y estudiar un producto comprado (__ingeniería inversa__) | Incumplir un pacto de **confidencialidad** |
-| Usos comerciales leales, licencia o cesión | Recibirlo **sabiendo o debiendo saber** que venía de una infracción |
+¿Cómo se llega al secreto? De eso depende que sea lícito.
+
+__Es lícito (art. 2):__
+- Descubrirlo **por tu cuenta**, investigando.
+- Comprar el producto y desmontarlo para ver cómo está hecho (**ingeniería inversa**).
+- Usarlo con una licencia o una cesión, o conforme a los usos comerciales leales.
+
+__Es ilícito (art. 3):__
+- Entrar o copiar los archivos **sin permiso**.
+- Contarlo o usarlo a pesar de haber firmado un pacto de **confidencialidad**.
+- Recibirlo de otro **sabiendo, o debiendo saber,** que se había conseguido mal.
+
+Otras reglas:
 - Tampoco se castiga revelarlo para denunciar una **irregularidad** en defensa del interés general.
 - __Trabajadores:__ no se les puede prohibir usar la **experiencia** adquirida honradamente. Llevarse un archivo de clientes es otra cosa.
 - __Quién responde:__ también quien vende o fabrica **mercancías infractoras** si sabía, o debía saber, que incorporaban un secreto obtenido de forma ilícita.
@@ -284,10 +299,12 @@ No hay una patente mundial. El tratado PCT permite presentar **una sola solicitu
 ~ Un secreto necesita tres llaves: __se calla, vale y se guarda__.
 
 ## 4.3.2 | Inventos de los trabajadores | 3
-| Tipo | Cuándo | ¿De quién es? | ¿Compensación? |
-| __De servicio__ (art. 15 LP) | Se le contrató para investigar | __Empresa__ | No, salvo que su aportación exceda claramente del contrato |
-| __Mixta__ (art. 17 LP) | No fue contratado para investigar, pero el invento tiene relación con su trabajo e influyeron sobre todo conocimientos o medios de la empresa | La empresa __puede__ quedársela o usarla | **Sí**, compensación justa |
-| __Libre__ (art. 16 LP) | Sin relación con lo anterior | __Trabajador__ | No procede |
+La pregunta es para qué contrataron al trabajador y qué usó para inventar:
+- __De servicio__ (art. 15 LP): le **contrataron para investigar**. El invento es de la **empresa**. No cobra nada aparte, salvo que su aportación supere claramente lo que se le pedía. Ejemplo: una química de laboratorio crea el barniz que le encargaron.
+- __Mixta__ (art. 17 LP): **no le contrataron para eso**, pero el invento tiene que ver con su trabajo y usó sobre todo conocimientos o medios de la empresa. La empresa **puede** quedárselo o usarlo, pero debe pagarle una **compensación justa**. Ejemplo: un operario mejora la máquina que maneja usando el taller.
+- __Libre__ (art. 16 LP): no se da nada de lo anterior. Es del **trabajador**. Ejemplo: una contable inventa en su casa un arnés para perros.
+
+Obligaciones de cada parte:
 - En las de servicio y mixtas, el trabajador debe **informar por escrito**. Si no lo hace, pierde sus derechos. En las mixtas, la empresa dispone de tres meses para decidir.
 - Es **nula** la renuncia anticipada del trabajador a estos derechos.
 - En los organismos públicos de investigación, la invención es del **organismo**, y el investigador participa en los beneficios.
@@ -314,15 +331,16 @@ Se combate con las **mismas acciones** que la competencia desleal. El consumidor
 - __Registro Central (Madrid):__ gestiona las **denominaciones** y publica el **BORME**.
 - __Otras funciones:__ legalizar libros, recibir cuentas anuales y nombrar expertos y auditores.
 ### Principios registrales
-| Principio | Significado |
-| __Obligatoriedad__ | Hay que inscribir, salvo excepción (el empresario individual) |
-| __Titulación pública__ | Se inscribe con documento público |
-| __Legalidad__ | El registrador **califica**: comprueba que el documento es válido |
-| __Legitimación__ | Lo inscrito se **presume exacto y válido**. Pero inscribir **no sana** un acto nulo |
-| __Fe pública__ | Protege al **tercero de buena fe** que confió en el Registro |
-| __Oponibilidad__ | Lo publicado en el BORME se presume conocido por todos |
-| __Prioridad__ | Primero en llegar, primero en inscribirse |
-| __Tracto sucesivo__ | Cada inscripción se apoya en una anterior |
+Están explicados paso a paso en el manual 1, apartado 4.3.2. En una frase cada uno:
+- __Obligatoriedad:__ hay que inscribir, salvo excepción (el empresario individual). Quien no inscribe no puede usar ese olvido a su favor.
+- __Titulación pública:__ se inscribe con un **documento público**, por ejemplo una escritura de notario.
+- __Legalidad:__ el registrador **califica**, es decir, comprueba que el documento es válido antes de inscribirlo.
+- __Tracto sucesivo:__ para inscribir un acto, antes debe constar **aquel del que depende**.
+- __Prioridad:__ entre dos documentos incompatibles, gana el que **entra primero**.
+- __Legitimación:__ lo inscrito se **presume exacto y válido**. Pero inscribir **no arregla** un acto nulo.
+- __Fe pública:__ si te fiaste del Registro de buena fe y luego se anula lo inscrito, **tu derecho se mantiene**.
+- __Eficacia declarativa:__ el acto suele valer **antes** de inscribirse. Solo si la ley lo exige, la inscripción es constitutiva.
+- __Oponibilidad:__ un acto se puede usar contra quien no lo sabía **desde que sale en el BORME**.
 ### Oponibilidad: el supuesto práctico
 1. Acto __no inscrito o no publicado:__ no puede alegarse contra un tercero de buena fe.
 2. __Publicado__ en el BORME: vale frente a todos.

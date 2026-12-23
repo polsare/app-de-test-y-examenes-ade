@@ -92,28 +92,28 @@ __Caso:__ Lola compra por internet unas botas a una tienda. Las recibe un lunes 
 
 # 3 | No los confundas
 ## Parejas | Las figuras que más se mezclan | 3
-| Pareja | Pregunta que las separa |
-| **Desistimiento** y **garantía** | ¿Hay un defecto? Solo la garantía lo exige |
-| **Vicio oculto** y **cosa distinta** | ¿Funciona mal o no sirve en absoluto? |
-| __Agente__ y **distribuidor** | ¿Compra la mercancía? El distribuidor sí |
-| **Licencia** y **cesión** | ¿El titular sigue siendo el dueño? En la licencia sí |
-| **Engaño** y **confusión** | ¿Miente sobre qué es o sobre de quién es? |
-| **Patente** y **modelo de utilidad** | ¿Es una invención nueva o una mejora práctica de un objeto? |
-| **Diligencia** y **lealtad** | ¿Hubo descuido o interés propio? |
-| **Acción social** e __individual__ | ¿A quién le falta el dinero, a la sociedad o a una persona? |
-| **Separación** y **exclusión** | ¿Se va o lo echan? |
-| **Pérdidas graves** e **insolvencia** | ¿Falta patrimonio o falta dinero para pagar? |
-| **Aval** y **fianza** | ¿Depende de que la deuda sea válida? Solo la fianza |
-| **Acción directa** y **de regreso** | ¿Contra el aceptante o contra los demás? |
-| __Convenio__ y **plan de reestructuración** | ¿Dentro o antes del concurso? |
-| **Reducción** y **reintegración** de la masa | ¿El bien sale o vuelve? |
-| __Accidente__ y **enfermedad profesional** | ¿La enfermedad está en la lista? |
-| **Pluriempleo** y **pluriactividad** | ¿Es el mismo régimen? |
-| **Delegado de personal** y **sindical** | ¿Representa a todos o a su sindicato? |
-| **Consulta** e __información__ | ¿Hay que dialogar o basta con contarlo? |
-| **Servicios de mantenimiento** y **esenciales** | ¿Protegen la instalación o a la comunidad? |
-| **Conflicto jurídico** y **de intereses** | ¿Piden cumplir una norma o cambiarla? |
-~ Tapa la columna de la derecha y formula tú la pregunta. Si te sale, ya sabes distinguirlas.
+| Pareja | Cómo se separan |
+| **Desistimiento** y **garantía** | ¿Hay un defecto? Si lo hay, garantía. Si solo me arrepiento, desistimiento |
+| **Vicio oculto** y **cosa distinta** | Si funciona mal, vicio oculto. Si no sirve para nada o es otra cosa, cosa distinta |
+| __Agente__ y **distribuidor** | ¿Compra la mercancía? El distribuidor sí. El agente solo cobra comisión |
+| **Licencia** y **cesión** | ¿El titular sigue siendo el dueño? En la licencia sí. En la cesión, no |
+| **Engaño** y **confusión** | El engaño miente sobre __qué__ es el producto. La confusión, sobre __de quién__ es |
+| **Patente** y **modelo de utilidad** | La patente protege una invención nueva. El modelo, una mejora práctica de un objeto |
+| **Diligencia** y **lealtad** | Si hubo descuido, falló la diligencia. Si hubo interés propio, la lealtad |
+| **Acción social** e __individual__ | ¿A quién le falta el dinero? A la sociedad, acción social. A un socio o un tercero, individual |
+| **Separación** y **exclusión** | En la separación, el socio se va. En la exclusión, lo echan |
+| **Pérdidas graves** e **insolvencia** | Pérdidas graves: queda poco patrimonio. Insolvencia: no puede pagar lo que vence |
+| **Aval** y **fianza** | La fianza cae si la deuda no es válida. El aval se mantiene, salvo defecto de forma |
+| **Acción directa** y **de regreso** | La directa va contra el aceptante y su avalista. La de regreso, contra los demás firmantes |
+| __Convenio__ y **plan de reestructuración** | El convenio se firma dentro del concurso. El plan, antes, para evitarlo |
+| **Reducción** y **reintegración** de la masa | En la reducción sale un bien que era de otro. En la reintegración vuelve uno que salió |
+| __Accidente__ y **enfermedad profesional** | ¿La enfermedad está en la lista oficial? Si está, enfermedad profesional. Si no, y la causó solo el trabajo, accidente |
+| **Pluriempleo** y **pluriactividad** | Mismo régimen, pluriempleo. Regímenes distintos, pluriactividad |
+| **Delegado de personal** y **sindical** | El de personal representa a toda la plantilla. El sindical, a su sindicato |
+| **Consulta** e __información__ | En la consulta hay que dialogar antes de decidir. En la información basta con contarlo |
+| **Servicios de mantenimiento** y **esenciales** | Los de mantenimiento protegen la instalación. Los esenciales, a la comunidad |
+| **Conflicto jurídico** y **de intereses** | En el jurídico piden que se cumpla una norma. En el de intereses, que se cambie |
+~ Tapa la columna de la derecha y di tú la diferencia. Si te sale, ya sabes distinguirlas.
 
 # 4 | Números que conviene saber
 ## Plazos 1 y 2 | Plazos: empresa y sociedades | 3

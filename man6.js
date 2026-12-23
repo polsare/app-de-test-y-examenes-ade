@@ -4,20 +4,20 @@ MAN[6]=String.raw`
 = Título-valor: documento que **incorpora un derecho**. Hace falta tenerlo para ejercer ese derecho o transmitirlo.
 __Para qué sirve:__ cobrar o transmitir derechos con rapidez y seguridad. Una letra que vence en 90 días puede descontarse hoy en un banco.
 ### Los tres principios
-| Principio | Qué significa | Pregunta que resuelve |
-| __Legitimación__ | Quien posee el título correctamente puede ejercer el derecho | ¿Quién puede cobrar? |
-| __Literalidad__ | Solo se puede exigir **lo que está escrito** | ¿Cuánto y cuándo? |
-| __Autonomía__ | Cada tenedor adquiere un derecho **nuevo e independiente** | ¿Le afectan los problemas de los anteriores? |
+Una tienda de muebles tiene una letra de 2.000 € firmada por un cliente. Los tres principios responden a tres preguntas:
+- __Legitimación: ¿quién puede cobrar?__ Quien **posee el título** correctamente. Le basta con enseñarlo; no tiene que contar de dónde viene la deuda.
+- __Literalidad: ¿cuánto y cuándo?__ Solo **lo que está escrito** en el papel. Si pone 2.000 €, no se pueden reclamar 2.300 € porque «se habló de más».
+- __Autonomía: ¿le afectan los problemas de los anteriores?__ No. Cada nuevo dueño del título recibe un derecho **nuevo e independiente**. Por eso un banco acepta comprar letras: no tiene que preguntar si los muebles estaban bien.
 > Una cafetería acepta una letra para pagar una cafetera. El vendedor endosa la letra a un banco. La cafetera sale defectuosa. La cafetería __debe pagar al banco__, que es ajeno a la venta, y reclamar después al vendedor.
 ### Clases según el contenido
 - **De pago:** dan derecho a dinero. Letra, cheque, pagaré, obligaciones.
 - **De participación:** dan la condición de socio. Acciones.
 - **De tradición:** dan un derecho sobre mercancías. Carta de porte, conocimiento de embarque.
 ### Clases según el titular
-| Clase | ¿A nombre de quién? | ¿Cómo se transmite? |
-| __Al portador__ | De quien lo tenga | **Entrega** |
-| __A la orden__ | De una persona o de quien ella designe | **Endoso** más entrega |
-| __Nominativo__ (no a la orden) | De una persona concreta | **Cesión ordinaria** del crédito |
+Según cómo se designa al titular, cambia la manera de transmitirlo:
+- __Al portador:__ es de quien lo tenga en la mano, como un billete. Se transmite con la simple **entrega**.
+- __A la orden:__ está a nombre de alguien, que puede pasarlo a otro. Se transmite con el **endoso** (firmarlo a favor del siguiente) y la entrega. Es lo normal en la letra.
+- __Nominativo__ (no a la orden): es solo de la persona que figura en él. Se transmite con una **cesión ordinaria** del crédito, y el nuevo titular está menos protegido.
 = Cesión ordinaria de un crédito: se transmite sin permiso del deudor, pero hay que __avisarle__. Desde el aviso, solo se libera pagando al nuevo acreedor. Quien cede responde de que el crédito existe, no de que el deudor sea solvente, salvo pacto.
 ! En una **cesión ordinaria** no juega la autonomía: el deudor puede alegar los problemas que tenía con el acreedor anterior.
 ~ Tres preguntas: legitimación, __¿quién cobra?__ Literalidad, __¿cuánto y cuándo?__ Autonomía, __¿me afectan líos ajenos?__
@@ -35,15 +35,15 @@ Los documentos en papel resultan poco prácticos para millones de valores. La Le
 # 2 | La letra de cambio
 ## 2.1 | Qué es, quién participa y qué debe contener | 3 | PEC 3
 = Letra de cambio: documento por el que una persona **ordena** a otra que pague una cantidad a un tercero en una fecha.
-| Persona | Papel | ¿Está obligada a pagar? |
-| __Librador__ | **Emite** la letra y ordena el pago | Sí. Garantiza la aceptación y __siempre__ el pago |
-| __Librado__ | Recibe la orden | **No, hasta que acepta** |
-| __Aceptante__ | Librado que ha firmado la aceptación | Sí. Es el obligado **principal** |
-| __Tomador__ | Primer beneficiario | Solo si endosa |
-| __Endosante__ | Transmite la letra | Sí, salvo que excluya su garantía |
-| __Endosatario o tenedor__ | La recibe y puede cobrar | No |
-| __Avalista__ | Garantiza a un firmante | Sí, como la persona a la que avala |
-| __Banco domiciliatario__ | Es solo el **lugar de pago** | **No** |
+### Quién es quién, con una historia
+Marta vende muebles a Hugo por 2.000 €, a pagar en 90 días.
+1. Marta escribe la letra y ordena a Hugo que pague. Es la **libradora**. Garantiza la aceptación y __siempre__ el pago: si Hugo no paga, responde ella.
+2. Hugo recibe la orden. Es el **librado**. Todavía **no está obligado**, porque no ha firmado.
+3. Hugo firma que acepta. Pasa a ser el **aceptante** y el obligado **principal**.
+4. La letra se emite a favor de la persona que cobrará primero: el **tomador**. Aquí es la propia Marta. Si el tomador fuera otra persona, solo respondería en caso de endosarla.
+5. Marta la endosa a un banco para cobrar ya. Marta es también **endosante**. Un endosante responde del pago, salvo que excluya su garantía (Marta no se libra: como libradora responde siempre). El banco es **endosatario o tenedor**: puede cobrar y no debe nada.
+6. El hermano de Hugo firma como garante. Es el **avalista** y responde igual que la persona a la que avala.
+7. En la letra pone que se pague en la cuenta de Hugo. Ese banco es el **domiciliatario**: solo es el **lugar de pago** y **no** está obligado.
 Regla que lo resume todo: **quien no firma, no se obliga**. El librador puede ser también tomador («a la propia orden») o librado.
 ### Menciones obligatorias (art. 1 LCCh)
 1. Las palabras «letra de cambio».
@@ -101,10 +101,12 @@ __Efectos:__
 - **Letra «no a la orden»:** no admite endoso con efectos cambiarios.
 - Se puede endosar incluso a alguien que __ya firmó__ la letra, como el librador, que a su vez puede volver a endosarla.
 - __Endoso tardío:__ el posterior al protesto por impago, o a su plazo, solo vale como **cesión ordinaria**.
-| Endoso | Finalidad | Cláusula típica |
-| __Pleno__ | Transmitir la propiedad | — |
-| __De apoderamiento__ | Que otro **cobre por mí** | «Valor al cobro» |
-| __De garantía__ | Dejar la letra **en prenda** | «Valor en garantía» |
+### Tres clases de endoso
+- __Pleno:__ el normal. **Transmite la propiedad** de la letra.
+- __De apoderamiento:__ solo encargo a otro que **cobre por mí**. La letra sigue siendo mía. Lleva la cláusula «Valor al cobro».
+- __De garantía:__ dejo la letra **en prenda** para asegurar otra deuda mía. Lleva la cláusula «Valor en garantía».
+
+Qué puede alegar el deudor:
 - __Si reclama quien recibió la letra «al cobro»__, el deudor puede oponerle lo que tenga contra el **endosante**, porque actúa en su nombre. Si la recibió «en garantía», no puede, salvo que actuara a sabiendas en su perjuicio.
 ~ El endoso __TLG__: __t__ransmite, __l__egitima y __g__arantiza. «Valor al cobro» es un recadero. «Valor en garantía» es una prenda.
 
@@ -114,18 +116,19 @@ __Efectos:__
 - Si no dice a quién avala, se entiende que **al aceptante** y, si no hay aceptación, **al librador**.
 - Responde **igual que el avalado**. Después de pagar, puede reclamar al avalado y a los anteriores.
 - Puede avalar un tercero o alguien que ya ha firmado, incluso **después del vencimiento** si el avalado sigue obligado.
-| | Aval cambiario | Fianza ordinaria |
-| Relación con la deuda | **Autónomo**: vale aunque la obligación avalada sea nula, salvo defecto de forma | **Accesoria**: cae con la deuda |
-| ¿Puede exigir que se cobre antes al deudor? | **No** | Sí, salvo renuncia o fianza solidaria |
-| Defensas personales del deudor | No puede usarlas | Puede oponer las propias de la deuda |
+### Aval y fianza no son lo mismo
+Los dos garantizan una deuda ajena, pero el aval de una letra es mucho más duro para quien firma:
+- __¿Y si la deuda garantizada no vale?__ El aval es **autónomo**: sigue en pie, salvo que la deuda sea nula por un defecto de forma. La fianza es **accesoria**: si cae la deuda, cae ella.
+- __¿Puede pedir que se cobre antes al deudor?__ El avalista **no**: le pueden reclamar a él directamente. El fiador sí, salvo que renunciara o que la fianza sea solidaria.
+- __¿Puede usar las excusas del deudor?__ El avalista no puede usar las personales, como «la mercancía salió mala». El fiador puede oponer las que son propias de la deuda.
 ~ El aval __camina solo__. La fianza __cuelga__ de la deuda.
 
 ## 2.8 | El vencimiento | 2
-| Tipo | Cuándo vence |
-| __Fecha fija__ | Ese día |
-| __Plazo desde la fecha__ | Se cuenta desde la emisión |
-| __A la vista__ | Al presentarla al pago, dentro de **1 año** |
-| __Plazo desde la vista__ | Se cuenta desde la aceptación o el protesto |
+Hay cuatro formas de fijarlo:
+- __Fecha fija:__ «el 15 de marzo». Vence ese día.
+- __Plazo desde la fecha:__ «a 60 días fecha». Se cuenta desde que se **emitió**.
+- __A la vista:__ vence cuando se **presenta** al pago, y hay que hacerlo dentro de **1 año**.
+- __Plazo desde la vista:__ «a 30 días vista». Se cuenta desde que se **aceptó** o, si no se aceptó, desde el protesto.
 Una fecha imposible equivale a no poner fecha: vence **a la vista**. Los meses se cuentan **de fecha a fecha**; si ese día no existe, vence el último del mes. Un tipo de vencimiento distinto o por plazos sucesivos __anula__ la letra.
 ? Una letra no indica vencimiento. ¿Es nula? :: No. Se considera pagadera a la vista: vence al presentarla al pago, dentro de un año. Sí sería nula si fijara varios vencimientos sucesivos.
 
@@ -141,19 +144,18 @@ __Pueden sustituirlo:__ la declaración firmada en la letra del librado, del ban
 ~ __2 para presentar, 8 para protestar__, siempre días hábiles.
 
 ## 2.9.3 | Acciones y plazos | 3 | PEC 3
-| | Acción **directa** | Acción **de regreso** |
-| Contra quién | **Aceptante** y su avalista | **Librador, endosantes** y sus avalistas |
-| ¿Presentación y protesto? | No son necesarios | **Sí**, salvo cláusula «sin gastos» para el protesto |
-| Plazo | **3 años** desde el vencimiento | **1 año** para el tenedor; **6 meses** para quien pagó y reclama a otro |
+Si nadie paga, el tenedor tiene dos acciones. Depende de contra quién vaya:
+- __Acción directa:__ contra el **aceptante** y su avalista, que son los obligados principales. **No hace falta** haber presentado la letra a tiempo ni protestarla. Plazo: **3 años** desde el vencimiento.
+- __Acción de regreso:__ contra los **demás firmantes**, que son el librador, los endosantes y sus avalistas. Ellos solo garantizaban, así que exigen más: hay que haber **presentado** la letra y levantado el **protesto** (la prueba oficial del impago). La cláusula «sin gastos» evita el protesto. Plazo: **1 año** para el tenedor y **6 meses** para quien pagó y reclama a otro firmante.
 Se puede reclamar el importe, los intereses (legal del dinero más dos puntos) y los gastos.
 ### Si ya no se puede usar la letra
 - __Acción causal:__ se reclama por el **contrato original**, como la compraventa. Se pierde si el acreedor dejó perjudicarse la acción cambiaria.
 - __Enriquecimiento cambiario:__ última opción contra quien se benefició. Plazo: **3 años** desde que se extinguió la acción cambiaria.
 ! **Acción** cambiaria es __qué__ se reclama. **Juicio** cambiario es __cómo__ se reclama. Las acciones cambiarias también pueden ir a un juicio declarativo (verbal u ordinario, según la cantidad); las otras solo pueden ir a este.
 ### Qué puede alegar quien no quiere pagar (art. 67 LCCh)
-| Excepción | Ejemplos | ¿Frente a quién? |
-| __Personales__ | Mercancía defectuosa, compensación, letra de favor | Solo frente a **la persona con la que tiene esa relación** |
-| __Cambiarias__ | Firma falsa, falta de un requisito, prescripción, pago | En general, frente a **cualquier tenedor** |
+Una excepción es un motivo para no pagar. Hay dos grupos:
+- __Personales:__ nacen de la **relación entre dos personas**. Son ejemplos que la mercancía salió defectuosa, que el otro también le debe dinero (compensación) o que firmó la letra solo por hacer un favor. Solo valen **frente a esa persona**, no frente a un tercero que recibió la letra.
+- __Cambiarias:__ nacen de la **propia letra**. Son ejemplos una firma falsa, un requisito que falta, que ya está pagada o que ha prescrito. En general valen frente a **cualquier tenedor**.
 __Excepción a la regla:__ también puede oponer las personales al tenedor que adquirió la letra **a sabiendas, para perjudicarle** (art. 20 LCCh).
 + Orden para resolver: 1) ¿la letra es válida?; 2) ¿quién ha firmado?; 3) ¿directa o regreso?; 4) ¿presentó y protestó a tiempo?; 5) ¿ha prescrito?; 6) ¿qué excepción puede oponer y a quién?
 > Ona libra una letra que Bruno acepta y Carla avala, indicando que avala a Bruno. Ona la endosa a Dídac. Vence y nadie paga. Dídac tiene acción __directa__ contra Bruno y Carla, y __de regreso__ contra Ona si presentó y protestó a tiempo. Puede reclamar todo a cualquiera de los tres.

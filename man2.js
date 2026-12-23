@@ -8,13 +8,9 @@ MAN[2]=String.raw`
 ~ La sociedad tiene __su cartera__ y tú la tuya. La pregunta es siempre: ¿quién firmó y de quién es la cartera?
 
 ## 1.2 | Tipos de sociedades | 3 | PEC 1
-| | Personalistas | Capitalistas |
-| Tipos | Colectiva y comanditaria simple | S.A., S.L. y comanditaria por acciones |
-| Qué importa | __Quién es__ el socio (intuitu personae) | **El capital** aportado (intuitu pecuniae) |
-| Responsabilidad del socio | **Subsidiaria, solidaria e ilimitada** | **No responde** de las deudas sociales |
-| Cambio de socio | Muy difícil | Posible |
-| Gestión | En principio, todos los socios | Órganos: junta y administradores |
-| ¿Se puede aportar trabajo? | Sí (socio industrial) | **No** |
+La pregunta que las separa: ¿qué importa más, la persona o el dinero?
+- **Personalistas** (colectiva y comanditaria simple). Importa __quién es__ el socio (intuitu personae). Son dos socios que se conocen y confían el uno en el otro. Por eso gestionan todos en principio, se puede aportar **trabajo** en lugar de dinero (socio industrial) y es muy difícil cambiar de socio. A cambio, los socios responden de las deudas de forma **subsidiaria, solidaria e ilimitada**.
+- **Capitalistas** (S.A., S.L. y comanditaria por acciones). Importa **el capital** que pone cada uno (intuitu pecuniae). El socio puede ser un desconocido y puede vender su parte. Deciden dos órganos: la junta y los administradores. **No se puede aportar trabajo** y el socio **no responde** de las deudas sociales: solo arriesga lo que puso.
 ### Las tres palabras clave de la responsabilidad
 - **Subsidiaria:** primero se agotan los bienes de la sociedad y después se va contra el socio.
 - **Solidaria:** el acreedor puede reclamar todo a un solo socio, que luego recupera de los demás su parte.
@@ -30,9 +26,9 @@ MAN[2]=String.raw`
 ? Tres socios quieren abrir un taller y que sus casas no respondan de las deudas. ¿Qué diferencia hay entre una colectiva y una S.L.? :: En la colectiva, los socios responden con sus bienes de forma subsidiaria, solidaria e ilimitada. En la S.L. responde la sociedad y ellos solo arriesgan lo aportado, como regla general.
 
 ## 1.3 | Sociedad civil y sociedad mercantil | 2
-| | Civil | Mercantil |
-| Forma | Libre, incluso verbal | Escritura pública y Registro |
-| Responsabilidad de los socios | **Mancomunada**: cada uno paga su parte | Solidaria en las personalistas; ninguna en las de capital |
+- **Forma.** La civil puede crearse como se quiera, incluso de palabra. La mercantil necesita **escritura pública y Registro**.
+- **Responsabilidad de los socios.** En la civil es **mancomunada**: cada socio paga solo su parte. En las mercantiles personalistas es solidaria, y en las de capital no hay.
+> Una sociedad de dos socios al 50 % debe 10.000 € y ya no le queda nada. Si es civil, el acreedor puede pedir 5.000 € a cada uno. Si es colectiva, puede pedir los 10.000 € a uno solo. Si es una S.L., no puede pedir nada a ninguno.
 - **Sociedad mixta (art. 1670 CC):** una actividad civil puede adoptar la forma de colectiva o comanditaria. Entonces es civil por su objeto y mercantil por su forma.
 ! Las sociedades de capital son **siempre mercantiles**, sea cual sea su objeto (art. 2 LSC).
 ? Una S.L. debe 10.000 € y solo tiene 4.000 €. ¿Pagan los socios el resto? :: No. Responde solo la sociedad, con todo su patrimonio. En una colectiva sí responderían los socios.
@@ -49,10 +45,9 @@ MAN[2]=String.raw`
 - __Disolución:__ además de las causas generales (fin del plazo o del objeto, pérdida de todo el capital, liquidación concursal de la sociedad), la **muerte** de un socio colectivo (salvo pacto de continuar), su incapacidad si es gestor o su liquidación concursal.
 
 ## 2.2 | La sociedad comanditaria simple | 2
-| | Socio colectivo | Socio comanditario |
-| Papel | Gestiona y representa | Solo invierte |
-| Responsabilidad | Ilimitada, solidaria y subsidiaria | **Hasta lo que aportó o se obligó a aportar** |
-| Competencia con la sociedad | Limitada | Permitida |
+Mezcla dos tipos de socio:
+- __Socio colectivo:__ dirige el negocio y firma en su nombre. Responde con todo lo suyo, de forma ilimitada, solidaria y subsidiaria. Sin permiso, no puede montar por su cuenta otro negocio que compita.
+- __Socio comanditario:__ solo pone dinero. Responde **hasta lo que aportó o se obligó a aportar**. Como no dirige, sí puede competir con la sociedad.
 ! El comanditario pierde su protección si **pone su nombre en la razón social**: responde como un colectivo (art. 147 CCom). Tampoco puede administrar, **ni siquiera como apoderado** (art. 148 CCom).
 - Sí puede __informarse__: consulta la contabilidad en las épocas pactadas y, si no se pactó nada, recibe el balance de fin de año y tiene al menos 15 días para comprobarlo (art. 150 CCom).
 > El comanditario se obligó a aportar 20.000 € y solo entregó 8.000 €. Un acreedor puede reclamarle, como máximo, los 12.000 € pendientes.
@@ -77,6 +72,11 @@ MAN[2]=String.raw`
 | Cargo de administrador | Indefinido, salvo estatutos | Máximo **6 años**, renovable |
 | Convocatoria de junta | **15 días** | **1 mes** |
 | Quórum de asistencia | No hay | Sí |
+Lo que hay detrás de algunas filas:
+- __Desembolso:__ lo que se paga de verdad al fundar. Si tu acción de S.A. vale 1.000 €, basta con poner 250 € ahora y deber 750 €. En la S.L. se paga todo desde el principio.
+- __Transmisión:__ la S.L. está pensada para pocos socios que se conocen. Por eso no puedes vender a cualquiera sin pasar por la sociedad. En la S.A. puede entrar un desconocido.
+- __Aportación en especie:__ aportar un bien en lugar de dinero, como un local o una furgoneta. La duda es si vale lo que dices.
+- __Quórum:__ el capital mínimo que tiene que asistir para que la junta sea válida. En la S.L. no se exige porque las mayorías ya se calculan sobre todos los votos, asistan o no.
 ! __S.L. con menos de 3.000 €:__ debe destinar al menos el **20 % del beneficio** a la reserva legal hasta que reserva y capital sumen 3.000 €. Si se liquida sin bienes suficientes, los socios responden solidariamente de la diferencia entre su capital y 3.000 € (art. 4 LSC).
 - **Comanditaria por acciones:** se rige por las normas de la S.A., pero al menos un socio administra y responde personalmente. Casi no se usa.
 ~ La S.A. es una comida cara: __60.000 €__ de cuenta, pagas __un cuarto__ al sentarte, ocupas la silla hasta __6 años__ y reservas con __un mes__. La S.L. es un café: __1 €__, se paga __entero__ y se avisa con __15 días__.
@@ -93,10 +93,10 @@ Dos pasos: **escritura pública** ante notario e __inscripción__ en el Registro
 - Solo **bienes o derechos valorables en dinero**. **Nunca trabajo ni servicios** (art. 58 LSC).
 - Se presumen hechas **en propiedad**, salvo que se diga otra cosa (art. 60 LSC).
 ! En la S.A., el 25 % se desembolsa en **cada acción**, no en el conjunto. Si un socio paga el 100 % y otro solo el 5 % de las suyas, no se cumple la ley aunque la suma llegue al 25 % del capital.
-| Aportación | Cómo se acredita |
-| __Dineraria__ | Certificado bancario de depósito o entrega al notario. En la S.L. no hace falta si los fundadores asumen en la escritura responsabilidad solidaria por su realidad (art. 62 LSC) |
-| __No dineraria en la S.L.__ | Se describe y valora en la escritura. **No requiere informe**, pero los fundadores responden **solidariamente** de su realidad y de su valor (art. 73 LSC) |
-| __No dineraria en la S.A.__ | Informe de un **experto independiente** nombrado por el Registro (art. 67 LSC), con excepciones (art. 69 LSC), como los bienes valorados por un experto en los seis meses anteriores o los valores que cotizan |
+Cómo se demuestra que la aportación es real:
+- __Dinero:__ con un certificado del banco o entregándolo al notario. En la S.L. se puede prescindir de ello si los fundadores aceptan en la escritura responder solidariamente de que el dinero está (art. 62 LSC).
+- __Un bien, en la S.L.:__ se describe y se valora en la escritura. **No hace falta informe**, pero los fundadores responden **solidariamente** de que existe y de que vale eso (art. 73 LSC).
+- __Un bien, en la S.A.:__ lo valora un **experto independiente** que nombra el Registro (art. 67 LSC). Hay excepciones, como los valores que cotizan o los bienes que un experto valoró en los seis meses anteriores (art. 69 LSC).
 - Quien aporta un **crédito** responde de que existe y de la solvencia del deudor (art. 65 LSC).
 - **Acción no liberada:** quien compra una acción de S.A. con pagos pendientes responde solidariamente con los anteriores titulares; estos, durante tres años (art. 85 LSC).
 - En la S.A., comprar bienes por el 10 % o más del capital en los dos primeros años exige autorización de la junta (art. 72 LSC).
@@ -122,10 +122,11 @@ La escritura debe presentarse a inscripción en **dos meses**. Si no, fundadores
 
 ## 3.4 | Acciones, participaciones y derechos del socio | 3
 Los **derechos del socio** (art. 93 LSC):
-| Tipo | Derechos |
-| __Económicos__ | Dividendo (hace falta **beneficio y acuerdo de la junta**) y cuota de liquidación |
-| __Políticos__ | Asistir a la junta, votar, informarse e impugnar acuerdos |
-| __Mixto__ | __Preferencia__ para adquirir nuevas acciones o participaciones y no perder peso |
+- __Económicos:__ cobrar **dividendos** y la **cuota de liquidación**, que es su parte de lo que sobre si la sociedad se cierra. Para el dividendo no basta con que haya beneficio: hace falta también un **acuerdo de la junta** que decida repartirlo.
+- __Políticos:__ participar en las decisiones. Son asistir a la junta, votar, pedir información e impugnar acuerdos ante el juez.
+- __Mixto:__ la **preferencia**. Si la sociedad crea acciones o participaciones nuevas, el socio puede comprar las que le tocan antes que nadie. Ejemplo: tienes 10 de 100 y se crean otras 100. Si no compras, pasas del 10 % al 5 %.
+
+Cómo se ejercen:
 - __Reparto del dividendo:__ en la S.L., en proporción a la participación en el capital, salvo que los estatutos digan otra cosa. En la S.A., en proporción a lo __desembolsado__.
 - __Privilegios:__ posibles si están en los estatutos, sobre todo en el reparto de beneficios. Prohibidos los **intereses** por ser socio y alterar la proporción entre valor nominal y derecho de preferencia (art. 96 LSC).
 - __Asistencia:__ en la S.L. no se puede restringir. En la S.A. se puede exigir un mínimo de acciones, nunca más del uno por mil del capital. El socio puede ir en persona, por medios telemáticos o enviar a un **representante**.
@@ -143,17 +144,29 @@ Los **derechos del socio** (art. 93 LSC):
 
 ## 3.5.1 | La junta de socios | 3
 Decide lo más importante (art. 160 LSC): cuentas y resultado, nombrar y cesar administradores, modificar estatutos, aumentar o reducir capital, activos esenciales, modificaciones estructurales y disolución.
-| Clase | Cuándo |
-| __Ordinaria__ | En los **seis primeros meses** del ejercicio: gestión, cuentas y resultado |
-| __Extraordinaria__ | Cualquier otra |
-| __Universal__ | Está presente **todo el capital** y todos aceptan celebrarla. No necesita convocatoria |
+Hay tres clases de junta:
+- __Ordinaria:__ la que toca cada año, en los **seis primeros meses** del ejercicio. Revisa la gestión, aprueba las cuentas y decide qué se hace con el resultado.
+- __Extraordinaria:__ **cualquier otra**. Por ejemplo, una en octubre para cambiar los estatutos.
+- __Universal:__ está presente **todo el capital** y todos aceptan celebrarla. No necesita convocatoria. Los tres únicos socios coinciden en una comida y deciden hacer junta allí mismo: vale.
+
+Reglas de funcionamiento:
 - **Convocan** los administradores, por iniciativa propia o si lo pide el **5 % del capital**. El anuncio debe incluir sociedad, fecha, hora, orden del día y quién convoca. Se publica en la web inscrita de la sociedad o, si no la hay, en el BORME y en un diario; los estatutos pueden prever una comunicación individual. La junta puede ser solo telemática si lo permiten los estatutos.
 - __Página web corporativa:__ la **crea la junta**, se inscribe en el Registro Mercantil y se publica en el BORME. Hasta entonces, un anuncio en ella no vale. Una tienda en internet no lo es por sí sola (art. 11 bis LSC).
 - __Quórum en la S.A.:__ 25 % en primera convocatoria y cualquiera en segunda. Para asuntos importantes, **50 %** en primera y **25 %** en segunda.
-| Mayorías | S.L. (sobre __todos__ los votos) | S.A. (sobre los **presentes**) |
-| Ordinaria | Más votos a favor que en contra y al menos **1/3** del total | Más a favor que en contra |
-| Estatutos y capital | **Más de la mitad** | Mayoría absoluta si asiste más del 50 %; **2/3** si asiste entre el 25 % y el 50 % |
-| Fusiones y similares, quitar la preferencia, excluir socios, permitir competir | **2/3** | Igual que la fila anterior en fusiones y preferencia |
+### Con cuántos votos se aprueba
+Imagina una sociedad con 100 votos.
+
+__En la S.L. se cuenta sobre los 100,__ asistan o no:
+- Un acuerdo ordinario: más a favor que en contra y al menos **1/3** del total. Hacen falta 34 votos.
+- Cambiar los estatutos o el capital: **más de la mitad**. Hacen falta 51.
+- Lo más grave (fusiones y similares, quitar la preferencia, excluir a un socio, permitir a un administrador competir): **2/3**. Hacen falta 67.
+
+__En la S.A. se cuenta sobre los que asisten:__
+- Un acuerdo ordinario: basta con más a favor que en contra.
+- Estatutos, capital, fusiones o quitar la preferencia: si asiste más del 50 % del capital, **mayoría absoluta** de los asistentes. Si asisten 60, hacen falta 31.
+- Lo mismo, si asiste entre el 25 % y el 50 %: **2/3** de los asistentes. Si asisten 30, hacen falta 20.
+
+Además:
 - Los estatutos pueden pedir mayorías __más altas__, pero en la S.L. nunca la unanimidad. Los votos en blanco no cuentan.
 - Cada asunto se vota por separado y los acuerdos se recogen en el **acta**.
 - Los acuerdos contrarios a la ley o los estatutos, o que lesionan el interés social, son **impugnables** (art. 204 LSC).
@@ -161,11 +174,13 @@ Decide lo más importante (art. 160 LSC): cuentas y resultado, nombrar y cesar a
 
 ## 3.5.2 | Los administradores | 3 | PEC 1
 Gestionan y representan a la sociedad (art. 209 LSC).
-| Forma | Cómo actúa |
-| __Administrador único__ | Una persona decide y firma |
-| __Solidarios__ | Cualquiera puede actuar solo |
-| __Mancomunados__ | Firman conjuntamente. En la S.A., máximo dos |
-| __Consejo de administración__ | Mínimo **3** miembros (máximo 12 en la S.L.). Decide por mayoría y puede delegar funciones en consejeros delegados, pero no todas: por ejemplo, no puede delegar formular las cuentas ni convocar la junta |
+Pueden organizarse de cuatro formas. Fíjate en quién tiene que firmar para comprar una furgoneta:
+- __Administrador único:__ una sola persona decide y firma.
+- __Solidarios:__ hay varios y **cualquiera** puede firmar solo. Es ágil, pero uno puede comprometer a todos.
+- __Mancomunados:__ tienen que firmar **juntos**. Es más lento y más seguro. En la S.A. solo pueden ser dos; si hay más, se forma un consejo.
+- __Consejo de administración:__ un grupo de **3** o más (hasta 12 en la S.L.) que decide por mayoría. Puede dejar el día a día a un consejero delegado, pero no todo: por ejemplo, no puede delegar la formulación de las cuentas ni la convocatoria de la junta.
+
+Sobre su cargo:
 - Los nombra y cesa la __junta__, que puede cesarlos aunque no esté en el orden del día.
 - El cargo es **gratuito**, salvo que los estatutos fijen una retribución: sueldo fijo o variable, parte de los beneficios, dietas, acciones en la S.A. o indemnización por cese.
 ### Los dos deberes
@@ -174,10 +189,11 @@ Gestionan y representan a la sociedad (art. 209 LSC).
 Quien incumple la lealtad **indemniza el daño y devuelve lo que ganó** con ello.
 ### La responsabilidad (arts. 236 a 241 LSC)
 Hacen falta un acto contrario a la ley, los estatutos o sus deberes, **culpa**, un __daño__ y relación entre ambos. Responden **solidariamente**, salvo quien pruebe que no conocía el acto o que hizo lo posible por evitarlo.
-| | Acción social | Acción individual |
-| Daño a | El patrimonio de la __sociedad__ | El patrimonio de **un socio o tercero** directamente |
-| Quién reclama | La sociedad (acuerdo de la junta); si no actúa, el **5 %** del capital; en último lugar, los acreedores si la sociedad no puede pagarles | El socio o tercero dañado |
-| Destino del dinero | La sociedad | El reclamante |
+Para saber qué acción toca, pregunta **a quién le falta el dinero**:
+- __Acción social:__ el daño lo sufre **la sociedad**. Ejemplo: el administrador vende el local de la empresa a un amigo por la mitad de su valor. Reclama la sociedad, por acuerdo de la junta. Si no lo hace, puede reclamar el **5 %** del capital y, en último lugar, los acreedores si la sociedad no puede pagarles. El dinero **vuelve a la sociedad**.
+- __Acción individual:__ el daño lo sufre directamente **un socio o un tercero**. Ejemplo: el administrador enseña cuentas falsas a un proveedor para que le venda a crédito. Reclama el dañado y el dinero **es para él**.
+
+Reglas que se preguntan:
 - La **acción social** se puede acordar aunque no esté en el orden del día y supone la **destitución** del administrador demandado. La minoría del 5 % puede actuar si la junta no se convoca, si se acuerda no demandar o si pasa **un mes** sin que la sociedad demande.
 > El administrador compra material a una empresa de su pareja al doble de precio y sin avisar. Incumple la lealtad, no solo la diligencia. Procede la acción social.
 ~ La diligencia pregunta si usaste la __cabeza__. La lealtad, __a quién servías__. En la acción __social__, el dinero va a la __sociedad__; en la __individual__, al __individuo__.
@@ -234,14 +250,14 @@ La sociedad disuelta **conserva su personalidad** mientras se liquida. Los admin
 # 4 | Modificaciones estructurales
 ## 4 | Transformación, fusión, escisión y cesión global | 2
 Las regula el RDL 5/2023. __Pasos comunes:__ proyecto, informe de administradores (y de experto cuando se exige), acuerdo de la junta, escritura e inscripción. Una sociedad en liquidación puede hacerlas mientras no haya empezado a repartir el patrimonio entre los socios.
-| Operación | Qué ocurre | Clave |
-| __Transformación__ | La sociedad cambia de tipo | **Conserva su personalidad** |
-| __Fusión__ | Varias se integran en una, nueva o absorbente | Las que desaparecen transmiten __todo__ su patrimonio en bloque |
-| __Escisión total__ | Divide todo su patrimonio | **Se extingue**. Sus socios entran en las beneficiarias |
-| __Escisión parcial__ | Transmite una parte | **Sigue existiendo**. Sus __socios__ reciben participaciones |
-| __Segregación__ | Transmite una parte | La __propia sociedad__ recibe las participaciones, no los socios |
-| __Cesión global__ | Transmite todo su patrimonio | A cambio de dinero u otra cosa, **nunca acciones o participaciones** |
-| __Transformación transfronteriza__ | Traslada el domicilio a otro país | Conserva su personalidad |
+Con un ejemplo: la sociedad A tiene hoteles y agencias de viajes.
+- __Transformación:__ A pasa de S.L. a S.A. Cambia de traje, pero **conserva su personalidad**: sigue con los mismos contratos y las mismas deudas.
+- __Fusión:__ A y B se juntan en una sola, que puede ser nueva o una de las dos. La que desaparece pasa __todo__ su patrimonio en bloque, y sus socios entran en la que queda.
+- __Escisión total:__ A se divide en dos sociedades, una con los hoteles y otra con las agencias. A **se extingue** y sus socios pasan a ser socios de las dos.
+- __Escisión parcial:__ A pasa solo las agencias a B y **sigue existiendo** con los hoteles. A cambio, los **socios de A** reciben participaciones de B.
+- __Segregación:__ igual, pero las participaciones de B las recibe **la propia A**, no sus socios.
+- __Cesión global:__ A pasa todo su patrimonio a otro a cambio de dinero u otra cosa, **nunca de acciones o participaciones** de quien lo recibe.
+- __Transformación transfronteriza:__ A traslada su domicilio a otro país y conserva su personalidad.
 __¿Quién paga las deudas anteriores?__
 - Transformación de colectiva a S.L. o S.A.: los socios siguen respondiendo de las deudas __anteriores__, salvo que el acreedor aceptara expresamente. Si pasa de S.A. a colectiva, los socios responden también de las anteriores.
 - Fusión: los socios que ya respondían personalmente siguen haciéndolo, durante cinco años.
@@ -259,9 +275,14 @@ __Se presume el control (art. 42 CCom)__ si una sociedad:
 2. Puede nombrar o cesar a la mayoría de los administradores.
 3. Dispone de la mayoría de los votos por acuerdos con terceros.
 4. Nombró con sus votos a la mayoría de los administradores actuales. Se presume si coinciden con los administradores o altos directivos de la dominante.
-| Clasificación | Tipos |
-| Por su origen | **De derecho** (nace de un contrato) o **de hecho** (nace, por ejemplo, de tener la mayoría) |
-| Por su estructura | **Vertical o de subordinación** (matriz y filiales) u **horizontal o de coordinación** (en pie de igualdad) |
+### Tipos de grupo
+Según __quién manda__:
+- **Vertical o de subordinación:** hay una matriz arriba y varias filiales debajo. Es lo normal.
+- **Horizontal o de coordinación:** las sociedades están en pie de igualdad y aceptan una dirección común.
+
+Según __de dónde viene ese poder__:
+- **De derecho:** nace de un **contrato** entre las sociedades.
+- **De hecho:** nace de una situación, por ejemplo de tener la mayoría de los votos.
 ! El interés del grupo no justifica cualquier daño a la filial: esta conserva su propio interés social (sentencia del Tribunal Supremo de 11 de diciembre de 2015).
 > Una sociedad compra el 70 % de otra y nombra a la mayoría de su consejo. Es un grupo vertical y de hecho. La comprada no pierde su personalidad ni la matriz paga, sin más, sus deudas.
 ~ Indicios de control: __VAPA__. __V__otos, __a__dministradores que puedo nombrar, __p__actos con otros socios y __a__dministradores que ya nombré.

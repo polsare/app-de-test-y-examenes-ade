@@ -131,29 +131,44 @@ __Cuentas anuales:__ balance (activo, pasivo y **patrimonio neto**, que es la di
 ? Una ceramista autónoma no lleva libros porque «no es una sociedad». ¿Tiene razón? :: No. Todo empresario, también el individual, debe llevar una contabilidad ordenada, legalizar los libros y conservarlos seis años.
 
 ## 4.3.2 | El Registro Mercantil y sus principios | 3 | PEC 1
-La **publicidad legal** da seguridad al tráfico: permite conocer la situación jurídica de las empresas en el Registro Mercantil y en el BORME. No es la publicidad comercial, que busca clientes.
-| Quién | ¿Debe inscribirse? | Si no lo hace |
-| __Empresario individual__ | **No, es voluntario** (art. 19 CCom). Excepción: el naviero | No puede inscribir otros documentos ni aprovechar los efectos del Registro |
-| __Emprendedor de responsabilidad limitada__ | Sí, para obtener esa condición | Responde con todos sus bienes |
-| __Sociedades mercantiles__ | **Sí** | Sociedad en formación o irregular |
-
-| Principio | Qué significa |
-| __Obligatoriedad__ | La inscripción es obligatoria salvo excepción. Quien debía inscribir no puede ampararse en que falta la inscripción |
-| __Prioridad__ | El primero que llega al Registro tiene preferencia |
-| __Tracto sucesivo__ | Antes de inscribir un acto deben constar el sujeto y los actos previos de los que depende |
-| __Titulación pública__ | Se inscribe mediante documento público, salvo excepción |
-| __Legalidad__ | El registrador comprueba que el acto es legal y puede suspender o denegar la inscripción. Esa decisión se puede recurrir |
-| __Legitimación__ | Lo inscrito se presume exacto y válido, salvo prueba en contrario. La inscripción no cura un acto nulo |
-| __Fe pública__ | Si luego se anula un asiento, no perjudica al tercero de buena fe que confió en él |
-| __Oponibilidad__ | Lo inscrito solo afecta a terceros de buena fe **desde que se publica en el BORME** (art. 21 CCom) |
-- **Publicidad positiva:** lo inscrito y publicado se presume conocido por todos.
-- **Publicidad negativa:** lo que debía inscribirse y no se inscribió no perjudica al tercero de buena fe.
-- La inscripción suele ser **declarativa** (el acto ya valía antes). Solo es **constitutiva** cuando la ley lo dice.
-- __Qué se inscribe además del propio sujeto:__ poderes generales, sucursales, nombramiento y cese de administradores, concurso. Cualquiera puede consultarlo con una **nota simple** o una **certificación**.
-> Una sociedad retira el poder a su gerente y no lo inscribe. El gerente firma con un proveedor que no lo sabía. El contrato obliga a la sociedad por la publicidad negativa.
+Vas a venderle a Talleres Roma, S.L. material por 40.000 € y a cobrar dentro de tres meses. Antes quieres saber tres cosas: si la sociedad existe, si quien firma puede hacerlo y si está en concurso. El **Registro Mercantil** es el archivo público donde se consulta. Lo que se inscribe en él sale después en su boletín oficial, el **BORME**.
+A esto se le llama **publicidad legal**. Aquí «publicidad» no significa anunciarse para vender, sino hacer que algo sea público para dar seguridad a quien contrata.
+### Cuatro palabras que hay que tener claras
+= Asiento: cada anotación que se hace en el Registro. Cada empresario tiene una hoja, y en ella se van añadiendo sus asientos.
+= Tercero: quien no participó en el acto. Si Talleres Roma despide a su gerente, el tercero es el proveedor que trata con ella.
+= Buena fe (en el Registro): no saber que la realidad era distinta de lo que se publicó. Se presume: quien la niegue tiene que probarlo.
+= Oponer un acto a alguien: hacerlo valer en su contra. Si la sociedad te dice «ese gerente ya no podía firmar, así que no te pago», te está oponiendo el cese.
+### ¿Quién tiene que inscribirse?
+- __Las sociedades mercantiles, sí.__ Si no lo hacen, son sociedades en formación o irregulares.
+- __El empresario individual, no:__ es **voluntario** (art. 19 CCom), salvo para el naviero. Pero si no se inscribe, no puede inscribir documentos, como un poder, ni aprovechar los efectos del Registro.
+- __El emprendedor de responsabilidad limitada, sí,__ porque solo consigue esa condición al inscribirse. Si no, responde con todos sus bienes.
+### Los principios (1): qué hace falta para entrar en el Registro
+- __Obligatoriedad.__ Lo normal es que inscribir sea **obligatorio**, salvo que la norma diga otra cosa. Quien tenía que inscribir algo y no lo hizo **no puede usar ese olvido a su favor**.
+- __Titulación pública.__ No vale un papel firmado en casa. Hace falta un **documento público**: de un notario, un juez o la Administración. Solo se admite uno privado si la norma lo permite.
+- __Legalidad (o calificación).__ El registrador no se limita a archivar: **comprueba** que el documento cumple la ley y que quien firma podía firmar. Después inscribe, suspende (el defecto tiene arreglo) o deniega. Su decisión se puede recurrir.
+- __Tracto sucesivo.__ Los asientos forman una **cadena** y no puede faltar un eslabón. Para inscribir lo que firma Raúl como apoderado de Talleres Roma, antes tienen que estar inscritos la sociedad y el poder de Raúl.
+- __Prioridad.__ Si llegan dos documentos incompatibles, gana **el primero que entra** en el Registro. Una escritura que nombra administradora única a Marta llega el lunes. Otra, que nombra a Luis, llega el martes: va detrás aunque se firmara antes.
+### Los principios (2): qué efectos tiene lo inscrito
+- __Legitimación.__ Lo inscrito **se presume exacto y válido** hasta que un juez diga lo contrario. Si Marta consta como administradora, no tiene que demostrarlo: quien lo niegue debe probarlo. Pero inscribir **no cura un acto nulo**.
+- __Fe pública.__ Protege a quien **confió en lo que decía el Registro**. Contratas con Marta porque consta como administradora y meses después un juez anula su nombramiento. Tu contrato se mantiene.
+- __Eficacia declarativa.__ Por regla general, el acto **ya vale antes de inscribirse**; el Registro solo lo da a conocer. Marta es administradora desde que acepta el cargo. Solo cuando la ley lo dice, la inscripción es **constitutiva**: sin ella no se produce el efecto, como ocurre con la personalidad propia de una S.L.
+- __Oponibilidad.__ Lo inscrito solo se puede usar en contra de un tercero de buena fe **desde que se publica en el BORME** (art. 21 CCom). Antes, el acto vale dentro de la empresa, pero a ti no te afecta.
+### Las dos caras de la oponibilidad
+- **Publicidad positiva:** lo inscrito y publicado se da por sabido. No vale decir «no lo había leído».
+- **Publicidad negativa:** lo que debía inscribirse y no se inscribió **no perjudica** al tercero de buena fe. Te puedes fiar del silencio del Registro.
+> Talleres Roma retira el poder a su gerente, pero no lo inscribe. El gerente te compra material y tú no sabías nada. La sociedad tiene que pagarte: no puede oponerte un cese que no publicó.
+### Tres que se confunden
+¿ ¿Qué dice el Registro?
+→ Dice algo y nadie ha probado que sea falso: se presume cierto. Es la **legitimación**.
+→ Decía algo, te fiaste y después se anula: conservas tu derecho. Es la **fe pública**.
+→ No dice nada de algo que debía constar: no te lo pueden oponer. Es la **publicidad negativa**.
 ! El manual no menciona un detalle del art. 21 CCom: durante los **15 días** siguientes a la publicación, el tercero aún puede probar que no pudo conocer el acto.
-~ Los ocho principios con una frase: «__O__ye, __P__edro __t__rae __t__odos __l__os __l__ibros __f__irmados, __Ó__scar». Obligatoriedad, prioridad, tracto, titulación, legalidad, legitimación, fe pública y oponibilidad.
+- __Qué más se inscribe:__ poderes generales, sucursales, nombramiento y cese de administradores, capitulaciones matrimoniales y concurso. Cualquiera puede consultarlo con una **nota simple** (informa) o una **certificación** (sirve de prueba).
+~ Los nueve principios con una frase: «__O__ye, __P__edro __t__rae __t__odos __l__os __l__ibros __f__irmados, __d__on __Ó__scar». Obligatoriedad, prioridad, tracto, titulación, legalidad, legitimación, fe pública, declarativa y oponibilidad.
 ? ¿Está obligado un autónomo a inscribirse en el Registro y a llevar contabilidad? :: A inscribirse no (salvo el naviero o para ser ERL). A llevar contabilidad, sí.
+? Una S.L. cesa a su administradora y no lo inscribe. Ella firma un contrato con un cliente que no lo sabía. ¿Puede la S.L. negarse a cumplirlo? :: No. El cese vale dentro de la sociedad, pero no se publicó y no se puede oponer a un tercero de buena fe (oponibilidad, publicidad negativa).
+? El Registro dice que Luis es apoderado. Contratas con él y luego un juez declara nulo su poder. ¿Qué principio te protege? :: La fe pública. Confiaste de buena fe en lo que decía el Registro, y la nulidad posterior no te perjudica.
+? ¿En qué se diferencian la titulación pública y la legalidad? :: Son dos filtros seguidos. La titulación pública exige que el documento venga de un notario, un juez o la Administración. La legalidad es la comprobación que hace después el registrador.
 
 ## 4.3.3 | La responsabilidad del empresario | 3
 __Regla general (art. 1911 CC):__ responde con **todos sus bienes presentes y futuros**. No existe un patrimonio empresarial separado del personal.

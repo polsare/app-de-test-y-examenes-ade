@@ -224,15 +224,24 @@ Quien contrata con una empresa necesita saber si existe, quién la representa y 
 | Medio | Anuncios, redes, carteles | Registro Mercantil y su boletín, el BORME |
 ### Qué consigue un autónomo si se inscribe
 Puede inscribir poderes, sucursales o su régimen matrimonial y hacer que afecten a otras personas. Si no se inscribe, no puede usar el Registro a su favor. La primera inscripción se hace con una simple declaración. La del **ERL** necesita acta notarial o una instancia con firma electrónica, y no puede inscribirse la condición de ERL «por separado»: es la propia hoja del empresario la que la recoge.
-### Los principios, explicados con un ejemplo cada uno
-- **Obligatoriedad.** Una S.L. no inscribe el cese de su administradora y después alega que ella ya no podía firmar. No puede usar a su favor su propio olvido.
-- **Prioridad.** Llegan dos documentos incompatibles, uno el lunes y otro el martes. Gana el del lunes: primero en el tiempo, primero en el derecho.
-- **Tracto sucesivo.** No se puede inscribir un contrato firmado por un apoderado si antes no consta su poder. Es una cadena: no puede faltar un eslabón.
-- **Titulación pública.** Se exige escritura notarial, resolución judicial o documento administrativo. Así hay un primer filtro antes de llegar al Registro.
-- **Legalidad o calificación.** El registrador es el segundo filtro. Puede inscribir, suspender (si el defecto tiene arreglo) o denegar. Si se niega, se puede recurrir ante la dirección general competente del Ministerio de Justicia o ante el juez.
-- **Legitimación.** Lo inscrito se presume cierto, pero se puede demostrar lo contrario. Si un nombramiento es nulo, inscribirlo no lo arregla.
-- **Fe pública.** Aunque luego se declare nulo, quien confió de buena fe en lo que decía el Registro queda protegido.
-- **Oponibilidad.** Decide desde cuándo afecta a los demás: desde su publicación en el BORME.
+### Los principios, paso a paso con una sola historia
+Talleres Roma, S.L. nombra administradora a Marta y da un poder general a Raúl, su gerente.
+1. **¿Hay que inscribirlo?** Sí (obligatoriedad). Si la sociedad no lo hace, no puede alegar después que faltaba la inscripción.
+2. **¿Con qué documento?** Con una escritura ante notario (titulación pública). La primera inscripción de un empresario individual es una excepción: basta una declaración firmada.
+3. **¿Quién lo revisa?** El registrador (legalidad). Mira la forma del documento, si quien lo firma podía hacerlo y si el contenido es válido. Es el segundo filtro, después del notario.
+4. **¿Está completa la cadena?** Primero debe constar la sociedad; después, Marta; después, el poder de Raúl que ella firma; y solo entonces, lo que firme Raúl (tracto sucesivo).
+5. **¿Había llegado antes algo incompatible?** Si es así, el documento anterior va delante (prioridad).
+6. **Ya está inscrito.** Se presume cierto (legitimación) y quien se fíe de ello queda protegido aunque después se anule (fe pública).
+7. **Sale en el BORME.** Desde ese día se puede hacer valer frente a todos (oponibilidad), con el margen de los 15 días.
+### Detalles que suben nota
+- **Prioridad, dos reglas (art. 10 RRM).** El documento que entra antes se despacha antes. Y una vez inscrito uno, ya no puede entrar otro incompatible de fecha igual o anterior. El aforismo es «primero en el tiempo, primero en el derecho».
+- **Tracto sucesivo, tres reglas (art. 11 RRM).** Antes de un acto hay que inscribir al sujeto. Antes de modificar o extinguir un acto, hay que inscribir ese acto. Antes de lo que firma un apoderado o un administrador, hay que inscribirlo a él.
+- **Si el registrador se niega**, el manual indica dos recursos: primero ante el propio registrador y después ante la dirección general del Ministerio de Justicia. Si inscribe, un tercero interesado puede impugnarlo ante los tribunales.
+- **Legitimación y nulidad.** La presunción admite prueba en contrario y dura hasta que se inscribe la sentencia que declara el error. Si un nombramiento es nulo, inscribirlo no lo arregla.
+### El acto vale, pero no te lo pueden oponer
+Es la idea que más cuesta. Son dos preguntas distintas:
+- **¿Existe el acto?** Casi siempre existe desde que se decide, porque la inscripción es declarativa. Raúl deja de ser apoderado cuando la sociedad le retira el poder.
+- **¿Afecta a quien no lo sabía?** Solo desde que se publica. Mientras tanto, la sociedad debe cumplir lo que Raúl firme con un tercero de buena fe, y luego puede reclamarle a él los daños.
 ### La línea del tiempo de un acto inscribible
 | Momento | ¿Afecta a un tercero de buena fe? |
 | Se acuerda, pero no se inscribe | No |

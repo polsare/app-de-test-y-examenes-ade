@@ -120,11 +120,13 @@ Principios que hay que reconocer:
 : Legalidad: el registrador **comprueba** que el acto es válido.
 : Legitimación: lo inscrito **se presume exacto**, pero inscribir no cura un acto nulo.
 : Fe pública: protege al **tercero de buena fe** que confió en el Registro.
-: Prioridad: **el primero** en llegar tiene preferencia.
-: Tracto sucesivo: cada asiento se apoya en **uno anterior**.
-: Titulación pública: se inscribe con **documento público**, salvo excepción.
+: Eficacia declarativa: el acto **ya vale antes** de inscribirse. Si la ley exige inscribir para que exista, es **constitutiva**.
+: Obligatoriedad: quien no inscribió **no puede usar ese olvido** a su favor.
+: Prioridad: gana el documento que **entra primero**.
+: Tracto sucesivo: para inscribir un acto, antes debe constar **aquel del que depende**.
+: Titulación pública: hace falta un **documento público** (notario, juez o Administración), salvo excepción.
 - Registro Central: gestiona las **denominaciones** y publica el BORME. El territorial inscribe.
-~ «Oye, Pedro trae todos los libros firmados, Óscar»: obligatoriedad, prioridad, tracto, titulación, legalidad, legitimación, fe pública y oponibilidad.
+~ «Oye, Pedro trae todos los libros firmados, don Óscar»: obligatoriedad, prioridad, tracto, titulación, legalidad, legitimación, fe pública, declarativa y oponibilidad.
 
 ## Con qué responde el empresario | 3 | 9 4/4
 Regla del art. 1911 CC: con todos sus bienes, presentes y futuros. No hay un patrimonio del negocio separado del personal.

@@ -101,7 +101,7 @@ const practicar=(a,n,i)=>{const b=MANUAL.banco(a,n,i),t=b.filter(x=>x.tipo==='te
 const lector=()=>{
   $('#cab').hidden=true;
   const a=A(V.a),n=V.n,m=MANUAL.lee(n),si=s=>mem.sabe.includes(clave(a.id,n,s));
-  app.innerHTML=`<div class="top row barra"><button data-ir="#${a.id}">${S?'Volver':'Manuales'}</button><span class="row">${m.fmin?'<button data-fo aria-pressed="false">Ver explicaciones</button>':''}<button data-oc aria-pressed="false">Ocultar claves</button><button data-pl>Plegar todo</button></span></div>
+  app.innerHTML=`<div class="top row barra"><button data-ir="#${a.id}">${S?'Volver':'Manuales'}</button><span class="row">${m.fmin?'<button data-fo aria-pressed="false"><span class="lg">Ver e</span><span class="sm">E</span>xplicaciones</button>':''}<button data-oc aria-pressed="false"><span class="lg">Ocultar c</span><span class="sm">C</span>laves</button><button data-pl>Plegar<span class="lg"> todo</span></button></span></div>
   <div class="ses lec"><aside class="hoja"><details ${matchMedia('(min-width:761px)').matches?'open':''}><summary>Índice</summary><nav aria-label="Apartados">${m.caps.map(c=>`<strong>${esc(c.tit)}</strong>${c.secs.map(s=>`<button data-is="${s.id}" class="${si(s)?'si':''}"><i></i><span>${esc(s.tit)}</span></button>`).join('')}`).join('')}</nav></details></aside>
   <article><h1>${a.manuales[n]}</h1><p class="mut">${n===CH?'':`Manual ${n}. `}${m.secs.length} apartados. ${m.fmin?`Resumen: unos ${m.min} min. Con las explicaciones completas: unos ${m.min+m.fmin} min.`:`Unos ${m.min} min de lectura.`} <span id="cu">Te sabes ${sabes(a.id,n)}.</span></p>
   ${n===CH?'':`<p><button data-ir="#${a.id}/tarjetas/${n}">Tarjetas de este manual (${MANUAL.tarjetas(n).length})</button></p>`}
@@ -189,8 +189,8 @@ app.addEventListener('click',e=>{if(destapa(e))return;const b=e.target.closest('
   else if('tm' in d){T=null;pinta();scrollTo(0,0)}
   else if('ver' in d){const z=b.nextElementSibling;z.hidden=!z.hidden;b.setAttribute('aria-expanded',!z.hidden);b.textContent=z.hidden?'Ver respuesta':'Ocultar respuesta'}
   else if('oc' in d){const x=$('article'),o=x.classList.toggle('oc');b.setAttribute('aria-pressed',o);x.querySelectorAll('.k').forEach(k=>{k.classList.remove('v');if(o){k.tabIndex=0;k.setAttribute('role','button')}else{k.removeAttribute('tabindex');k.removeAttribute('role')}})}
-  else if('fo' in d){const x=[...document.querySelectorAll('.fondo')],o=!x.every(s=>s.open);x.forEach(s=>s.open=o);b.setAttribute('aria-pressed',o);b.textContent=o?'Cerrar explicaciones':'Ver explicaciones'}
-  else if('pl' in d){const x=[...document.querySelectorAll('.sec')],o=!x.some(s=>s.open);x.forEach(s=>s.open=o);b.textContent=o?'Plegar todo':'Desplegar todo'}
+  else if('fo' in d){const x=[...document.querySelectorAll('.fondo')],o=!x.every(s=>s.open);x.forEach(s=>s.open=o);b.setAttribute('aria-pressed',o);b.innerHTML=(o?'<span class="lg">Cerrar e</span>':'<span class="lg">Ver e</span>')+'<span class="sm">E</span>xplicaciones'}
+  else if('pl' in d){const x=[...document.querySelectorAll('.sec')],o=!x.some(s=>s.open);x.forEach(s=>s.open=o);b.innerHTML=(o?'Plegar':'Abrir')+'<span class="lg"> todo</span>'}
   else if(d.is){if(innerWidth<761)b.closest('details').open=false;salta(+d.is)}
   else if(d.sa){const s=MANUAL.lee(V.n).secs[d.sa],k=clave(V.a,V.n,s),o=!mem.sabe.includes(k);mem.sabe=o?[...mem.sabe,k]:mem.sabe.filter(x=>x!==k);save();b.setAttribute('aria-pressed',o);b.textContent=o?'Ya me lo sé ✓':'Ya me lo sé';$(`[data-is="${d.sa}"]`).classList.toggle('si',o);$('#cu').textContent=`Te sabes ${sabes(V.a,V.n)}.`;if(o){const x=$('#s'+d.sa);x.open=false;x.scrollIntoView({block:'nearest'});x.firstElementChild.focus({preventScroll:true})}}
   else if(d.mp){const [n,i,k]=d.mp.split(','),a=A(V.a),p=MANUAL.banco(a,+n,i===''?undefined:+i).filter(x=>(x.tipo==='test')===(k==='t')),v=location.hash.split('/').slice(0,2).join('/')+(i===''?'':'/'+i),s=i===''?null:MANUAL.lee(+n).secs[i];

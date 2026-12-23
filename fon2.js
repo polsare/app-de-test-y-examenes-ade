@@ -7,16 +7,16 @@ Por eso, cuando «la sociedad» pide un préstamo, contrata a alguien o compra u
 Tres elementos aparecen en la definición legal:
 1. **Dos o más personas** que se ponen de acuerdo. La excepción es la sociedad unipersonal, que nace de la decisión de una sola.
 2. Un **fondo común**: dinero, bienes o, en algunos tipos, trabajo.
-3. La intención de **ganar y repartir**.
+3. La intención de __ganar y repartir__.
 ### Las dos consecuencias prácticas
 | Consecuencia | Qué significa en un caso |
 | **Personalidad jurídica** | El contrato es de la sociedad, no de los socios. Si un socio muere, la sociedad de capital sigue |
 | **Autonomía patrimonial** | Un acreedor de la sociedad no puede embargar el coche de un socio de una S.L., y un acreedor personal del socio no puede embargar el camión de la sociedad. Sí puede embargar sus participaciones |
 ### Cuándo nace: por qué hay dos respuestas
-El Código Civil dice que la sociedad empieza al celebrarse el contrato. El Código de Comercio pide escritura e inscripción, pero no aclara el momento. El manual concluye que la personalidad nace **con el contrato**.
+El Código Civil dice que la sociedad empieza al celebrarse el contrato. El Código de Comercio pide escritura e inscripción, pero no aclara el momento. El manual concluye que la personalidad nace __con el contrato__.
 Para las sociedades de capital hay que añadir un matiz: desde la escritura hay ya una sociedad, con cierta personalidad, pero solo es una **S.L. o una S.A. completa** cuando se inscribe. Entre las dos fechas se aplican las reglas de la sociedad en formación (apartado 3.3.4).
 ### El patrimonio cambia desde el primer día
-Tres socios aportan 1.000 € cada uno. El patrimonio inicial es de 3.000 €. Si el negocio va bien, puede llegar a 200.000 €; si va mal, a menos de cero. Los 3.000 € de **capital**, en cambio, no se mueven mientras no se modifiquen los estatutos.
+Tres socios aportan 1.000 € cada uno. El patrimonio inicial es de 3.000 €. Si el negocio va bien, puede llegar a 200.000 €; si va mal, a menos de cero. Los 3.000 € de __capital__, en cambio, no se mueven mientras no se modifiquen los estatutos.
 > Clara es la única administradora de Reformas Tilo, S.L. y firma el alquiler de un local «en nombre de la sociedad». La sociedad deja de pagar. El dueño debe demandar a Reformas Tilo, y no a Clara. Solo iría contra Clara si hubiera avalado el alquiler o si hubiera causado un daño propio como administradora.
 
 ## 1
@@ -34,11 +34,11 @@ Porque permite reunir dinero de varios y **limita el riesgo**: cada socio pierde
 ### Las sociedades especiales, una a una
 - **Unipersonal.** No es un tipo nuevo, sino una S.L. o una S.A. con un solo socio. La publicidad protege a quien contrata con ella: debe saber que detrás hay una sola persona. Por eso el silencio se castiga.
 > El 10 de enero, dos de los tres socios venden su parte al tercero. Si el 10 de julio no lo ha inscrito, el socio único responde de las deudas contraídas durante la unipersonalidad. Cuando por fin lo inscribe, deja de responder de las que nazcan después.
-- **Laboral.** Persigue que los trabajadores sean dueños. Requisitos: más de la mitad del capital en manos de trabajadores con contrato **indefinido** y ningún socio con más de un tercio, con algunas excepciones legales.
+- __Laboral.__ Persigue que los trabajadores sean dueños. Requisitos: más de la mitad del capital en manos de trabajadores con contrato **indefinido** y ningún socio con más de un tercio, con algunas excepciones legales.
 - **Profesional.** Un despacho o una clínica. Su objeto solo puede ser una o varias profesiones colegiadas. Puede adoptar cualquier tipo social. Distingue dos clases de deudas:
 | Deuda | Quién responde |
 | El alquiler, los ordenadores, los sueldos | La sociedad. Los socios, solo si el tipo elegido es personalista |
-| Un error profesional (una operación mal hecha, un plazo judicial perdido) | La sociedad **y** el profesional que actuó, solidariamente, aunque no sea socio |
+| Un error profesional (una operación mal hecha, un plazo judicial perdido) | La sociedad __y__ el profesional que actuó, solidariamente, aunque no sea socio |
 - **Cooperativa.** Una persona, un voto, aunque haya aportado diez veces más. No busca la máxima ganancia, sino cubrir necesidades de sus miembros: vivienda, consumo, trabajo o venta de su producción.
 - **Garantía recíproca.** Una pyme pide un préstamo y el banco exige un aval. La sociedad de garantía recíproca, formada por muchas pymes, avala a su socia y paga si ella no cumple.
 - **Anónima deportiva.** Una S.A. para competir en deporte profesional, con reglas propias de capital y de compra de acciones.
@@ -46,7 +46,7 @@ Porque permite reunir dinero de varios y **limita el riesgo**: cada socio pierde
 
 ## 2
 ### Cómo se reconoce una sociedad civil
-Dos amigas alquilan juntas un local para dar clases de cerámica, reparten gastos y ganancias y no firman nada. Han creado una sociedad sin saberlo: la ley no exige forma. Que sea civil o mercantil depende de la **actividad**. Si es una actividad empresarial organizada para el mercado, los tribunales tienden a tratarla como mercantil y a aplicarle la responsabilidad de la colectiva, aunque los socios la llamen «sociedad civil».
+Dos amigas alquilan juntas un local para dar clases de cerámica, reparten gastos y ganancias y no firman nada. Han creado una sociedad sin saberlo: la ley no exige forma. Que sea civil o mercantil depende de la __actividad__. Si es una actividad empresarial organizada para el mercado, los tribunales tienden a tratarla como mercantil y a aplicarle la responsabilidad de la colectiva, aunque los socios la llamen «sociedad civil».
 ### Mancomunada frente a solidaria: la diferencia en euros
 Una sociedad de tres socios a partes iguales debe 9.000 € y no tiene bienes.
 | Tipo | Cuánto puede pedir el acreedor a uno solo |
@@ -65,13 +65,13 @@ Los socios, la razón social, lo que aporta cada uno y cómo se ha valorado, la 
 ### Socio capitalista y socio industrial
 | | Capitalista | Industrial |
 | Aporta | Dinero, bienes o derechos | Trabajo |
-| Ganancias sin pacto | En proporción a lo aportado | Como el capitalista que **menos** aportó |
+| Ganancias sin pacto | En proporción a lo aportado | Como el capitalista que __menos__ aportó |
 | Pérdidas | En la misma proporción | No aporta más dinero, salvo pacto |
-| Frente a los acreedores | Responde | **También responde**, pero recupera lo pagado de los demás |
+| Frente a los acreedores | Responde | __También responde__, pero recupera lo pagado de los demás |
 > Lía aporta 30.000 €, Tomé 10.000 € y Fran su trabajo. Ganan 25.000 € sin haber pactado nada. Fran cobra como Tomé, el que menos aportó. Se cuenta como si hubiera tres partes: 30, 10 y 10. Lía recibe 15.000 €, y Tomé y Fran, 5.000 € cada uno.
 Los pactos sobre ganancias son libres, pero con buena fe. No vale que quien apenas aporta se lleve casi todo sin ninguna razón.
 ### Gestionar no es representar
-- La **gestión** mira hacia dentro: decidir, organizar, llevar las cuentas.
+- La __gestión__ mira hacia dentro: decidir, organizar, llevar las cuentas.
 - La **representación** mira hacia fuera: firmar con otros y obligar a la sociedad. Corresponde a quien está autorizado a usar la firma social; si no se dice nada, a los gestores.
 Suelen coincidir en la misma persona, pero no siempre.
 ### Cuando un socio va por libre
@@ -82,8 +82,8 @@ Suelen coincidir en la misma persona, pero no siempre.
 La idea se repite en toda la asignatura: los problemas internos **no se le cargan al tercero** que confió.
 ### Competir con la propia sociedad
 Pregunta primero si la sociedad tiene una actividad definida.
-- **Sí la tiene:** el socio no puede hacer lo mismo sin permiso, pero sí otra cosa distinta.
-- **No la tiene:** necesita permiso para cualquier negocio. La sociedad solo puede negarlo si demuestra un perjuicio real.
+- __Sí la tiene:__ el socio no puede hacer lo mismo sin permiso, pero sí otra cosa distinta.
+- __No la tiene:__ necesita permiso para cualquier negocio. La sociedad solo puede negarlo si demuestra un perjuicio real.
 Si incumple, lo ganado va a la sociedad y las pérdidas se las queda él.
 ### Por qué la muerte de un socio disuelve la sociedad
 Porque se eligieron por quiénes eran. Se puede evitar si la escritura prevé que sigan los herederos o los socios que quedan. En una S.L. la muerte no disuelve nada: las participaciones pasan a los herederos.
@@ -95,8 +95,8 @@ Resuelve un problema concreto: alguien tiene la idea y las ganas (colectivo) y o
 La ley protege al comanditario porque no manda. Si manda, o si hace creer que manda, pierde sentido protegerle.
 - No puede hacer **ningún acto de administración**, ni siquiera con un poder de los gestores.
 - No puede usar la **firma social**.
-- No puede poner su **nombre** en la razón social. Quien contrata lo leería y pensaría que ese patrimonio responde. Si lo hace, responde como un colectivo, sin ganar por ello los derechos de este.
-A cambio, puede **competir** con la sociedad, porque no conoce sus secretos ni la dirige.
+- No puede poner su __nombre__ en la razón social. Quien contrata lo leería y pensaría que ese patrimonio responde. Si lo hace, responde como un colectivo, sin ganar por ello los derechos de este.
+A cambio, puede __competir__ con la sociedad, porque no conoce sus secretos ni la dirige.
 ### Cuánto le pueden pedir
 | Situación | Límite |
 | Se obligó a 20.000 € y los entregó | 0 € |
@@ -110,8 +110,8 @@ Lleva el nombre de todos los colectivos o de alguno, con «y compañía», y sie
 ### Los cuatro rasgos y por qué van juntos
 1. **Mercantiles por la forma.** Quedan sujetas al estatuto del empresario desde el principio: contabilidad, Registro y cuentas.
 2. **Los socios no responden.** Es la gran ventaja.
-3. **Capital.** Como nadie responde detrás, la ley crea una cifra de referencia que protege a los acreedores.
-4. **Órganos.** Deciden por **mayoría**, y no hace falta que todos estén de acuerdo.
+3. __Capital.__ Como nadie responde detrás, la ley crea una cifra de referencia que protege a los acreedores.
+4. __Órganos.__ Deciden por __mayoría__, y no hace falta que todos estén de acuerdo.
 Acciones y participaciones son partes **iguales, indivisibles y acumulables** del capital. Nadie puede tener «media» participación, pero sí muchas.
 ### Capital y patrimonio con un ejemplo
 | Momento | Capital | Patrimonio neto | Qué ocurre |
@@ -121,7 +121,7 @@ Acciones y participaciones son partes **iguales, indivisibles y acumulables** de
 | Año 5, más pérdidas | 60.000 € | 20.000 € | Menos de 30.000 €: causa de disolución |
 ### Qué garantiza realmente el capital
 No es dinero guardado en una caja. La sociedad puede gastar los 60.000 € en máquinas al día siguiente. Es una **línea roja contable**: mientras el patrimonio no la supere, los socios no pueden sacar beneficios. Así se evita que vacíen la sociedad y dejen a los acreedores sin nada.
-Por la misma razón, los acreedores de una S.A. pueden **oponerse** a que se reduzca el capital para devolver dinero a los socios (arts. 334 a 337 LSC). En la S.L., los socios que reciben ese dinero responden durante cinco años de las deudas anteriores, hasta lo que cobraron, salvo que se cree una reserva especial (arts. 331 y 332 LSC).
+Por la misma razón, los acreedores de una S.A. pueden __oponerse__ a que se reduzca el capital para devolver dinero a los socios (arts. 334 a 337 LSC). En la S.L., los socios que reciben ese dinero responden durante cinco años de las deudas anteriores, hasta lo que cobraron, salvo que se cree una reserva especial (arts. 331 y 332 LSC).
 ### Para qué le sirve al socio
 Con 2.500 € de un capital de 3.000 €, una socia tiene el 83 % de los votos y, salvo pacto, el 83 % de los dividendos.
 
@@ -146,23 +146,23 @@ Combina acciones con un socio que administra y responde con todo. Se rige por la
 
 ## 7
 ### Por qué dos pasos y no uno
-La **escritura** ante notario garantiza que los socios saben lo que firman y que es legal. El **Registro** da a conocer la sociedad a los demás y le otorga su personalidad definitiva como S.L. o S.A. (arts. 20 y 33 LSC).
+La **escritura** ante notario garantiza que los socios saben lo que firman y que es legal. El __Registro__ da a conocer la sociedad a los demás y le otorga su personalidad definitiva como S.L. o S.A. (arts. 20 y 33 LSC).
 ### Fundación simultánea y sucesiva
 En la **simultánea**, todo está decidido el primer día: quiénes son los socios y cuánto pone cada uno. Si hay un solo socio, no hay contrato, sino un acto unilateral.
 La **sucesiva** solo existe en la S.A. y sirve para buscar dinero entre desconocidos:
 1. Los **promotores** redactan un programa con las reglas y los plazos.
 2. Lo llevan a la Comisión Nacional del Mercado de Valores y lo depositan en el Registro Mercantil.
-3. Los interesados suscriben acciones con un **boletín**.
+3. Los interesados suscriben acciones con un __boletín__.
 4. Se reúne la **junta constituyente**: aprueba los estatutos y nombra administradores.
 5. Escritura e inscripción.
 En la práctica casi no se usa.
 ### Escritura y estatutos no son lo mismo
-La **escritura** es el acta de nacimiento: quién funda, qué pone cada uno y quién administra al principio. Los **estatutos** son las reglas de convivencia para toda la vida de la sociedad, y van **dentro** de la escritura.
+La **escritura** es el acta de nacimiento: quién funda, qué pone cada uno y quién administra al principio. Los __estatutos__ son las reglas de convivencia para toda la vida de la sociedad, y van __dentro__ de la escritura.
 | Está en los estatutos | Está solo en la escritura |
 | Denominación, objeto, domicilio, capital | Identidad de los fundadores |
 | Forma de administrar, duración del cargo, retribución | Quién ocupa el cargo al principio |
 | Cómo se toman los acuerdos | Qué aporta cada uno |
-La consecuencia es importante: cambiar **quién** administra no modifica los estatutos. Cambiar **cómo** se administra puede hacerlo, si los estatutos no preveían esa opción.
+La consecuencia es importante: cambiar __quién__ administra no modifica los estatutos. Cambiar __cómo__ se administra puede hacerlo, si los estatutos no preveían esa opción.
 ### Pactos entre socios fuera de los estatutos
 Los socios pueden firmar acuerdos privados, llamados **parasociales** (cómo votar, a quién vender). Son válidos entre ellos, pero no se pueden oponer a la sociedad (art. 29 LSC).
 
@@ -171,17 +171,17 @@ Los socios pueden firmar acuerdos privados, llamados **parasociales** (cómo vot
 El capital se divide en acciones o participaciones y cada una tiene un **valor nominal**. La suma de todos los nominales da siempre la cifra de capital. Quien asume participaciones debe aportar, como mínimo, su valor nominal.
 > S.L. con 3.000 € de capital y tres participaciones de 1.000 €. Quien asume una aporta al menos 1.000 €. Quien asume dos, al menos 2.000 €.
 ### Asumir no es pagar
-- **Suscribir o asumir:** comprometerse a quedarse con acciones o participaciones. Tiene que estar comprometido el **100 %** del capital en los dos tipos.
+- __Suscribir o asumir:__ comprometerse a quedarse con acciones o participaciones. Tiene que estar comprometido el **100 %** del capital en los dos tipos.
 - **Desembolsar:** entregar lo prometido. En la S.L., todo desde el principio. En la S.A., al menos el 25 % de cada acción, y el resto en el plazo que digan los estatutos.
 > S.A. de 60.000 € con seis socios y seis acciones de 10.000 €. Cada uno entrega al menos 2.500 € en la notaría y sigue debiendo 7.500 €.
 ### Por qué no se puede aportar trabajo
 Porque el capital protege a los acreedores, y el trabajo futuro ni se puede embargar ni valorar con seguridad. El socio que quiera trabajar tiene tres salidas: un contrato laboral, un contrato de servicios o una **prestación accesoria**.
 ### Por qué se presume la propiedad
-Para que la sociedad pueda usar, vender o hipotecar el bien. Si un socio solo quiere ceder el **uso** de su local, debe decirlo expresamente en la escritura.
+Para que la sociedad pueda usar, vender o hipotecar el bien. Si un socio solo quiere ceder el __uso__ de su local, debe decirlo expresamente en la escritura.
 ### Los tres tipos de aportación
-**Dinero.** Se demuestra ante notario con un certificado del banco, válido **dos meses**, o entregando el dinero al propio notario. En la S.L. se puede evitar si los fundadores asumen en la escritura la responsabilidad solidaria. Si es moneda extranjera, se indica su equivalencia en euros.
-**Bienes.** Muebles, inmuebles, una empresa entera, marcas, patentes o acciones de otra sociedad. Se describen y valoran en la escritura.
-**Créditos.** El socio cede a la sociedad una deuda que un tercero tiene con él. Responde de que la deuda existe y de que el deudor puede pagar.
+__Dinero.__ Se demuestra ante notario con un certificado del banco, válido **dos meses**, o entregando el dinero al propio notario. En la S.L. se puede evitar si los fundadores asumen en la escritura la responsabilidad solidaria. Si es moneda extranjera, se indica su equivalencia en euros.
+__Bienes.__ Muebles, inmuebles, una empresa entera, marcas, patentes o acciones de otra sociedad. Se describen y valoran en la escritura.
+__Créditos.__ El socio cede a la sociedad una deuda que un tercero tiene con él. Responde de que la deuda existe y de que el deudor puede pagar.
 ### La S.A. exige un experto y la S.L. no
 | | S.A. | S.L. |
 | Control previo | Informe de un experto nombrado por el Registro | Ninguno |
@@ -196,15 +196,15 @@ Se llama **acción no liberada**, y lo que falta, desembolso pendiente o **divid
 
 ## 9
 ### El problema de fondo
-Entre la notaría y el Registro pasan semanas. El negocio, mientras tanto, necesita alquilar, comprar y contratar. ¿Quién paga si algo sale mal? La ley quiere dos cosas a la vez: que la sociedad **pueda empezar** y que quien contrata con ella **no quede desprotegido**.
+Entre la notaría y el Registro pasan semanas. El negocio, mientras tanto, necesita alquilar, comprar y contratar. ¿Quién paga si algo sale mal? La ley quiere dos cosas a la vez: que la sociedad __pueda empezar__ y que quien contrata con ella __no quede desprotegido__.
 ### Quién debe inscribirla
 Los administradores y los socios fundadores, en **dos meses**. Si no lo hacen, responden solidariamente de los daños. Mientras tanto la sociedad usa un NIF provisional y los socios no pueden vender su parte.
 ### Paso a paso para resolver un contrato firmado antes de la inscripción
-1. **¿Había ya escritura?** Si todavía no la había, no hay sociedad en formación en sentido estricto, aunque el artículo 36 se aplica igualmente a lo celebrado en su nombre antes de la inscripción.
-2. **¿El contrato quedó condicionado** a que la sociedad se inscribiera y lo aceptara? Entonces, si no lo acepta, no produce efectos y nadie responde.
-3. **¿Encaja en una excepción?** Son tres: gastos imprescindibles para inscribirse, actos de los administradores que la escritura les permitía y actos de un mandatario nombrado por **todos** los socios. Responde la sociedad en formación con lo que tenga.
+1. __¿Había ya escritura?__ Si todavía no la había, no hay sociedad en formación en sentido estricto, aunque el artículo 36 se aplica igualmente a lo celebrado en su nombre antes de la inscripción.
+2. __¿El contrato quedó condicionado__ a que la sociedad se inscribiera y lo aceptara? Entonces, si no lo acepta, no produce efectos y nadie responde.
+3. __¿Encaja en una excepción?__ Son tres: gastos imprescindibles para inscribirse, actos de los administradores que la escritura les permitía y actos de un mandatario nombrado por __todos__ los socios. Responde la sociedad en formación con lo que tenga.
 4. **Si no encaja,** responde quien firmó. Si firmaron varios, solidariamente.
-5. **¿Se inscribió después?** La sociedad queda obligada por los actos de las excepciones y por los que acepte en **tres meses**. Entonces quien firmó queda libre.
+5. __¿Se inscribió después?__ La sociedad queda obligada por los actos de las excepciones y por los que acepte en **tres meses**. Entonces quien firmó queda libre.
 ### Ejemplos de cada casilla
 | Contrato | Quién responde |
 | Arancel del notario y del registrador | La sociedad en formación |
@@ -216,19 +216,19 @@ En la S.A., si el patrimonio no alcanza, los socios pagan además lo que aún de
 Al inscribirse, el patrimonio debe llegar al capital, descontando con justicia lo gastado en crearla. Cálculo: capital − (patrimonio + gastos de inscripción).
 > Capital de 3.000 €, patrimonio de 2.000 € y gastos de 600 €. Faltan 400 € y los ponen los socios.
 ### La sociedad irregular
-Es la que tiene escritura, pero no se va a inscribir. Hay dos vías para llegar a ella: que se **demuestre** que no quieren inscribirla (retiran la escritura del Registro, por ejemplo) o que pase **un año** sin pedir la inscripción.
+Es la que tiene escritura, pero no se va a inscribir. Hay dos vías para llegar a ella: que se __demuestre__ que no quieren inscribirla (retiran la escritura del Registro, por ejemplo) o que pase __un año__ sin pedir la inscripción.
 Los socios pierden lo que buscaban: la protección de su patrimonio. Se aplican las reglas de la **colectiva** si la actividad es mercantil, con responsabilidad subsidiaria, solidaria e ilimitada, o las de la **civil** si no lo es, con responsabilidad mancomunada.
-- **Inscribirla tarde** sirve para el futuro, pero no borra las deudas de ese periodo.
-- **Cualquier socio** puede pedir que se disuelva: aceptó arriesgar una cantidad, no todos sus bienes.
+- __Inscribirla tarde__ sirve para el futuro, pero no borra las deudas de ese periodo.
+- __Cualquier socio__ puede pedir que se disuelva: aceptó arriesgar una cantidad, no todos sus bienes.
 > Escritura de 1 de febrero de 2025. Nunca se presenta. En marzo de 2026 la sociedad debe 20.000 € a un proveedor y solo tiene 5.000 €. Ha pasado más de un año: es irregular. El proveedor puede reclamar los 15.000 € restantes a cualquiera de los socios.
 ### La letra del NIF como pista
-En un enunciado, la primera letra del NIF revela la forma: **A**, S.A.; **B**, S.L.; **C**, colectiva; **D**, comanditaria; **E**, comunidad de bienes; **F**, cooperativa; **G**, asociación; **J**, sociedad civil; **U**, unión temporal de empresas.
+En un enunciado, la primera letra del NIF revela la forma: __A__, S.A.; __B__, S.L.; __C__, colectiva; __D__, comanditaria; __E__, comunidad de bienes; __F__, cooperativa; __G__, asociación; __J__, sociedad civil; __U__, unión temporal de empresas.
 
 ## 10
 ### La constitución en línea
 Es una opción, no una obligación, y está reservada a la S.L.
 - Se tramita con el sistema público **CIRCE**. El **documento único electrónico** sustituye a más de 25 formularios.
-- Solo se admiten aportaciones en **dinero**, pagadas por medios electrónicos que permitan identificar a quien paga.
+- Solo se admiten aportaciones en __dinero__, pagadas por medios electrónicos que permitan identificar a quien paga.
 - El notario puede exigir que alguien vaya en persona si tiene dudas sobre su identidad, su capacidad o sus poderes, y debe explicar por qué.
 - Si se usan documentos tipo, el Registro la inscribe en **seis horas hábiles**. Si no, en **cinco días laborables**.
 > Tres socios quieren crear una S.L. en línea, y uno aportará una furgoneta. No pueden: o aporta dinero, o van por la vía tradicional.
@@ -236,30 +236,30 @@ Es una opción, no una obligación, y está reservada a la S.L.
 Eugenio, Raquel e Iván fundan una S.L. y cada uno aporta 1.000 €. Los estatutos añaden:
 | Socio | Prestación | Tipo |
 | Eugenio | Entregar muebles de oficina, cobrando | De **dar**, retribuida |
-| Iván | Llevar la secretaría, con un sueldo | De **hacer**, retribuida |
+| Iván | Llevar la secretaría, con un sueldo | De __hacer__, retribuida |
 | Raquel | No vender electrodomésticos por su cuenta | De **no hacer**, gratuita |
-Lo que aportan al capital es lo mismo. Lo demás es una obligación **adicional**.
+Lo que aportan al capital es lo mismo. Lo demás es una obligación __adicional__.
 ### Para qué sirven en un caso
-- Permiten comprometer el **trabajo** de un socio sin saltarse la prohibición de aportarlo al capital.
+- Permiten comprometer el __trabajo__ de un socio sin saltarse la prohibición de aportarlo al capital.
 - Impiden que un socio que no administra compita. La ley solo prohíbe competir a los administradores: a los demás hay que obligarlos por pacto.
 - Si el socio no las cumple, en la S.L. puede ser **excluido** (art. 350 LSC).
 ### Formalidades
-Deben constar en los estatutos con un contenido concreto, decir si se pagan y, si se quiere, fijar una penalización. Crearlas, cambiarlas o suprimirlas exige modificar los estatutos **y** el consentimiento de cada socio afectado.
+Deben constar en los estatutos con un contenido concreto, decir si se pagan y, si se quiere, fijar una penalización. Crearlas, cambiarlas o suprimirlas exige modificar los estatutos __y__ el consentimiento de cada socio afectado.
 
 ## 11
 ### Qué da ser socio
 Tener una acción o una participación convierte en socio. Son equivalentes, pero no iguales: la acción es un **valor mobiliario**, pensado para circular; la participación no lo es, y por eso no puede llamarse «acción» ni representarse con títulos.
 ### El dividendo, paso a paso
 1. La sociedad gana dinero.
-2. La **junta** aprueba las cuentas y decide qué hacer con el beneficio.
+2. La __junta__ aprueba las cuentas y decide qué hacer con el beneficio.
 3. Si acuerda repartir, nace un crédito del socio contra la sociedad. Antes de ese acuerdo no puede exigir nada.
 > S.L. con 40.000 € de beneficio. La junta decide guardarlo todo. Un socio no puede demandar «su parte». Le queda, si se cumplen los requisitos, el derecho de separación (apartado 3.7).
 ### La preferencia: por qué es un derecho mixto
-> Capital de 10.000 €. Ana tiene el 30 %. Se aumenta el capital en 10.000 € con dinero nuevo. Si Ana no compra nada, baja al 15 %: pierde votos **y** dividendos. El derecho de preferencia le permite comprar 3.000 € y seguir en el 30 %.
+> Capital de 10.000 €. Ana tiene el 30 %. Se aumenta el capital en 10.000 € con dinero nuevo. Si Ana no compra nada, baja al 15 %: pierde votos __y__ dividendos. El derecho de preferencia le permite comprar 3.000 € y seguir en el 30 %.
 ### Los derechos políticos
 - **Asistir.** En la S.L., siempre. En la S.A. se puede exigir un mínimo de acciones, y los pequeños accionistas suelen poder agruparse.
 - **Representación.** Por escrito. Quien no puede ir no pierde el voto.
-- **Información.** Los administradores deben contestar, salvo que divulgarlo dañe a la sociedad. En la S.A. pueden negarse además si la información no hace falta para proteger los derechos del socio. No pueden negarse si lo piden socios con al menos el **25 %** del capital, aunque en la S.A. los estatutos pueden rebajar ese porcentaje (arts. 196 y 197 LSC).
+- __Información.__ Los administradores deben contestar, salvo que divulgarlo dañe a la sociedad. En la S.A. pueden negarse además si la información no hace falta para proteger los derechos del socio. No pueden negarse si lo piden socios con al menos el **25 %** del capital, aunque en la S.A. los estatutos pueden rebajar ese porcentaje (arts. 196 y 197 LSC).
 - **Voto.** En la S.A., a más valor nominal, más voto. En la S.L., cada participación da un voto, pero los estatutos pueden dar más.
 - **Impugnar.** Llevar al juez un acuerdo contrario a la ley, a los estatutos o al interés social.
 ### El conflicto de interés
@@ -267,7 +267,7 @@ El socio no vota cuando se decide algo que le afecta de manera directa: autoriza
 ### Privilegios: hasta dónde se puede pactar
 Se puede dar más dividendo a unas acciones o participaciones. No se puede:
 - Pagar un **interés** por el mero hecho de ser socio: el socio cobra si hay beneficio, a diferencia de quien presta dinero.
-- Alterar la proporción entre valor nominal y **preferencia**.
+- Alterar la proporción entre valor nominal y __preferencia__.
 - En la S.A., alterar la proporción entre valor nominal y **voto**.
 ### Cómo se prueba que alguien es socio
 | Forma | Quién es socio |
@@ -277,10 +277,10 @@ Se puede dar más dividendo a unas acciones o participaciones. No se puede:
 | Registro distribuido | Como la anterior, pero con copias en muchos ordenadores que se vigilan entre sí |
 | Participación | Escritura de constitución o de compra, o certificado del **libro registro de socios** |
 ### Transmitir acciones
-La regla es la **libertad**. Los estatutos pueden limitarla si las acciones son nominativas, pero no hacerla prácticamente imposible (art. 123 LSC).
+La regla es la __libertad__. Los estatutos pueden limitarla si las acciones son nominativas, pero no hacerla prácticamente imposible (art. 123 LSC).
 ### Transmitir participaciones: el trámite completo
 1. El socio **comunica por escrito** a los administradores cuántas quiere vender, a quién y a qué precio.
-2. La **junta** decide por mayoría ordinaria.
+2. La __junta__ decide por mayoría ordinaria.
 3. Si dice que sí, vende. Si dice que no, tiene que indicar **quién las comprará** en las mismas condiciones: otro socio, un tercero o la propia sociedad.
 4. Si pasan **tres meses** sin respuesta, puede vender en los términos comunicados.
 5. La venta se hace en **documento público** y se apunta en el libro registro.
@@ -294,8 +294,8 @@ La muerte del socio transmite las participaciones a sus herederos. Los estatutos
 ### Quién es soberano
 La junta reúne a los propietarios y decide lo más importante. Los administradores llevan el día a día. Ninguno puede ocupar el lugar del otro: la junta no firma contratos y los administradores no cambian los estatutos.
 ### Cómo se prepara y celebra una junta
-1. **Convocar.** Lo hacen los administradores cuando lo ven necesario, cuando la ley obliga o cuando lo pide el 5 % del capital. Si no atienden la petición, los socios pueden acudir al letrado de la Administración de Justicia o al registrador mercantil (art. 169 LSC).
-2. **Anunciar** con antelación: 15 días en la S.L. y un mes en la S.A.
+1. __Convocar.__ Lo hacen los administradores cuando lo ven necesario, cuando la ley obliga o cuando lo pide el 5 % del capital. Si no atienden la petición, los socios pueden acudir al letrado de la Administración de Justicia o al registrador mercantil (art. 169 LSC).
+2. __Anunciar__ con antelación: 15 días en la S.L. y un mes en la S.A.
 3. **Constituir la mesa,** con presidente y secretario, y hacer la lista de asistentes.
 4. **Comprobar el quórum** en la S.A.
 5. **Debatir y votar** cada asunto por separado.
@@ -312,13 +312,13 @@ Cinco socios con el 40, 25, 15, 15 y 5 %.
 | Los del 40 % y el 15 % | Válida | Válida (55 %) |
 Si no se llega, se celebra en **segunda convocatoria**: vale cualquier asistencia para los asuntos corrientes y el 25 % para los importantes.
 ### Las mayorías, con cuentas
-**S.L. con 100 participaciones.** Se cuentan sobre las 100, vaya quien vaya.
+__S.L. con 100 participaciones.__ Se cuentan sobre las 100, vaya quien vaya.
 | Asunto | Votos necesarios |
 | Aprobar cuentas, nombrar o cesar administradores | Más síes que noes y al menos **34** síes |
 | Cambiar los estatutos o el capital | **51** |
 | Fusionarse, excluir a un socio, dejar competir a un administrador, quitar la preferencia | **67** |
-> A la junta acuden 40 participaciones: 30 votan a favor y 10 en contra. Ganan los síes, pero no llegan a un tercio del total. El acuerdo **no** se aprueba.
-**S.A. con 100 acciones.** Se cuentan sobre las presentes.
+> A la junta acuden 40 participaciones: 30 votan a favor y 10 en contra. Ganan los síes, pero no llegan a un tercio del total. El acuerdo __no__ se aprueba.
+__S.A. con 100 acciones.__ Se cuentan sobre las presentes.
 | Asunto | Asisten 60 | Asisten 30 (segunda convocatoria) |
 | Corriente | Más síes que noes | Más síes que noes |
 | Estatutos, capital, fusión | Más de 30 síes (mayoría absoluta) | Al menos **20** síes (dos tercios) |
@@ -327,7 +327,7 @@ Los estatutos de la S.L. pueden subir estas mayorías sin llegar a la unanimidad
 Se puede atacar un acuerdo contrario a la ley, a los estatutos o al reglamento de la junta, o que dañe el interés social para beneficiar a algunos. También es abusivo el acuerdo que la mayoría impone en su propio interés, sin una necesidad razonable y en perjuicio injustificado de los demás.
 | Regla | Contenido |
 | Quién | Administradores, terceros con interés y socios que lo eran antes del acuerdo y sumen el **1 %** del capital |
-| Plazo | **Un año**. No hay plazo si el acuerdo es contrario al orden público |
+| Plazo | __Un año__. No hay plazo si el acuerdo es contrario al orden público |
 | Qué no permite impugnar | Fallos de forma sin importancia o votos inválidos que no cambiaron el resultado |
 Quien no llega al 1 % puede reclamar una indemnización (arts. 204 a 206 LSC).
 ### La página web de la sociedad
@@ -336,13 +336,13 @@ Mucha gente cree que si una sociedad tiene una página en internet ya puede conv
 | 1. Incluir la creación, de forma expresa, en el orden del día | Administradores |
 | 2. Acordar la creación | **Junta general** |
 | 3. Inscribir el acuerdo | Registro Mercantil |
-| 4. Publicarlo, gratis | BORME. **Desde aquí** tiene efectos |
+| 4. Publicarlo, gratis | BORME. __Desde aquí__ tiene efectos |
 | Modificarla, trasladarla o suprimirla | Administradores, salvo que los estatutos digan otra cosa |
-- Es **obligatoria** para las sociedades cotizadas y voluntaria para las demás.
-- Debe ser segura, de acceso **gratuito** y permitir descargar e imprimir.
-- La sociedad tiene que **probar** qué publicó y cuándo. Si la página se cae más de dos días seguidos o cuatro alternos, la junta no puede celebrarse, salvo que el anuncio haya estado visible el tiempo que exige la ley (art. 11 ter LSC).
+- Es __obligatoria__ para las sociedades cotizadas y voluntaria para las demás.
+- Debe ser segura, de acceso __gratuito__ y permitir descargar e imprimir.
+- La sociedad tiene que __probar__ qué publicó y cuándo. Si la página se cae más de dos días seguidos o cuatro alternos, la junta no puede celebrarse, salvo que el anuncio haya estado visible el tiempo que exige la ley (art. 11 ter LSC).
 > Una S.A. vende muebles por internet y anuncia la junta en su tienda. Nadie acordó crear una página corporativa. La convocatoria no es válida: tenía que publicarla en el BORME y en un diario de la provincia.
-! Si la página corporativa existe, el anuncio va **ahí**. Si no existe, va al BORME y a un diario. Los estatutos pueden sustituir las dos vías por una comunicación individual y escrita a cada socio.
+! Si la página corporativa existe, el anuncio va __ahí__. Si no existe, va al BORME y a un diario. Los estatutos pueden sustituir las dos vías por una comunicación individual y escrita a cada socio.
 ### Representación en la junta
 Un socio puede enviar a otra persona. En la S.L., la ley solo admite al cónyuge, a ascendientes o descendientes, a otro socio o a quien tenga un poder general en documento público, salvo que los estatutos lo amplíen (art. 183 LSC).
 ## 13
@@ -356,11 +356,11 @@ En la S.A., si se quiere que tres personas o más administren **conjuntamente**,
 ### Nombramiento, duración y cese
 La junta nombra a los administradores, y no hace falta que sean socios. El cargo dura lo que digan los estatutos: en la S.L., indefinidamente si no dicen nada; en la S.A., seis años como máximo, renovables. La junta puede cesarlos en **cualquier momento y sin dar razones**.
 ### La retribución
-Es gratis salvo que los estatutos digan que se cobra **y cómo**. La junta aprueba después el importe máximo anual (art. 217 LSC). Pagar sin base en los estatutos puede obligar a devolver el dinero.
+Es gratis salvo que los estatutos digan que se cobra __y cómo__. La junta aprueba después el importe máximo anual (art. 217 LSC). Pagar sin base en los estatutos puede obligar a devolver el dinero.
 ### Lo que el consejo no puede delegar
 Supervisar a los consejeros delegados, formular las cuentas, nombrar y cesar a los delegados y convocar la junta, entre otras (art. 249 bis LSC).
 ### Diligencia: cómo se juzga una mala decisión
-El juez no pregunta si la decisión salió bien, sino **cómo se tomó**. Cuatro preguntas:
+El juez no pregunta si la decisión salió bien, sino __cómo se tomó__. Cuatro preguntas:
 1. ¿Actuó de buena fe?
 2. ¿Tenía algún interés personal?
 3. ¿Se informó lo suficiente?
@@ -376,28 +376,28 @@ Con cuatro respuestas correctas está protegido, aunque se haya perdido mucho di
 - Competir con ella.
 El conflicto alcanza a las **personas vinculadas**: cónyuge o pareja, padres, hijos, hermanos y sociedades que controle (art. 231 LSC).
 ### La dispensa
-La sociedad puede autorizar una operación concreta. Para **competir** hace falta el permiso expreso y separado de la junta, y solo si no se espera daño para la sociedad o el beneficio compensa (art. 230 LSC).
+La sociedad puede autorizar una operación concreta. Para __competir__ hace falta el permiso expreso y separado de la junta, y solo si no se espera daño para la sociedad o el beneficio compensa (art. 230 LSC).
 ### La acción social, paso a paso
-1. La **junta** acuerda demandar, aunque no esté en el orden del día.
+1. La __junta__ acuerda demandar, aunque no esté en el orden del día.
 2. El administrador queda **destituido** automáticamente.
 3. Los nuevos administradores presentan la demanda.
 4. Si la sociedad no lo hace, pueden hacerlo los socios con el **5 %**. Si se trata de una infracción del deber de **lealtad**, pueden demandar directamente, sin esperar a la junta (art. 239 LSC).
-5. En último lugar, los **acreedores**, si el patrimonio social no alcanza para pagarles.
-El dinero vuelve siempre a la **sociedad**, aunque demande un socio.
+5. En último lugar, los __acreedores__, si el patrimonio social no alcanza para pagarles.
+El dinero vuelve siempre a la __sociedad__, aunque demande un socio.
 > El Tribunal Supremo condenó en 2018 a una administradora que durante tres años sacó unos 62.000 € de la cuenta de una empresa de transportes para sí. Tuvo que devolverlos a la sociedad: acción social.
 ### La acción individual
-Repara un daño **directo** en el patrimonio de un socio o de un tercero. Que la sociedad no pague una factura no basta: hace falta una conducta propia del administrador que cause el daño.
+Repara un daño __directo__ en el patrimonio de un socio o de un tercero. Que la sociedad no pague una factura no basta: hace falta una conducta propia del administrador que cause el daño.
 > El Tribunal Supremo condenó en 2008 a un administrador que se llevó de un local alquilado instalaciones que, por contrato, eran del arrendador. Debió pagar al arrendador 137.000 €: acción individual.
 ### Tres responsabilidades que no hay que mezclar
 | Acción | Artículo | Pregunta clave |
-| Social | 238 LSC | ¿Se empobreció la **sociedad**? |
-| Individual | 241 LSC | ¿Se empobreció **directamente** otra persona? |
+| Social | 238 LSC | ¿Se empobreció la __sociedad__? |
+| Individual | 241 LSC | ¿Se empobreció __directamente__ otra persona? |
 | Por deudas | 367 LSC | ¿Había causa de **disolución** y no se hizo nada? No hace falta probar un daño |
 Las acciones social e individual prescriben a los **cuatro años** desde que pudieron ejercitarse (art. 241 bis LSC).
 
 ## 14
 ### Hasta dónde puede mandar la junta
-Puede dar instrucciones sobre asuntos **concretos** de gestión, sean corrientes o extraordinarios. No puede dictar un manual que regule cada decisión, porque dejaría vacío el cargo de administrador. Los estatutos pueden suprimir esta facultad.
+Puede dar instrucciones sobre asuntos __concretos__ de gestión, sean corrientes o extraordinarios. No puede dictar un manual que regule cada decisión, porque dejaría vacío el cargo de administrador. Los estatutos pueden suprimir esta facultad.
 ### Dos situaciones que parecen iguales y no lo son
 | | Instrucción de la junta (art. 161) | Activo esencial (art. 160 f) |
 | De dónde sale el límite | De una decisión de la junta | De la **ley** |
@@ -421,10 +421,10 @@ El artículo 234 LSC explica la primera columna: los límites internos al poder 
 4. Escritura pública e inscripción.
 Si la reforma impone **nuevas obligaciones** a algún socio, hace falta además su consentimiento (art. 291 LSC). Nadie puede verse obligado a poner más dinero contra su voluntad.
 ### Las dos formas de aumentar el capital
-> S.A. con 60.000 € en seis acciones de 10.000 €. Quiere llegar a 120.000 €. Puede crear **seis acciones más** o **doblar** el valor de las que hay, hasta 20.000 €. En el segundo caso cada socio tendría que pagar 10.000 €, y por eso hace falta que acepten todos. Si se paga con reservas, no: nadie saca dinero del bolsillo.
+> S.A. con 60.000 € en seis acciones de 10.000 €. Quiere llegar a 120.000 €. Puede crear __seis acciones más__ o __doblar__ el valor de las que hay, hasta 20.000 €. En el segundo caso cada socio tendría que pagar 10.000 €, y por eso hace falta que acepten todos. Si se paga con reservas, no: nadie saca dinero del bolsillo.
 ### Con qué se paga un aumento
 | Contravalor | En qué consiste |
-| Dinero o bienes | Entra patrimonio nuevo. Con dinero nuevo, los socios tienen **preferencia** |
+| Dinero o bienes | Entra patrimonio nuevo. Con dinero nuevo, los socios tienen __preferencia__ |
 | Compensación de créditos | Un acreedor cambia lo que se le debe por acciones y pasa a ser socio |
 | Reservas o beneficios | No entra nada nuevo: se cambia de nombre lo que ya había |
 ### Para qué se reduce el capital
@@ -434,7 +434,7 @@ Si la reforma impone **nuevas obligaciones** a algún socio, hace falta además 
 | Devolver aportaciones | **Sí** | S.A.: derecho de **oposición**, durante un mes. S.L.: los socios responden de lo recibido durante cinco años, o se crea una reserva |
 | Perdonar desembolsos pendientes (S.A.) | Se deja de cobrar | Derecho de oposición |
 La razón es sencilla: el capital es la referencia de los acreedores. Si se rebaja sin que salga dinero, no pierden nada; si sale, sí.
-En la S.A., reducir por pérdidas es **obligatorio** cuando estas dejan el patrimonio neto por debajo de dos tercios del capital y pasa un ejercicio sin recuperarse (art. 327 LSC).
+En la S.A., reducir por pérdidas es __obligatorio__ cuando estas dejan el patrimonio neto por debajo de dos tercios del capital y pasa un ejercicio sin recuperarse (art. 327 LSC).
 ### La operación acordeón
 > S.L. con 50.000 € de capital y patrimonio casi nulo. Los socios reducen el capital a cero y, en la misma junta, lo aumentan en 40.000 € con dinero nuevo. La sociedad sale saneada. La reducción solo vale si el aumento se ejecuta.
 Los antiguos socios conservan siempre el derecho de preferencia (art. 343 LSC). Si no ponen dinero, dejan de serlo.
@@ -446,7 +446,7 @@ El manual menciona aquí un mínimo de 3.000 € para la S.L. Desde 2022 es de *
 | Vender | El socio | Cuando encuentra comprador y se respetan las reglas |
 | Separarse | El socio | Solo por una causa prevista |
 | Ser excluido | La sociedad | Solo por una causa prevista |
-La separación y la exclusión son una ruptura **parcial** del contrato: la sociedad sigue con los demás.
+La separación y la exclusión son una ruptura __parcial__ del contrato: la sociedad sigue con los demás.
 ### Por qué cada causa permite marcharse
 - **Cambia el objeto social:** el socio invirtió en una panadería, no en una promotora.
 - **Prórroga:** contaba con recuperar su dinero en una fecha.
@@ -466,7 +466,7 @@ Este derecho no existe en las sociedades cotizadas ni en las que están en concu
 ### El límite de la buena fe
 > Un socio que acababa de heredar protestó porque se guardaban 69.000 € de beneficio. Poco después la sociedad convocó otra junta para repartirlo, y él lo rechazó y pidió separarse. El Tribunal Supremo le negó la razón en 2022: no buscaba el dividendo, sino salir de la sociedad.
 ### La exclusión
-En la S.L. la ley prevé tres motivos: no cumplir **voluntariamente** la prestación accesoria y, para el socio administrador, competir sin permiso o haber sido condenado en firme a indemnizar a la sociedad.
+En la S.L. la ley prevé tres motivos: no cumplir __voluntariamente__ la prestación accesoria y, para el socio administrador, competir sin permiso o haber sido condenado en firme a indemnizar a la sociedad.
 La junta debe acordarla con **dos tercios** de los votos, y el afectado no vota. Si tiene al menos el **25 %** del capital y no está de acuerdo, hace falta además una **sentencia firme** (art. 352 LSC), salvo que haya sido condenado a indemnizar a la sociedad.
 ! No basta con llevarse mal. Si el enunciado habla de un socio molesto que no incumple nada, no hay causa de exclusión.
 ### Cuánto y cómo se cobra
@@ -481,7 +481,7 @@ El valor razonable no es el nominal: una participación de 1 € puede valer 300
 | | Automática | Con acuerdo de la junta |
 | Qué hace falta | Nada: la sociedad queda disuelta por sí sola | Comprobar la causa y que la junta lo acuerde |
 | Ejemplo | Vence el plazo de duración | Pérdidas graves |
-La junta también puede disolver la sociedad **porque quiere**, sin ninguna causa, con la mayoría para modificar estatutos (art. 368 LSC).
+La junta también puede disolver la sociedad __porque quiere__, sin ninguna causa, con la mayoría para modificar estatutos (art. 368 LSC).
 ### Las causas, con ejemplos
 - **Un año sin actividad:** el bar cerró en 2024 y no ha vuelto a abrir.
 - **Fin del objeto o imposibilidad:** se creó para construir un puente y ya está construido, o se prohíbe la actividad.
@@ -498,13 +498,13 @@ Porque la sociedad está gastando un dinero que ya no es de los socios, sino de 
 | Préstamo **participativo** | A estos efectos cuenta como patrimonio neto |
 ### Calendario de los administradores
 1. Conocen o deberían conocer la causa: empieza a contar el plazo.
-2. Dos meses para **convocar** la junta.
-3. Si la junta no se celebra o vota en contra: otros dos meses para pedir la disolución al **juez**.
+2. Dos meses para __convocar__ la junta.
+3. Si la junta no se celebra o vota en contra: otros dos meses para pedir la disolución al __juez__.
 > El 1 de marzo, un balance muestra la causa. El administrador no convoca. El 15 de junio la sociedad encarga obras por 38.000 € y no las paga. El contratista puede reclamar los 38.000 € al administrador. No responde de una deuda de enero, anterior a la causa.
 ### Lo que hace especial a esta responsabilidad
-- **No hay que probar un daño** ni que la conducta causó el impago.
+- __No hay que probar un daño__ ni que la conducta causó el impago.
 - Las deudas reclamadas se **presumen posteriores**: es el administrador quien debe demostrar lo contrario.
-- El administrador **nuevo** responde solo de las deudas nacidas desde que aceptó, y tiene sus propios dos meses.
+- El administrador __nuevo__ responde solo de las deudas nacidas desde que aceptó, y tiene sus propios dos meses.
 ### Disolver, pedir el concurso o las dos cosas
 | Situación | Qué procede |
 | Pérdidas graves, pero paga todo | Disolver o corregir |
@@ -517,19 +517,19 @@ La **disolución** es la señal de salida; la **liquidación**, el camino; la **
 ### El trabajo de los liquidadores
 1. Hacer un **inventario y un balance** inicial.
 2. Terminar los negocios pendientes.
-3. **Cobrar** lo que deben a la sociedad.
-4. **Pagar** a los acreedores.
-5. **Vender** los bienes.
+3. __Cobrar__ lo que deben a la sociedad.
+4. __Pagar__ a los acreedores.
+5. __Vender__ los bienes.
 6. Presentar a la junta el **balance final** y el proyecto de reparto.
 7. Repartir la **cuota de liquidación**.
 8. Otorgar la escritura de extinción e inscribirla.
-! Los socios cobran **los últimos**. Repartir antes de pagar o garantizar las deudas hace responsables a los liquidadores.
+! Los socios cobran __los últimos__. Repartir antes de pagar o garantizar las deudas hace responsables a los liquidadores.
 ### La reactivación
 Una sociedad en liquidación puede volver a la vida si desaparece la causa, su patrimonio no es inferior al capital y no ha empezado a repartir la cuota. No es posible si la disolución fue automática (art. 370 LSC). El socio que no votó a favor puede separarse.
 ### Lo que aparece después
 | Aparece | Qué se hace |
 | Un bien olvidado, como una fianza que devuelve un arrendador | Los antiguos liquidadores lo reparten entre los socios |
-| Una deuda sin pagar | Los socios responden solidariamente **entre sí**, pero cada uno hasta lo que recibió |
+| Una deuda sin pagar | Los socios responden solidariamente __entre sí__, pero cada uno hasta lo que recibió |
 > Dos socios recibieron 3.000 € y 9.000 €. Aparece una deuda de 8.000 €. Al primero le pueden pedir hasta 3.000 €; al segundo, hasta 8.000 €, y luego ajustarán cuentas entre ellos.
 
 ## 19
@@ -540,28 +540,28 @@ A las sociedades mercantiles, por su forma o por su objeto. Las cooperativas sig
 ### El camino común
 1. **Proyecto**, redactado por los administradores de las sociedades que participan.
 2. **Informe** de los administradores para socios y trabajadores y, cuando la ley lo pide, de un experto independiente.
-3. **Publicidad**, para que socios, trabajadores y acreedores lo conozcan antes de votar.
+3. __Publicidad__, para que socios, trabajadores y acreedores lo conozcan antes de votar.
 4. **Acuerdo** de cada junta, con mayoría reforzada.
-5. **Escritura** e **inscripción**. Sin inscripción no hay efectos.
+5. **Escritura** e __inscripción__. Sin inscripción no hay efectos.
 ### Transformación: cambiar de traje
 La persona es la misma: mismos contratos, mismas deudas y misma historia. Cambia el tipo.
 | Cambio | Deudas anteriores | Deudas posteriores |
 | De colectiva a S.L. | Siguen respondiendo los socios, salvo que el acreedor aceptara **expresamente** | Solo la sociedad |
-| De S.L. a colectiva | Responden **también** los socios | Responden los socios |
-La idea es que el acreedor **nunca sale perdiendo** por un cambio que él no decidió.
+| De S.L. a colectiva | Responden __también__ los socios | Responden los socios |
+La idea es que el acreedor __nunca sale perdiendo__ por un cambio que él no decidió.
 ### Fusión: sumar
 - **Por creación:** A y B desaparecen y nace C.
 - **Por absorción:** A absorbe a B, y B desaparece.
 Los socios de las que desaparecen reciben acciones o participaciones de la resultante, según el **tipo de canje**. El proyecto caduca si las juntas no lo aprueban en seis meses.
-**Fusión simplificada.** Si la absorbente tiene ya el 100 % de la absorbida, no hay socios ajenos a quienes proteger: no hace falta tipo de canje, ni informes, ni la junta de la absorbida. Si tiene al menos el **90 %**, se puede prescindir de los informes si se ofrece comprar a los minoritarios por su valor razonable.
+__Fusión simplificada.__ Si la absorbente tiene ya el 100 % de la absorbida, no hay socios ajenos a quienes proteger: no hace falta tipo de canje, ni informes, ni la junta de la absorbida. Si tiene al menos el **90 %**, se puede prescindir de los informes si se ofrece comprar a los minoritarios por su valor razonable.
 ### Escisión: repartir
 > Grupo Aral, S.L. tiene hoteles y restaurantes.
-> **Escisión total:** crea dos sociedades, una para cada negocio, y desaparece. Sus socios lo son ahora de las dos.
-> **Escisión parcial:** pasa los restaurantes a otra sociedad y se queda con los hoteles. Los **socios** de Aral reciben participaciones de la nueva.
-> **Segregación:** igual, pero las participaciones las recibe **Aral**, que pasa a ser la matriz.
+> __Escisión total:__ crea dos sociedades, una para cada negocio, y desaparece. Sus socios lo son ahora de las dos.
+> __Escisión parcial:__ pasa los restaurantes a otra sociedad y se queda con los hoteles. Los __socios__ de Aral reciben participaciones de la nueva.
+> __Segregación:__ igual, pero las participaciones las recibe __Aral__, que pasa a ser la matriz.
 La pregunta que lo resuelve: ¿sigue existiendo la sociedad?, ¿a quién se entregan las participaciones?
 ### Cesión global: vender todo
-Se transmite el patrimonio entero, con deudas incluidas, a cambio de dinero u otra cosa que **no** sean participaciones de quien compra. Si el dinero lo cobran directamente los socios, la sociedad se extingue.
+Se transmite el patrimonio entero, con deudas incluidas, a cambio de dinero u otra cosa que __no__ sean participaciones de quien compra. Si el dinero lo cobran directamente los socios, la sociedad se extingue.
 ### Quién responde de las deudas anteriores
 | Operación | Responsables |
 | Fusión | La sociedad resultante, y durante cinco años los socios que ya respondían personalmente |
@@ -572,7 +572,7 @@ Lo que antes se llamaba «traslado internacional del domicilio» es ahora la **t
 
 ## 20
 ### El conflicto de fondo
-Económicamente el grupo es **una** empresa; jurídicamente son **varias** personas. Casi todas las preguntas nacen de esa tensión. La regla general es respetar la separación: cada una firma, debe y paga lo suyo.
+Económicamente el grupo es __una__ empresa; jurídicamente son __varias__ personas. Casi todas las preguntas nacen de esa tensión. La regla general es respetar la separación: cada una firma, debe y paga lo suyo.
 ### Cómo demostrar que hay grupo
 1. Busca el **control**: ¿se cumple alguna de las cuatro presunciones del artículo 42 CCom?
 2. Busca la **dirección común**: ¿quién decide de verdad los precios, el personal y las inversiones?
@@ -588,9 +588,9 @@ El manual cita la **franquicia** como ejemplo de grupo de derecho. Para usarlo e
 - En la S.L. se pueden transmitir participaciones a sociedades del grupo sin permiso.
 - En un **concurso**, los créditos de otra sociedad del grupo quedan, como regla, **subordinados**: cobran los últimos (manual 5).
 ### El interés del grupo y el de la filial
-La matriz puede coordinar, pero no vaciar a la filial. El administrador de la filial debe lealtad **a la filial**. Un sacrificio solo se justifica si hay una compensación razonable y no pone en peligro su supervivencia.
+La matriz puede coordinar, pero no vaciar a la filial. El administrador de la filial debe lealtad __a la filial__. Un sacrificio solo se justifica si hay una compensación razonable y no pone en peligro su supervivencia.
 > La matriz ordena a su filial venderle toda la producción por debajo del coste. La filial entra en pérdidas. Decir «era bueno para el grupo» no basta: los administradores de la filial pueden responder con la acción social, y los socios minoritarios pueden impugnar el acuerdo.
 ### Cuándo puede acabar pagando la matriz
-Excepcionalmente, los jueces **levantan el velo**: tratan a las dos sociedades como una sola cuando la separación se usó para defraudar. Indicios: cajas y bienes mezclados, una filial sin medios creada solo para acumular deudas o traspasos para dejar sin cobrar a los acreedores. El mero hecho de ser un grupo **no** es suficiente.
+Excepcionalmente, los jueces **levantan el velo**: tratan a las dos sociedades como una sola cuando la separación se usó para defraudar. Indicios: cajas y bienes mezclados, una filial sin medios creada solo para acumular deudas o traspasos para dejar sin cobrar a los acreedores. El mero hecho de ser un grupo __no__ es suficiente.
 + Responde en este orden: hay o no grupo, regla general de separación y, solo si el enunciado da indicios de abuso, el levantamiento del velo.
 `;

@@ -1,8 +1,9 @@
+// Marcas: **clave** se ve en negrita y se tapa con «Ocultar claves»; __énfasis__ solo va en negrita.
 // Convierte los resúmenes (man1.js a man9.js) y las explicaciones completas (fon1.js a fon8.js) en apartados listos para mostrar.
 const MANUAL=(()=>{
-  const esc=s=>s.replace(/[&<>"']/g,c=>'&#'+c.charCodeAt()+';'), inl=t=>esc(t.trim()).replace(/\*\*(.+?)\*\*/g,'<b class="k">$1</b>');
+  const esc=s=>s.replace(/[&<>"']/g,c=>'&#'+c.charCodeAt()+';'), inl=t=>esc(t.trim()).replace(/\*\*(.+?)\*\*/g,'<b class="k">$1</b>').replace(/__(.+?)__/g,'<b>$1</b>');
   const llano=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');
-  const may=t=>t.replace(/^\**./,x=>x.toUpperCase()),CAJA={'!':['cui','Cuidado'],'>':['eje','Ejemplo'],'+':['exa','En el examen'],'~':['mne','Para recordarlo']};
+  const may=t=>t.replace(/^[*_]*./,x=>x.toUpperCase()),CAJA={'!':['cui','Cuidado'],'>':['eje','Ejemplo'],'+':['exa','En el examen'],'~':['mne','Para recordarlo']};
   const cuerpo=L=>{let h='',i=0;const lista=(re,tag)=>{const x=[];while(i<L.length&&re.test(L[i]))x.push(`<li>${inl(L[i++].replace(re,''))}</li>`);h+=`<${tag}>${x.join('')}</${tag}>`};
     while(i<L.length){const l=L[i],c=l[0];
       if(!l.trim()){i++;continue}
@@ -24,10 +25,10 @@ const MANUAL=(()=>{
       else if(s)s.L.push(l)}
     const F=[];for(const l of (fon[n]||'').split('\n')){const m=/^## (\d+)$/.exec(l);m?F[+m[1]]=[]:F.length&&F.at(-1).push(l)}
     const min=t=>Math.max(1,Math.round(t.split(/\s+/).length/180));
-    for(const x of secs){const y=(F[x.id]||[]).join('\n');x.txt=x.L.join('\n').replace(/\*\*/g,'');x.busca=llano(x.tit+' '+x.txt+' '+y.replace(/\*\*/g,''));x.html=cuerpo(x.L);if(y.trim()){x.fondo=cuerpo(F[x.id]);x.fmin=min(y)}}
+    for(const x of secs){const y=(F[x.id]||[]).join('\n');x.txt=x.L.join('\n').replace(/\*\*|__/g,'');x.busca=llano(x.tit+' '+x.txt+' '+y.replace(/\*\*|__/g,''));x.html=cuerpo(x.L);if(y.trim()){x.fondo=cuerpo(F[x.id]);x.fmin=min(y)}}
     return hechos[n]={n,caps,secs,min:min(MAN[n]),fmin:fon[n]?min(fon[n]):0}};
   // Tarjetas de memoria: definiciones, preguntas de repaso, figuras que hay que reconocer y, en la chuleta, cada fila de las tablas de plazos y cifras.
-  const tarjetas=n=>{const t=[],x=lee(n),mete=(s,f,d,r)=>t.push({n,sec:s.id,pri:s.pri,k:n+'|'+f+'|'+d,f,d:inl(d),r:inl(r)});
+  const tarjetas=n=>{const t=[],x=lee(n),mete=(s,f,d,r)=>t.push({n,sec:s.id,pri:s.pri,k:n+'|'+f+'|'+d.replace(/__/g,'**'),f,d:inl(d),r:inl(r)});
     for(const s of x.secs){let cab=null;for(const l of s.L){
       if(l.startsWith('= ')){const p=l.indexOf(': ');mete(s,'Define',l.slice(2,p),may(l.slice(p+2)))}
       else if(l.startsWith('? ')){const [q,r]=l.slice(2).split('::');mete(s,'Contesta',q.trim(),r)}

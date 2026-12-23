@@ -5,23 +5,23 @@ MAN[9]=String.raw`
 ## Método | RICA: el orden de cada respuesta | 3
 El profesorado valora dos cosas: que **identifiques la institución jurídica** de la que habla la pregunta y que **justifiques en derecho** tu respuesta. Este orden cubre las dos.
 | Paso | Qué escribes | Cómo empieza la frase |
-| **R**espuesta | La solución, en una línea | «Sí, puede…», «No, porque…» |
-| **I**nstitución | Qué figura es, qué significa y qué regla tiene | «Se trata de…, que consiste en…» |
-| **C**aso | Los hechos del enunciado que lo demuestran | «Aquí, como…» |
-| **A**ctuación | La consecuencia y qué debe hacer cada parte | «Por tanto, puede reclamar…» |
-~ **RICA**: respuesta, institución, caso y actuación. Si te bloqueas, escribe esas cuatro letras en el margen y rellena una línea por cada una.
+| __R__espuesta | La solución, en una línea | «Sí, puede…», «No, porque…» |
+| __I__nstitución | Qué figura es, qué significa y qué regla tiene | «Se trata de…, que consiste en…» |
+| __C__aso | Los hechos del enunciado que lo demuestran | «Aquí, como…» |
+| __A__ctuación | La consecuencia y qué debe hacer cada parte | «Por tanto, puede reclamar…» |
+~ __RICA__: respuesta, institución, caso y actuación. Si te bloqueas, escribe esas cuatro letras en el margen y rellena una línea por cada una.
 ! No empieces copiando el enunciado. Gastas tiempo y no suma.
 + Citar el artículo es un plus: suma y no citarlo no resta. Si dudas del número, cita solo la ley: «según la Ley de Sociedades de Capital».
 ? ¿Qué falta en esta respuesta? «Sí puede, porque la ley protege al consumidor» :: Falta identificar la institución concreta (por ejemplo, el derecho de desistimiento), su regla (14 días en compras a distancia) y los hechos del caso que encajan.
 
 ## Ejemplo | La misma pregunta, de floja a completa | 3
-**Caso:** Lola compra por internet unas botas a una tienda. Las recibe un lunes y el viernes quiere devolverlas porque no le gustan. La tienda dice que solo admite cambios por defecto. ¿Tiene razón la tienda?
+__Caso:__ Lola compra por internet unas botas a una tienda. Las recibe un lunes y el viernes quiere devolverlas porque no le gustan. La tienda dice que solo admite cambios por defecto. ¿Tiene razón la tienda?
 | Versión | Respuesta | Qué le pasa |
-| **Floja** | «No, porque Lola es consumidora y puede devolverlas.» | Acierta, pero no dice qué derecho es ni cuál es su regla |
-| **Media** | «No. Tiene derecho de desistimiento y son 14 días.» | Identifica y da la regla, pero no la aplica |
-| **Completa** | «No. Lola tiene **derecho de desistimiento**: el consumidor que compra a distancia puede devolver el producto en **14 días naturales** desde que lo recibe, sin dar motivos (art. 102 de la ley de consumidores). Aquí compra una particular, por internet, y solo han pasado **cuatro días**. No hace falta que las botas tengan un defecto: eso sería la garantía, que es otra figura. Por tanto, la tienda debe devolverle el precio, y ella paga el envío de vuelta si se le informó.» | Tiene las cuatro partes y descarta la figura parecida |
+| __Floja__ | «No, porque Lola es consumidora y puede devolverlas.» | Acierta, pero no dice qué derecho es ni cuál es su regla |
+| __Media__ | «No. Tiene derecho de desistimiento y son 14 días.» | Identifica y da la regla, pero no la aplica |
+| __Completa__ | «No. Lola tiene **derecho de desistimiento**: el consumidor que compra a distancia puede devolver el producto en **14 días naturales** desde que lo recibe, sin dar motivos (art. 102 de la ley de consumidores). Aquí compra una particular, por internet, y solo han pasado __cuatro días__. No hace falta que las botas tengan un defecto: eso sería la garantía, que es otra figura. Por tanto, la tienda debe devolverle el precio, y ella paga el envío de vuelta si se le informó.» | Tiene las cuatro partes y descarta la figura parecida |
 + La versión completa ocupa unas ochenta palabras. No hace falta escribir más, sino que no falte ninguna parte.
-~ Lo que sube de «bien» a «diez» suele ser una frase: **«no es X, porque…»**. Descartar la figura parecida demuestra que las distingues.
+~ Lo que sube de «bien» a «diez» suele ser una frase: __«no es X, porque…»__. Descartar la figura parecida demuestra que las distingues.
 
 ## Errores | Lo que más puntos cuesta | 3
 1. **Contestar solo «sí» o «no».** Sin justificar, no hay respuesta en derecho.
@@ -95,22 +95,22 @@ El profesorado valora dos cosas: que **identifiques la institución jurídica** 
 | Pareja | Pregunta que las separa |
 | **Desistimiento** y **garantía** | ¿Hay un defecto? Solo la garantía lo exige |
 | **Vicio oculto** y **cosa distinta** | ¿Funciona mal o no sirve en absoluto? |
-| **Agente** y **distribuidor** | ¿Compra la mercancía? El distribuidor sí |
+| __Agente__ y **distribuidor** | ¿Compra la mercancía? El distribuidor sí |
 | **Licencia** y **cesión** | ¿El titular sigue siendo el dueño? En la licencia sí |
 | **Engaño** y **confusión** | ¿Miente sobre qué es o sobre de quién es? |
 | **Patente** y **modelo de utilidad** | ¿Es una invención nueva o una mejora práctica de un objeto? |
 | **Diligencia** y **lealtad** | ¿Hubo descuido o interés propio? |
-| **Acción social** e **individual** | ¿A quién le falta el dinero, a la sociedad o a una persona? |
+| **Acción social** e __individual__ | ¿A quién le falta el dinero, a la sociedad o a una persona? |
 | **Separación** y **exclusión** | ¿Se va o lo echan? |
 | **Pérdidas graves** e **insolvencia** | ¿Falta patrimonio o falta dinero para pagar? |
 | **Aval** y **fianza** | ¿Depende de que la deuda sea válida? Solo la fianza |
 | **Acción directa** y **de regreso** | ¿Contra el aceptante o contra los demás? |
-| **Convenio** y **plan de reestructuración** | ¿Dentro o antes del concurso? |
+| __Convenio__ y **plan de reestructuración** | ¿Dentro o antes del concurso? |
 | **Reducción** y **reintegración** de la masa | ¿El bien sale o vuelve? |
-| **Accidente** y **enfermedad profesional** | ¿La enfermedad está en la lista? |
+| __Accidente__ y **enfermedad profesional** | ¿La enfermedad está en la lista? |
 | **Pluriempleo** y **pluriactividad** | ¿Es el mismo régimen? |
 | **Delegado de personal** y **sindical** | ¿Representa a todos o a su sindicato? |
-| **Consulta** e **información** | ¿Hay que dialogar o basta con contarlo? |
+| **Consulta** e __información__ | ¿Hay que dialogar o basta con contarlo? |
 | **Servicios de mantenimiento** y **esenciales** | ¿Protegen la instalación o a la comunidad? |
 | **Conflicto jurídico** y **de intereses** | ¿Piden cumplir una norma o cambiarla? |
 ~ Tapa la columna de la derecha y formula tú la pregunta. Si te sale, ya sabes distinguirlas.
@@ -168,7 +168,7 @@ El profesorado valora dos cosas: que **identifiques la institución jurídica** 
 
 ## Plazos 7 y 8 | Plazos: Seguridad Social y derecho colectivo | 3
 | Para qué | Plazo |
-| Dar de alta a una persona | **Antes** de que empiece |
+| Dar de alta a una persona | __Antes__ de que empiece |
 | Comunicar la baja en la empresa | **3 días naturales** |
 | Duración de la incapacidad temporal | **365 días**, más 180 |
 | Pedir el desempleo | **15 días** |
@@ -185,7 +185,7 @@ El profesorado valora dos cosas: que **identifiques la institución jurídica** 
 | Qué | Cifra |
 | Capital mínimo de la S.L. y de la S.A. | **1 €** y **60.000 €** |
 | Desembolso inicial en la S.A. | **25 %** de cada acción |
-| Pérdidas que obligan a actuar | Patrimonio neto por debajo de **la mitad** del capital |
+| Pérdidas que obligan a actuar | Patrimonio neto por debajo de __la mitad__ del capital |
 | Presunción de activo esencial | Más del **25 %** del activo |
 | Capital necesario para pedir una junta o ejercer la acción social | **5 %** |
 | Reparto mínimo que evita la separación por dividendos | **25 %** de los beneficios |
@@ -211,16 +211,16 @@ El profesorado valora dos cosas: que **identifiques la institución jurídica** 
 ## Novedades | Lo que ha cambiado desde los manuales | 3
 La ley ha cambiado después de escribirse los manuales. Responde con la regla **vigente** y, si te acuerdas, añade que antes era distinta.
 | Tema | Regla vigente | Desde |
-| **Permiso por nacimiento** | **20 semanas** por progenitor; **34** en familia monoparental | 26-11-2026 (RDL 42/2026) |
-| **Situaciones especiales de baja** | Se añaden menopausia y lesiones por violencia de género. La empresa paga el día de la baja y el INSS o la mutua, desde el siguiente | 1-12-2026 (RDL 31/2026) |
-| **Viudedad con hijos comunes** | Pareja de hecho: bastan **2 años** seguidos de convivencia, sin inscripción | 21-10-2026 (RDL 31/2026) |
-| **Cuidado de menores con enfermedad grave** | Pueden cobrar los **dos** progenitores | 23-10-2026 (RDL 31/2026) |
-| **Represalias por reclamar** | Prohibidas de forma expresa para cualquier derecho laboral | 19-11-2026 (RDL 39/2026) |
-| **Esquirolaje tecnológico** | Vulnera la huelga si suple el trabajo de los huelguistas | STC 24/2026 |
-| **Gran invalidez** | Se llama **gran incapacidad**, y el contrato no se extingue de forma automática | 1-5-2025 (Ley 2/2025) |
-| **Contratos por llamadas no pedidas** | Son **nulos** si se incumplen las reglas sobre llamadas | 28-12-2025 (Ley 10/2025) |
-| **Jubilación en 2027** | **67 años**, o 65 con 38 años y 6 meses cotizados | 1-1-2027 |
-! El **25 de enero de 2027** entran en vigor otras reglas sobre créditos al consumo y contratos a distancia (RDL 44/2026). Las tres fechas del examen son **anteriores**: no te afectan.
+| __Permiso por nacimiento__ | **20 semanas** por progenitor; **34** en familia monoparental | 26-11-2026 (RDL 42/2026) |
+| __Situaciones especiales de baja__ | Se añaden menopausia y lesiones por violencia de género. La empresa paga el día de la baja y el INSS o la mutua, desde el siguiente | 1-12-2026 (RDL 31/2026) |
+| __Viudedad con hijos comunes__ | Pareja de hecho: bastan **2 años** seguidos de convivencia, sin inscripción | 21-10-2026 (RDL 31/2026) |
+| __Cuidado de menores con enfermedad grave__ | Pueden cobrar los __dos__ progenitores | 23-10-2026 (RDL 31/2026) |
+| __Represalias por reclamar__ | Prohibidas de forma expresa para cualquier derecho laboral | 19-11-2026 (RDL 39/2026) |
+| __Esquirolaje tecnológico__ | Vulnera la huelga si suple el trabajo de los huelguistas | STC 24/2026 |
+| __Gran invalidez__ | Se llama **gran incapacidad**, y el contrato no se extingue de forma automática | 1-5-2025 (Ley 2/2025) |
+| __Contratos por llamadas no pedidas__ | Son **nulos** si se incumplen las reglas sobre llamadas | 28-12-2025 (Ley 10/2025) |
+| __Jubilación en 2027__ | **67 años**, o 65 con 38 años y 6 meses cotizados | 1-1-2027 |
+! El **25 de enero de 2027** entran en vigor otras reglas sobre créditos al consumo y contratos a distancia (RDL 44/2026). Las tres fechas del examen son __anteriores__: no te afectan.
 + Si dudas entre la cifra del manual y la nueva, escribe las dos: «Según la regla actual… Antes era…». Así demuestras que conoces ambas.
 
 # 5 | Artículos y plan
@@ -250,15 +250,15 @@ No hacen falta para aprobar ni para el 10. Si vas a memorizar pocos, estos se re
 ## Plan | Del 22 de diciembre al examen | 3
 Las fechas del examen son el **16, el 20 y el 23 de enero de 2027**. Este plan cuenta hasta la primera y suma unas 55 horas, entre dos horas y media y tres al día. Las horas son una estimación, no un dato oficial: los manuales recomiendan 48 como mínimo para leerlos. Ajústalo a tus otras asignaturas.
 | Días | Qué hacer | Horas |
-| **22 a 24 de diciembre** | Manuales 1 y 2: leer, tapar las claves y hacer un test de cada uno | 7 |
-| **26 a 28 de diciembre** | Manuales 3 y 4 | 8 |
-| **29 a 31 de diciembre** | Manuales 5 y 6 | 7 |
-| **2 a 5 de enero** | Manuales 7 y 8 | 9 |
-| **7 a 9 de enero** | Desarrollo: ocho preguntas al día, mezclando manuales, con el método RICA | 6 |
-| **10 a 13 de enero** | Un caso completo de diez preguntas cada día, sin pistas y a mano. Usa el **simulacro de examen**: hay ocho casos con historia seguida | 9 |
-| **14 y 15 de enero** | Solo fallos, parejas, plazos y tarjetas. Nada nuevo | 3 |
-**Cada día, además:** dos o tres tandas de tarjetas, unos veinte minutos. Las de vocabulario puedes dejarlas para el final: sirven para reconocer palabras del enunciado. La app te enseña cada una justo cuando toca: al día siguiente, a los tres días, a la semana y a las dos semanas.
-~ **Leer, tapar, contestar.** Releer da sensación de saber. Intentar recordar es lo que fija la memoria.
+| __22 a 24 de diciembre__ | Manuales 1 y 2: leer, tapar las claves y hacer un test de cada uno | 7 |
+| __26 a 28 de diciembre__ | Manuales 3 y 4 | 8 |
+| __29 a 31 de diciembre__ | Manuales 5 y 6 | 7 |
+| __2 a 5 de enero__ | Manuales 7 y 8 | 9 |
+| __7 a 9 de enero__ | Desarrollo: ocho preguntas al día, mezclando manuales, con el método RICA | 6 |
+| __10 a 13 de enero__ | Un caso completo de diez preguntas cada día, sin pistas y a mano. Usa el **simulacro de examen**: hay ocho casos con historia seguida | 9 |
+| __14 y 15 de enero__ | Solo fallos, parejas, plazos y tarjetas. Nada nuevo | 3 |
+__Cada día, además:__ dos o tres tandas de tarjetas, unos veinte minutos. Las de vocabulario puedes dejarlas para el final: sirven para reconocer palabras del enunciado. La app te enseña cada una justo cuando toca: al día siguiente, a los tres días, a la semana y a las dos semanas.
+~ __Leer, tapar, contestar.__ Releer da sensación de saber. Intentar recordar es lo que fija la memoria.
 + El examen real no tiene test ni ordenador que te corrija. Escribe a mano al menos tres casos enteros antes del día 16.
 
 # 6 | Un examen real como guía
@@ -268,7 +268,7 @@ Hemos revisado una prueba final real de la asignatura, de **enero de 2024**. Las
 | Preguntas | **6**, todas con el mismo valor | **10**, de 1 punto cada una |
 | Casos | Seis supuestos cortos, sin relación entre sí | Un caso transversal |
 | Tiempo | **2 horas** | Por confirmar |
-| Materiales | Se podía consultar todo | **Ninguno** |
+| Materiales | Se podía consultar todo | __Ninguno__ |
 | Forma | Se entregaba un documento | Síncrono y con SMOWL |
 ### Los seis temas y dónde están en la app
 | Tema | Dónde se explica |
@@ -279,18 +279,18 @@ Hemos revisado una prueba final real de la asignatura, de **enero de 2024**. Las
 | Quién puede ser administración concursal | Manual 5, apartado 5.1 |
 | Qué se patenta y a qué obliga la patente | Manual 4, apartado 4.3.2 |
 ### Lo que enseña
-1. **Conectar vale más que copiar.** Las instrucciones avisaban de que transcribir artículos sin relacionarlos con el caso valía **cero puntos**.
+1. __Conectar vale más que copiar.__ Las instrucciones avisaban de que transcribir artículos sin relacionarlos con el caso valía __cero puntos__.
 2. **Casi todas las preguntas eran dobles.** «¿Puede…? ¿Y qué órgano decide?». Contesta a las dos partes, en párrafos distintos.
 3. **Se comparan dos situaciones** que solo cambian en un dato. Di qué dato cambia y si cambia la respuesta.
 4. **Hay datos de relleno.** Úsalos solo si sirven para la regla.
 5. **Se pide brevedad.** Eran unos 20 minutos por pregunta, consultando material.
-! Que un tema saliera en 2024 no significa que vuelva a salir. Úsalo para entender el **tipo** de pregunta, no para apostar.
-+ Practica con el botón **Examen de 6 supuestos (2 h)**. Hay doce supuestos originales, escritos para esta app con ese formato.
+! Que un tema saliera en 2024 no significa que vuelva a salir. Úsalo para entender el __tipo__ de pregunta, no para apostar.
++ Practica con el botón __Examen de 6 supuestos (2 h)__. Hay doce supuestos originales, escritos para esta app con ese formato.
 ? Dos preguntas en una: «¿Puede la sociedad hacerlo y quién lo decide?». ¿Cómo organizas la respuesta? :: En dos párrafos. Primero, sí o no, con la regla y el hecho que la cumple. Después, el órgano competente y cómo toma la decisión.
 
 # 7 | Vocabulario técnico de los manuales
 ## Manual 1 | Derecho, Unión Europea y empresario | 2
-Son palabras que usan los manuales y que pueden aparecer en un enunciado. Aquí tienes qué significan. Lo importante es **reconocerlas**.
+Son palabras que usan los manuales y que pueden aparecer en un enunciado. Aquí tienes qué significan. Lo importante es __reconocerlas__.
 = Ordenamiento jurídico: conjunto organizado de todas las normas de un país.
 = Derecho primario y derecho derivado: el primario son los **tratados** de la Unión Europea. El derivado son las normas que aprueban sus instituciones: reglamentos, directivas y decisiones.
 = Acervo comunitario: todas las normas y sentencias de la Unión que un país acepta al entrar en ella.
@@ -298,51 +298,51 @@ Son palabras que usan los manuales y que pueden aparecer en un enunciado. Aquí 
 = Cláusula de flexibilidad (art. 352 TFUE): permite a la Unión actuar para lograr un objetivo de los tratados aunque estos no le dieran un poder concreto. Exige **unanimidad** en el Consejo.
 = Subsidiariedad y proporcionalidad: la Unión solo actúa si los Estados no pueden hacerlo bien por sí solos, y sin ir más allá de lo necesario.
 = Recurso de amparo: recurso ante el **Tribunal Constitucional** por la vulneración de ciertos derechos fundamentales, después de agotar los tribunales ordinarios.
-= Publicidad formal del Registro: cualquiera puede **consultarlo** y pedir una nota o un certificado.
-= Publicidad material del Registro: **efectos** de lo inscrito frente a los demás. Es la publicidad positiva y la negativa.
+= Publicidad formal del Registro: cualquiera puede __consultarlo__ y pedir una nota o un certificado.
+= Publicidad material del Registro: __efectos__ de lo inscrito frente a los demás. Es la publicidad positiva y la negativa.
 = Responsabilidad contractual y extracontractual: la primera nace de **incumplir un contrato**. La segunda, también llamada **aquiliana**, de causar un daño a alguien con quien no había contrato (art. 1902 CC).
-= Auditoría de cuentas: revisión de las cuentas por un experto **independiente**. Es obligatoria en las sociedades, salvo las que son pequeñas durante dos ejercicios seguidos (art. 263 LSC).
+= Auditoría de cuentas: revisión de las cuentas por un experto __independiente__. Es obligatoria en las sociedades, salvo las que son pequeñas durante dos ejercicios seguidos (art. 263 LSC).
 = Economía colaborativa: personas que comparten, alquilan o venden a través de una plataforma. Quien lo hace de forma **habitual y organizada** es empresario.
 = Empresa emergente (start-up): empresa nueva e **innovadora** que cumple las condiciones de la Ley 28/2022 y recibe ciertas ventajas.
-= Mercado en línea (marketplace): web o aplicación donde **otros** venden. El Reglamento (UE) 2019/1150 obliga a la plataforma a ser clara con las empresas que venden en ella.
+= Mercado en línea (marketplace): web o aplicación donde __otros__ venden. El Reglamento (UE) 2019/1150 obliga a la plataforma a ser clara con las empresas que venden en ella.
 
 ## Manual 2 | Sociedades | 2
-= Página web corporativa: página creada por acuerdo de la **junta**, inscrita y publicada en el BORME, donde la sociedad hace anuncios con efectos legales.
+= Página web corporativa: página creada por acuerdo de la __junta__, inscrita y publicada en el BORME, donde la sociedad hace anuncios con efectos legales.
 = Parte alícuota: parte **proporcional**. Cada acción o participación es una parte alícuota del capital.
 = Voto dirimente: voto que **deshace un empate**, normalmente el del presidente.
 = Interés económico prohibido (art. 96 LSC): no pueden crearse acciones ni participaciones que den derecho a cobrar un **interés fijo**. El socio cobra dividendos, si hay beneficios.
 = Asistencia financiera: ayuda de la sociedad, como un préstamo o una garantía, para que alguien compre sus propias acciones o participaciones. Como regla, está **prohibida** (arts. 143 y 150 LSC).
-= Autocartera: acciones o participaciones **propias** que tiene la sociedad. La ley la limita mucho.
-= Informe justificativo: texto en el que los administradores de una S.A. explican **por qué** proponen modificar los estatutos (art. 286 LSC).
-= Administrador suplente: persona elegida de antemano para ocupar el puesto si un administrador **cesa** (art. 216 LSC).
+= Autocartera: acciones o participaciones __propias__ que tiene la sociedad. La ley la limita mucho.
+= Informe justificativo: texto en el que los administradores de una S.A. explican __por qué__ proponen modificar los estatutos (art. 286 LSC).
+= Administrador suplente: persona elegida de antemano para ocupar el puesto si un administrador __cesa__ (art. 216 LSC).
 = Cooptación: en la S.A., el consejo cubre una vacante con un **accionista** hasta la siguiente junta (art. 244 LSC).
 = Representante persona física: si una sociedad es administradora de otra, debe nombrar a **una sola persona** para ejercer el cargo (art. 212 bis LSC).
 = Balance de fusión: balance que se usa para fusionar. Vale el último aprobado si se cerró en los **seis meses** anteriores al proyecto.
 = Sociedad laboral: S.A. o S.L. en la que la **mayoría del capital** es de trabajadores con contrato indefinido.
-= Sociedad profesional: la que ejerce en común una profesión que exige título y colegio, como la abogacía (Ley 2/2007). Se reconoce por la **P**: S.L.P.
-= Agrupación de interés económico: se crea para **ayudar** a la actividad de sus socios, no para ganar dinero por sí misma. Los socios responden de sus deudas.
+= Sociedad profesional: la que ejerce en común una profesión que exige título y colegio, como la abogacía (Ley 2/2007). Se reconoce por la __P__: S.L.P.
+= Agrupación de interés económico: se crea para __ayudar__ a la actividad de sus socios, no para ganar dinero por sí misma. Los socios responden de sus deudas.
 
 ## Manual 3 | Contratos | 2
 = Contrato de adhesión: una parte lo redacta entero y la otra solo puede **aceptarlo o rechazarlo**.
-= Predisponente y adherente: el predisponente **redacta** las condiciones generales. El adherente las **acepta** sin negociar.
-= Oferente y destinatario: el oferente **hace** la oferta. El destinatario la recibe y puede aceptarla.
-= Perfección del contrato: momento en que el contrato **nace**, cuando coinciden la oferta y la aceptación.
+= Predisponente y adherente: el predisponente __redacta__ las condiciones generales. El adherente las __acepta__ sin negociar.
+= Oferente y destinatario: el oferente __hace__ la oferta. El destinatario la recibe y puede aceptarla.
+= Perfección del contrato: momento en que el contrato __nace__, cuando coinciden la oferta y la aceptación.
 = Tracto sucesivo: contrato que se cumple **poco a poco**, como un alquiler o un suministro.
 = Interés moratorio: interés que se paga por **retrasarse**. El remuneratorio, en cambio, es el precio del préstamo.
-= Nulidad: el contrato **no vale** desde el principio, por ejemplo porque su objeto es ilícito.
+= Nulidad: el contrato __no vale__ desde el principio, por ejemplo porque su objeto es ilícito.
 = Anulabilidad: el contrato vale mientras no se impugne. Se puede atacar durante **cuatro años** por error, dolo, violencia o intimidación (art. 1301 CC).
-= Resolución: fin de un contrato válido porque una parte **incumple** (art. 1124 CC).
+= Resolución: fin de un contrato válido porque una parte __incumple__ (art. 1124 CC).
 = Rescisión: se deja sin efecto un contrato válido porque causa un **perjuicio injusto**, por ejemplo a los acreedores (art. 1291 CC).
-= Licenciante y licenciatario: el licenciante es el **titular** que da permiso para usar una marca, una patente o una obra. El licenciatario la usa y paga.
-= Comitente y comisionista: el comitente **encarga** una operación mercantil. El comisionista la realiza.
-= Orden público: principios básicos de una sociedad que **nadie** puede saltarse por contrato.
+= Licenciante y licenciatario: el licenciante es el __titular__ que da permiso para usar una marca, una patente o una obra. El licenciatario la usa y paga.
+= Comitente y comisionista: el comitente __encarga__ una operación mercantil. El comisionista la realiza.
+= Orden público: principios básicos de una sociedad que __nadie__ puede saltarse por contrato.
 = Contenido ilícito en una plataforma (DSA): la plataforma que solo aloja no responde mientras **no lo conozca**. Si se le avisa, debe actuar con rapidez para retirarlo. DSA es el Reglamento (UE) 2022/2065, de Servicios Digitales.
 
 ## Manual 4 | Competencia, marcas y patentes | 2
-= Publicidad engañosa: la que contiene datos **falsos**, induce a error u oculta algo importante para decidir.
+= Publicidad engañosa: la que contiene datos __falsos__, induce a error u oculta algo importante para decidir.
 = Publicidad comparativa: la que compara con un **competidor** al que se reconoce. Es lícita si es objetiva y comprobable (art. 10 LCD).
-= Ayudas públicas: dinero o ventajas del Estado a ciertas empresas. La Unión Europea las **prohíbe** como regla si falsean la competencia (art. 107 TFUE). En España las analiza la CNMC.
-= Estado de la técnica: todo lo que era **público** en cualquier lugar del mundo antes de la solicitud. Lo que está ahí ya no es nuevo (art. 6 LP).
+= Ayudas públicas: dinero o ventajas del Estado a ciertas empresas. La Unión Europea las __prohíbe__ como regla si falsean la competencia (art. 107 TFUE). En España las analiza la CNMC.
+= Estado de la técnica: todo lo que era __público__ en cualquier lugar del mundo antes de la solicitud. Lo que está ahí ya no es nuevo (art. 6 LP).
 = Anualidad de la patente: tasa que se paga **cada año** para mantenerla. Si no se paga, la patente caduca.
 = Patente europea con efecto unitario: una sola patente para los Estados participantes, con un tribunal propio (el Tribunal Unificado de Patentes). **España no participa**.
 = Acuerdo ADPIC: tratado de la **Organización Mundial del Comercio** que fija una protección mínima de la propiedad industrial e intelectual.
@@ -350,69 +350,69 @@ Son palabras que usan los manuales y que pueden aparecer en un enunciado. Aquí 
 = Topografía de un semiconductor: dibujo de las capas de un **chip**. Tiene su propia protección, de diez años.
 = Goodwill de la marca: buena **fama** que acumula una marca entre los clientes.
 = Marca que se vulgariza: se convierte en el nombre corriente del producto y puede **caducar** si su titular lo permite (art. 54 LM).
-= Indemnización coercitiva: cantidad por **cada día** que el infractor tarda en obedecer la orden de parar. En marcas, al menos 600 € diarios (art. 44 LM).
+= Indemnización coercitiva: cantidad por __cada día__ que el infractor tarda en obedecer la orden de parar. En marcas, al menos 600 € diarios (art. 44 LM).
 
 ## Manual 5 | Concurso de acreedores | 2
 = Sobreseimiento generalizado: el deudor deja de pagar **de forma general**, no solo una factura. Es una señal de insolvencia que permite pedir el concurso.
-= Alertas tempranas: avisos que ayudan a detectar los problemas **antes** de la insolvencia.
+= Alertas tempranas: avisos que ayudan a detectar los problemas __antes__ de la insolvencia.
 = Obligaciones recíprocas pendientes: contrato en el que **las dos partes** tienen todavía algo que cumplir. Sigue vigente, y lo que deba el concursado se paga contra la masa (art. 158 TRLC).
-= Rehabilitar un contrato: **recuperar** un contrato perdido por impago poco antes del concurso, pagando lo debido.
-= Devengo: momento en que **nace** la obligación de pagar, aunque se pague más tarde.
-= Auxiliar delegado: persona que autoriza el juez para **ayudar** a la administración concursal en concursos complejos.
+= Rehabilitar un contrato: __recuperar__ un contrato perdido por impago poco antes del concurso, pagando lo debido.
+= Devengo: momento en que __nace__ la obligación de pagar, aunque se pague más tarde.
+= Auxiliar delegado: persona que autoriza el juez para __ayudar__ a la administración concursal en concursos complejos.
 = Arancel: tabla oficial con la que se calcula lo que cobra la administración concursal.
 = Sección sexta: parte del procedimiento en la que se estudia la **calificación**: si el concurso es fortuito o culpable.
 = Financiación interina: dinero prestado **mientras se negocia** un plan de reestructuración.
 = Nueva financiación: dinero **previsto en el plan** de reestructuración para poder cumplirlo.
-= Reapertura del concurso: volver a abrirlo después de cerrado. En la persona física, dentro de **cinco años**. En la sociedad, si aparecen **bienes nuevos**.
-= Plataforma electrónica de liquidación: portal público donde se **venden** los bienes de las microempresas en liquidación.
+= Reapertura del concurso: volver a abrirlo después de cerrado. En la persona física, dentro de **cinco años**. En la sociedad, si aparecen __bienes nuevos__.
+= Plataforma electrónica de liquidación: portal público donde se __venden__ los bienes de las microempresas en liquidación.
 
 ## Manual 6 | Títulos-valor y valores | 2
 = Provisión de fondos: dinero que hay para pagar. En el cheque, el librador debe tenerlo en la cuenta. Si falta, el cheque **sigue siendo válido** y debe un 10 % más de la parte no cubierta (art. 108 LCCh).
 = Acciones extracambiarias: las que **no nacen de la letra**: la causal, que nace del contrato, y la de enriquecimiento injusto.
 = Antefirma: texto que va antes de la firma y aclara que se firma **en nombre de otro** (art. 9 LCCh).
 = Letra de favor: el aceptante firma **sin deber nada**, para ayudar al librador. Debe pagar a un tercero, pero no a quien pidió el favor.
-= Testaferro: persona que aparece como dueña de la letra, pero cobra **para otro**.
+= Testaferro: persona que aparece como dueña de la letra, pero cobra __para otro__.
 = Exceptio doli: defensa del deudor contra quien adquirió la letra **a sabiendas en su perjuicio** (art. 20 LCCh).
 = Letra incompleta: le **falta un requisito** esencial. Si llega así al momento de reclamarla, no vale como letra.
-= Cláusulas potestativas: añadidos **voluntarios** a la letra, como «sin gastos», «no a la orden» o el banco de pago.
-= Amortización de una letra: proceso judicial para **anular** una letra perdida o robada y poder cobrarla. Si ya ha vencido, puede cobrarse antes dando una garantía, llamada **caución**.
+= Cláusulas potestativas: añadidos __voluntarios__ a la letra, como «sin gastos», «no a la orden» o el banco de pago.
+= Amortización de una letra: proceso judicial para __anular__ una letra perdida o robada y poder cobrarla. Si ya ha vencido, puede cobrarse antes dando una garantía, llamada **caución**.
 = Empresa de servicios de inversión: empresa autorizada para prestar servicios sobre valores, como comprar, vender, gestionar o aconsejar. La vigila la **CNMV**.
 = Depositario central de valores: entidad que lleva el **registro central** de las anotaciones en cuenta.
 = Información privilegiada: dato concreto y **no público** que movería el precio de un valor si se conociera. Está prohibido usarlo.
-= Sindicato de obligacionistas: grupo formado por todos los que tienen **obligaciones** de una emisión. Los representa un **comisario**.
+= Sindicato de obligacionistas: grupo formado por todos los que tienen __obligaciones__ de una emisión. Los representa un **comisario**.
 = Reglamento MiCA: norma europea sobre los **criptoactivos** que no son valores negociables (Reglamento UE 2023/1114).
 
 ## Manual 7 | Seguridad Social | 2
 = Actos de encuadramiento: los trámites para entrar en el sistema: **inscripción** de la empresa, **afiliación**, **alta** y **baja**.
-= Sistema especial: reglas propias, dentro de un régimen, sobre cotización o trámites. Ejemplo: empleados de **hogar**.
+= Sistema especial: reglas propias, dentro de un régimen, sobre cotización o trámites. Ejemplo: empleados de __hogar__.
 = Hecho causante: suceso que da origen a la prestación, como el accidente o el fallecimiento. Los requisitos se miran **en esa fecha**.
 = Período de carencia: **cotización mínima** que se exige para cobrar una prestación.
 = Causante y beneficiario: el causante es la persona **de quien nace** el derecho. El beneficiario es quien **cobra**. En la viudedad son distintos.
-= Contingencia: situación que el sistema **protege**: enfermedad, accidente, desempleo, jubilación.
+= Contingencia: situación que el sistema __protege__: enfermedad, accidente, desempleo, jubilación.
 = Situación asimilada al alta: no se trabaja, pero la ley trata a la persona **como si estuviera de alta**. Ejemplo: quien cobra la prestación por desempleo.
 = Automaticidad de las prestaciones: en accidente de trabajo, enfermedad profesional, desempleo y asistencia sanitaria, el trabajador cobra **aunque la empresa no lo diera de alta**. Después se reclama a la empresa.
 = Recaída: nueva baja por la misma enfermedad, o una similar, en los **180 días** siguientes al alta. Es el mismo proceso.
-= Período de observación: baja para **estudiar** si hay una enfermedad profesional. Dura seis meses, prorrogables otros seis.
+= Período de observación: baja para __estudiar__ si hay una enfermedad profesional. Dura seis meses, prorrogables otros seis.
 = Coeficiente reductor: porcentaje que **baja** la pensión, por ejemplo por jubilarse antes de tiempo.
-= Imprescriptible: que se puede pedir **siempre**, sin plazo. Ocurre con la jubilación y la viudedad, pero los efectos solo se remontan tres meses.
+= Imprescriptible: que se puede pedir __siempre__, sin plazo. Ocurre con la jubilación y la viudedad, pero los efectos solo se remontan tres meses.
 = Auxilio por defunción: ayuda para los gastos del **sepelio**. La cobra quien los pagó.
 = Convenio especial: acuerdo por el que una persona **se paga sus propias cotizaciones** para no perder derechos.
-= Acuerdo de actividad: compromiso de quien pide el desempleo de **buscar trabajo** y aceptar una colocación adecuada.
+= Acuerdo de actividad: compromiso de quien pide el desempleo de __buscar trabajo__ y aceptar una colocación adecuada.
 
 ## Manual 8 | Sindicatos, conflicto y huelga | 2
-= Conducta antisindical: cualquier acto que **perjudica** a alguien por afiliarse, por no hacerlo o por su actividad sindical. Es nula (art. 12 LOLS).
-= Reposición: volver a la situación **anterior** a la conducta antisindical. La ordena el juez, con la reparación del daño (art. 15 LOLS).
+= Conducta antisindical: cualquier acto que __perjudica__ a alguien por afiliarse, por no hacerlo o por su actividad sindical. Es nula (art. 12 LOLS).
+= Reposición: volver a la situación __anterior__ a la conducta antisindical. La ordena el juez, con la reparación del daño (art. 15 LOLS).
 = Delito contra la libertad sindical (art. 315 CP): impedir o limitar la libertad sindical o la huelga con **engaño, abuso o coacciones**.
 = Canon de negociación: pago pactado en convenio para los sindicatos que negocian. Exige que cada trabajador lo acepte **por escrito** (art. 11 LOLS).
-= Cuota sindical: lo que paga cada **afiliado**. La empresa solo la descuenta de la nómina si el trabajador está conforme.
+= Cuota sindical: lo que paga cada __afiliado__. La empresa solo la descuenta de la nómina si el trabajador está conforme.
 = Participación institucional: presencia de los sindicatos más representativos en **organismos públicos**, como el Consejo Económico y Social.
 = Concertación social: acuerdos entre el **Gobierno**, los sindicatos y las asociaciones de empresarios sobre política económica y laboral.
 = Acuerdo interprofesional: pacto de los sindicatos y las patronales más representativos que afecta a **todos los sectores**. Fija, por ejemplo, cómo se negocia o cómo se median los conflictos (art. 83 ET).
 = Contenido normativo del convenio: las **condiciones de trabajo**: salario, jornada, categorías. Se mantiene un tiempo después de terminar la vigencia pactada.
 = Contenido obligacional del convenio: compromisos **entre quienes lo firman**, como el deber de paz. Termina al denunciarse el convenio.
-= Deber de paz relativo y absoluto: el relativo existe siempre: no hacer huelga para **cambiar lo pactado** en un convenio vigente. El absoluto es una renuncia temporal a **toda** huelga, a cambio de algo, y tiene que pactarse.
+= Deber de paz relativo y absoluto: el relativo existe siempre: no hacer huelga para **cambiar lo pactado** en un convenio vigente. El absoluto es una renuncia temporal a __toda__ huelga, a cambio de algo, y tiene que pactarse.
 = Ultraactividad: el convenio denunciado **sigue aplicándose** mientras se negocia otro (art. 86 ET).
 = Avenencia: **acuerdo** al que llegan las partes en una conciliación.
-= Sistema monista y sistema dual: en la sociedad anónima europea, el monista tiene **un** órgano de administración. El dual tiene **dos**: dirección y consejo de control.
-= Instigador: quien **promueve** una huelga ilegal o hace actos graves en ella. Puede ser despedido. Quien solo participa de forma pasiva, no.
+= Sistema monista y sistema dual: en la sociedad anónima europea, el monista tiene __un__ órgano de administración. El dual tiene __dos__: dirección y consejo de control.
+= Instigador: quien __promueve__ una huelga ilegal o hace actos graves en ella. Puede ser despedido. Quien solo participa de forma pasiva, no.
 `;

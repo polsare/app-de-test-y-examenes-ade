@@ -1,4 +1,4 @@
-// Convierte los resúmenes de man1.js a man8.js en apartados listos para mostrar.
+// Convierte los resúmenes (man1.js a man9.js) y las explicaciones completas (fon1.js a fon8.js) en apartados listos para mostrar.
 const MANUAL=(()=>{
   const esc=s=>s.replace(/[&<>"']/g,c=>'&#'+c.charCodeAt()+';'), inl=t=>esc(t.trim()).replace(/\*\*(.+?)\*\*/g,'<b class="k">$1</b>');
   const llano=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');
@@ -16,14 +16,16 @@ const MANUAL=(()=>{
       else if(l.startsWith('? ')){const [q,r]=l.slice(2).split('::');h+=`<div class="rep"><p><strong>Compruébalo.</strong> ${inl(q)}</p><button data-ver aria-expanded="false">Ver respuesta</button><p hidden>${inl(r)}</p></div>`;i++}
       else{h+=`<p>${inl(l)}</p>`;i++}}
     return h};
-  const hechos={};
+  const hechos={},fon=typeof FON==='undefined'?{}:FON;
   const lee=n=>{if(hechos[n])return hechos[n];const caps=[],secs=[];let s;
     for(const l of MAN[n].split('\n')){
       if(l.startsWith('# ')){const [num,tit]=l.slice(2).split('|').map(x=>x.trim());caps.push({num,tit,secs:[]})}
       else if(l.startsWith('## ')){const [ap,tit,pri,pec]=l.slice(3).split('|').map(x=>x.trim());s={ap,tit,pri:+pri,pec,id:secs.length,key:ap+' '+tit,L:[]};secs.push(s);caps.at(-1).secs.push(s)}
       else if(s)s.L.push(l)}
-    for(const x of secs){x.txt=x.L.join('\n').replace(/\*\*/g,'');x.busca=llano(x.tit+' '+x.txt);x.html=cuerpo(x.L)}
-    return hechos[n]={n,caps,secs,min:Math.round(MAN[n].split(/\s+/).length/180)}};
+    const F=[];for(const l of (fon[n]||'').split('\n')){const m=/^## (\d+)$/.exec(l);m?F[+m[1]]=[]:F.length&&F.at(-1).push(l)}
+    const min=t=>Math.max(1,Math.round(t.split(/\s+/).length/180));
+    for(const x of secs){const y=(F[x.id]||[]).join('\n');x.txt=x.L.join('\n').replace(/\*\*/g,'');x.busca=llano(x.tit+' '+x.txt+' '+y.replace(/\*\*/g,''));x.html=cuerpo(x.L);if(y.trim()){x.fondo=cuerpo(F[x.id]);x.fmin=min(y)}}
+    return hechos[n]={n,caps,secs,min:min(MAN[n]),fmin:fon[n]?min(fon[n]):0}};
   // Tarjetas de memoria: definiciones, preguntas de repaso, figuras que hay que reconocer y, en la chuleta, cada fila de las tablas de plazos y cifras.
   const tarjetas=n=>{const t=[],x=lee(n),mete=(s,f,d,r)=>t.push({n,sec:s.id,pri:s.pri,k:n+'|'+f+'|'+d,f,d:inl(d),r:inl(r)});
     for(const s of x.secs){let cab=null;for(const l of s.L){

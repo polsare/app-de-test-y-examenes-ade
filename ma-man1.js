@@ -1,0 +1,160 @@
+// Resumen 1 de Fundamentos de matemáticas: método para el test y cuentas básicas.
+MAN[31]=String.raw`# 1 | Cómo se saca un test de mates
+
+## 1.1 | Las cinco formas de sacar una pregunta mirando las opciones | 3
+En este examen la respuesta correcta está escrita delante de ti. Casi nunca hace falta llegar a ella desde cero: basta con **comprobar cuál de las opciones cumple lo que pide el enunciado**. Comprobar es mucho más fácil que resolver.
+1. **Sustituir.** Coge una opción, métela en el enunciado y mira si cuadra. Sirve para ecuaciones, sistemas, parámetros, vectores propios y coordenadas.
+2. **Deshacer.** Haz la operación contraria. Una primitiva se comprueba derivando; una inversa, multiplicando; una combinación lineal, sumando.
+3. **Probar un número fácil.** Si te dan una fórmula, calcula con $x = 0$ o $x = 1$ en el enunciado y en cada opción. La que dé otra cosa está mal.
+4. **Mirar un solo dato.** Si las opciones son matrices o vectores, busca una casilla en la que las tres sean distintas y calcula solo esa.
+5. **Mirar el signo, el tamaño o la forma.** Un área no puede ser negativa, una probabilidad no pasa de 1 y una función que crece tiene la derivada positiva.
+> Pregunta: «¿Cuál es la solución de $⟪3x + y = 11;x − 2y = −1⟫$?». Opciones: (2, 5), (3, 2) y (4, −1).
+> No resuelvas nada. Prueba en la primera ecuación: $3·2 + 5 = 11$, cumple; $3·3 + 2 = 11$, cumple; $3·4 − 1 = 11$, cumple. Prueba en la segunda: $2 − 10 = −8$, no; $3 − 4 = −1$, sí.
+> Es (3, 2), y has tardado veinte segundos.
+! Una opción tiene que cumplir **todas** las condiciones del enunciado. Quien prepara el examen suele poner una opción que cumple la primera y falla en la segunda, como (2, 5) en el ejemplo.
+? ¿Qué operación sirve para comprobar una primitiva? :: **Derivarla**. Si al derivar sale la función del enunciado, es correcta.
+
+## 1.2 | Cómo repartir los 135 minutos | 3
+Son 30 preguntas en 2 horas y 15 minutos, así que tocan a **4 minutos y medio** por pregunta. Con las opciones delante, muchas se sacan en uno o dos.
+@ a1-tiempo
+- **Primera vuelta, unos 60 minutos.** Haz solo las que sepas comprobar enseguida. Si a los dos minutos no avanzas, márcala y sigue.
+- **Segunda vuelta, unos 50 minutos.** Vuelve a las marcadas y desarrolla con calma.
+- **Últimos 25 minutos.** Repasa signos y mira que has contestado a lo que se preguntaba.
+En los ejercicios oficiales de preparación hay 30 conceptos repartidos en cuatro bloques. Como el examen tiene 30 preguntas, es razonable esperar que salga más o menos una de cada, pero es una suposición: nadie lo asegura.
+Si dudas entre opciones, descarta primero. Con tres opciones, quitar una sube tu probabilidad de acertar **del 33 % al 50 %**.
+! Mira en el aula si los errores restan. Con tres opciones, si cada fallo resta medio punto, contestar al azar no da ni quita nada de media. Si has descartado una opción, contestar ya compensa. Si no restan, no dejes ninguna en blanco.
+? Has descartado una de las tres opciones. ¿Qué probabilidad tienes de acertar? :: El **50 %**.
+
+# 2 | Cuentas sin errores
+
+## 2.1 | Signos, paréntesis y orden de las operaciones | 3
+La mayoría de los fallos de un examen de mates no son de teoría: son de **signos**. Estas reglas evitan casi todos.
+- Al multiplicar o dividir, **signos iguales dan más; signos distintos dan menos**: $(−3)·(−4) = 12$ y $(−3)·4 = −12$.
+- Al sumar no se usa esa regla. Piensa en dinero: $−3 − 4$ es deber 3 y deber 4 más, o sea $−7$.
+- Un menos delante de un paréntesis **cambia el signo de todo lo de dentro**: $5 − (2x − 3) = 5 − 2x + 3 = 8 − 2x$.
+- Orden: primero paréntesis, luego potencias, después multiplicaciones y divisiones, y por último sumas y restas.
+! $−3^2$ y $(−3)^2$ no son lo mismo. En $−3^2$ el cuadrado solo afecta al 3: sale **$−9$**. En $(−3)^2$ afecta también al signo: sale **$9$**. En la calculadora, pon siempre paréntesis a los números negativos.
+> $4 − 2·(−3)^2$. Primero la potencia: $(−3)^2 = 9$. Luego el producto: $2·9 = 18$. Al final, la resta: $4 − 18 = −14$.
+? ¿Cuánto vale $2 − 5·(−2)$? :: $2 + 10 =$ **$12$**. El producto va antes que la resta, y menos por menos da más.
+
+## 2.2 | Fracciones | 2
+Una fracción es una división sin terminar: $[3/4]$ es 3 entre 4, que da 0,75. En el examen puedes pasarla a decimal con la calculadora para comparar con las opciones.
+= Simplificar: dividir arriba y abajo entre el mismo número. $[6/8]$ y $[3/4]$ valen lo mismo.
+- **Sumar o restar:** hace falta el **mismo denominador**. $[1/2] + [1/3] = [3/6] + [2/6] = [5/6]$.
+- **Multiplicar:** arriba por arriba y abajo por abajo. $[2/3]·[5/7] = [10/21]$.
+- **Dividir:** se da la vuelta a la segunda y se multiplica. $[2/3] : [5/7] = [2/3]·[7/5] = [14/15]$.
+! Solo se puede tachar lo que **multiplica** a todo. En $[x + 3/3]$ no se tachan los treses, porque el 3 de arriba está sumando. En $[3x/3]$ sí.
+### Truco para el test
+Si las opciones son fracciones feas, calcula el resultado en decimal y divide cada opción con la calculadora. La que coincida es la buena.
+? ¿Cuánto es $1 − [2/5]$? :: $[5/5] − [2/5] =$ **$[3/5]$**, que es 0,6.
+
+## 2.3 | Potencias y raíces | 3
+Una potencia es una multiplicación repetida: $x^3 = x·x·x$. El número pequeño se llama **exponente** y el grande, **base**. Casi todo el cálculo del curso se apoya en estas reglas.
+$$ a^m · a^n = a^{m+n} ;; [a^m/a^n] = a^{m−n} ;; (a^m)^n = a^{m·n} ;; a^0 = 1
+Hay dos escrituras que conviene reconocer al instante, porque sirven para derivar e integrar:
+- **Exponente negativo: se va al denominador.** $x^{−2} = [1/x^2]$. No significa que el número sea negativo.
+- **Exponente con fracción: es una raíz.** $x^{1/2} = √(x)$.
+> $[3/x^4]$ se escribe $3x^{−4}$, y $√(x)$, $x^{1/2}$. Escritas así, se derivan e integran con la regla normal de las potencias.
+! $(a + b)^2$ **no es** $a^2 + b^2$. Le falta el término del medio: $(a + b)^2 = a^2 + 2ab + b^2$. Compruébalo con números: $(1 + 2)^2 = 9$, pero $1 + 4 = 5$.
+$$ (a + b)^2 = a^2 + 2ab + b^2 ;; (a − b)^2 = a^2 − 2ab + b^2 ;; (a + b)·(a − b) = a^2 − b^2
+? Escribe $[5/x^3]$ como potencia. :: **$5x^{−3}$**. Lo de abajo sube con el exponente cambiado de signo.
+
+## 2.4 | El número e y los logaritmos | 3
+= Número e: un número fijo, aproximadamente **2,718**. Sale al estudiar cosas que crecen sin parar, como un capital que genera intereses en cada instante.
+= Logaritmo neperiano, ln: contesta a la pregunta «¿a qué exponente hay que elevar e para que salga este número?». Es la operación que **deshace** a $e^x$.
+$$ ln(e^x) = x ;; e^{ln(x)} = x ;; ln(1) = 0 ;; ln(e) = 1 ;; e^0 = 1
+Los logaritmos convierten operaciones difíciles en fáciles:
+- El de un producto es una **suma**: $ln(a·b) = ln(a) + ln(b)$.
+- El de un cociente es una **resta**: $ln([a/b]) = ln(a) − ln(b)$.
+- El exponente **baja multiplicando**: $ln(a^n) = n·ln(a)$.
+! Solo existe el logaritmo de números **mayores que 0**. No hay logaritmo de 0 ni de un negativo. Este detalle descarta opciones en las ecuaciones logarítmicas y en los dominios.
+! $ln(a + b)$ no se puede separar. La regla de la suma es para el logaritmo de un **producto**.
+En algunos manuales de la asignatura, «log» significa logaritmo neperiano. En la calculadora, en cambio, la tecla «log» es la de base 10. **Usa siempre la tecla «ln»**.
+? ¿Cuánto vale $e^{ln(7)}$? :: **7**. Una operación deshace a la otra.
+
+# 3 | Ecuaciones
+
+## 3.1 | Despejar | 2
+= Incógnita: el número que buscas. Suele llamarse $x$.
+Despejar es dejar la $x$ sola. Se hace pasando lo demás al otro lado con la operación **contraria**: lo que suma pasa restando y lo que multiplica pasa dividiendo.
+> $5x − 3 = 2x + 9$. Junta las $x$: $5x − 2x = 9 + 3$. Queda $3x = 12$, y $x = 4$.
+> Comprobación: $5·4 − 3 = 17$ y $2·4 + 9 = 17$. Coinciden.
+### Mirando las opciones
+**Sustituye cada valor** en los dos lados. El que dé el mismo resultado a la izquierda y a la derecha es la solución. Empieza por el número más fácil.
+! Lo que multiplica pasa dividiendo **con su signo**. De $−2x = 8$ sale $x = [8/−2] = −4$. Nunca pasa sumando.
+? Resuelve $4 − x = 10$. :: $−x = 6$, así que **$x = −6$**. Comprobación: $4 − (−6) = 10$.
+
+## 3.2 | Ecuaciones de segundo grado y factorizar | 3
+Es la ecuación en la que aparece $x^2$. La vas a necesitar para los valores propios, los puntos de corte y los máximos y mínimos.
+$$ ax^2 + bx + c = 0 ⟹ x = [−b ± √(b^2 − 4ac)/2a]
+Lo que hay dentro de la raíz decide cuántas soluciones hay: si es **positivo, dos; si es 0, una; si es negativo, ninguna**.
+### Atajo: suma y producto
+Cuando delante de $x^2$ hay un 1, busca dos números que **multiplicados den $c$ y sumados den $−b$**. Esos números son las soluciones.
+> $x^2 − 7x + 10 = 0$. ¿Qué dos números multiplican 10 y suman 7? El 2 y el 5. Soluciones: $x = 2$ y $x = 5$.
+### Cuando falta un término
+- Falta el número: **saca la x**. $x^2 − 6x = x·(x − 6) = 0$, así que $x = 0$ o $x = 6$.
+- Falta la x: **despeja y pon ±**. $x^2 = 9$, así que $x = 3$ o $x = −3$.
+= Factorizar: escribir una suma como producto. Con las soluciones 2 y 5, $x^2 − 7x + 10 = (x − 2)·(x − 5)$. Un producto vale 0 cuando **uno de los factores vale 0**.
+! En los paréntesis el signo va al revés que la solución. El factor $(x + 3)$ da la solución **$x = −3$**.
+? ¿Qué soluciones tiene $(x − 4)·(x + 1) = 0$? :: **$x = 4$ y $x = −1$**.
+
+## 3.3 | Desigualdades y tabla de signos | 3
+Muchas preguntas de funciones acaban en esto: ¿dónde es positiva esta expresión y dónde es negativa? Se contesta con una **tabla de signos**, que es un dibujo muy sencillo.
+@ a1-signos
+1. Busca dónde **vale 0** la expresión (y dónde no existe, si hay un denominador).
+2. Coloca esos puntos en una recta. La parten en tramos.
+3. **Prueba un número cualquiera de cada tramo** y apunta si sale positivo o negativo. Todo el tramo tiene ese signo.
+> ¿Dónde es positiva $x^2 − x − 6$? Se anula en $−2$ y en $3$. Prueba $x = −3$: sale $6$, más. Prueba $x = 0$: sale $−6$, menos. Prueba $x = 4$: sale $6$, más. Es positiva **antes de −2 y después de 3**.
+! Al multiplicar o dividir una desigualdad por un número **negativo**, se da la vuelta: de $−2x < 6$ sale $x > −3$.
+### Mirando las opciones
+Si las opciones son intervalos, elige **un número que esté en una y no en otra** y pruébalo. Cada prueba descarta al menos una opción.
+? Resuelve $−3x ≥ 12$. :: **$x ≤ −4$**. Al dividir entre −3 se da la vuelta.
+
+## 3.4 | Sistemas de dos ecuaciones | 2
+Un sistema son varias ecuaciones que tienen que cumplirse **a la vez**. Con dos incógnitas, cada ecuación es una recta y la solución es el punto donde se cruzan.
+@ a1-sistema
+La forma más cómoda es **reducción**: multiplica una ecuación para que, al sumarlas, una incógnita desaparezca.
+> $⟪2x + y = 7;3x − y = 8⟫$. Al sumar las dos, la $y$ se va: $5x = 15$, así que $x = 3$. En la primera, $6 + y = 7$, de donde $y = 1$.
+### Mirando las opciones
+Mete cada pareja en **las dos** ecuaciones. En un sistema, sustituir casi siempre es más rápido que resolver.
+? ¿Es (1, 4) solución de $⟪x + y = 5;2x − y = 1⟫$? :: **No**. Cumple la primera, $1 + 4 = 5$, pero en la segunda da $2 − 4 = −2$.
+
+# 4 | Entender el enunciado
+
+## 4.1 | Palabras y símbolos que asustan | 3
+Muchas veces la cuenta es fácil y lo que frena es el idioma. Estas son las palabras que más se repiten.
+= Parámetro: una letra que hace de número todavía sin decidir, como $k$, $m$ o $a$. Te preguntan **qué valor tiene que tener para que pase algo**.
+= Coeficiente: el número que multiplica a la incógnita. En $−4x$ es $−4$.
+= Término independiente: el número que va solo, sin incógnita.
+= Intervalo: un trozo de la recta. $(2, 5)$ son los números entre 2 y 5 **sin** los extremos; $[2, 5]$ son los mismos **con** los extremos.
+= ℝ: todos los números. «$t ∈ ℝ$» se lee «$t$ puede ser cualquier número».
+= ℝ³: los vectores o puntos de tres números, como $(1, 0, 4)$.
+Otros símbolos: $≠$ es «distinto de», $∈$ es «pertenece a», $∪$ une dos trozos, $∞$ es infinito y $⟹$ es «por tanto».
+### Traduce la pregunta
+- «$k ≠ 3$» quiere decir **cualquier valor menos el 3**.
+- «Para qué valores de k forman base» quiere decir **para qué valores el determinante no es 0**.
+- «Marginal» quiere decir **derivada**. Coste marginal es la derivada del coste.
+- «Creciente» quiere decir **derivada positiva**. «Convexa», **derivada segunda positiva**.
+? ¿Qué diferencia hay entre una incógnita y un parámetro? :: La incógnita es lo que se calcula. El **parámetro** es un número que alguien fija, y te piden para qué valores ocurre algo.
+
+## 4.2 | Porcentajes y sucesiones | 2
+Subir un 20 % es **multiplicar por 1,20**; bajar un 20 % es multiplicar por 0,80. Los porcentajes seguidos se multiplican, no se suman.
+> Un precio de 100 € sube un 20 % y luego baja un 20 %. Queda en $100·1,20·0,80 = 96$ €. No vuelve a 100, porque la bajada se calcula sobre 120.
+= Sucesión aritmética: cada término se obtiene **sumando** siempre lo mismo. Por ejemplo, 5, 8, 11, 14.
+= Sucesión geométrica: cada término se obtiene **multiplicando** siempre por lo mismo, que se llama razón, $r$. Por ejemplo, 3, 6, 12, 24, con $r = 2$. Así crece un capital a interés compuesto.
+= Serie: la suma de los términos de una sucesión, aunque sean infinitos.
+Una serie geométrica infinita solo da un número cuando la razón está **entre −1 y 1**, porque entonces los términos se hacen cada vez más pequeños. En ese caso:
+$$ S = [a_1/1 − r]
+> $8 + 4 + 2 + 1 + …$ La razón es $[1/2]$. La suma es $[8/1 − 0,5] = 16$.
+? ¿Por qué número multiplicas para bajar un 15 %? :: Por **0,85**.
+
+## 4.3 | La calculadora y comprobar | 2
+Comprueba antes en el aula qué calculadora se permite en la prueba. Practica siempre con la misma que vayas a usar.
+- Pon **paréntesis** a todo lo negativo y a los numeradores y denominadores largos.
+- Guarda los decimales hasta el final. Redondea **solo el último resultado**.
+- Para comprobar una derivada, calcula $f(x)$ en dos puntos muy juntos: $[f(2,001) − f(2)/0,001]$ tiene que parecerse a $f'(2)$.
+- Para comprobar una integral definida, mira si el tamaño tiene sentido: base por altura media.
+> ¿La derivada de $x^3$ en 2 es 12 o 6? $2,001^3 = 8,012006$. Entonces $[8,012006 − 8/0,001] ≈ 12,006$. Es **12**.
+! Una comprobación con decimales te dice cuál de las opciones es la buena, pero no sustituye a entender la regla. Úsala para decidir o para repasar.
+? Calculas $f(3)$ y $f(3,001)$ y salen 5 y 5,004. ¿Cuánto vale más o menos $f'(3)$? :: $[0,004/0,001] =$ **4**.
+`;

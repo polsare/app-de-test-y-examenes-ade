@@ -12,7 +12,7 @@ let S=mem.ses||null, ia=null, V, avisado=false, vuelta=null;
 // La dirección guarda dónde estás: #derecho es la ruta de la asignatura; #derecho/apuntes, uno de sus menús; #derecho/2/13, el apartado 13 del resumen del manual 2; #derecho/esquemas/2/5, el bloque 5 del esquema 2; #derecho/sesion, la tanda o el examen abierto.
 const MENU=['apuntes','practica','examenes','progreso','graficos','sesion'];
 const ruta=()=>{const [id,n,i,j]=location.hash.slice(1).split('/'),a=ASIG.find(x=>x.id===id),x=i===undefined?null:+i;
-  V=!a?null:n==='esquemas'&&a.esquemas?{a:id,e:a.esquemas.includes(x)?x:null,i:j===undefined?null:+j}:n==='tarjetas'&&a.manuales?{a:id,t:x||0}:a.manuales?.[n]?{a:id,n:+n,i:x}:{a:id,m:MENU.includes(n)&&(n!=='graficos'||a.graficos)?n:'ruta',i:x}};ruta();
+  V=!a?null:n==='esquemas'&&a.esquemas?{a:id,e:a.esquemas.includes(x)?x:null,i:j===undefined?null:+j}:n==='tarjetas'&&a.manuales?{a:id,t:x||0}:a.manuales?.[n]?{a:id,n:+n,i:x}:{a:id,m:MENU.includes(n)&&(n!=='graficos'||a.graficos||a.lab)?n:'ruta',i:x}};ruta();
 const ve=h=>{if((location.hash||'#')!==h)history.pushState(null,'',h);ruta();if(!V||!('n' in V))vuelta=null;pinta();if(V?.i==null||V.m)scrollTo(0,0)};
 const A=id=>ASIG.find(a=>a.id===id);
 if(S&&!A(S.a))S=null;
@@ -24,7 +24,7 @@ const fija=(b,pts,pen=0)=>{
   b=b.gd?{...b,...b.gd()}:b;let {id,tema,tipo,ctx,q,ops,exp,modelo,rub,art,pistas,rep,det,exps}=b;
   if(b.gen)[q,ops,exp,exps]=b.gen();
   const it={id,tema,tipo,ctx,q,exp,modelo,rub,art,pistas,rep,det,pts,pen,man:b.man,r:null,txt:'',chk:[],vis:false,np:0};
-  if(ops){const o=mix([0,1,2,3]);it.ops=o.map(i=>ops[i]);it.ok=o.indexOf(0);if(exps)it.exps=o.map(i=>exps[i])}
+  if(ops){const o=mix(ops.map((_,i)=>i));it.ops=o.map(i=>ops[i]);it.ok=o.indexOf(0);if(exps)it.exps=o.map(i=>exps[i])}
   return it};
 const abre=(a,modo,titulo,items,min)=>{S={a:a.id,modo,titulo,items,i:0,ini:Date.now(),fin:min?Date.now()+min*6e4:0,hecho:false};avisado=false;guarda();ve(`#${a.id}/sesion`)};
 const guarda=()=>{mem.ses=S;save()};
@@ -44,6 +44,8 @@ const examen=a=>{const g=a.nuevo&&mix(sinVer(a))[0];if(g){const its=a.banco.filt
   if(a.nuevo)return abre(a,'examen','Simulacro de examen',casoNuevo(a),a.examen.min);const its=[];for(const p of a.examen.partes){let b=a.banco.filter(x=>x.tipo===p.tipo);
   // «entero»: un caso completo, y los puntos se reparten entre sus preguntas.
   if(p.entero){const g=mix(sinVer(a))[0]||mix([...new Set(b.map(x=>x.grupo))])[0];b=b.filter(x=>x.grupo===g);mem.vistos[a.id]=[...new Set([...(mem.vistos[a.id]||[]),...b.map(x=>x.id)])];its.push(...b.map(x=>fija(x,p.pts/b.length)));continue}
+  // «con»: una pregunta de cada concepto de la lista, en orden de temario.
+  if(p.con){its.push(...p.con.map(c=>fija(saca(a,b.filter(x=>x.con===c),1)[0],p.pts,p.pen)));continue}
   if(p.grupo){const g=mix([...new Set(b.map(x=>x.grupo))])[0];b=b.filter(x=>x.grupo===g)}else b=saca(a,b,p.n);
   its.push(...b.slice(0,p.n).map(x=>fija(x,p.pts,p.pen)))}
   abre(a,'examen','Simulacro de examen',its,a.examen.min)};
@@ -77,7 +79,7 @@ const apunta=()=>{const h=mem.hist[S.a]??=[],e={t:S.ini,m:S.modo,s:S.titulo,n:no
 const PRI=['','Prioridad baja','Prioridad media','Prioridad alta'];
 const clave=(a,n,s)=>`${a}|${n}|${s.key}`;
 const sabes=(a,n)=>mem.sabe.filter(k=>k.startsWith(a+'|'+(n?n+'|':''))).length;
-// Los manuales de cada asignatura van de diez en diez: 1 a 8 son de Derecho; 11 a 14, de Microeconomía, y 21 a 26, de Introducción a la empresa. Los acabados en 9 son chuletas.
+// Los manuales de cada asignatura van de diez en diez: 1 a 8 son de Derecho; 11 a 14, de Microeconomía, 21 a 26, de Introducción a la empresa, y 31 a 36, de Matemáticas. Los acabados en 9 son chuletas.
 const CH=n=>n%10===9,chu=a=>a.manuales.findIndex((x,n)=>x&&n&&CH(n)),nn=n=>n%10,total=a=>a.manuales.reduce((s,_,n)=>n?s+MANUAL.lee(n).secs.length:s,0);
 // Tarjetas con repaso espaciado. Cada acierto aleja el siguiente repaso; un fallo devuelve la tarjeta al principio.
 const DIAS=[0,1,3,7,14,30],hoy=()=>Math.floor((Date.now()-new Date().getTimezoneOffset()*6e4)/864e5);
@@ -126,7 +128,7 @@ const hub=()=>{const a=A(V.a),ma=a.manuales,h='#'+a.id,nm=ma?ma.map((_,n)=>n).fi
   app.innerHTML=`${volver('#','Volver a materias')}
   <div class="card row"><span><h1>${a.nombre}</h1><small>${ma?`${nm.length} manuales, `:''}${pregs(a.banco.length)}</small></span>${ma?anillo(pct(a),'completado'):ico(a.id)}</div>${S&&S.a===a.id?pend():''}
   ${u?`<button class="seg" data-ir="${u[0]}"><span><b>Estudiando ahora</b>: ${esc(u[1])}</span></button>`:''}
-  <h2>Materiales</h2><div class="menu">${ma?menu('apuntes',h+'/apuntes','Apuntes','Resumen y explicación completa')+menu('esquemas',h+'/esquemas','Esquemas','Repaso antes del examen')+menu('tarjetas',h+'/tarjetas','Tarjetas',cu.toca?`Hoy te tocan ${cu.toca}`:`${cu.n} con repaso espaciado`):''}${menu('practica',h+'/practica','Practicar',F?`${F} fallos por repasar`:'Test, desarrollo y casos')}${a.graficos?menu('graficos',h+'/graficos','Pizarra','Dibuja gráficos sin ayuda'):''}${menu('examenes',h+'/examenes','Exámenes',mej===null?'Simulacro con tiempo':`Mejor simulacro: ${num(mej)}`)}${ma?menu('chuleta',`${h}/${chu(a)}`,'Chuleta para el 10',`Método, ${a.txt.fin.replace(' sueltos','')} y plan`):''}${menu('progreso',h+'/progreso','Progreso','Qué llevas y qué falta')}</div>
+  <h2>Materiales</h2><div class="menu">${ma?menu('apuntes',h+'/apuntes','Apuntes','Resumen y explicación completa')+menu('esquemas',h+'/esquemas','Esquemas','Repaso antes del examen')+menu('tarjetas',h+'/tarjetas','Tarjetas',cu.toca?`Hoy te tocan ${cu.toca}`:`${cu.n} con repaso espaciado`):''}${menu('practica',h+'/practica','Practicar',F?`${F} fallos por repasar`:a.banco.every(b=>b.tipo==='test')?'Test con números que cambian':'Test, desarrollo y casos')}${a.graficos?menu('graficos',h+'/graficos','Pizarra','Dibuja gráficos sin ayuda'):a.lab?menu('graficos',h+'/graficos','Laboratorio','Mueve una función y calcula matrices'):''}${menu('examenes',h+'/examenes','Exámenes',mej===null?'Simulacro con tiempo':`Mejor simulacro: ${num(mej)}`)}${ma?menu('chuleta',`${h}/${chu(a)}`,'Chuleta para el 10',`Método, ${a.txt.fin.replace(' sueltos','')} y plan`):''}${menu('progreso',h+'/progreso','Progreso','Qué llevas y qué falta')}</div>
   <h2>Tu ruta</h2>${ma?`<p class="mut">Puedes abrir cualquier paso en el orden que quieras.</p><ol class="rut">${nm.map(n=>{const m=MANUAL.lee(n),s=sabes(a.id,n),t=m.secs.length,c=(k,q)=>MANUAL.banco(a,n).some(b=>(b.tipo==='test')===(k==='t'))?`<button data-mp="${n},,${k}">${q}</button>`:'';
     return paso(s===t?'ok':s?'cur':'',nn(n),ma[n],s===t?'Completado':s?`En curso. Te sabes ${s} de ${t} apartados`:`${t} apartados, unos ${m.min} min el resumen`,`${h}/${n}`,`<span class="row"><button data-ir="${h}/tarjetas/${n}">Tarjetas</button>${c('t','Test')}${c('d',a.txt.des||'Desarrollo')}</span>`)}).join('')}
   ${paso(re===E.length?'ok':re?'cur':'','E','Esquemas para antes del examen',re?`Has repasado ${re} de ${E.length}`:`${E.length} esquemas`,h+'/esquemas')}
@@ -207,15 +209,15 @@ const opciones=(it,ver)=>it.ops.map((o,j)=>{const c=(it.r===j?' sel':'')+(ver?(j
   return `<div class="opw"><button class="op${c}" data-o="${j}" aria-pressed="${it.r===j}" ${ver?'disabled':''}><b>${L[j]}</b><span>${o}</span>${ver&&j===it.ok?'<em>Correcta</em>':ver&&it.r===j?'<em>Tu respuesta</em>':''}</button>${ex}</div>`}).join('');
 
 const PISTA=['Qué institución es','Qué norma recordar','Cómo ordenar la respuesta'];
-const pistas=it=>!it.pistas?'':`<div id="pistas">${it.np?`<div class="caja">${it.pistas.slice(0,it.np).map((t,j)=>`<p class="pi"><strong>${(A(S.a).txt?.pis||PISTA)[j]}:</strong> ${t}</p>`).join('')}</div>`:''}${it.np<it.pistas.length&&!it.vis?`<button data-pi>${it.np?`Otra pista (${it.np} de ${it.pistas.length})`:'Dame una pista'}</button>`:''}</div>`;
-const expli=it=>it.exps?`${it.r!==null&&it.r!==it.ok?`<b>Tu opción (${L[it.r]}):</b> ${it.exps[it.r]}\n\n`:''}<b>Opción ${L[it.ok]}:</b> ${it.exps[it.ok]}\n\nPulsa el signo ? de cada opción para ver por qué se aplica o no.`:it.exp;
+const pistas=it=>!it.pistas?'':`<div id="pistas">${it.np?`<div class="caja">${it.pistas.slice(0,it.np).map((t,j)=>`<p class="pi"><strong>${(A(S.a).txt?.pis||PISTA)[j]}:</strong> ${t}</p>`).join('')}</div>`:''}${it.np<it.pistas.length&&!it.vis&&(!it.ops||it.r===null)?`<button data-pi>${it.np?`Otra pista (${it.np} de ${it.pistas.length})`:'Dame una pista'}</button>`:''}</div>`;
+const expli=it=>it.exps?`${it.r!==null&&it.r!==it.ok?`<b>Tu opción (${L[it.r]}):</b> ${it.exps[it.r]}\n\n`:''}${it.exp||`<b>Opción ${L[it.ok]}:</b> ${it.exps[it.ok]}`}\n\nPulsa el signo ? de cada opción para ver por qué se aplica o no.`:it.exp;
 const sesion=()=>{
   
   const it=S.items[S.i],ex=S.modo==='examen',ver=!ex&&it.ops&&it.r!==null,ult=S.i===S.items.length-1;
   app.innerHTML=`<div class="top row"><button class="vol" data-ir="#${S.a}" aria-label="Volver a la ruta de ${A(S.a).nombre}">Ruta</button><span class="qt"><strong>${A(S.a).nombre}</strong> <span class="mut">${S.titulo}</span></span><span class="tm" id="tm" role="timer"></span><button data-x>${ex?'Entregar':'Terminar'}</button></div>
   <div class="ses"><section>${it.ctx?`<div class="caja ctx" tabindex="0"><h3>Caso práctico</h3>${it.ctx}</div>`:''}
   <p class="mut">Pregunta ${S.i+1} de ${S.items.length}. ${uni(A(S.a),it.tema)}.${ex?` Vale ${num(it.pts)} ${it.pts===1?"punto":"puntos"}.${it.pen?` Fallar resta ${num(it.pen)}.`:''}`:''}</p><div class="q">${it.q}</div>
-  ${it.ops?opciones(it,ver)+(ver?`<div class="caja"><h3>${it.r===it.ok?'Correcto':'No es correcto'}</h3>${expli(it)}</div>${alResumen(it)}`:'')+(ex&&it.r!==null?'<p><button data-b>Dejar en blanco</button></p>':'')
+  ${it.ops?(ex?'':pistas(it))+opciones(it,ver)+(ver?`<div class="caja"><h3>${it.r===it.ok?'Correcto':'No es correcto'}</h3>${expli(it)}</div>${alResumen(it)}`:'')+(ex&&it.r!==null?'<p><button data-b>Dejar en blanco</button></p>':'')
    :`${pistas(it)}<label for="txt" class="mut">Tu respuesta</label><textarea id="txt" spellcheck="true"></textarea>${A(S.a).graficos?`<details class="pzd" ${it.graf?.o.length?'open':''}><summary>Dibujar un gráfico</summary><div id="pz"></div></details>`:''}${ex?'':it.vis?corr(it,S.i):'<p><button data-v>Ver respuesta modelo</button></p>'}`}
   <div class="row" style="margin-top:22px"><button data-g="${S.i-1}" ${S.i?'':'disabled'}>Anterior</button>${ult?`<button class="go" data-x>${ex?'Entregar':'Ver resultado'}</button>`:`<button class="go" data-g="${S.i+1}">Siguiente</button>`}</div></section>
   <aside class="hoja"><h3>Hoja de respuestas</h3><div>${S.items.map((q,j)=>`<button data-g="${j}" class="${hecha(q)?'si':''}" aria-current="${j===S.i}" aria-label="Pregunta ${j+1}${hecha(q)?', contestada':''}">${j+1}</button>`).join('')}</div></aside></div>`;
@@ -236,7 +238,7 @@ const resultado=()=>{
   ${S.items.map((it,k)=>`<div class="it">${it.ctx&&!k?`<div class="caja ctx" tabindex="0"><h3>Caso práctico</h3>${it.ctx}</div>`:''}<p class="mut">Pregunta ${k+1}. ${uni(A(S.a),it.tema)}: ${A(S.a).temas[it.tema-1]}${it.np?`. Pistas usadas: ${it.np}`:''}</p><div class="q">${it.q}</div>${it.ops?opciones(it,true)+`<div class="caja">${it.r===null?'<strong>En blanco.</strong> ':''}${expli(it)}</div>${alResumen(it)}`:`<div class="caja"><h3>Tu respuesta</h3>${esc(it.txt)||(it.graf?.o.length?'Solo gráfico':'En blanco')}</div>${PIZ.ver(it.graf)}${corr(it,k)}`}</div>`).join('')}</div>`};
 const pinta=()=>{document.documentElement.dataset.as=V?V.a:'';
   if(V?.m==='sesion'&&S?.a!==V.a){history.replaceState(null,'','#'+V.a);ruta()}
-  !V?inicio():'e' in V?esquemas():'t' in V?tarjetas():'n' in V?lector():({ruta:hub,apuntes:A(V.a).manuales?apuntes:hub,practica:practicaMenu,examenes,progreso,graficos:()=>PIZ.pagina(app,A(V.a),V.i),sesion:()=>S.hecho?resultado():sesion()})[V.m]()};
+  !V?inicio():'e' in V?esquemas():'t' in V?tarjetas():'n' in V?lector():({ruta:hub,apuntes:A(V.a).manuales?apuntes:hub,practica:practicaMenu,examenes,progreso,graficos:()=>A(V.a).lab?A(V.a).lab.pagina(app,A(V.a),V.i):PIZ.pagina(app,A(V.a),V.i),sesion:()=>S.hecho?resultado():sesion()})[V.m]()};
 
 const reloj=()=>{if(!S||S.hecho)return;const e=$('#tm');
   const s=Math.max(0,Math.round((S.fin?S.fin-Date.now():Date.now()-S.ini)/1000)),p=x=>String(x).padStart(2,'0');
@@ -254,7 +256,7 @@ const corrige=async(k,b)=>{const ses=S,it=S.items[k];b.disabled=true;b.textConte
 app.addEventListener('click',e=>{if(destapa(e))return;
   // Del esquema al manual: se recuerda el bloque para poder volver a él.
   const le=e.target.closest('a[href^="#"]');if(le&&!e.ctrlKey&&!e.metaKey){e.preventDefault();vuelta=null;if(le.dataset.le){vuelta=location.hash.split('/').slice(0,3).join('/')+'/'+le.dataset.le;history.replaceState(null,'',vuelta)}return ve(le.getAttribute('href'))}
-  const b=e.target.closest('button');if(!b||b.disabled||b.closest('.piz'))return;const d=b.dataset;
+  const b=e.target.closest('button');if(!b||b.disabled||b.closest('.piz,.lab'))return;const d=b.dataset;
   // Empezar otra tanda descarta la abierta. Si es un examen con respuestas, se pide confirmación.
   if((d.p||d.ct||d.cn||d.e||d.cs||d.f||d.mp)&&S&&!S.hecho&&S.modo==='examen'&&S.items.some(hecha)&&!d.si){d.si=1;b.textContent='Tienes un examen a medias. Pulsa otra vez para descartarlo';return}
   if(d.ir){if(!('t' in (V||{})))T=null;ve(d.ir)}
@@ -277,7 +279,7 @@ app.addEventListener('click',e=>{if(destapa(e))return;
   else if(d.e)examen(A(d.e));else if(d.cs)corto(A(d.cs));else if(d.f)repaso(A(d.f));
   else if(d.g){S.i=+d.g;avisado=false;guarda();pinta();scrollTo(0,0)}
   else if(d.o){const it=S.items[S.i];it.r=+d.o;if(S.modo==='practica')marca(it);guarda();pinta();app.querySelector(S.modo==='practica'?'.go':`[data-o="${d.o}"]`)?.focus({preventScroll:true})}
-  else if('pi' in d){const it=S.items[S.i];it.np++;guarda();$('#pistas').outerHTML=pistas(it);($('[data-pi]')||$('#txt')).focus({preventScroll:true})}
+  else if('pi' in d){const it=S.items[S.i];it.np++;guarda();$('#pistas').outerHTML=pistas(it);($('[data-pi]')||$('#txt')||$('[data-o]')).focus({preventScroll:true})}
   else if('b' in d){S.items[S.i].r=null;guarda();pinta()}
   else if('v' in d){S.items[S.i].vis=true;detecta(S.items[S.i]);marca(S.items[S.i]);guarda();pinta()}
   else if('x' in d){const n=S.items.filter(i=>!hecha(i)).length;if(n&&!avisado){avisado=true;b.textContent=`${n} en blanco. Pulsa otra vez para terminar`}else cierra()}

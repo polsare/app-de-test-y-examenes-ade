@@ -1,7 +1,7 @@
 # Exámenes de ADE
 App de estudio para el primer semestre de ADE. Se usa en https://polsare.github.io/app-de-test-y-examenes-ade/
 
-- **Derecho de la empresa** y **Microeconomía**: resúmenes, explicaciones, esquemas, tarjetas, preguntas, casos y simulacros. Micro incluye una pizarra para dibujar los gráficos sin ayuda.
-- **Introducción a la empresa** y **Fundamentos de matemáticas**: primeras preguntas de práctica.
+- **Derecho de la empresa**, **Microeconomía** e **Introducción a la empresa**: resúmenes, explicaciones, esquemas, tarjetas, preguntas, casos y simulacros. Las dos últimas incluyen una pizarra para dibujar los gráficos sin ayuda.
+- **Fundamentos de matemáticas**: primeras preguntas de práctica.
 
 Es una web estática: basta con abrir `index.html`. El progreso se guarda en el navegador de cada persona. El contenido está escrito para esta app y no es material oficial.

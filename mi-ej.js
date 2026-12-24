@@ -5,6 +5,7 @@ const r=(a,b)=>a+Math.floor(Math.random()*(b-a+1)),el=a=>a[r(0,a.length-1)];
 const n=(x,d=2)=>{x=+x.toFixed(d);if(Object.is(x,-0))x=0;const [e,f]=Math.abs(x).toString().split('.');return(x<0?'−':'')+e.replace(/\B(?=(\d{3})+$)/g,'.')+(f?','+f:'')};
 // Condición de la corrección automática para un número: admite el redondeo a uno o dos decimales.
 const D=x=>{x=Math.abs(x);const s=new Set([x.toFixed(2),x.toFixed(1),String(+x.toFixed(2)),String(+x.toFixed(1))]);if(Math.abs(x-Math.round(x))<1e-9)s.add(String(Math.round(x)));else if(Math.abs(x-+x.toFixed(1))>1e-9)s.add(String(Math.floor(x*100)/100));return'(?:'+[...s].map(v=>'#'+v).join('|')+')'};
+var AZAR={r,el,n,D}; // Los usa también em-ej.js.
 const E=(...f)=>MIEJ.push(...f.map(g=>()=>g().replace(/(^|[^\d,.·])1([qQxy](?![\d]))/g,'$1$2')));
 // ---------- Manual 1 ----------
 E(()=>{const P=r(8,20),b=r(2,5),c=r(2,5),Q=b*c*r(2,Math.max(2,Math.floor((c*P-c)/(b*c)))),a=Q+b*P,d=c*P-Q,q=el([1,2,3]),T=P-q,X=a-b*T,O=c*T-d,pm=a/b,pn=d/c,EC=(pm-P)*Q/2,EP=(P-pn)*Q/2;if(d<=0||O<=0)return MIEJ[0]();
@@ -224,7 +225,7 @@ b) ¿Puede comprar la cesta (${c[0]}, ${c[1]})? ¿Agota la renta?
 c) El precio de la escalada pasa a ${n(nx)} €. Escribe la nueva recta y explica cómo se mueve.
 = **a) Recta de balance**
 $$ ${px}x+${py}y=${m} ;; "Cortes: " x=[${m}/${px}]=${n(m/px)}, y=[${m}/${py}]=${n(m/py)} ;; "Pendiente: " -[${px}/${py}]=${n(-px/py)}
-Cada sesión de escalada le cuesta renunciar a ${n(px/py)} cómics. Es el coste de oportunidad.
+Cada sesión de escalada le cuesta renunciar a ${n(px/py)} ${px===py?"cómic":"cómics"}. Es el coste de oportunidad.
 **b) Cesta (${c[0]}, ${c[1]})**
 $$ ${px}·${c[0]}+${py}·${c[1]}=${g} €
 Puede comprarla, pero no agota la renta: le sobran ${m-g} €. Está por debajo de la recta.

@@ -13,7 +13,7 @@ const MATE=(()=>{
       if(c==='{'){i++;const f=fila('}');i++;return`<mrow>${f}</mrow>`}
       if(c==='√'){i+=2;const f=fila(')');i++;return`<msqrt>${f}</msqrt>`}
       if(c==='('){i++;const f=fila(')');i++;return`<mrow><mo stretchy="false">(</mo>${f}<mo stretchy="false">)</mo></mrow>`}
-      if(c==='"'){const f=s.indexOf('"',i+1),t=s.slice(i+1,f);i=f+1;return`<mtext>${e(t).replace(/ /g,'\u00a0')}</mtext>`}
+      if(c==='"'){const f=s.indexOf('"',i+1),t=(/\d\s*$/.test(s.slice(0,i))&&/^\p{L}/u.test(s[i+1])?' ':'')+s.slice(i+1,f);i=f+1;return`<mtext>${e(t).replace(/ /g,'\u00a0')}</mtext>`}
       if(m=/^\d+(?:\.\d{3})*(?:,\d+)?/.exec(r)){i+=m[0].length;return`<mn>${m[0]}</mn>`}
       if(m=/^(?:min|máx|max|ln|log)(?![a-z])/.exec(r)){i+=m[0].length;return`<mi>${m[0]}</mi>`}
       if(m=/^[A-ZÁÉÍÓÚ][A-Za-zÁÉÍÓÚáéíóúñ]+/.exec(r)){i+=m[0].length;return`<mi>${m[0]}</mi>`}
@@ -26,7 +26,11 @@ const MATE=(()=>{
   const f=(s,b)=>memo[s+(b?'|':'')]??=`<math${b?' display="block"':''}><mrow>${lee(s.trim())}</mrow></math>`;
   // Sustituye las fórmulas de un texto ya escapado o de HTML propio.
   f.en=t=>t.replace(/\$([^$]+)\$/g,(_,x)=>f(x.replace(/&#39;/g,"'").replace(/&#34;/g,'"').replace(/&#60;/g,'<').replace(/&#62;/g,'>').replace(/&#38;/g,'&').replace(/\u00a0/g,' ')));
-  f.bloque=t=>`<div class="fo" tabindex="0">${t.split(';;').map(x=>f(x,true)).join('')}</div>`;
+  // En bloque, cada fórmula va en trozos que saltan de línea en pantallas estrechas: se corta delante de los signos = ⟹ + − que no estén dentro de paréntesis o fracciones.
+  const corta=s=>{const r=[''];let n=0,q=false,ig=0;for(const c of s.trim()){if(c==='"')q=!q;if(!q){if('([{'.includes(c))n++;if(')]}'.includes(c))n--;
+      if(!n&&(c==='='&&ig++||c==='⟹'||'+-−'.includes(c)&&r.at(-1).trim()&&!/[=⟹^_·×]\s*$/.test(r.at(-1))))r.push('');if(!n&&(c==='⟹'||c===','))ig=0}
+    r[r.length-1]+=c}return r};
+  f.bloque=t=>`<div class="fo" tabindex="0">${t.split(';;').map(x=>`<div>${corta(x).map((y,i)=>i?f(y,true).replace('<mrow><mo>','<mrow><mo form="infix">'):f(y,true)).join('')}</div>`).join('')}</div>`;
   // Texto de las preguntas: fórmulas, bloques de fórmulas, figuras (@clave@) y negritas.
   f.txt=t=>f.en(t.replace(/^\$\$ (.+)\n?/gm,(_,x)=>f.bloque(x)).replace(/@([\w-]+)@\n?/g,(_,k)=>GR[k]())).replace(/\*\*(.+?)\*\*/g,'<b>$1</b>').replace(/(\d) (?=[%€])/g,'$1\u00a0');
   return f})();

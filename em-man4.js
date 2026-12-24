@@ -49,6 +49,9 @@ $$ "Productividad global" = ["valor de la producción en €" / "coste de todos 
 > Cera: 2.000 kg a 5 € = 10.000 €. Trabajo: 1.000 horas a 18 € = 18.000 €. Máquinas: 2.000 €. Total: **30.000 €**.
 > Global: 60.000 / 30.000 = **2**. Cada euro gastado produce 2 € de valor.
 Si sale **menos de 1**, el valor de lo producido no cubre su coste.
+**En el formulario del examen** está escrita con letras:
+$$ PG = [Q × P / CVT + CF + CK]
+Arriba, cantidad por precio. Abajo, los costes variables totales, los fijos y **CK**, el **coste de capital**: lo que cuesta usar el dinero metido en la empresa. En el taller serían los 2.000 € de las máquinas.
 ? ¿Por qué la global se calcula en euros? :: Porque los factores tienen unidades distintas y hay que poder sumarlos.
 
 ## 1.4 | La calidad mejora la productividad: Deming | 2 | PEC 3

@@ -26,7 +26,7 @@ const fija=(b,pts,pen=0)=>{
   const it={id,tema,tipo,ctx,q,exp,modelo,rub,art,pistas,rep,det,pts,pen,man:b.man,r:null,txt:'',chk:[],vis:false,np:0};
   if(ops){const o=mix(ops.map((_,i)=>i));it.ops=o.map(i=>ops[i]);it.ok=o.indexOf(0);if(exps)it.exps=o.map(i=>exps[i])}
   return it};
-const abre=(a,modo,titulo,items,min)=>{S={a:a.id,modo,titulo,items,i:0,ini:Date.now(),fin:min?Date.now()+min*6e4:0,hecho:false};avisado=false;guarda();ve(`#${a.id}/sesion`)};
+const abre=(a,modo,titulo,items,min,partes)=>{S={a:a.id,modo,titulo,items,partes,i:0,ini:Date.now(),fin:min?Date.now()+min*6e4:0,hecho:false};avisado=false;guarda();ve(`#${a.id}/sesion`)};
 const guarda=()=>{mem.ses=S;save()};
 // Elige preguntas que aún no han salido y evita repetir la misma figura en una tanda. Cuando se agotan, empieza de nuevo.
 const saca=(a,p,n)=>{n=Math.min(n,p.length);let v=new Set(mem.vistos[a.id]||[]);
@@ -34,21 +34,22 @@ const saca=(a,p,n)=>{n=Math.min(n,p.length);let v=new Set(mem.vistos[a.id]||[]);
   const m=mix(p.filter(b=>!v.has(b.id))),f=new Set,uno=[],resto=[];for(const b of m){b.fig&&f.has(b.fig)?resto.push(b):uno.push(b);f.add(b.fig)}
   const s=[...uno,...resto].slice(0,n);s.forEach(b=>v.add(b.id));mem.vistos[a.id]=[...v];return s};
 const casoNuevo=(a,t)=>{const v=new Set(mem.vistos[a.id]||[]),its=a.nuevo(t,i=>v.has(i));its.forEach(i=>v.add(i.id));mem.vistos[a.id]=[...v];return its.map(b=>fija(b,1))};
-const examTest=(a,k)=>{const N=niveles(a).find(n=>n[0]===k);abre(a,'examen',`${N[1]}, examen de test`,saca(a,a.banco.filter(b=>b.tipo==='test'&&enNivel(b,N[2])),30).map(b=>fija(b,1)))};
+const examTest=(a,k)=>{const N=niveles(a).find(n=>n[0]===k),t=a.examen.partes?.find(p=>p.tipo==='test'),pen=t?.pen?t.pen/t.pts:0;abre(a,'examen',`${N[1]}, examen de test`,saca(a,a.banco.filter(b=>b.tipo==='test'&&enNivel(b,N[2])),30).map(b=>fija(b,1,pen)))};
 const practica=(a,niv,tipo,grupo)=>{const N=niveles(a).find(n=>n[0]===niv),p=a.banco.filter(b=>b.tipo===tipo&&(!grupo||b.grupo===grupo)&&enNivel(b,N[2]));
   if(grupo)mem.vistos[a.id]=[...new Set([...(mem.vistos[a.id]||[]),...p.map(b=>b.id)])];
   abre(a,'practica',`${N[1]}, ${grupo?'caso '+grupo:TIPO[tipo].toLowerCase()}`,(grupo?p:tipo==='caso'?p.slice(0,mem.n):saca(a,p,mem.n)).map(b=>fija(b,1)))};
 // El simulacro usa primero los casos escritos con historia seguida que aún no se han abierto; cuando se acaban, monta uno nuevo.
 const sinVer=a=>{const v=new Set(mem.vistos[a.id]||[]);return[...new Set(a.banco.filter(b=>b.tipo==='caso').map(b=>b.grupo))].filter(g=>!a.banco.some(b=>b.grupo===g&&v.has(b.id)))};
 const examen=a=>{const g=a.nuevo&&mix(sinVer(a))[0];if(g){const its=a.banco.filter(b=>b.grupo===g);mem.vistos[a.id]=[...(mem.vistos[a.id]||[]),...its.map(b=>b.id)];return abre(a,'examen','Simulacro de examen',its.map(b=>fija(b,1)),a.examen.min)}
-  if(a.nuevo)return abre(a,'examen','Simulacro de examen',casoNuevo(a),a.examen.min);const its=[];for(const p of a.examen.partes){let b=a.banco.filter(x=>x.tipo===p.tipo);
-  // «entero»: un caso completo, y los puntos se reparten entre sus preguntas.
-  if(p.entero){const g=mix(sinVer(a))[0]||mix([...new Set(b.map(x=>x.grupo))])[0];b=b.filter(x=>x.grupo===g);mem.vistos[a.id]=[...new Set([...(mem.vistos[a.id]||[]),...b.map(x=>x.id)])];its.push(...b.map(x=>fija(x,p.pts/b.length)));continue}
+  if(a.nuevo)return abre(a,'examen','Simulacro de examen',casoNuevo(a),a.examen.min);const its=[],P=a.examen.partes,mete=(p,l)=>its.push(...l.map(i=>({...i,pa:P.indexOf(p)})));for(const p of P){let b=a.banco.filter(x=>x.tipo===p.tipo);
+  // «entero»: un caso completo, y los puntos se reparten entre sus preguntas. «casos»: los que valen para el examen, por orden de uso.
+  if(p.entero){const sv=sinVer(a),g=p.casos?p.casos.find(x=>sv.includes(x))||mix(p.casos)[0]:mix(sv)[0]||mix([...new Set(b.map(x=>x.grupo))])[0];b=b.filter(x=>x.grupo===g);mem.vistos[a.id]=[...new Set([...(mem.vistos[a.id]||[]),...b.map(x=>x.id)])];mete(p,b.map(x=>fija(x,p.pts/b.length)));continue}
   // «con»: una pregunta de cada concepto de la lista, en orden de temario.
-  if(p.con){its.push(...p.con.map(c=>fija(saca(a,b.filter(x=>x.con===c),1)[0],p.pts,p.pen)));continue}
+  if(p.con){mete(p,p.con.map(c=>fija(saca(a,b.filter(x=>x.con===c),1)[0],p.pts,p.pen)));continue}
   if(p.grupo){const g=mix([...new Set(b.map(x=>x.grupo))])[0];b=b.filter(x=>x.grupo===g)}else b=saca(a,b,p.n);
-  its.push(...b.slice(0,p.n).map(x=>fija(x,p.pts,p.pen)))}
-  abre(a,'examen','Simulacro de examen',its,a.examen.min)};
+  mete(p,b.slice(0,p.n).map(x=>fija(x,p.pts,p.pen)))}
+  // Con «peso», cada parte tiene su nota sobre 10 y puede tener un mínimo.
+  abre(a,'examen','Simulacro de examen',its,a.examen.min,P.every(p=>p.peso)?P.map(p=>({nom:p.nom,peso:p.peso,corte:p.corte})):undefined)};
 // Examen de supuestos breves e independientes, con tiempo.
 const corto=a=>abre(a,'examen',`Examen de ${a.corto.n} supuestos`,saca(a,a.banco.filter(b=>a.corto.re.test(b.id)),a.corto.n).sort((x,y)=>x.tema-y.tema).map(b=>fija(b,1)),a.corto.min);
 const repaso=a=>abre(a,'practica','Repaso de fallos',mix(a.banco.filter(b=>mem.fallos[a.id]?.includes(b.id))).slice(0,mem.n).map(b=>fija(b,1)));
@@ -69,7 +70,10 @@ const detecta=it=>{if(it.chk.length||!it.txt.trim()||!it.art&&!it.det)return;if(
   it.chk=[raices(d[0]).size?c(d[0])>=.6:new RegExp('\\b'+pl(d[0])+'\\b').test(pl(it.txt)),n>=25&&c(d[1])>=.22,n>=15&&c(d[2])>=.3,/\bart/i.test(it.txt)&&arts.some(a=>new RegExp((a.length>1?'(^|\\D)':'\\bart(?:s|[ií]culos?)?\\.?\\s*(?:\\d+(?:\\.\\d+)*\\s*(?:,|y|a)\\s*)*')+a+'(\\D|$)','i').test(it.txt))];it.auto=true};
 const falta=it=>{if(!it.art){const f=it.rub.filter((_,j)=>!it.chk[j]);return it.det?f.length?`<b>Te falta para la puntuación completa:</b><ul>${f.map(x=>`<li>${x}</li>`).join('')}</ul>`:'<b>Tienes todo lo necesario para la puntuación completa.</b>':''}const f=it.rub.filter((_,j)=>!it.chk[j]);return`${f.length?`<b>Te falta para el punto completo:</b><ul>${f.map(x=>`<li>${x}</li>`).join('')}</ul>`:'<b>Tienes todo lo necesario para el punto completo.</b><br>'}${it.chk[3]?'Has citado algún artículo: suma si te faltaba algo.':`No citas artículos, y eso no te resta. Podrías haber añadido: ${it.art}.`}`};
 const hecha=it=>it.ops?it.r!==null:!!it.txt.trim()||!!it.graf?.o.length;
-const nota=()=>{const m=S.items.reduce((s,i)=>s+i.pts,0);return Math.max(0,S.items.reduce((s,i)=>s+puntos(i),0))/m*10};
+const sobre10=l=>Math.max(0,l.reduce((s,i)=>s+puntos(i),0))/l.reduce((s,i)=>s+i.pts,0)*10;
+const porPartes=()=>(S.partes||[]).map((p,k)=>({...p,n:sobre10(S.items.filter(i=>i.pa===k))}));
+const nota=()=>S.partes?porPartes().reduce((s,p)=>s+p.n*p.peso,0):sobre10(S.items);
+const partes=()=>porPartes().map(p=>`<li>${p.nom} (${num(p.peso*100)} %): <strong>${num(p.n)} sobre 10</strong>. ${p.n>=p.corte?`Llega al mínimo de ${num(p.corte)}.`:`<b>No llega al mínimo de ${num(p.corte)}</b>: con esta parte así no se supera la prueba, aunque la media salga bien.`}</li>`).join('');
 const marca=it=>{const f=new Set(mem.fallos[S.a]||[]);puntos(it)>=it.pts/2?f.delete(it.id):f.add(it.id);mem.fallos[S.a]=[...f]};
 const cierra=()=>{S.hecho=true;S.i=0;S.items.forEach(it=>{if(!it.ops){it.vis=true;detecta(it)}if(S.modo==='examen'||!it.ops||it.r===null)marca(it)});S.dur=Date.now()-S.ini;apunta();guarda();pinta();if(V?.m==='sesion')scrollTo(0,0)};
 // La nota del historial se actualiza mientras se corrigen las preguntas abiertas.
@@ -150,7 +154,7 @@ const practicaMenu=()=>{const a=A(V.a),F=fallos(a).length;app.innerHTML=`${volve
   ${niveles(a).map(([k,nom,t])=>`<div class="lv"><h3>${nom}</h3><p>${t?t.map(i=>`${uni(a,i)}: ${a.temas[i-1]}`).join('. '):'Todos los temas mezclados'}</p><div class="row">${a.nuevo?`<button data-cn="${a.id},${k}">Caso nuevo de 10 preguntas</button>`:''}${Object.keys(TIPO).map(tp=>{if(a.manuales&&tp==='caso'&&t)return'';const c=a.banco.filter(b=>b.tipo===tp&&enNivel(b,t)).length;const gs=tp==='caso'?[...new Set(a.banco.map(b=>b.grupo).filter(Boolean))]:[];return !c?'':gs.length>1?gs.map((g,j)=>`<button data-p="${a.id},${k},caso" data-gr="${esc(g)}">Caso guiado ${j+1}: ${g} (${a.banco.filter(b=>b.grupo===g&&enNivel(b,t)).length})</button>`).join(''):`<button data-p="${a.id},${k},${tp}">${TIPO[tp]} (${c})</button>`}).join('')}</div></div>`).join('')}`};
 
 const historial=a=>{const h=mem.hist[a.id]||[];return h.length?`<div class="tw"><table class="c3"><thead><tr><th scope="col">Fecha</th><th scope="col">Qué hiciste</th><th scope="col">Nota</th></tr></thead><tbody>${h.map(e=>`<tr><th scope="row">${new Date(e.t).toLocaleDateString('es-ES',{day:'numeric',month:'short'})}</th><td>${esc(e.s)}</td><td>${num(e.n)}</td></tr>`).join('')}</tbody></table></div>`:'<p class="mut">Todavía no has hecho ninguna tanda.</p>'};
-const examenes=()=>{const a=A(V.a),E=a.examen,tot=E.partes.reduce((s,p)=>s+p.n*p.pts,0);app.innerHTML=`${volver('#'+a.id,'Volver a la ruta')}<h1 class="tit">Exámenes</h1>${S&&S.a===a.id?pend():''}<div class="in"><div class="ex"><h3>Simulacro de examen</h3><div class="bar">${E.partes.map(p=>`<b style="width:${p.n*p.pts/tot*100}%"></b>`).join('')}</div><ul>${E.partes.map(p=>`<li><span>${p.txt}</span><strong>${num(p.n*p.pts/tot*100)} %</strong></li>`).join('')}</ul>
+const examenes=()=>{const a=A(V.a),E=a.examen,tot=E.partes.reduce((s,p)=>s+p.n*p.pts,0),pc=p=>p.peso?p.peso*100:p.n*p.pts/tot*100;app.innerHTML=`${volver('#'+a.id,'Volver a la ruta')}<h1 class="tit">Exámenes</h1>${S&&S.a===a.id?pend():''}<div class="in"><div class="ex"><h3>Simulacro de examen</h3><div class="bar">${E.partes.map(p=>`<b style="width:${pc(p)}%"></b>`).join('')}</div><ul>${E.partes.map(p=>`<li><span>${p.txt}</span><strong>${num(pc(p))} %</strong></li>`).join('')}</ul>
   <p><strong>Formato:</strong> ${E.dado}</p><p><strong>Por confirmar:</strong> ${E.supuesto}</p><p><strong>Cómo responder:</strong> ${a.criterio}</p>
   <div class="row"><button class="go" data-e="${a.id}">Empezar simulacro</button>${a.corto?`<button data-cs="${a.id}">Examen de ${a.corto.n} supuestos (${a.corto.min/60} h)</button>`:''}</div></div>
   ${a.manuales?`<div>${niveles(a).map(([k,nom,t])=>`<div class="lv"><h3>Test de 30 preguntas. ${nom}</h3><p>${t?t.map(i=>`${uni(a,i)}: ${a.temas[i-1]}`).join('. '):'Todos los temas mezclados'}. Sin ver las respuestas hasta entregar.</p><button data-ct="${a.id},${k}">Examen de test (30)</button></div>`).join('')}</div>`:''}</div><h2>Tus notas</h2>${historial(a)}`};
@@ -217,6 +221,7 @@ const sesion=()=>{
   app.innerHTML=`<div class="top row"><button class="vol" data-ir="#${S.a}" aria-label="Volver a la ruta de ${A(S.a).nombre}">Ruta</button><span class="qt"><strong>${A(S.a).nombre}</strong> <span class="mut">${S.titulo}</span></span><span class="tm" id="tm" role="timer"></span><button data-x>${ex?'Entregar':'Terminar'}</button></div>
   <div class="ses"><section>${it.ctx?`<div class="caja ctx" tabindex="0"><h3>Caso práctico</h3>${it.ctx}</div>`:''}
   <p class="mut">Pregunta ${S.i+1} de ${S.items.length}. ${uni(A(S.a),it.tema)}.${ex?` Vale ${num(it.pts)} ${it.pts===1?"punto":"puntos"}.${it.pen?` Fallar resta ${num(it.pen)}.`:''}`:''}</p><div class="q">${it.q}</div>
+  ${A(S.a).formulario&&(ex||!it.ops)?`<details class="pzd"><summary>Formulario del examen</summary>${A(S.a).formulario()}</details>`:''}
   ${it.ops?(ex?'':pistas(it))+opciones(it,ver)+(ver?`<div class="caja"><h3>${it.r===it.ok?'Correcto':'No es correcto'}</h3>${expli(it)}</div>${alResumen(it)}`:'')+(ex&&it.r!==null?'<p><button data-b>Dejar en blanco</button></p>':'')
    :`${pistas(it)}<label for="txt" class="mut">Tu respuesta</label><textarea id="txt" spellcheck="true"></textarea>${A(S.a).graficos?`<details class="pzd" ${it.graf?.o.length?'open':''}><summary>Dibujar un gráfico</summary><div id="pz"></div></details>`:''}${ex?'':it.vis?corr(it,S.i):'<p><button data-v>Ver respuesta modelo</button></p>'}`}
   <div class="row" style="margin-top:22px"><button data-g="${S.i-1}" ${S.i?'':'disabled'}>Anterior</button>${ult?`<button class="go" data-x>${ex?'Entregar':'Ver resultado'}</button>`:`<button class="go" data-g="${S.i+1}">Siguiente</button>`}</div></section>
@@ -230,7 +235,7 @@ const sesion=()=>{
 const resultado=()=>{
   
   const T=S.items.filter(i=>i.ops),ok=T.filter(i=>i.r===i.ok).length,bl=T.filter(i=>i.r===null).length,ab=S.items.length-T.length;
-  app.innerHTML=`${volver('#'+S.a,'Volver a la ruta')}<h1 class="tit">${A(S.a).nombre}: ${S.titulo}</h1><div class="nota"><span id="nota">${num(nota())}</span><small> sobre 10</small></div>
+  app.innerHTML=`${volver('#'+S.a,'Volver a la ruta')}<h1 class="tit">${A(S.a).nombre}: ${S.titulo}</h1><div class="nota"><span id="nota">${num(nota())}</span><small> sobre 10</small></div>${S.partes?`<ul id="partes">${partes()}</ul>`:''}
   <p>${T.length?`Test: ${ok} aciertos, ${T.length-ok-bl} fallos y ${bl} en blanco. `:''}Tiempo: ${Math.max(1,Math.round(S.dur/6e4))} min.${S.agotado?' Se agotó el tiempo y se entregó solo.':''}</p>
   ${ab&&A(S.a).manuales?'<p><strong>La nota es provisional.</strong> En cada respuesta tienes una propuesta automática de puntos y lo que te ha faltado. Revísala con el modelo: la nota cambia al marcar o desmarcar.</p>':ab?`<p><strong>La nota aún no incluye ${ab===1?'la pregunta abierta':`las ${ab} preguntas abiertas`} que no hayas corregido.</strong> Compara cada respuesta con el modelo y marca los criterios que cumple.</p>`:''}
   ${S.items.some(i=>i.np)?`<p>Has usado pistas en ${S.items.filter(i=>i.np).length} de ${S.items.length} preguntas. No bajan la nota, pero en el examen real no las tendrás.</p>`:''}
@@ -289,7 +294,7 @@ app.addEventListener('keydown',e=>{if((e.key==='Enter'||e.key===' ')&&destapa(e)
 app.addEventListener('input',e=>{if(e.target.id==='bus')$('#hal').innerHTML=busca(e.target.dataset.a&&A(e.target.dataset.a),e.target.value);else if(e.target.id==='txt'){const it=S.items[S.i];it.txt=e.target.value;guarda();app.querySelector(`.hoja [data-g="${S.i}"]`).classList.toggle('si',hecha(it))}});
 app.addEventListener('change',e=>{const t=e.target;
   if(t.id==='cuantas'){mem.n=+t.value;save()}
-  else if(t.dataset.c){const [k,j]=t.dataset.c.split(',').map(Number),it=S.items[k];it.chk[j]=t.checked;marca(it);$('#pt'+k).textContent=`${num(puntos(it))} de ${num(it.pts)} puntos`;$('#fa'+k).innerHTML=falta(it);if(S.hecho){$('#nota').textContent=num(nota());apunta()}guarda()}});
+  else if(t.dataset.c){const [k,j]=t.dataset.c.split(',').map(Number),it=S.items[k];it.chk[j]=t.checked;marca(it);$('#pt'+k).textContent=`${num(puntos(it))} de ${num(it.pts)} puntos`;$('#fa'+k).innerHTML=falta(it);if(S.hecho){$('#nota').textContent=num(nota());if($('#partes'))$('#partes').innerHTML=partes();apunta()}guarda()}});
 addEventListener('hashchange',()=>{ruta();if(!V||!('n' in V))vuelta=null;pinta()});
 pinta();
 // La corrección con Claude es opcional: sin ella todo lo demás funciona igual.

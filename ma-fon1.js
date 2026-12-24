@@ -18,9 +18,10 @@ Si la pregunta es «¿cuál es falsa?» o «¿cuántas soluciones tiene?», las 
 ## 1
 El reparto de tiempo es una propuesta, no una norma. Lo que sí conviene es no hacer el examen en orden y a la misma velocidad: una pregunta atascada de diez minutos cuesta lo mismo que cinco preguntas fáciles.
 ### De dónde sale lo de contestar al azar
-Con tres opciones aciertas una de cada tres veces. Si cada acierto vale 1 y cada error resta 0,5, de cada tres intentos ganas 1 y pierdes 1: en total, 0. Por eso da igual contestar o no.
+Con tres opciones aciertas una de cada tres veces. Cada acierto vale 1 y cada error resta 0,5. De cada tres intentos ganas 1 y pierdes 1: en total, 0. Por eso da igual contestar o no.
 Si descartas una opción, aciertas la mitad de las veces. Ganas 0,5 de media y pierdes 0,25. Sales ganando.
-Es un ejemplo. La penalización real, si la hay, la pone el enunciado de la prueba o el plan docente.
+### Cuántas preguntas conviene contestar
+Todas en las que hayas descartado algo. Supón que sabes seguro 14 y que en otras 12 descartas una opción. Dejando esas 12 en blanco tienes 14 puntos: un 4,7. Contestándolas, lo normal es acertar unas 6 y fallar 6: 14 + 6 − 3 = 17 puntos, un **5,7**. Es una media: un día saldrán más y otro menos.
 ### Orden para la primera vuelta
 Suelen ser rápidas: transponer, sumar matrices, comprobar una solución, comprobar un vector propio, dominio, derivada en un punto y recta tangente. Suelen pedir más papel: discutir un sistema con parámetro, un área entre dos puntos de corte y los problemas con texto.
 

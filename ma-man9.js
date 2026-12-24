@@ -23,15 +23,16 @@ En un test, la respuesta correcta está escrita en la hoja. Muchas veces no hace
 ~ **SDPMD**: sustituyo, deshago, pruebo, miro el borde y descarto.
 ? ¿Cómo compruebas una primitiva? :: Derivando cada opción.
 
-## Tiempo | 135 minutos para 30 preguntas | 3
-Son 4 minutos y medio por pregunta. No las hagas todas al mismo ritmo.
+## Tiempo | 150 minutos para 30 preguntas | 3
+Son 5 minutos por pregunta. No las hagas todas al mismo ritmo.
 | Parte | Minutos | Qué haces |
-| Primera vuelta | 60 | Las que salen comprobando las opciones |
-| Segunda vuelta | 50 | Las que piden una cuenta larga |
-| Repaso | 25 | Signos, lo que preguntan y las que faltan |
+| Primera vuelta | 65 | Las que salen comprobando las opciones |
+| Segunda vuelta | 55 | Las que piden una cuenta larga |
+| Repaso | 30 | Signos, lo que preguntan y las que faltan |
 ! Si a los **3 minutos** no ves el camino, marca la pregunta y sigue. Volver con otras diez hechas cambia mucho.
-+ No sabemos si los fallos restan. **Léelo en las instrucciones** antes de empezar. Si no restan, no dejes ninguna en blanco.
-> Con tres opciones, si cada fallo restase la mitad de un acierto, contestar a ciegas ni ganaría ni perdería. En cuanto descartas una, compensa contestar.
++ Un acierto suma **1** y un fallo resta **0,5**. A ciegas ni ganas ni pierdes. En cuanto descartas **una** opción, compensa contestar.
+> Para un 5 hacen falta 15 puntos: 20 aciertos y 10 fallos, o 18 aciertos, 6 fallos y 6 en blanco.
+Puedes tener calculadora científica (la tuya o la de Canvas), 5 hojas en blanco y bolígrafos. **No** hay formulario: esta chuleta es para antes del examen.
 
 ## Errores | Los que más puntos cuestan | 3
 1. El **signo**: $−(−3)$ es $+3$, y $(−3)^2$ es 9.

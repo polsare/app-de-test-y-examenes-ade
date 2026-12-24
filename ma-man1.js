@@ -14,16 +14,24 @@ En este examen la respuesta correcta está escrita delante de ti. Casi nunca hac
 ! Una opción tiene que cumplir **todas** las condiciones del enunciado. Quien prepara el examen suele poner una opción que cumple la primera y falla en la segunda, como (2, 5) en el ejemplo.
 ? ¿Qué operación sirve para comprobar una primitiva? :: **Derivarla**. Si al derivar sale la función del enunciado, es correcta.
 
-## 1.2 | Cómo repartir los 135 minutos | 3
-Son 30 preguntas en 2 horas y 15 minutos, así que tocan a **4 minutos y medio** por pregunta. Con las opciones delante, muchas se sacan en uno o dos.
+## 1.2 | Cómo repartir los 150 minutos | 3
+Son 30 preguntas en 2 horas y media, así que tocan a **5 minutos** por pregunta. Con las opciones delante, muchas se sacan en uno o dos.
 @ a1-tiempo
-- **Primera vuelta, unos 60 minutos.** Haz solo las que sepas comprobar enseguida. Si a los dos minutos no avanzas, márcala y sigue.
-- **Segunda vuelta, unos 50 minutos.** Vuelve a las marcadas y desarrolla con calma.
-- **Últimos 25 minutos.** Repasa signos y mira que has contestado a lo que se preguntaba.
-En los ejercicios oficiales de preparación hay 30 conceptos repartidos en cuatro bloques. Como el examen tiene 30 preguntas, es razonable esperar que salga más o menos una de cada, pero es una suposición: nadie lo asegura.
+- **Primera vuelta, unos 65 minutos.** Haz solo las que sepas comprobar enseguida. Si a los dos minutos no avanzas, márcala y sigue.
+- **Segunda vuelta, unos 55 minutos.** Vuelve a las marcadas y desarrolla con calma.
+- **Últimos 30 minutos.** Repasa signos y mira que has contestado a lo que se preguntaba.
+La lista oficial de conceptos tiene 30, repartidos en cuatro bloques. Como el examen tiene 30 preguntas, es razonable esperar que salga más o menos una de cada, pero es una suposición: nadie lo asegura. Lo que sí está dicho es que las preguntas se parecen a las de las PEC, sin ser iguales.
+**Los fallos restan.** Un acierto suma **1 punto** y un fallo resta **0,5**. En blanco, 0.
 Si dudas entre opciones, descarta primero. Con tres opciones, quitar una sube tu probabilidad de acertar **del 33 % al 50 %**.
-! Mira en el aula si los errores restan. Con tres opciones, si cada fallo resta medio punto, contestar al azar no da ni quita nada de media. Si has descartado una opción, contestar ya compensa. Si no restan, no dejes ninguna en blanco.
-? Has descartado una de las tres opciones. ¿Qué probabilidad tienes de acertar? :: El **50 %**.
+- **No has descartado ninguna:** de media, contestar no da ni quita nada. Déjala para el final.
+- **Has descartado una:** contesta. De media ganas un cuarto de punto.
+- **Has descartado dos:** ya tienes la respuesta.
+> **¿Cuántas hay que acertar para un 5?** Son 15 puntos de 30.
+> Si contestas las 30: **20 aciertos** y 10 fallos. 20 − 5 = 15.
+> Si dejas 6 en blanco: **18 aciertos** y 6 fallos. 18 − 3 = 15.
++ No hace falta saberlo todo. Con las 30 contestadas puedes fallar una de cada tres y llegar al 5.
+? Has descartado una de las tres opciones. ¿Contestas? :: **Sí**. Aciertas la mitad de las veces: ganas 1 o pierdes 0,5.
+? 22 aciertos, 6 fallos y 2 en blanco. ¿Qué nota sale? :: 22 − 3 = 19 puntos de 30, un **6,3**.
 
 # 2 | Cuentas sin errores
 
@@ -149,7 +157,7 @@ $$ S = [a_1/1 − r]
 ? ¿Por qué número multiplicas para bajar un 15 %? :: Por **0,85**.
 
 ## 4.3 | La calculadora y comprobar | 2
-Comprueba antes en el aula qué calculadora se permite en la prueba. Practica siempre con la misma que vayas a usar.
+Se permite una calculadora **científica**: la tuya o la que trae Canvas. También **5 hojas en blanco** y bolígrafos. No se permiten apuntes ni formularios, así que las fórmulas hay que llevarlas sabidas. Practica siempre con la misma calculadora que vayas a usar.
 - Pon **paréntesis** a todo lo negativo y a los numeradores y denominadores largos.
 - Guarda los decimales hasta el final. Redondea **solo el último resultado**.
 - Para comprobar una derivada, calcula $f(x)$ en dos puntos muy juntos: $[f(2,001) − f(2)/0,001]$ tiene que parecerse a $f'(2)$.

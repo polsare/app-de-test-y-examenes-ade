@@ -236,6 +236,10 @@ $$ "Económica" = [BAII / "ventas"] × ["ventas" / "activo"]
 $$ "Financiera" = [BN / "ventas"] × ["ventas" / "activo"] × ["activo" / "neto"]
 - **Apalancamiento:** activo entre neto. 60.000 / 30.000 = 2.
 > 6,67 % × 1,5 × 2 = **20 %**.
+**Dos márgenes más que trae el formulario del examen:**
+- **Margen bruto:** lo que queda de cada venta después de pagar **solo** lo que costó lo vendido. Un pan se vende a 2 € y su harina y demás materiales cuestan 0,80 €: 1,20 / 2 = **60 %**.
+- **Margen de beneficio:** lo que queda después de pagarlo **todo**: también personal, alquiler, intereses e impuestos. En Barro, 6.000 / 90.000 = **6,67 %**.
+Un margen bruto alto con un margen de beneficio bajo quiere decir que el producto deja dinero, pero los demás gastos se lo comen.
 **Dos caminos para el mismo 15 %:**
 - Una **joyería**: margen 30 %, rotación 0,5. Vende poco y gana mucho en cada pieza.
 - Un **supermercado**: margen 3 %, rotación 5. Gana céntimos, pero vende sin parar.
@@ -370,6 +374,7 @@ El horno cuesta 10.000 €, y k es el 5 %. Se trae cada flujo a hoy:
 - VAN **cero**: **da igual**.
 - VAN **negativo**: **no** hacerla.
 Entre varias, la de VAN **mayor**.
++ En el examen se permite una hoja de cálculo de Google: **=VNA(5%;flujos)** y se le **resta** la inversión aparte. La chuleta lo explica paso a paso.
 ! Un VAN de 1.757 € no significa ganar solo eso. Ya se han recuperado los 10.000 € y se ha pagado el 5 %. Es lo que **sobra**.
 + Añade un comentario sobre el **margen**: si el VAN es pequeño frente a la inversión, unas ventas algo peores lo vuelven negativo.
 ? Si sube k, ¿qué le pasa al VAN? :: Baja, porque los flujos futuros valen menos hoy.

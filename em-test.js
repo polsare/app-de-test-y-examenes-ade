@@ -1446,3 +1446,40 @@ Una tienda mantiene en sus cuentas ropa invendible por lo que pagó hace años. 
 - El límite de tamaño :: Decide qué plan contable se puede usar, no cómo se valora la ropa.
 - La cuenta de resultados :: Es un documento, no una exigencia que se incumpla.
 `);
+// Fórmulas que aparecen en el formulario de la prueba final.
+EMTEST.push(String.raw`
+? 26 16 t
+Una tienda vende por 200.000 €. Lo vendido le costó 120.000 € y su beneficio neto es de 10.000 €. ¿Cuál es su margen bruto?
++ 40 % :: (200.000 − 120.000) / 200.000 = 0,4. Solo se descuenta el coste de lo vendido.
+- 5 % :: Es el margen de beneficio: 10.000 / 200.000. Descuenta todos los gastos.
+- 60 % :: Es la parte de las ventas que se va en comprar la mercancía, no lo que queda.
+- 55 % :: Resta el beneficio neto además del coste. En el margen bruto no interviene.
+
+? 26 16 t
+Una empresa tiene un margen bruto del 65 % y un margen de beneficio del 2 %. ¿Qué indica?
++ Que el producto deja dinero, pero casi todo se va en los demás gastos :: Entre un margen y otro están el personal, el alquiler, los intereses y los impuestos.
+- Que vende por debajo de lo que le cuesta la mercancía :: Entonces el margen bruto sería negativo.
+- Que tiene pérdidas :: El margen de beneficio es positivo, aunque pequeño.
+- Que su activo rota muy despacio :: La rotación compara ventas y activo. Estos dos márgenes no dicen nada de ella.
+
+? 24 4 t
+Una empresa produce 5.000 unidades y las vende a 12 €. Su coste variable total es de 30.000 €, los costes fijos son 14.000 € y el coste de capital, 6.000 €. ¿Cuál es su productividad global?
++ 1,2 :: 60.000 / (30.000 + 14.000 + 6.000) = 60.000 / 50.000.
+- 1,36 :: Falta sumar el coste de capital: 60.000 / 44.000.
+- 0,83 :: Está al revés: son los costes entre el valor de lo producido.
+- 2 :: Solo cuenta el coste variable. La global usa todos los factores.
+
+? 26 26 t
+En una hoja de cálculo, la inversión (−8.000) está en A1 y los flujos en A2, A3 y A4. El dinero cuesta un 6 %. ¿Cómo se calcula el VAN?
++ =VNA(6%;A2:A4)+A1 :: La función descuenta los flujos. La inversión se paga hoy, así que se suma fuera, con su signo menos.
+- =VNA(6%;A1:A4) :: Trata la inversión como si se pagara dentro de un año y la descuenta.
+- =VNA(6%;A2:A4)−A1 :: A1 ya es negativo. Al restarlo, la inversión se suma como si fuera un cobro.
+- =TIR(A1:A4) :: Da el interés que rinde el proyecto, no el VAN.
+
+? 24 16 t
+Una tienda aplica la fórmula del coste total de inventario, g·Q/2 + k·D/Q. ¿Qué cambia si guarda además 40 unidades de seguridad?
++ Se añade 40·g al coste de almacenamiento :: Esas 40 unidades están guardadas todo el año, no la mitad como el pedido.
+- Se añade 20·g al coste de almacenamiento :: La mitad se aplica al pedido, que baja de Q a 0. El stock de seguridad está siempre.
+- Se añade 40·k al coste de pedir :: El número de pedidos no cambia.
+- Aumenta el volumen óptimo de pedido en 40 :: El stock de seguridad no entra en la raíz.
+`);

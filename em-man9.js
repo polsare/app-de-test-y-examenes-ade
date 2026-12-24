@@ -1,9 +1,37 @@
 // Chuleta de Introducción a la empresa: método, pistas, fórmulas, cifras, parejas y plan. Mismas marcas que los demás resúmenes.
 // Las tablas de los apartados «Fórmulas» y «Cifras» generan además tarjetas de memoria.
+// Fórmulas que da el formulario de la prueba. Se ven también en el simulacro y al hacer ejercicios.
+const EMFORM=String.raw`Productividad parcial | $["producción"/"factor utilizado"]$
+Productividad global | $["valor de la producción"/"coste total de los factores"]$
+Productividad global, con letras | $[Q·P/CVT+CF+CK]$
+Coste total | $CT=CF+CVT$
+Coste variable total | $CVT=CV_{me}·Q$
+Costes medios | $C_{me}=[CT/Q]$; $CF_{me}=[CF/Q]$; $CV_{me}=[CVT/Q]$
+Ingreso total | $IT=P·Q$
+Ingreso medio | $I_{me}=[IT/Q]$
+Beneficio | $B=IT−CT$
+Umbral de rentabilidad (punto muerto) | $Q^{*}=[CF/P−CV_{me}]$
+Número de pedidos al año | $n=[D/Q]$
+Nivel medio de existencias | $N_{m}=[Q/2]$
+Coste total de inventario | $CT=g·[Q/2]+k·[D/Q]$
+Volumen óptimo de pedido | $Q^{*}=√(2·k·D/g)$
+Resultado de explotación | Ingresos de explotación − gastos de explotación
+Resultado financiero | Ingresos financieros − gastos financieros
+Fondo de maniobra (FM) | Activo corriente − pasivo corriente
+Rentabilidad económica (ROI) | $[BAII/"activo total"]$
+Rentabilidad financiera (ROE) | $["resultado del ejercicio"/"patrimonio neto"]$
+VAN | $−A+[Q_{1}/(1+k)]+[Q_{2}/(1+k)^{2}]+…+[Q_{n}/(1+k)^{n}]$
+Ratio de liquidez | $["activo corriente"/"pasivo corriente"]$
+Ratio de disponibilidad | $["efectivo y equivalentes"/"pasivo corriente"]$
+Ratio de garantía | $["activo total"/"pasivo total"]$
+Ratio de endeudamiento | $["pasivo total"/"patrimonio neto + pasivo"]$
+Rotación de ventas | $["ventas"/"activo total"]$
+Margen de beneficio | $["beneficio neto"/"ventas"]·100$
+Margen bruto | $["ventas − coste de ventas"/"ventas"]·100$`.split('\n').map(l=>l.split(' | '));
 MAN[29]=String.raw`
 # 1 | Cómo sacar los puntos
 ## Método 1 | El test con penalización: cuándo contestar | 3
-Cada fallo resta **0,25**. Una casilla en blanco no suma ni resta.
+Cada fallo resta **0,25 puntos**: eso está confirmado. Lo que no dice el aviso es cuánto suma un acierto ni cuántas opciones hay. Una casilla en blanco no suma ni resta.
 **¿Conviene arriesgar?** Si cada acierto vale 1 y hay cuatro opciones:
 - Sin tener ni idea: 1 de 4 a favor, 3 de 4 en contra. De media, ganas **0,06**. Casi nada.
 - Si descartas **una** opción: de media ganas **0,17**. Merece la pena.
@@ -34,14 +62,21 @@ Escribe la **fórmula** con palabras, sustituye, pon la **unidad** (€, %, unid
 - VAN y TIR: si el VAN es positivo, la TIR supera a **k**.
 ? ¿Cómo compruebas un umbral de rentabilidad? :: Calculando el beneficio con esas unidades: tiene que ser cero.
 
-## Tiempo | 90 minutos | 3
-Reparto orientativo; ajústalo cuando sepas los puntos de cada parte.
+## Tiempo | Las reglas del examen y los 90 minutos | 3
+La prueba final del curso 2026-27 se hace en línea, entre el **16 y el 20 de enero de 2027**. Tú eliges cuándo empezar. Desde ese momento corren **90 minutos** y solo hay **un intento**.
+**Dos partes, dos notas.** El test vale el **60 %** y el caso práctico, el **40 %**. Además, hay que sacar al menos un **4 en cada parte**.
+> Test: 8. Caso: 3. La media sería 8 × 0,6 + 3 × 0,4 = **6**. Pero no se supera la prueba, porque el caso no llega a 4.
+Por eso no sirve llevar solo el test. En el caso, contesta **algo en todas** las preguntas: un 4 se consigue sumando trozos.
+**Qué puedes usar:** el formulario, la calculadora de Canvas y una hoja de cálculo de Google. Nada más: ni apuntes ni manuales.
+**Qué pide el caso:** una parte con cálculos y otra con teoría. En las dos hay que **justificar**. Un número sin explicar o una respuesta de una línea no bastan.
+Un reparto posible del tiempo:
 | Parte | Minutos | Cómo |
-| Leer todo | 5 | Marca los números del caso |
-| Test, primera vuelta | 20 | Las seguras |
-| Caso | 50 | Primero los cálculos, después comentar |
-| Test, segunda vuelta | 8 | Las que puedas reducir a dos |
-| Repaso | 7 | Unidades, signos y preguntas sin contestar |
+| Leer todo | 4 | Marca los números del caso |
+| Test, primera vuelta | 30 | Las seguras |
+| Caso | 40 | Primero los cálculos, después la teoría |
+| Test, segunda vuelta | 10 | Las que puedas reducir a dos |
+| Repaso | 6 | Unidades, signos y preguntas del caso sin contestar |
+? Sacas un 9 en el test y un 3,5 en el caso. ¿Superas la prueba? :: No. Hace falta un 4 como mínimo en cada parte.
 
 ## Errores | Los que más puntos cuestan | 3
 1. Poner algo de **fuera** como fortaleza o debilidad.
@@ -90,6 +125,37 @@ Reparto orientativo; ajústalo cuando sepas los puntos de cada parte.
 | ¿Invierto? | Flujos, VAN, TIR frente a k | 26 |
 
 # 3 | Fórmulas y cifras
+## Formulario | Qué te dan en el examen y qué no | 3
+Tendrás delante estas fórmulas. No gastes tiempo en memorizarlas: practica **cuál usar y con qué datos**.
+| Qué | Fórmula |
+${EMFORM.map(f=>`| ${f.join(' | ')} |`).join('\n')}
+**Lo que NO está y tienes que saber:**
+- **PERT:** early, last, holguras y camino crítico. No aparece nada.
+- **Punto de pedido:** consumo al día × días que tarda el proveedor + stock de seguridad.
+- **Stock de seguridad en el coste:** el formulario trae el caso sin él. Si lo hay, el almacén cuesta $g·([Q/2]+S_{s})$.
+- **Cantidad para ganar un beneficio concreto:** (costes fijos + beneficio) / (precio − coste variable medio).
+- **Variación en porcentaje:** (nuevo − antiguo) / antiguo × 100.
+- **TIR y plazo de recuperación.** Solo está el VAN.
+- **Apalancamiento:** activo / patrimonio neto. Hace falta para descomponer el ROE.
+- **Qué valores son buenos** en cada ratio y **cómo se interpretan**. En el caso no basta con el número: hay que explicarlo.
+**Tres nombres que despistan:**
+- **CK** es el **coste de capital**: lo que cuesta usar el dinero invertido. Solo sale en la productividad global.
+- **CT** aparece dos veces. En producción es el coste **total de producir**; en inventario, el coste de **pedir y guardar**.
+- **Q** también cambia: unidades vendidas en el umbral, tamaño del pedido en el inventario y **flujo de caja** en el VAN.
+! El formulario usa el beneficio **neto** en el margen. Para descomponer el **ROI** el margen se calcula con el **BAII**; para el **ROE**, con el neto.
+? ¿Qué parte del PERT viene en el formulario? :: Ninguna: hay que saber hacerlo.
+
+## Hoja de cálculo | VAN, TIR y Wilson en la hoja de Google | 3
+Está permitida, y evita errores de cuentas. Practica estas tres cosas antes del examen, en tu propia cuenta.
+Escribe la inversión y los flujos en una columna, la inversión con signo **menos**: en A1, −10000; en A2, 4000; en A3, 4000; en A4, 5000.
+- **VAN** con un 5 %: **=VNA(5%;A2:A4)+A1**. Sale 1.756,83.
+- **TIR:** **=TIR(A1:A4)**. Sale 13,8 %. Si ves «14 %» o «0,14», añade decimales.
+- **Pedido óptimo:** **=(2*50*3600/4)^0,5**. Sale 300. Elevar a 0,5 es hacer la raíz.
+! No metas la inversión **dentro** de VNA. Esa función trata el primer número como si llegara dentro de un año, y el VAN sale mal. La inversión se suma fuera.
++ Si tu hoja está en inglés, los nombres son **NPV** e **IRR**.
+En la respuesta del caso no basta con el resultado. Escribe la **fórmula**, los **números** que has metido y una **frase** con lo que significa.
+? ¿Por qué se escribe =VNA(5%;A2:A4)+A1 y no =VNA(5%;A1:A4)? :: Porque la inversión se paga hoy y no hay que descontarla.
+
 ## Fórmulas 1 | Producción | 3
 | Qué | Fórmula |
 | Productividad del trabajo | $"producción"/"horas"$ |
@@ -117,7 +183,9 @@ Reparto orientativo; ajústalo cuando sepas los puntos de cada parte.
 | Endeudamiento | $"pasivo"/("neto"+"pasivo")$ |
 | Rentabilidad económica | $BAII/"activo"·100$ |
 | Rentabilidad financiera | $"beneficio neto"/"neto"·100$ |
-| Margen | $BAII/"ventas"$ |
+| Margen de explotación (para el ROI) | $BAII/"ventas"$ |
+| Margen de beneficio (para el ROE) | $"beneficio neto"/"ventas"·100$ |
+| Margen bruto | $("ventas"−"coste de ventas")/"ventas"·100$ |
 | Rotación | $"ventas"/"activo"$ |
 | Apalancamiento | $"activo"/"neto"$ |
 | Flujo de caja | Cobros − pagos |
@@ -227,7 +295,7 @@ Reparto orientativo; ajústalo cuando sepas los puntos de cada parte.
 | 2. Fijar | Tarjetas y test de ese manual | 80 % de aciertos |
 | 3. Hacer | Ejercicios del 24 y del 26 con papel | Te salen sin mirar |
 | 4. Mezclar | Global y casos | Eliges la herramienta en 10 segundos |
-| 5. Simular | Exámenes de 90 minutos con reloj | Dos seguidos por encima de 8 |
+| 5. Simular | Exámenes de 90 minutos con reloj, usando solo el formulario | Dos seguidos con más de 6 en cada parte |
 | 6. La víspera | Esquemas, fórmulas y ratios | |
 + Orden: 21, 22, 23, 25 y después 24 y 26. Los dos últimos llevan los cálculos: dales más días y repítelos.
 ! Reconocer una respuesta no es saber escribirla. Contesta las preguntas abiertas **escribiendo**.

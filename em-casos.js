@@ -412,3 +412,322 @@ $$ VAN=-24.000+[9.240/1,05]+[9.240/1,05^2]+[9.240/1,05^3]=1.162,81 €
 * Decide y nombra otra razón: la norma, la imagen o el riesgo de precio :: norma|obligat|imagen|clientes|precio|ley
 % Convierte los kilos del mes en kilos del año.
 `]);
+EMCASOS.push(['Miel del Cerro',String.raw`**Miel del Cerro** envasa y vende miel de su comarca. Este año ha producido y vendido **24.000 tarros** a **6 €**. El coste variable es de **2,50 €** por tarro y los costes fijos son de **52.500 €** al año. Usar el dinero invertido en la nave y las máquinas le cuesta otros **7.500 €** (coste de capital).
+La plantilla ha trabajado **6.400 horas**. El año pasado fueron 6.000 horas para 21.000 tarros.
+Compra 24.000 tarros de cristal vacíos al año. Cada pedido cuesta **30 €** y guardar un tarro un año, **0,16 €**. Hasta ahora pide 6.000 de una vez.
+Una cadena de supermercados quiere comprar 10.000 tarros al año para venderlos con la marca de la cadena. Pagaría 4 €.`,String.raw`
+? 24 3,4 e
+Calcula la productividad del trabajo de los dos años y su variación. Calcula también la productividad global de este año. ¿Qué significan los resultados?
+= $$ "Este año"=[24.000/6.400]=3,75 ;; "El año pasado"=[21.000/6.000]=3,5 ;; [3,75-3,5/3,5]·100=7,14 %
+Cada hora de trabajo da **3,75 tarros**. Es un 7,14 % más que el año pasado: la producción ha subido más que las horas.
+$$ PG=[24.000·6/60.000+52.500+7.500]=[144.000/120.000]=1,2
+El 60.000 es el coste variable total: 2,50 · 24.000. **Cada euro gastado en factores produce 1,20 € de valor.** Como pasa de 1, lo producido vale más de lo que cuesta.
+**Matiz.** La productividad del trabajo sube también si se compra una máquina mejor. No demuestra por sí sola que la plantilla trabaje más.
+* Productividad del trabajo: 3,75 y 3,5 tarros por hora :: #3.75&#3.5
+* Variación del 7,14 % :: #7.14|#7.1
+* Productividad global de 1,2, con el coste de capital incluido :: #1.2&(#120000|capital|7\.?500)
+* Explica con una frase qué significa cada número :: hora|cada euro|por euro
+% El formulario pone tres costes en el denominador de la productividad global. Búscalos en el caso.
+
+? 24 8,6 e
+Calcula el umbral de rentabilidad, el beneficio y el coste medio. ¿Cuántos tarros tendría que vender para ganar 42.000 €? Usa los costes fijos de 52.500 €, sin el coste de capital.
+= $$ Q^{*}=[52.500/6-2,50]=15.000 "tarros"
+$$ B=IT-CT=144.000-(52.500+60.000)=31.500 € ;; C_{me}=[112.500/24.000]=4,69 €
+**Para ganar 42.000 €** cada tarro deja 3,50 € y hay que cubrir los costes fijos y además ese beneficio:
+$$ Q=[52.500+42.000/3,50]=27.000 "tarros"
+**Qué significa.** Desde el tarro 15.000 empieza a ganar. Ahora vende 9.000 más que eso: las ventas podrían caer un 37,5 % antes de entrar en pérdidas.
+* Umbral de 15.000 tarros :: #15000
+* Beneficio de 31.500 € :: #31500
+* Coste medio de 4,69 € :: #4.69|#4.6875|#4.7
+* 27.000 tarros para ganar 42.000 € :: #27000
+* Interpreta el margen hasta el umbral :: #9000|#37.5|perdida|a partir|por encima
+% Para un beneficio concreto, súmalo a los costes fijos antes de dividir.
+
+? 24 16 e
+Calcula el pedido óptimo de tarros vacíos, cuántos pedidos hará, cada cuántos días (año de 360) y cuánto ahorra frente a lo que hace ahora.
+= $$ Q^{*}=√(2·30·24.000/0,16)=√(9.000.000)=3.000 "tarros"
+$$ n=[24.000/3.000]=8 "pedidos" ;; [360/8]=45 "días"
+$$ CT_{"óptimo"}=0,16·[3.000/2]+30·8=240+240=480 €
+$$ CT_{"ahora"}=0,16·[6.000/2]+30·4=480+120=600 €
+**Ahorra 120 € al año.** Pide menos veces de las que conviene y guarda demasiados tarros.
+**Lectura.** El ahorro es pequeño. Si el proveedor hiciera un buen descuento por pedir 6.000, podría compensar seguir igual: habría que calcularlo.
+* Pedido óptimo de 3.000 tarros :: #3000
+* 8 pedidos, uno cada 45 días :: #8&#45
+* Coste óptimo de 480 € :: #480
+* Coste actual de 600 € y ahorro de 120 € :: #600&#120
+% El coste total del formulario sirve para cualquier Q, también para los 6.000 de ahora.
+
+? 22 6,8 d
+Analiza la oferta del supermercado con las fuerzas de Porter. ¿La aceptarías?
+= **La fuerza que cambia es el poder de negociación de los clientes.** Hoy vende a muchas tiendas pequeñas. Con la oferta, un solo comprador se llevaría 10.000 tarros. Un cliente grande puede exigir después mejor precio o plazos de pago más largos, porque perderlo haría mucho daño.
+**También toca la rivalidad.** La miel con la marca de la cadena estaría en el mismo estante que la suya, más barata. Miel del Cerro competiría contra su propio producto.
+**Los números.** Cada tarro dejaría 4 − 2,50 = 1,50 €: 15.000 € más al año, si los costes fijos no suben y hay capacidad para producirlos.
+**Decisión.** La aceptaría con límites: contrato de dos años con precio cerrado, un máximo de tarros y un envase distinto del suyo. Si no se aceptan esas condiciones, buscaría crecer con su propia marca.
+* Nombra el poder de negociación de los clientes :: poder&(client|comprador)
+* Explica por qué ese cliente tiene poder: tamaño o dependencia :: grande|volumen|depend|10\.?000|concentra
+* Relaciona la marca de la cadena con la rivalidad o la competencia con su propio producto :: rival|compet|marca (blanca|propia)|estante
+* Usa el margen de 1,50 € o los 15.000 € :: #1.5|#15000
+* Toma una decisión con condiciones o motivo :: acept|rechaz|contrato|limite|condicion
+% ¿Qué pasaría si dentro de tres años ese cliente se va?
+
+? 25 10,12,14 d
+La empresa quiere que su propia marca valga más. Propón un posicionamiento y una decisión para cada una de las 4 P que sea coherente con él.
+= **Posicionamiento:** «la miel de un solo cerro, con nombre y fecha». No compite por precio, sino por origen.
+**Producto.** Tarro con la fecha de cosecha y el nombre de quien cuida las colmenas. El producto básico es endulzar; lo que se añade es la historia y la confianza.
+**Precio.** Más alto que la miel corriente, por ejemplo 7,50 €. Un precio de oferta contradiría la idea de calidad.
+**Distribución.** Selectiva: tiendas de alimentación cuidada, ferias y web propia. Si estuviera en todas partes, dejaría de parecer especial.
+**Promoción.** Degustaciones, visitas a las colmenas y publicaciones que enseñen el trabajo. Son baratas y dejan ver el origen.
+**Por qué encajan.** Las cuatro decisiones dicen lo mismo. Una sola que contradiga a las demás, como un 3 × 2 permanente, estropea el conjunto.
+* Posicionamiento en una idea clara y distinta de la competencia :: posicion|origen|calidad|artesan|natural
+* Producto, con algo concreto :: producto|tarro|envase|etiqueta
+* Precio coherente con la idea :: precio
+* Distribución y promoción concretas :: (distribu|tienda|web|canal)&(promoci|degust|feria|redes|public)
+* Explica que las cuatro deben ser coherentes :: coheren|encaj|contradi|mism[oa]
+% Primero la idea. Después comprueba cada P: ¿la refuerza o la estropea?
+`]);
+EMCASOS.push(['Imprenta Trazo',String.raw`**Trazo** es una imprenta con ocho personas. Estos son sus datos del año:
+Ventas, 240.000 €. Coste del papel y la tinta de lo vendido, 90.000 €. Personal, 84.000 €. Alquiler y suministros, 26.000 €. Amortización de las máquinas, 10.000 €. Intereses de los préstamos, 5.000 €. Impuesto de sociedades, 25 %.
+A final de año tiene máquinas por valor de 110.000 € (ya descontada la amortización), existencias por 14.000 €, facturas por cobrar por 26.000 € y 10.000 € en el banco. Debe 28.000 € a proveedores, 12.000 € de un préstamo que vence en seis meses y 45.000 € de otro a cinco años. El resto lo han puesto los socios o son beneficios.
+Piensa comprar por 40.000 € una máquina para imprimir sobre tela.`,String.raw`
+? 26 11 e
+Prepara la cuenta de resultados. Calcula también el margen bruto y el margen de beneficio.
+= | Concepto | € |
+| Ventas | 240.000 |
+| − Papel y tinta | −90.000 |
+| − Personal | −84.000 |
+| − Alquiler y suministros | −26.000 |
+| − Amortización | −10.000 |
+| **Resultado de explotación (BAII)** | **30.000** |
+| − Intereses (resultado financiero) | −5.000 |
+| **Resultado antes de impuestos** | **25.000** |
+| − Impuesto, 25 % | −6.250 |
+| **Resultado del ejercicio** | **18.750** |
+Los dos márgenes comparan una parte de las ventas con el total vendido:
+$$ "Margen bruto"=[240.000-90.000/240.000]·100=62,5 % ;; "Margen de beneficio"=[18.750/240.000]·100=7,81 %
+**Qué significan.** De cada 100 € vendidos quedan 62,50 € después de pagar el material, y solo 7,81 € después de pagarlo **todo**. La diferencia se va sobre todo en personal.
+* Resultado de explotación de 30.000 € :: #30000
+* Resultado financiero de −5.000 € y resultado antes de impuestos de 25.000 € :: #25000
+* Resultado del ejercicio de 18.750 € :: #18750
+* Margen bruto del 62,5 % y de beneficio del 7,81 % :: #62.5&(#7.81|#7.8)
+* Explica la diferencia entre los dos márgenes :: personal|todos los gastos|material|solo (resta|descuenta)|papel
+% El margen bruto solo descuenta lo que cuesta lo vendido. El de beneficio lo descuenta todo.
+
+? 26 10,13,14 e
+Construye el balance y calcula el fondo de maniobra y los ratios de liquidez, disponibilidad, garantía y endeudamiento. ¿Cómo está la empresa?
+= Activo no corriente: 110.000 €. Activo corriente: 14.000 + 26.000 + 10.000 = **50.000 €**. Total: **160.000 €**.
+Pasivo corriente: 28.000 + 12.000 = **40.000 €**. Pasivo no corriente: 45.000 €. Pasivo total: 85.000 €.
+Patrimonio neto: 160.000 − 85.000 = **75.000 €**. De ellos, 18.750 € son el beneficio de este año.
+$$ FM=50.000-40.000=10.000 € ;; "Liquidez"=[50.000/40.000]=1,25 ;; "Disponibilidad"=[10.000/40.000]=0,25
+$$ "Garantía"=[160.000/85.000]=1,88 ;; "Endeudamiento"=[85.000/160.000]=0,53
+**Diagnóstico.** Está sana. Puede pagar lo que vence este año (liquidez mayor que 1 y fondo de maniobra positivo), el efectivo es razonable, y tiene casi el doble de lo que debe. El endeudamiento está dentro de lo habitual, entre 0,5 y 0,6.
+**Qué vigilaría.** Más de la mitad del activo corriente son facturas por cobrar. Si los clientes se retrasan, los 40.000 € a corto plazo aprietan.
+* Total del balance de 160.000 € y patrimonio neto de 75.000 € :: #160000&#75000
+* Fondo de maniobra de 10.000 € :: #10000
+* Liquidez de 1,25 y disponibilidad de 0,25 :: #1.25&#0.25
+* Garantía de 1,88 y endeudamiento de 0,53 :: #1.88&#0.53
+* Diagnóstico que usa los ratios, no solo los enumera :: puede pagar|sana|equilibr|solven|dentro|a corto
+% El patrimonio neto no te lo dan: sale por diferencia.
+
+? 26 15,16,26 e
+Calcula la rentabilidad económica y la financiera, y descompón la financiera en margen, rotación y apalancamiento. Después calcula el VAN de la máquina de tela con flujos de 16.000, 18.000 y 15.000 € y un coste del dinero del 6 %.
+= $$ ROI=[30.000/160.000]·100=18,75 % ;; ROE=[18.750/75.000]·100=25 %
+$$ "Rotación"=[240.000/160.000]=1,5 ;; "Apalancamiento"=[160.000/75.000]=2,13
+$$ ROE=7,81 %·1,5·2,13≈25 %
+La financiera es mayor porque Trazo usa dinero prestado que le cuesta menos de lo que gana con él.
+$$ VAN=-40.000+[16.000/1,06]+[18.000/1,06^2]+[15.000/1,06^3]=3.708,56 €
+**El VAN es positivo: conviene comprarla.** Recupera los 40.000 €, paga el 6 % y sobran 3.708,56 € de hoy.
+**Riesgo.** Es menos del 10 % de lo invertido. Unas ventas algo peores lo dejarían en negativo.
+* ROI del 18,75 % :: #18.75
+* ROE del 25 % :: #25
+* Rotación de 1,5 y apalancamiento de 2,13 :: #1.5&(#2.13|#2.1)
+* VAN de 3.708,56 € :: #3708.56|#3708.57|#3708.6|#3709|#3708
+* Decide y comenta el riesgo o el margen :: conviene|compra|acept|hacerla|riesgo
+% En el ROI se usa el BAII y en el ROE, el resultado del ejercicio.
+
+? 26 19,21 d
+¿Cómo financiarías la máquina de tela? Compara un préstamo a cinco años, un arrendamiento financiero (leasing) y que los socios pongan más dinero.
+= **Préstamo a cinco años.** Trazo es dueña de la máquina desde el primer día. El pasivo sube a 125.000 € y el activo a 200.000 €: el endeudamiento pasa de 0,53 a **0,63**, algo por encima de lo recomendable. La liquidez no cambia al principio, porque la deuda es a largo plazo, pero cada año habrá una parte que pagar.
+**Leasing.** Paga cuotas por usarla y al final puede comprarla por un precio pequeño. No tiene que adelantar los 40.000 € y es más fácil cambiarla si queda anticuada. A cambio, suele salir más caro en total. **No borra la deuda**: las cuotas son una obligación igual que las del préstamo.
+**Ampliar capital.** No hay intereses ni fecha de devolución, y el endeudamiento baja a 85.000 / 200.000 = 0,43. Pero los socios tienen que tener ese dinero, y con más patrimonio neto baja la rentabilidad financiera.
+**Qué haría.** Una mezcla: los socios ponen 15.000 € y se piden 25.000 € a cinco años. El endeudamiento queda en 110.000 / 200.000 = **0,55**. El plazo es largo, como la vida de la máquina.
+**Lo que no haría:** pagarla con una póliza a corto plazo. Una inversión que dura años se financia con dinero que se devuelve en años.
+* Explica el préstamo y su efecto en el endeudamiento :: prestamo&(endeud|deuda|interes)
+* Explica el leasing: cuotas, uso y opción de compra :: (leasing|arrendamiento)&(cuota|opcion de compra|alquil)
+* Explica la ampliación de capital, con una ventaja y un inconveniente :: (capital|socios)&(sin interes|no hay interes|no se devuelve|rentabilidad|diluy|control)
+* Usa los datos del balance :: #0.53|#0.63|#0.55|#0.43|85\.?000|125\.?000
+* Decide y relaciona el plazo con la vida de la máquina :: largo plazo|vida|a cinco|mezcla|combin
+% Calcula cómo quedaría el endeudamiento con cada opción.
+
+? 23 7,3 d
+Las webs de impresión en línea cobran menos por tarjetas y folletos. ¿Qué estrategia competitiva debería seguir Trazo? Escribe también una misión y un objetivo que encajen con ella.
+= **No liderazgo en costes.** Las webs imprimen miles de pedidos iguales y reparten sus costes fijos entre muchísimas unidades. Con ocho personas no se puede ganar esa carrera.
+**Enfoque con diferenciación.** Elegir un grupo de clientes y darle algo por lo que pague más: estudios de diseño, museos y marcas de ropa de la zona que necesitan tiradas cortas, telas y papeles especiales, y alguien que revise el archivo con ellos.
+**Misión:** «Ayudamos a quien diseña en nuestra ciudad a ver su idea bien impresa, aunque solo necesite veinte copias».
+**Objetivo:** que la impresión en tela y en papeles especiales sea el 30 % de las ventas en dos años. Tiene cifra y plazo, así que se puede comprobar.
+**Lo que hay que dejar.** Bajar precios en tarjetas corrientes para competir con las webs gastaría dinero y rompería la idea.
+* Descarta el liderazgo en costes con un motivo del caso :: (coste|precio)&(webs?|escala|ocho|volumen|unidades|tamano)
+* Propone diferenciación o enfoque :: diferenci|enfoque|nicho|segment
+* Dice para quién y qué ofrece de distinto :: tela|especial|disen|asesor|tirada|personaliz
+* Misión: qué hace y para quién :: mision|ayudamos|somos
+* Objetivo con cifra y plazo :: %|años|meses|20\d\d
+% ¿Puede una imprenta de ocho personas ser la más barata?
+`]);
+EMCASOS.push(['Cafés Altura',String.raw`**Cafés Altura** compra café verde, lo tuesta y lo vende por kilos a cafeterías. Vende **6.000 kilos** al año a **18 €**. Cada kilo le cuesta **10 €** de costes variables y los costes fijos son **36.000 €**.
+Quiere abrir una tienda con tostadora a la vista. Hay que hacer estas tareas (en días): **A**, conseguir la licencia (12); **B**, reformar el local (20), después de A; **C**, encargar y recibir la tostadora (25), que puede empezar ya; **D**, instalarla (5), después de B y de C; **E**, formar al personal con la tostadora de muestra que llega con el pedido (10), después de C; **F**, preparar la apertura (2), después de D y de E.
+La tienda cuesta **30.000 €** y el local se alquila por dos años. Se esperan unos flujos de caja de **18.000 €** el primer año y **16.500 €** el segundo. El dinero cuesta un **6 %**.
+Hasta ahora la dueña lo decide todo: compras, tueste, precios y ventas.`,String.raw`
+? 24 6,8 e
+Calcula el umbral de rentabilidad, el beneficio y el coste medio por kilo. Un proveedor propone un café mejor: el coste variable subiría a 12 € y se podría vender a 21 €. ¿Interesa si se venden los mismos kilos?
+= $$ Q^{*}=[36.000/18-10]=4.500 "kg" ;; B=8·6.000-36.000=12.000 €
+$$ C_{me}=[36.000+60.000/6.000]=16 €
+**Con el café mejor**, cada kilo deja 21 − 12 = 9 €:
+$$ Q^{*}=[36.000/9]=4.000 "kg" ;; B=9·6.000-36.000=18.000 €
+**Interesa si se mantienen los 6.000 kilos**: gana 6.000 € más y empieza a ganar 500 kilos antes.
+**¿Y si se venden menos?** Para ganar los mismos 12.000 € bastarían (36.000 + 12.000) / 9 = **5.333 kilos**. Puede perder hasta un 11 % de las ventas y no empeora.
+* Umbral de 4.500 kg y beneficio de 12.000 € :: #4500&#12000
+* Coste medio de 16 € :: #16
+* Con el café mejor: umbral de 4.000 kg y beneficio de 18.000 € :: #4000&#18000
+* Decide y avisa de que las ventas pueden bajar :: (interesa|conviene|si)&(vend|cafeter|client|baj|perd|#5333)
+% Calcula primero cuánto deja cada kilo en los dos casos.
+
+? 24 9,10,11,12 e
+Calcula cuántos días tarda el proyecto, el camino crítico y las holguras. ¿Qué pasa si la tostadora se retrasa cinco días?
+= Hay tres caminos hasta la apertura. El más largo marca la duración:
+| Camino | Días |
+| A, B, D, F | 12 + 20 + 5 + 2 = **39** |
+| C, D, F | 25 + 5 + 2 = 32 |
+| C, E, F | 25 + 10 + 2 = 37 |
+**Duración: 39 días. Camino crítico: A, B, D, F.** Ninguna de esas tareas se puede retrasar.
+**Holguras.** C puede acabar como tarde el día 27 (para que E acabe el 37): 27 − 25 = **2 días**. E puede acabar el 37 y acaba el 35: **2 días**.
+**Si C tarda 30 días**, el camino C, E, F pasa a 30 + 10 + 2 = **42 días**. Es el más largo, así que la apertura se retrasa **3 días**. Son los 5 de retraso menos los 2 de holgura.
+* Duración de 39 días :: #39
+* Camino crítico A, B, D, F :: a ?[,\-– ]+ ?b ?[,\-– ]+ ?d ?[,\-– ]+ ?f|abdf
+* Holgura de 2 días en C y en E :: holgura&#2
+* Con el retraso, 42 días: 3 más :: #42|3 dias
+% Escribe todos los caminos de principio a fin y suma cada uno.
+
+? 26 24,26,27 e
+Calcula el plazo de recuperación, el VAN y la TIR de la tienda. ¿La abrirías?
+= **Plazo de recuperación.** El primer año entran 18.000 €. Faltan 12.000 €, y el segundo entran 16.500 €: 12.000 / 16.500 = 0,73 años. En total, **1,73 años** (1 año y casi 9 meses).
+$$ VAN=-30.000+[18.000/1,06]+[16.500/1,06^2]=1.666,07 €
+**TIR**, con x = 1 + r:
+$$ 30.000x^2-18.000x-16.500=0
+$$ √(18.000^2+4·30.000·16.500)=48.000
+$$ x=[18.000+48.000/60.000]=1,1
+**TIR = 10 %**, mayor que el 6 % que cuesta el dinero.
+**Decisión.** Los dos métodos dicen que sí. Pero el margen es corto: si el segundo año entraran 2.000 € menos, el VAN sería de −113,92 €. Intentaría alargar el alquiler a tres años antes de firmar, porque la reforma ya estaría pagada.
+* Plazo de recuperación de unos 1,73 años :: #1.73|#1.7|9 meses
+* VAN de 1.666,07 € :: #1666.07|#1666.1|#1666
+* TIR del 10 % :: #10
+* Compara la TIR con el 6 % y decide :: (6 ?%|mayor|supera)
+* Comenta un riesgo o una condición :: riesgo|margen|alquiler|menos|dos anos|condicion
+% El VAN de una cifra pequeña frente a la inversión pide un comentario sobre el riesgo.
+
+? 25 3,4,8 d
+Sitúa la tienda en la matriz de Ansoff. ¿Qué deberían averiguar antes de abrir y cómo?
+= **Ansoff.** El producto es casi el mismo, café tostado. El mercado es nuevo: antes vendía a cafeterías y ahora a personas que compran para su casa. Es **desarrollo de mercados**. Si además vendiera tazas, cursos o desayunos, sería **diversificación**, con más riesgo.
+**Qué averiguar:** cuánta gente del barrio compra café en grano, cuánto paga hoy, dónde lo compra y si le importa verlo tostar.
+**Primero, fuentes secundarias**, que ya existen y son baratas: los datos de población del ayuntamiento y los estudios publicados sobre consumo de café.
+**Después, fuentes primarias**, hechas a medida. Una técnica **cualitativa** para entender los motivos: una charla con ocho personas del barrio. Una **cuantitativa** para medir: una encuesta corta a 200. Y lo más útil: un puesto en el mercado durante dos sábados, para ver si **compran** y no solo si dicen que comprarían.
+**Para qué sirve.** Los 18.000 € del primer año son una previsión. Con estos datos se puede corregir antes de gastar los 30.000 €.
+* Desarrollo de mercados, con motivo :: desarrollo de(l)? mercado|mercado nuevo|nuevo mercado
+* Distingue fuentes primarias y secundarias :: primari&secundari
+* Una técnica cualitativa y otra cuantitativa :: (entrevista|grupo|charla|cualitativ)&(encuesta|cuantitativ)
+* Dice qué dato concreto busca y para qué decisión :: cuanto|precio|paga|frecuencia|compra
+* Lo relaciona con la previsión de ventas o la inversión :: prevision|flujo|18\.?000|30\.?000|antes de (abrir|gastar|invertir)
+% ¿Qué cambia: el producto, el cliente o los dos?
+
+? 23 12,9,24 d
+Con la tienda serán doce personas en dos sitios. ¿Qué problema tiene la organización actual? Propón una estructura y dos controles.
+= **Problema.** Hoy es una **estructura simple**: todo pasa por la dueña. Con cinco personas es rápida y barata. Con doce y dos locales, las decisiones hacen cola: si la dueña está comprando café, nadie puede arreglar un problema en la tienda.
+**Propuesta: estructura funcional pequeña.** Una persona responsable de **producción** (tueste y almacén), otra de **ventas** (cafeterías) y otra de la **tienda**. La dueña se queda con las compras, el dinero y la estrategia. **Delega** decisiones con un límite: por ejemplo, la tienda puede resolver sola una devolución de hasta 50 €.
+**Riesgo.** Que cada parte mire solo lo suyo: ventas promete un café que producción no ha tostado. Lo evita una reunión corta cada lunes.
+**Controles.** Cada uno necesita un objetivo, una medida y qué hacer si no se cumple:
+**Primero, kilos tostados que no pasan la prueba de calidad**, menos del 2 %. Si sube, se revisa la máquina.
+**Segundo, ventas de la tienda por semana**, comparadas con la previsión. Si tres semanas seguidas quedan por debajo, se cambia el horario o la promoción.
+* Identifica la estructura simple y la concentración de decisiones :: simple|centraliz|todo pasa|decide todo|cuello
+* Propone una estructura con responsables :: funcional|departament|responsable
+* Habla de delegar o de los límites de cada persona :: deleg|autonom|limite|autoridad
+* Señala un riesgo de la nueva estructura :: coordina|riesgo|cada (uno|parte|departamento)|comunicac
+* Dos controles con un objetivo medible :: (control|indicador|medir|mide)&(%|semana|mes|objetivo|prevision)
+% ¿Qué pasa en la tienda si la dueña está de viaje?
+`]);
+EMCASOS.push(['Residencia canina Huella',String.raw`Marta y Leo cuidan perros mientras sus dueños viajan. **Huella** empezó como comunidad de bienes entre los dos y ya tiene cuatro personas contratadas. Este año ha vendido **4.200 noches** a **25 €**. El coste variable es de **7 €** por noche y los costes fijos son de **63.000 €**. Tiene 20 plazas y abre los 365 días.
+A final de año, el activo no corriente es de 71.000 €. Hay 3.000 € en el banco y 6.000 € por cobrar. Debe 12.000 € a corto plazo y 36.000 € a largo. Ha pagado 2.100 € de intereses. Para comparar con otras empresas, calcula el impuesto como si fuera una sociedad: un 25 %.
+Gasta **900 sacos** de pienso al año. Cada pedido cuesta **16 €** y guardar un saco un año, **2 €**. El proveedor tarda **8 días** y quieren tener siempre **15 sacos** de seguridad.
+Dos personas de la plantilla se han ido este año. Cobraban un sueldo normal en el sector, pero cambiaban de turno cada semana y nadie les decía si lo hacían bien.`,String.raw`
+? 24 8,7 e
+Calcula el umbral de rentabilidad, el beneficio de explotación y el porcentaje de plazas que ocupa. Si el precio sube a 28 €, se calcula que venderá 3.900 noches. ¿Conviene?
+= $$ Q^{*}=[63.000/25-7]=3.500 "noches" ;; B=18·4.200-63.000=12.600 €
+**Ocupación.** Puede vender 20 · 365 = 7.300 noches. Usa 4.200 / 7.300 = **57,5 %**. Para no perder necesita llenar el 47,9 %.
+**Con el precio a 28 €:**
+$$ Q^{*}=[63.000/28-7]=3.000 "noches" ;; B=21·3.900-63.000=18.900 €
+**Conviene**: gana 6.300 € más con menos perros. El precio sube un 12 % y las noches bajan un 7,1 %, así que la demanda es poco sensible al precio (**inelástica**).
+**Riesgo.** Los 3.900 son una estimación. Con 28 €, para ganar los mismos 12.600 € hacen falta (63.000 + 12.600) / 21 = 3.600 noches. Si se venden menos de 3.600, la subida habría sido mala idea.
+* Umbral de 3.500 noches y beneficio de 12.600 € :: #3500&#12600
+* Ocupación del 57,5 % :: #57.5|#57.53|#58
+* Con 28 €: umbral de 3.000 y beneficio de 18.900 € :: #3000&#18900
+* Decide y comenta que la bajada de noches es una estimación :: (conviene|sube|si)&(estimac|prevision|riesgo|elastic|#3600)
+% Las plazas de un año son las plazas por los días que abre.
+
+? 24 16 e
+Calcula cuántos sacos pedir cada vez, cuándo pedirlos y el coste anual del almacén con el stock de seguridad. Usa un año de 360 días.
+= $$ Q^{*}=√(2·16·900/2)=√(14.400)=120 "sacos" ;; n=[900/120]=7,5 "pedidos"
+Un pedido cada 360 / 7,5 = **48 días**.
+**Cuándo pedir.** Se gastan 900 / 360 = 2,5 sacos al día. En los 8 días de espera se gastan 20. Más 15 de seguridad: **cuando queden 35 sacos, se pide**.
+$$ CT=16·7,5+2·([120/2]+15)=120+150=270 €
+Sin seguridad serían 240 €. Esos 15 sacos cuestan **30 € al año**, muy poco comparado con quedarse sin comida para los perros.
+**Dos cosas que no están en el formulario:** el punto de pedido y sumar el stock de seguridad al coste. El formulario solo trae el caso sin seguridad.
+* Pedido de 120 sacos :: #120
+* 7,5 pedidos al año, uno cada 48 días :: #7.5|#48
+* Punto de pedido de 35 sacos :: #35
+* Coste de 270 € :: #270
+* Valora si compensa el stock de seguridad :: seguridad&(compensa|30 €|barato|poco|quedarse)
+% El stock de seguridad no entra en la raíz, pero sí en el almacén y en el punto de pedido.
+
+? 26 13,14,15 e
+Calcula el fondo de maniobra, la liquidez, la garantía, el endeudamiento, el ROI y el ROE. ¿Puede ser rentable y tener problemas a la vez?
+= Activo corriente: 3.000 + 6.000 = 9.000 €. Activo total: **80.000 €**. Pasivo: 48.000 €. Patrimonio neto: **32.000 €**.
+$$ FM=9.000-12.000=-3.000 € ;; "Liquidez"=[9.000/12.000]=0,75
+$$ "Garantía"=[80.000/48.000]=1,67 ;; "Endeudamiento"=[48.000/80.000]=0,6
+Beneficio: 12.600 − 2.100 = 10.500; menos el 25 %, **7.875 €**.
+$$ ROI=[12.600/80.000]·100=15,75 % ;; ROE=[7.875/32.000]·100=24,61 %
+**Sí puede.** El negocio rinde bien, pero en los próximos meses vencen 12.000 € y solo hay 9.000 € entre banco y clientes. Eso es un **problema de liquidez**, no de rentabilidad. El beneficio puede estar metido en la nave y no en la cuenta del banco.
+**Qué haría.** Pasar parte de la deuda corta a largo plazo, cobrar una señal al reservar y no repartir beneficios este año. Pedir otro préstamo grande no: el endeudamiento ya está en el límite de 0,6.
+* Fondo de maniobra de −3.000 € y liquidez de 0,75 :: #3000&#0.75
+* Garantía de 1,67 y endeudamiento de 0,6 :: (#1.67|#1.7)&#0.6
+* ROI del 15,75 % :: #15.75
+* ROE del 24,61 % :: #24.61|#24.6
+* Distingue liquidez y rentabilidad, y propone una solución :: (liquid|corto plazo)&(largo plazo|senal|cobrar|repart|renegoc|refinanc|amplia)
+% Ganar dinero y tener dinero en el banco no es lo mismo.
+
+? 21 17,19 d
+Huella sigue siendo una comunidad de bienes. ¿Qué riesgo corren Marta y Leo? ¿Les conviene pasar a otra forma jurídica?
+= **El riesgo.** Una comunidad de bienes no tiene personalidad jurídica. Marta y Leo responden de las deudas con **todos sus bienes**, los del negocio y los suyos. Si un perro muerde a alguien, o si no pagan los 48.000 €, se les puede reclamar su casa o sus ahorros.
+**La propuesta: sociedad limitada.** La sociedad es una persona distinta de ellos y responde con lo suyo. Los socios arriesgan **lo que han aportado**. Desde 2022 se puede crear con 1 € de capital (los manuales antiguos dicen 3.000 €), aunque con menos de 3.000 € hay obligaciones añadidas.
+**Lo que cuesta.** Escritura ante notario, inscripción en el Registro Mercantil, contabilidad completa y presentar cuentas cada año. Pagará el impuesto de sociedades, en lugar de que cada uno declare su parte en su renta.
+**Dos avisos.** Las deudas que ya existen no desaparecen: por las anteriores pueden seguir respondiendo. Y el banco pedirá seguramente un aval personal, que vuelve a poner en juego sus bienes para ese préstamo.
+**Decisión.** Con cuatro personas contratadas, animales a su cargo y 48.000 € de deuda, el cambio compensa. Un seguro de responsabilidad civil hace falta con cualquier forma.
+* En la comunidad de bienes responden con sus bienes personales :: (ilimitad|personal|todos sus bienes)
+* Propone la SL, con responsabilidad limitada a lo aportado :: (limitada|\bsl\b)&(aport|limit)
+* Señala un coste o trámite de la SL :: notari|registro|contabil|tramite|escritura|impuesto de sociedades
+* Usa datos del caso: deuda, plantilla o riesgo con los perros :: 48\.?000|perro|muerd|contratad|cuatro
+* Matiza con el aval o las deudas anteriores :: aval|anterior|ya existen
+% ¿Con qué dinero se pagaría una indemnización grande?
+
+? 23 17,22 d
+Explica con Herzberg y con Vroom por qué se han ido dos personas. Propón tres medidas que no sean solo subir el sueldo.
+= **Herzberg** separa dos grupos. Los factores **higiénicos** (sueldo, horario, condiciones) causan malestar si fallan, pero no motivan aunque estén bien. Los **motivadores** (reconocimiento, responsabilidad, crecer) son los que dan ganas de hacer las cosas bien. En Huella fallan los dos: los turnos cambian cada semana (higiénico) y nadie dice si el trabajo está bien hecho (motivador). El sueldo es normal, así que subirlo quitaría algo de malestar y poco más.
+**Vroom** dice que alguien se esfuerza si cree tres cosas: que **puede** hacerlo bien, que hacerlo bien **tendrá una recompensa** y que esa recompensa **le importa**. Si una falla, la motivación cae. Aquí falla la segunda: trabajar mejor no cambia nada, porque nadie lo mira.
+**Medidas:**
+1. **Turnos fijos por meses** y publicados con dos semanas. Arregla el factor higiénico.
+2. **Una conversación al mes** con cada persona: qué va bien y qué mejorar, con ejemplos. Da reconocimiento.
+3. **Responsabilidad propia**: cada persona lleva a un grupo de perros y habla con sus dueños. Quien lo haga bien pasa a formar a los nuevos.
+**Cómo comprobarlo.** Contar cuántas personas se van el año que viene y preguntarles por qué.
+* Factores higiénicos de Herzberg, con un ejemplo del caso :: higienic&(turno|horario|sueldo|condicion)
+* Factores motivadores, con un ejemplo del caso :: motivador&(reconoc|nadie|bien hecho|responsab|crecer)
+* Vroom: esfuerzo, resultado y recompensa que importa :: vroom&(recompensa|expectativ|esfuerzo|valor)
+* Tres medidas concretas :: turno&(reconoc|convers|reunion|evalua)&(respons|forma|ascen|promoc)
+* Explica por qué el sueldo no basta :: sueldo|salario
+% Separa lo que molesta cuando falta de lo que anima cuando está.
+`]);

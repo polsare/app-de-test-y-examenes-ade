@@ -235,15 +235,15 @@ Una empresa de reformas ha pasado de 10 a 70 personas. El fundador aprueba cada 
 % ¿Quién decide todo? ¿Qué pasa cuando esa persona no está?
 
 ? 23 13,18 d
-En un equipo de urgencias, Teresa es la jefa y reparte los turnos. Pero todo el mundo hace lo que dice Pablo, un enfermero con veinte años de experiencia y muy querido. ¿Qué tipos de poder tienen? ¿Es bueno para la organización? ¿Qué debería hacer Teresa?
+En un equipo de urgencias, Teresa es la jefa y reparte los turnos. Pero todo el mundo hace lo que dice Rubén, un enfermero con veinte años de experiencia y muy querido. ¿Qué tipos de poder tienen? ¿Es bueno para la organización? ¿Qué debería hacer Teresa?
 = **Teresa** tiene poder **formal**, que viene del cargo: puede recompensar con buenos turnos (recompensa) o sancionar (coercitivo).
-**Pablo** tiene poder **informal**: de **experto**, por lo que sabe, y **referente**, porque lo admiran.
+**Rubén** tiene poder **informal**: de **experto**, por lo que sabe, y **referente**, porque lo admiran.
 **¿Es bueno?** Puede serlo. La organización informal da rapidez y confianza. Es malo si los dos dan instrucciones opuestas y el equipo no sabe a quién seguir.
-**Qué debería hacer.** Apoyarse en Pablo, no competir con él: consultarle, encargarle la formación de los nuevos y acordar los mensajes en privado. Un estilo participativo encaja mejor que uno autoritario.
+**Qué debería hacer.** Apoyarse en Rubén, no competir con él: consultarle, encargarle la formación de los nuevos y acordar los mensajes en privado. Un estilo participativo encaja mejor que uno autoritario.
 **Concluye.** El cargo da autoridad, pero el liderazgo se gana. Lo ideal es que las dos cosas trabajen juntas.
 * Teresa: poder formal, con recompensa o coercitivo :: formal&(recompensa|coercitiv|castig|sancion|cargo)
-* Pablo: poder de experto :: expert
-* Pablo: poder referente :: referente|admir|querido|carisma
+* Rubén: poder de experto :: expert
+* Rubén: poder referente :: referente|admir|querido|carisma
 * Valora lo bueno y lo malo de la organización informal :: informal&(bueno|ventaj|confian|rapid|riesgo|malo|contradic|confus)
 * Propone algo concreto a Teresa :: consult|contar con|aliad|particip|formacion|apoy
 % ¿El poder viene del puesto o de la persona?

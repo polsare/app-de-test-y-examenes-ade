@@ -63,7 +63,7 @@ Los sindicatos dicen que otros se benefician sin pagar: son los llamados *free r
 > Berta denuncia a la empresa por horas extra no pagadas. A la semana la cambian al turno de noche sin explicación. Hay un __indicio__: la cercanía de fechas. La empresa tendrá que demostrar que el cambio tenía una causa real y ajena a la denuncia.
 La protección llega también a su **cónyuge, pareja de hecho y familiares hasta el segundo grado** que trabajen allí.
 ### Lo que no protege
-> Pablo es delegado y ha robado material. Lo despiden con pruebas y tras oírle. Es válido. El cargo protege la __función__, no cualquier conducta.
+> Marcos es delegado y ha robado material. Lo despiden con pruebas y tras oírle. Es válido. El cargo protege la __función__, no cualquier conducta.
 ### Crear un sindicato, paso a paso
 1. Los fundadores firman el **acta**.
 2. Aprueban los __estatutos__: nombre, domicilio, ámbito, órganos, afiliación y dinero.

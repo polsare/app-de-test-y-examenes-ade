@@ -532,8 +532,8 @@ La constitución y los estatutos, el nombramiento y el cese de administradores, 
 | **Tracto sucesivo** | No se inscribe el cese de quien nunca apareció nombrado |
 ! **Legitimación** y **fe pública** se confunden. La primera dice que lo inscrito se __presume__ cierto. La segunda protege a quien __confió__ en ello, aunque después resulte falso.
 ### La oponibilidad en una línea del tiempo
-> Día 1: la junta cesa a Pablo. Día 20: se inscribe. Día 25: se publica en el BORME.
-| Pablo firma en nombre de la sociedad el… | ¿Obliga a la sociedad frente a un tercero de buena fe? |
+> Día 1: la junta cesa a Marcos. Día 20: se inscribe. Día 25: se publica en el BORME.
+| Marcos firma en nombre de la sociedad el… | ¿Obliga a la sociedad frente a un tercero de buena fe? |
 | Día 10 | __Sí.__ No estaba publicado |
 | Día 22 | __Sí.__ Estaba inscrito, pero no publicado |
 | Día 30 | Solo si el tercero __prueba__ que no pudo saberlo: han pasado menos de 15 días |

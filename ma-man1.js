@@ -3,15 +3,30 @@ MAN[31]=String.raw`# 1 | Cómo se saca un test de mates
 
 ## 1.1 | Las cinco formas de sacar una pregunta mirando las opciones | 3
 En este examen la respuesta correcta está escrita delante de ti. Casi nunca hace falta llegar a ella desde cero: basta con **comprobar cuál de las opciones cumple lo que pide el enunciado**. Comprobar es mucho más fácil que resolver.
-1. **Sustituir.** Coge una opción, métela en el enunciado y mira si cuadra. Sirve para ecuaciones, sistemas, parámetros, vectores propios y coordenadas.
-2. **Deshacer.** Haz la operación contraria. Una primitiva se comprueba derivando; una inversa, multiplicando; una combinación lineal, sumando.
-3. **Probar un número fácil.** Si te dan una fórmula, calcula con $x = 0$ o $x = 1$ en el enunciado y en cada opción. La que dé otra cosa está mal.
-4. **Mirar un solo dato.** Si las opciones son matrices o vectores, busca una casilla en la que las tres sean distintas y calcula solo esa.
-5. **Mirar el signo, el tamaño o la forma.** Un área no puede ser negativa, una probabilidad no pasa de 1 y una función que crece tiene la derivada positiva.
+Hay cinco maneras de comprobar. Se explican una a una, con una pregunta de ejemplo.
+### 1. Sustituir
+Coges una opción, la metes en el enunciado y miras si cuadra. Sirve para ecuaciones, sistemas, parámetros, vectores propios y coordenadas.
 > Pregunta: «¿Cuál es la solución de $⟪3x + y = 11;x − 2y = −1⟫$?». Opciones: (2, 5), (3, 2) y (4, −1).
-> No resuelvas nada. Prueba en la primera ecuación: $3·2 + 5 = 11$, cumple; $3·3 + 2 = 11$, cumple; $3·4 − 1 = 11$, cumple. Prueba en la segunda: $2 − 10 = −8$, no; $3 − 4 = −1$, sí.
-> Es (3, 2), y has tardado veinte segundos.
+> No resuelvas nada. En la primera ecuación, $3·2 + 5 = 11$, $3·3 + 2 = 11$ y $3·4 − 1 = 11$: cumplen las tres. En la segunda, $2 − 10 = −8$, no; $3 − 4 = −1$, sí; $4 + 2 = 6$, no.
+> Es (3, 2).
+### 2. Deshacer
+Haces la operación contraria a la que te piden y miras si vuelves al principio. Una primitiva se comprueba derivando; una inversa, multiplicando; una combinación lineal, sumando.
+> Pregunta: «¿Cuál es una primitiva de $6x + 2$?». Una primitiva es una función que, al derivarla, da la del enunciado. Opciones: $3x^2 + 2x$, $6$ y $6x^2 + 2x$.
+> Deriva las tres: $6x + 2$, $0$ y $12x + 2$. La que devuelve el enunciado es la primera.
+### 3. Probar un número fácil
+Si las opciones son fórmulas, pones un número en el enunciado y en cada opción. La que dé otra cosa está mal.
+> Pregunta: «¿Qué es lo mismo que $(x + 3)^2$?». Opciones: $x^2 + 9$, $x^2 + 6x + 9$ y $x^2 + 3x + 9$.
+> Con $x = 0$, las tres dan 9: ese número no sirve para separarlas. Con $x = 1$, el enunciado da $4^2 = 16$ y las opciones, 10, 16 y 13. Es la segunda.
+### 4. Mirar un solo dato
+Si las opciones son matrices o vectores, buscas una casilla en la que no coincidan y calculas solo esa.
+> Pregunta: «¿Cuánto es $2·⟦1 4;3 0⟧ − ⟦5 2;1 6⟧$?». Opciones: $⟦−3 6;5 −6⟧$, $⟦−3 6;5 6⟧$ y $⟦7 10;7 6⟧$.
+> Mira la casilla de abajo a la derecha: vale −6, 6 y 6. En el enunciado es $2·0 − 6 = −6$. Es la primera, y te has ahorrado tres cuentas.
+### 5. Mirar el signo, el tamaño o la forma
+Hay respuestas que no pueden ser, y se quitan sin calcular. Un área no es negativa, una probabilidad no pasa de 1 y una función que crece no tiene derivada negativa.
+> Pregunta: «¿Qué área hay entre $4 − x^2$ y el eje, de 0 a 2?». Opciones: $−[16/3]$, $[16/3]$ y 12.
+> La negativa, fuera. La curva nunca pasa de altura 4 y la base mide 2: cabe en un rectángulo de 2 × 4, que tiene área 8. El 12, fuera. Es $[16/3]$.
 ! Una opción tiene que cumplir **todas** las condiciones del enunciado. Quien prepara el examen suele poner una opción que cumple la primera y falla en la segunda, como (2, 5) en el ejemplo.
++ La chuleta tiene un ejemplo resuelto así de **cada uno de los 30 conceptos**, y te dice cuáles salen solo comprobando.
 ? ¿Qué operación sirve para comprobar una primitiva? :: **Derivarla**. Si al derivar sale la función del enunciado, es correcta.
 
 ## 1.2 | Cómo repartir los 150 minutos | 3

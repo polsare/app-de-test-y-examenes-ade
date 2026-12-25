@@ -46,10 +46,20 @@ Si **no es 0**, todo funciona: hay inversa, el rango es completo, los vectores f
 ### Dos por dos
 Multiplica en diagonal y resta:
 $$ det(⟦a b;c d⟧) = a·d − b·c
+Primero la diagonal que **baja**, de la esquina de arriba a la izquierda a la de abajo a la derecha. Después se resta la otra.
+> $det(⟦4 3;2 5⟧)$. La que baja: $4·5 = 20$. La otra: $3·2 = 6$. Resultado: $20 − 6 = 14$.
+> Con un negativo: $det(⟦4 −3;2 5⟧)$. La que baja: 20. La otra: $−3·2 = −6$. Resultado: $20 − (−6) = 26$. Restar un negativo es sumar.
 ### Tres por tres: Sarrus
-Tres diagonales que bajan, sumando; tres que suben, restando.
+Es la misma idea con más diagonales: **tres que bajan, sumando, y tres que suben, restando**. Cada una multiplica tres números. Las que se salen de la matriz siguen por el otro lado, como en el dibujo.
 @ m2-sarrus
 > $det(⟦1 2 0;3 1 4;0 2 5⟧)$. Bajan: $1·1·5 + 2·4·0 + 0·3·2 = 5$. Suben: $0·1·0 + 2·4·1 + 5·3·2 = 38$. Resultado: $5 − 38 = −33$.
+Calcula las dos sumas **por separado** y réstalas al final. Así no se pierde ningún signo. Si en la matriz hay ceros, varios productos valen 0 y se acaba antes.
+### Para qué se usa en el test
+- **«¿Tiene inversa?»** Sí, si el determinante no es 0.
+- **«¿Forman una base?»** Pones los vectores en filas. Sí, si no es 0.
+- **«¿Cuántas soluciones tiene el sistema?»** Con tantas ecuaciones como incógnitas, una sola si no es 0.
+- **«¿Para qué valor de $k$…?»** Escribes el determinante con la $k$ y miras qué opción lo hace 0.
+> «¿Para qué $k$ no tiene inversa $⟦k 4;3 6⟧$?». Opciones: 2, 6 y 12. El determinante es $6k − 12$. Con 2 vale 0; con 6, 24; con 12, 60. Es 2.
 ### Atajos para no calcular
 - Si hay una fila o una columna de ceros, vale **0**.
 - Si dos filas son iguales o una es múltiplo de la otra, vale **0**.

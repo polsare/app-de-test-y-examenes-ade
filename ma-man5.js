@@ -13,7 +13,7 @@ En economía se llama **marginal**. Si el coste marginal en 100 unidades es 7 �
 ? El beneficio marginal en 80 unidades es −4 €. ¿Conviene producir una más? :: **No**: el beneficio bajaría unos 4 €.
 
 ## 1.2 | Las reglas básicas | 3 | PEC de cálculo
-Con esta tabla se deriva casi todo.
+Derivar es sacar, de una función, otra que dice **a qué ritmo cambia** en cada punto. No hay que razonarla cada vez: se hace con reglas fijas. Con esta tabla se deriva casi todo.
 |Función|Derivada|
 |Un número, como 7|0|
 |$x^n$|$n·x^{n−1}$|
@@ -23,27 +23,51 @@ Con esta tabla se deriva casi todo.
 |$k·f$|$k·f'$|
 |$f + g$|$f' + g'$|
 La regla de las potencias se dice así: **el exponente baja multiplicando y se queda con uno menos**.
-> $f(x) = 4x^3 − 5x^2 + 2x − 9$. $f'(x) = 12x^2 − 10x + 2$. El −9 desaparece.
+### Paso a paso
+Si hay varios trozos sumando o restando, se deriva **cada trozo por separado** y se conserva su signo.
+> $f(x) = 4x^3 − 5x^2 + 2x − 9$.
+> El primero, $4x^3$: baja el 3 y multiplica al 4, que da 12. El exponente se queda en 2. Sale $12x^2$.
+> El segundo, $−5x^2$: baja el 2, que da −10, y el exponente se queda en 1. Sale $−10x$.
+> El tercero, $2x$: es $2x^1$. Baja el 1 y queda $2x^0$, que es **2**.
+> El último, −9, es un número solo: no cambia nunca, así que su derivada es 0.
+> Resultado: $f'(x) = 12x^2 − 10x + 2$.
 ### Con fracciones y raíces
-Escríbelas primero como potencias. $[3/x^2] = 3x^{−2}$, y su derivada es $−6x^{−3} = −[6/x^3]$.
+Escríbelas primero como potencias. Lo que está dividiendo sube con el exponente **negativo**: $[3/x^2] = 3x^{−2}$.
+Después aplicas la misma regla. Baja el −2 y multiplica al 3, que da −6. Al exponente se le quita uno, y $−2 − 1 = −3$. Queda $−6x^{−3}$, que es lo mismo que $−[6/x^3]$.
+! Al quitar uno a un exponente negativo, el número se **aleja** del cero: de −2 se pasa a −3, no a −1.
 ### Mirando las opciones
-**Cuenta la derivada en un número** con la calculadora: $[f(1,001) − f(1)/0,001]$. Compara con cada opción en $x = 1$.
+**Calcula la derivada en un número** con la calculadora: $[f(1,001) − f(1)/0,001]$. Compara con cada opción en $x = 1$.
+> «¿Cuál es la derivada de $x^3 + 2x$?». Opciones: $3x^2 + 2$, $3x^2 + 2x$ y $x^2 + 2$.
+> $f(1) = 3$ y $f(1,001) = 3,005003$. La diferencia entre 0,001 es 5,003. En $x = 1$ las opciones dan 5, 5 y 3: la tercera, fuera.
+> Con $x = 2$: $f(2) = 12$ y $f(2,001) = 12,014006$. Sale 14,006. Las otras dos dan 14 y 16. Es la primera.
 ! La derivada de $e^x$ no es $x·e^{x−1}$. La regla de las potencias es para la **$x$ en la base**; aquí está en el exponente.
 ? ¿Derivada de $x^4 − 3x + 10$? :: **$4x^3 − 3$**.
 
 ## 1.3 | Producto, cociente y cadena | 3 | PEC de cálculo
-$$ (f·g)' = f'·g + f·g' ;; ([f/g])' = [f'·g − f·g'/g^2]
+La tabla anterior sirve cuando los trozos se **suman**. Cuando dos cosas con $x$ se **multiplican**, se **dividen** o están **una dentro de otra**, hace falta una regla más.
+### Producto
+$$ (f·g)' = f'·g + f·g'
+Se dice así: **la primera derivada por la segunda sin derivar, más la primera sin derivar por la segunda derivada**.
+> $h(x) = x^2·e^x$. La primera es $x^2$, con derivada $2x$. La segunda es $e^x$, con derivada $e^x$.
+> $h'(x) = 2x·e^x + x^2·e^x$.
+### Cociente
+$$ ([f/g])' = [f'·g − f·g'/g^2]
+Se parece a la del producto, pero con un **menos** en medio y dividido entre lo de abajo al cuadrado. Como hay un menos, el orden importa: empieza siempre por derivar **lo de arriba**.
+> $h(x) = [x/x + 3]$. Arriba: $x$, con derivada 1. Abajo: $x + 3$, con derivada 1.
+> $h'(x) = [1·(x + 3) − x·1/(x + 3)^2] = [3/(x + 3)^2]$.
+### Cadena
 = Regla de la cadena: cuando hay una función **dentro** de otra, se deriva la de fuera dejando lo de dentro igual y se **multiplica por la derivada de lo de dentro**.
 |Función|Derivada|
 |$(u)^n$|$n·u^{n−1}·u'$|
 |$e^u$|$e^u·u'$|
 |$ln(u)$|$[u'/u]$|
 |$√(u)$|$[u'/2√(u)]$|
-> $f(x) = e^{4 − x^2}$. Lo de dentro es $4 − x^2$, con derivada $−2x$. $f'(x) = −2x·e^{4 − x^2}$.
-> $g(x) = ln(5 − 2x)$. $g'(x) = [−2/5 − 2x]$.
-> $h(x) = x^2·e^x$. $h'(x) = 2x·e^x + x^2·e^x$.
+En la tabla, **$u$ es lo de dentro** y $u'$ es su derivada. Hazlo en tres pasos: señala lo de dentro, derívalo aparte y multiplica.
+> $f(x) = e^{4 − x^2}$. Lo de dentro es $4 − x^2$, y su derivada es $−2x$. La exponencial se copia igual y se multiplica: $f'(x) = −2x·e^{4 − x^2}$.
+> $g(x) = ln(5 − 2x)$. Lo de dentro es $5 − 2x$, y su derivada es −2. Va arriba, y lo de dentro, abajo: $g'(x) = [−2/5 − 2x]$.
+> $h(x) = (3x + 1)^4$. Lo de dentro es $3x + 1$, y su derivada es 3. Baja el 4 y se multiplica por 3: $h'(x) = 4·(3x + 1)^3·3 = 12·(3x + 1)^3$.
 ### Mirando las opciones
-La opción falsa más común es la que **se olvida de multiplicar por lo de dentro**. Busca si aparece el $u'$. Si dudas, prueba un número.
+La opción falsa más común es la que **se olvida de multiplicar por lo de dentro**. En $e^{4 − x^2}$ sería contestar $e^{4 − x^2}$, sin el $−2x$. Busca si aparece ese trozo. Si dudas, prueba un número.
 ! La derivada de un producto **no es** el producto de las derivadas. La de $x·x$ sería 1, y es $2x$.
 ? ¿Derivada de $ln(x^2 + 1)$? :: **$[2x/x^2 + 1]$**.
 
@@ -65,7 +89,7 @@ Calcula con la calculadora $f(2,001)$ y $f(2)$, resta y divide entre 0,001. Sale
 > $f(x) = kx^2 + ln(x + 2)$ en $x = −1$. $f'(x) = 2kx + [1/x + 2]$. En −1: $−2k + 1$. Vale 0 si $k = [1/2]$. Es mayor o igual que 0 si $−2k ≥ −1$, es decir, **$k ≤ [1/2]$**.
 ### Mirando las opciones
 Si las opciones son «$k ≤ [1/2]$» y «$k ≥ [1/2]$», prueba con $k = 0$: $f'(−1) = 1$, positivo. El 0 tiene que estar dentro. Es $k ≤ [1/2]$.
-! Al dividir entre un número negativo, la desigualdad **se da la vuelta**. En estas preguntas, una opción es siempre la que se obtiene si se te olvida.
+! Al dividir entre un número negativo, la desigualdad **se da la vuelta**. En estas preguntas, una de las opciones suele ser la que sale si se te olvida.
 ? $f'(1) = 6 − 3k$. ¿Para qué $k$ es $f'(1) ≤ 0$? :: $6 ≤ 3k$: **$k ≥ 2$**.
 
 ## 1.6 | Derivada implícita | 1

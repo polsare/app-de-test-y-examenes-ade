@@ -79,6 +79,9 @@ La relación es **directa**: si sube el precio, producir compensa más y la cant
 2. Despeja el precio.
 3. Sustituye en una de las dos funciones y **comprueba** con la otra.
 $$ 60-2p=4p-12 ;; 72=6p ⟹ p=12 ;; q=60-2·12=36 " y " q=4·12-12=36
+> Es el mercado de cajas de fresas de un pueblo. A **8 €** la caja, los vecinos piden 44 y las fruterías solo traen 20: se acaban a media mañana y quien se quedó sin ellas pagaría más. El precio sube.
+> A **15 €**, piden 30 y hay 48: sobran 18 cajas que se estropean, y las fruterías bajan el precio.
+> A **12 €** se piden 36 y se traen 36. Nadie tiene motivos para cambiar el precio. Eso es el equilibrio.
 Si las funciones vienen como $p=f(q)$, se igualan los precios y se despeja primero $q$.
 @ a-eq
 ! «Que las cantidades compradas coincidan con las vendidas» no define el equilibrio: eso pasa **siempre**, porque cada compra es una venta. Lo que define el equilibrio es que no haya exceso de oferta ni de demanda.

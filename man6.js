@@ -201,6 +201,11 @@ __Excepción a la regla:__ también puede oponer las personales al tenedor que a
 | Función | Aplazar y garantizar un pago | Pagar ahora | Aplazar un pago |
 | ¿Al portador? | No al emitirla | Sí | No |
 | ¿Acción directa? | Aceptante y su avalista | **No** | Firmante y su avalista |
+### La misma deuda con cada documento
+Una cafetería debe 3.000 € a un tostador de café.
+- **Cheque.** La cafetería ordena **a su banco** que pague. El tostador puede cobrar hoy mismo. Si no hay fondos, reclama a la cafetería, no al banco.
+- **Pagaré.** La cafetería escribe «pagaré 3.000 € el 30 de junio». Solo hay dos personas: quien promete y quien cobra. Si llega el día y no paga, el tostador va contra ella con la acción **directa**.
+- **Letra.** El tostador escribe «pague usted 3.000 € el 30 de junio» y se la presenta a la cafetería. Mientras ella no **acepte**, no está obligada por la letra. Cuando firma la aceptación, es la obligada principal.
 ~ Letra: «__pague usted__». Cheque: «__pague, banco__». Pagaré: «__pagaré yo__».
 
 ## 4.3 | Pagaré en blanco de un consumidor | 2

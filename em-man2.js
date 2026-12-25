@@ -217,10 +217,11 @@ Para Friedman, más RSC es **menos** beneficio. Para Porter, puede ser **más**.
 ## 6 | Qué busca la política ambiental europea | 1
 = Medio ambiente: conjunto de componentes físicos, químicos, biológicos y **sociales** que pueden afectar a los seres vivos y a las actividades humanas (Estocolmo, 1972).
 La Unión Europea se basa en el artículo **191** de su Tratado de Funcionamiento y en cuatro principios:
-- __Cautela:__ si hay dudas serias de que algo daña, actuar **antes** de tener la prueba completa.
-- __Prevención:__ **evitar** el daño conocido.
+- __Cautela:__ si hay dudas serias de que algo daña, actuar **antes** de tener la prueba completa. Se frena un pesticida mientras se estudia si mata a las abejas.
+- __Prevención:__ **evitar** un daño que ya se conoce. Se sabe que el aceite contamina el río: se pone un depósito para recogerlo antes de que llegue.
 - __Corrección en la fuente:__ arreglarlo **donde se produce**. Un filtro en la chimenea, no mascarillas en el pueblo.
-- __Quien contamina paga.__
+- __Quien contamina paga:__ el coste es de **quien lo causa**, no de todos. La fábrica que ensucia el río paga la limpieza.
+! **Cautela** y **prevención** se confunden. En la cautela hay **dudas**. En la prevención, el daño es **seguro** si no haces nada.
 Sus prioridades son tres: proteger el **capital natural** (suelo, agua, aire, especies), usar bien los **recursos** y un ambiente **sano** para las personas.
 ? ¿Qué principio aplica un impuesto a los vertidos? :: Quien contamina paga.
 

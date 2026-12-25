@@ -24,96 +24,182 @@ __Caso:__ Lola compra por internet unas botas a una tienda. Las recibe un lunes 
 ~ Lo que sube de «bien» a «diez» suele ser una frase: __«no es X, porque…»__. Descartar la figura parecida demuestra que las distingues.
 
 ## Errores | Lo que más puntos cuesta | 3
-1. **Contestar solo «sí» o «no».** Sin justificar, no hay respuesta en derecho.
-2. **Contar teoría sin mirar el caso.** Usa los nombres, las fechas y las cantidades del enunciado.
-3. **No leer quién es quién.** Subraya primero si es empresa, consumidor, socio, administrador o trabajador.
-4. **Saltarse las fechas.** Casi siempre están ahí para calcular un plazo.
-5. **Arrastrar un error.** Cada pregunta vale lo mismo y se contesta por separado: si dudas en una, empieza la siguiente de cero.
-6. **Dejar una en blanco.** Con la institución y una regla correcta puedes sumar parte del punto.
-7. **Mezclar figuras vecinas** en la misma respuesta sin elegir ninguna.
+1. **Contestar solo «sí» o «no».** Mal: «Sí, puede devolverlo.» Bien: «Sí. Compró por internet y han pasado seis días: puede desistir sin dar motivos, porque el plazo es de 14 días naturales.»
+2. **Contar teoría sin mirar el caso.** Mal: «El administrador tiene un deber de lealtad.» Bien: «__Marcos__ compró a la empresa de __su pareja__ por __el doble__: incumplió la lealtad.» Usa los nombres, las fechas y las cantidades.
+3. **No leer quién es quién.** Subraya primero si es empresa, consumidor, socio, administrador o trabajador. La misma lavadora averiada tiene tres años de garantía si la compró una familia en una tienda. Si la compró una tienda para revenderla, son 30 días por vicio oculto.
+4. **Saltarse las fechas.** Casi siempre están ahí para calcular un plazo. «Escritura en marzo de 2025, contrato en mayo de 2026» significa, si nadie pidió la inscripción, que ha pasado más de un año: sociedad irregular.
+5. **Arrastrar un error.** Cada pregunta vale lo mismo y se contesta por separado. Si en la 3 dudaste entre agente y distribuidor, empieza la 4 de cero.
+6. **Dejar una en blanco.** «Es un problema de activos esenciales; decide la junta» ya nombra la institución y una regla correcta. Puedes sumar parte del punto.
+7. **Mezclar figuras vecinas** sin elegir ninguna. Mal: «Es un vicio oculto o una cosa distinta.» Bien: «Es cosa distinta, porque el producto no sirve para nada. Si solo funcionara mal, sería un vicio oculto.»
 + Antes de escribir, lee el caso entero una vez. Después lee las diez preguntas y señala en el caso el párrafo de cada una.
 ! La duración del examen no está confirmada. Cuando la sepas, resérvate unos diez minutos para leer el caso y otros diez para revisar, y divide el resto entre diez.
 
 # 2 | Reconocer la institución
 ## Pistas 1 y 2 | Si lees esto, piensa en esto: empresa y sociedades | 3
-| Si el caso dice… | Piensa en… | Manual |
-| «Lo paga con su casa», «autónomo» | Responsabilidad con todos los bienes o emprendedor de responsabilidad limitada | 1 |
-| «No constaba en el Registro» | Publicidad negativa y tercero de buena fe | 1 y 4 |
-| «La directiva no se ha incorporado» | Efecto directo o responsabilidad del Estado | 1 |
-| «Todavía no se había inscrito» | Sociedad en formación o irregular | 2 |
-| «Aporta su trabajo» | Aportación no válida; posible prestación accesoria | 2 |
-| «Compró a la empresa de su pareja» | Deber de lealtad y acción social | 2 |
-| «Nunca reparten beneficios» | Separación por falta de dividendos | 2 |
-| «El patrimonio neto ha bajado a…» | Causa de disolución por pérdidas | 2 |
-| «Venden la única nave» | Activo esencial | 2 |
-| «Quiere vender sus participaciones a un amigo» | Transmisión restringida en la S.L. | 2 |
+Las frases en «comillas» son las que suelen aparecer en un caso. Debajo tienes la institución, la regla que decide y una respuesta corta de muestra. Tapa todo menos la frase e intenta contestar.
+### «Lo paga con su casa», «es autónomo» (Manual 1)
+**Responsabilidad con todos los bienes** (art. 1911 CC). No hay un patrimonio de la empresa aparte. Después mira si se inscribió como **emprendedor de responsabilidad limitada**: eso protege la vivienda, no lo demás.
+> «Vera es autónoma y no se inscribió como emprendedora de responsabilidad limitada. Responde con todos sus bienes, también con su casa.»
+### «No constaba en el Registro» (Manuales 1 y 4)
+**Publicidad negativa.** Lo que debía inscribirse y no se inscribió no perjudica al tercero de **buena fe**. Comprueba que esa persona no lo sabía.
+> «El cese del gerente no estaba inscrito y el proveedor no lo sabía. La sociedad no puede usarlo para no pagarle.»
+### «La directiva no se ha incorporado» (Manual 1)
+Pregunta contra **quién** se reclama. Contra el Estado puede haber **efecto directo**. Contra otro particular, no: queda la **responsabilidad del Estado**.
+> «Quiere exigírselo a la tienda, que es un particular: no puede. Puede pedir al Estado que le indemnice por no haber incorporado la directiva.»
+### «Todavía no se había inscrito» (Manual 2)
+Sociedad **en formación** o **irregular**. Mira cuánto tiempo ha pasado desde la escritura y si quieren inscribirla. Si pasa un año sin pedir la inscripción, es irregular y los socios responden con sus bienes.
+> «Firmó el contrato tres semanas después de la escritura: la sociedad está en formación. Como regla, responde quien firmó (art. 36 LSC), salvo que se dé una excepción.»
+### «Aporta su trabajo» (Manual 2)
+**No vale como aportación** al capital (art. 58 LSC): solo valen bienes o derechos que se puedan valorar en dinero. Sí puede pactarse como **prestación accesoria**.
+> «Hugo quiere recibir participaciones a cambio de diseñar la web. No puede. Puede aportar dinero y obligarse, además, a diseñarla como prestación accesoria.»
+### «Compró a la empresa de su pareja» (Manual 2)
+**Deber de lealtad** del administrador: había un conflicto de interés. Si la sociedad perdió dinero, procede la **acción social**.
+> «Pagó el doble a la empresa de su pareja y no avisó. Incumple la lealtad. Debe indemnizar a la sociedad y devolver lo que ganó con ello.»
+### «Nunca reparten beneficios» (Manual 2)
+**Separación por falta de dividendos** (art. 348 bis LSC). Repasa los requisitos uno a uno: cinco ejercicios desde la inscripción, beneficios en los tres anteriores, reparto inferior al 25 %, protesta en el acta y un mes para ejercerlo.
+> «Se cumple todo menos una cosa: no protestó en el acta. No puede separarse por esta causa.»
+### «El patrimonio neto ha bajado a…» (Manual 2)
+**Causa de disolución por pérdidas.** Divide el capital entre dos y compara. Si el patrimonio neto es menor, los administradores tienen **dos meses** para convocar la junta.
+> «Capital de 80.000 €: la mitad es 40.000 €. El patrimonio neto es de 32.000 €. Hay causa de disolución.»
+### «Venden la única nave» (Manual 2)
+**Activo esencial** (art. 160 f LSC). Decide la **junta**, no los administradores. Se presume esencial si supera el 25 % del activo.
+> «La nave vale 300.000 € y el activo es de 500.000 €: es el 60 %. Hacía falta acuerdo de la junta.»
+### «Quiere vender sus participaciones a un amigo» (Manual 2)
+**Transmisión restringida en la S.L.** (art. 107 LSC). Es libre a socios, cónyuge, ascendientes, descendientes y sociedades del grupo. Un amigo no está en la lista: hay que pedir **autorización a la junta**.
+> «Debe comunicarlo a la sociedad. Si la junta dice que no, tiene que presentar a otro comprador.»
 
 ## Pistas 3 y 4 | Si lees esto, piensa en esto: contratos y mercado | 3
-| Si el caso dice… | Piensa en… | Manual |
-| «Compró por internet y se arrepiente» | Desistimiento | 3 |
-| «Cláusula igual para todos los clientes» | Condiciones generales y abusividad | 3 |
-| «No sirve en absoluto para su uso» | Entrega de cosa distinta | 3 |
-| «El defecto no se veía» | Vicio oculto | 3 |
-| «Lleva años captando clientes» | Agencia o distribución, e indemnización por clientela | 3 |
-| «El camión se averió» | Responsabilidad del porteador | 3 |
-| «Tenía a su disposición hasta…» | Apertura de crédito | 3 |
-| «Vale 100 y lo aseguró por 60» | Infraseguro | 3 |
-| «Se pusieron de acuerdo en los precios» | Colusión | 4 |
-| «El envase es casi igual» | Confusión, o infracción de marca si está registrada | 4 |
-| «Se llevó la lista de clientes» | Secreto empresarial | 4 |
-| «Lo inventó en su empresa» | Invenciones de los trabajadores | 4 |
+### «Compró por internet y se arrepiente» (Manual 3)
+**Desistimiento.** Un consumidor tiene **14 días naturales** desde que recibe el producto y no tiene que dar motivos. Mira si es una excepción, como algo hecho a medida.
+> «Recibió la lámpara el día 3 y avisa el día 12. Está en plazo. Solo paga el envío de vuelta.»
+### «Cláusula igual para todos los clientes» (Manual 3)
+**Condiciones generales.** Pasa dos controles en orden. **Inclusión:** ¿pudo leerla y entenderla? **Contenido:** ¿es legal y, si es consumidor, es justa? La cláusula **abusiva** es nula y el resto del contrato sigue.
+> «El gimnasio cobra un año entero si te das de baja un mes. El cliente es consumidor y no lo negoció. Puede ser abusiva: cae esa cláusula, no el contrato.»
+### «No sirve en absoluto para su uso» (Manual 3)
+**Entrega de cosa distinta.** Ya no es un defecto, es un **incumplimiento** (art. 1124 CC). El plazo es de cinco años. Es la salida cuando ha vencido el plazo del vicio oculto.
+> «Compró pegamento y no pega nada. Han pasado cuatro meses, más de los 30 días del vicio oculto. Puede defender que le entregaron otra cosa.»
+### «El defecto no se veía» (Manual 3)
+**Vicio oculto.** El plazo depende de la venta: **30 días** si es mercantil, **seis meses** si es civil. Si compra un consumidor a una tienda, usa la garantía de tres años.
+> «Un taller compra telas para fabricar cortinas y venderlas: es una compraventa mercantil. Tiene 30 días desde la entrega para denunciar el defecto.»
+### «Lleva años captando clientes» (Manual 3)
+Pregunta si **compra** la mercancía. Si no, es **agente** y puede tener indemnización por clientela. Si la compra y la revende, es **distribuidor** y solo por analogía, si prueba la clientela que deja.
+> «Marca pedidos y cobra comisión: es agente. Aportó sesenta clientes que siguen comprando: tiene derecho a indemnización, con el límite de un año de media.»
+### «El camión se averió» (Manual 3)
+**Responsabilidad del porteador.** Un fallo de su propio vehículo **no le libera** (art. 48.2 de la Ley 15/2009). La cantidad tiene un límite por kilo.
+> «Falló el sistema de frío del camión y se perdió el pescado. Responde el transportista, hasta el límite legal.»
+### «Tenía a su disposición hasta…» (Manual 3)
+**Apertura de crédito.** El banco no entrega todo el dinero, como en el préstamo: lo deja **disponible**. Los intereses se pagan por lo que se usa.
+> «Puede sacar hasta 50.000 € y ha sacado 12.000 €. Paga intereses por esos 12.000 €.»
+### «Vale 100 y lo aseguró por 60» (Manual 3)
+**Infraseguro.** Se cobra la **misma proporción** que se aseguró, aunque el daño sea pequeño.
+> «Asegurado al 60 %. El daño es de 10.000 €. Cobra 6.000 €.»
+### «Se pusieron de acuerdo en los precios» (Manual 4)
+**Colusión** (art. 1 LDC). Basta un acuerdo **verbal**. Es nulo y la CNMC puede multar. Si era secreto entre competidores, es un **cártel**, y quien colabora puede librarse de la multa.
+> «Las tres academias de la ciudad pactaron en una cena subir la cuota a 90 €. Es una práctica colusoria horizontal, aunque no lo escribieran.»
+### «El envase es casi igual» (Manual 4)
+**Confusión** (art. 6 LCD): el cliente puede creer que el producto **es de otro**. Si además el signo está registrado, hay **infracción de marca**.
+> «El champú copia la forma y los colores del líder. Quien compra con prisa los confunde: es desleal.»
+### «Se llevó la lista de clientes» (Manual 4)
+**Secreto empresarial.** Comprueba tres cosas: era secreta, valía por serlo y la empresa la **protegía**.
+> «La lista tenía contraseña y la plantilla había firmado confidencialidad. Hay secreto y puede pedir que deje de usarla y que le indemnice. Si estaba en una carpeta abierta a todos, no.»
+### «Lo inventó en su empresa» (Manual 4)
+**Invenciones de los trabajadores.** Pregunta para qué le contrataron y qué **medios** usó. Puede ser de servicio (de la empresa), mixta (la empresa puede quedársela pagando) o libre (suya).
+> «Es operario, no investigador, y usó el taller. Es mixta: la empresa puede quedarse el invento, pero le debe una compensación justa.»
 
 ## Pistas 5 y 6 | Si lees esto, piensa en esto: insolvencia y títulos | 3
-| Si el caso dice… | Piensa en… | Manual |
-| «Paga hoy, pero dentro de un año no podrá» | Probabilidad de insolvencia y preconcurso | 5 |
-| «Tardó ocho meses en pedirlo» | Concurso culpable | 5 |
-| «Regaló un bien poco antes» | Acción rescisoria | 5 |
-| «El socio prestó dinero a su sociedad» | Crédito subordinado | 5 |
-| «Tiene seis empleados» | Procedimiento especial de microempresas | 5 |
-| «Persona física que lo ha perdido todo» | Exoneración o segunda oportunidad | 5 |
-| «La endosó a un banco» | Autonomía: no valen las excusas personales | 6 |
-| «Firmó en el anverso sin explicar por qué» | Aval | 6 |
-| «Olvidó el protesto» | Pierde el regreso, conserva la acción directa | 6 |
-| «Cheque con fecha de dentro de un mes» | Siempre vence a la vista | 6 |
+### «Paga hoy, pero dentro de un año no podrá» (Manual 5)
+**Probabilidad de insolvencia.** Todavía no puede pedir el concurso. Puede usar el **preconcurso** y negociar un plan de reestructuración. Si lo que ve venir es a menos de tres meses, la insolvencia es ya **inminente** y puede pedirlo.
+> «Paga todo, pero en diez meses vence un préstamo que no podrá devolver. Le conviene comunicar al juzgado que negocia: gana tres meses, prorrogables otros tres.»
+### «Tardó ocho meses en pedirlo» (Manual 5)
+**Concurso culpable.** Tenía **dos meses** desde que conoció su insolvencia. El retraso hace **presumir** la culpa, pero puede demostrar que no agravó nada.
+> «Lo sabía en enero y lo pidió en septiembre. Se presume culpable. Pueden inhabilitarle y condenarle a cubrir parte del déficit.»
+### «Regaló un bien poco antes» (Manual 5)
+**Acción rescisoria** o de reintegración. Se miran los **dos años** anteriores. En un regalo, el perjuicio se da por hecho y no se admite prueba en contra. No hace falta que hubiera mala intención.
+> «Regaló una furgoneta a su hermana 14 meses antes. La administración concursal puede hacer que vuelva a la masa.»
+### «El socio prestó dinero a su sociedad» (Manual 5)
+**Crédito subordinado**, si tiene al menos el 10 % del capital (5 % si cotiza). Cobra el **último**.
+> «Tiene el 30 % y prestó 20.000 €. Es una persona especialmente relacionada: cobrará después de los proveedores, es decir, casi seguro nada.»
+### «Tiene seis empleados» (Manual 5)
+**Microempresa:** menos de 10 trabajadores **y**, además, menos de 700.000 € de negocio o menos de 350.000 € de deuda. Le toca el **procedimiento especial**, no el concurso ordinario.
+> «Seis empleados y 400.000 € de facturación: es microempresa. Podrá seguir con un plan de continuación o liquidar.»
+### «Persona física que lo ha perdido todo» (Manual 5)
+**Exoneración** o segunda oportunidad. Solo personas físicas **de buena fe**. Después revisa qué deudas **no** se perdonan: alimentos, parte de Hacienda, daños a personas.
+> «Debe 60.000 € a proveedores y 4.000 € de pensión de sus hijos. Los 60.000 € pueden perdonarse. Los 4.000 €, no.»
+### «La endosó a un banco» (Manual 6)
+**Autonomía** del título. El deudor no puede oponer al banco sus problemas con el vendedor, porque son **excepciones personales**, salvo que el banco comprara la letra a sabiendas para perjudicarle.
+> «La mercancía llegó rota, pero quien reclama es el banco. Tiene que pagar y después reclamar al vendedor.»
+### «Firmó en el anverso sin explicar por qué» (Manual 6)
+**Aval.** Una firma en la cara de la letra que no es del librador ni del librado se considera aval. Si no dice a quién avala, es al **aceptante**.
+> «Noa solo firmó. Es avalista del aceptante: pueden reclamarle todo directamente, sin ir antes contra él.»
+### «Olvidó el protesto» (Manual 6)
+Pierde la **acción de regreso** contra librador, endosantes y sus avalistas. Conserva la **acción directa** contra el aceptante y su avalista, durante tres años. Mira si la letra decía «sin gastos»: entonces no hacía falta protesto.
+> «No protestó y no había cláusula "sin gastos". Ya no puede ir contra el endosante. Contra quien aceptó, sí.»
+### «Cheque con fecha de dentro de un mes» (Manual 6)
+El cheque **siempre vence a la vista**. La fecha futura no obliga a esperar.
+> «Se lo dieron hoy con fecha del mes que viene. Puede cobrarlo hoy, y el banco debe pagar si hay fondos.»
 
 ## Pistas 7 y 8 | Si lees esto, piensa en esto: Seguridad Social y derecho colectivo | 3
-| Si el caso dice… | Piensa en… | Manual |
-| «Nunca ha cotizado» | Universalidad y nivel no contributivo | 7 |
-| «No le habían dado de alta» | Alta de pleno derecho | 7 |
-| «De camino al trabajo» | Accidente in itinere | 7 |
-| «Puede trabajar en otra cosa» | Incapacidad permanente total | 7 |
-| «Se marchó porque no le pagaban» | Situación legal de desempleo | 7 |
-| «Contratada y además autónoma» | Pluriactividad | 7 |
-| «La empresa paga el local del sindicato» | Injerencia, salvo que sea el local que exige la ley | 8 |
-| «Delegado despedido sin escucharle» | Expediente contradictorio | 8 |
-| «Quieren cambiar el convenio vigente» | Huelga novatoria y deber de paz | 8 |
-| «Trajo a gente de otra tienda» | Esquirolaje interno | 8 |
-| «Cerró para darles una lección» | Cierre patronal ofensivo | 8 |
+### «Nunca ha cotizado» (Manual 7)
+**Nivel no contributivo.** No haber cotizado no deja a la persona sin nada: si está en situación de **necesidad**, puede pedir una pensión que paga el Estado.
+> «Con 66 años y sin ingresos no tiene pensión contributiva. Puede pedir la no contributiva si cumple los requisitos de necesidad.»
+### «No le habían dado de alta» (Manual 7)
+**Alta de pleno derecho.** Protege en **accidente de trabajo** y enfermedad profesional, **desempleo** y **asistencia sanitaria**. No, en una baja por enfermedad común.
+> «Se cortó el tercer día, sin alta. Es accidente de trabajo: está protegido, y la empresa puede tener que pagar la prestación y una sanción.»
+### «De camino al trabajo» (Manual 7)
+Accidente **in itinere.** Comprueba cuatro cosas: domicilio habitual, trayecto habitual, sin interrupción personal y medio adecuado.
+> «Iba de casa a la oficina en bici por su ruta de siempre. Es accidente de trabajo. Si se hubiera desviado dos horas para comprar un sofá, no.»
+### «Puede trabajar en otra cosa» (Manual 7)
+**Incapacidad permanente total.** Ya no puede hacer **su** profesión, pero sí otra. Cobra una pensión del 55 % y puede trabajar en algo distinto.
+> «Una repartidora no puede volver a conducir, pero sí atender el teléfono. Es total. Si no pudiera hacer ningún trabajo, sería absoluta.»
+### «Se marchó porque no le pagaban» (Manual 7)
+**Situación legal de desempleo.** Irse por gusto no da paro. Irse por un **incumplimiento grave** de la empresa, sí.
+> «Lleva cinco meses sin cobrar y pide al juez la extinción del contrato. Puede tener paro, si además reúne 360 días cotizados en seis años.»
+### «Contratada y además autónoma» (Manual 7)
+**Pluriactividad:** dos regímenes distintos a la vez. Si los dos trabajos fueran por cuenta ajena en el Régimen General, sería **pluriempleo**.
+> «Es enfermera contratada y da clases de yoga por su cuenta: Régimen General y autónomos. Pluriactividad.»
+### «La empresa paga el local del sindicato» (Manual 8)
+**Injerencia** si lo hace para **controlarlo**: sería un sindicato amarillo. Si solo cede el local que exige la ley, es correcto.
+> «Paga la sede, la imprenta y las comidas de un sindicato que nunca le discute nada. Hay indicios de control: vulnera la libertad sindical.»
+### «Delegado despedido sin escucharle» (Manual 8)
+Falta el **expediente contradictorio**: antes de una sanción grave o muy grave hay que oír a la persona y a los demás representantes. Si el despido es improcedente, **elige ella** entre volver o cobrar.
+> «Le entregaron la carta sin expediente. Aunque hubiera motivos, se saltaron una garantía. Si el juez lo declara improcedente, elige el delegado: volver o cobrar.»
+### «Quieren cambiar el convenio vigente» (Manual 8)
+**Huelga novatoria.** Rompe el **deber de paz** relativo y es ilícita. Es lícita si piden que se cumpla, que se interprete o algo que el convenio no trata.
+> «El convenio fija 38 horas hasta 2028 y paran para pedir 35. Es novatoria: ilícita. Si pararan porque la empresa les hace trabajar 42, sería lícita.»
+### «Trajo a gente de otra tienda» (Manual 8)
+**Esquirolaje interno.** La empresa no puede tapar la huelga moviendo a su propia plantilla. Vulnera el derecho de huelga.
+> «En la tienda del centro hay huelga y la cubren con personal de la del puerto. No se puede, aunque nadie sea nuevo.»
+### «Cerró para darles una lección» (Manual 8)
+**Cierre patronal ofensivo:** prohibido. Solo vale el **defensivo**, en tres casos: peligro para personas o cosas, ocupación ilegal o irregularidades que impiden gravemente producir.
+> «Nadie corría peligro y la fábrica funcionaba. El cierre es ilegal y la empresa debe pagar los salarios de esos días.»
 
 # 3 | No los confundas
 ## Parejas | Las figuras que más se mezclan | 3
-| Pareja | Cómo se separan |
-| **Desistimiento** y **garantía** | ¿Hay un defecto? Si lo hay, garantía. Si solo me arrepiento, desistimiento |
-| **Vicio oculto** y **cosa distinta** | Si funciona mal, vicio oculto. Si no sirve para nada o es otra cosa, cosa distinta |
-| __Agente__ y **distribuidor** | ¿Compra la mercancía? El distribuidor sí. El agente solo cobra comisión |
-| **Licencia** y **cesión** | ¿El titular sigue siendo el dueño? En la licencia sí. En la cesión, no |
-| **Engaño** y **confusión** | El engaño miente sobre __qué__ es el producto. La confusión, sobre __de quién__ es |
-| **Patente** y **modelo de utilidad** | La patente protege una invención nueva. El modelo, una mejora práctica de un objeto |
-| **Diligencia** y **lealtad** | Si hubo descuido, falló la diligencia. Si hubo interés propio, la lealtad |
-| **Acción social** e __individual__ | ¿A quién le falta el dinero? A la sociedad, acción social. A un socio o un tercero, individual |
-| **Separación** y **exclusión** | En la separación, el socio se va. En la exclusión, lo echan |
-| **Pérdidas graves** e **insolvencia** | Pérdidas graves: queda poco patrimonio. Insolvencia: no puede pagar lo que vence |
-| **Aval** y **fianza** | La fianza cae si la deuda no es válida. El aval se mantiene, salvo defecto de forma |
-| **Acción directa** y **de regreso** | La directa va contra el aceptante y su avalista. La de regreso, contra los demás firmantes |
-| __Convenio__ y **plan de reestructuración** | El convenio se firma dentro del concurso. El plan, antes, para evitarlo |
-| **Reducción** y **reintegración** de la masa | En la reducción sale un bien que era de otro. En la reintegración vuelve uno que salió |
-| __Accidente__ y **enfermedad profesional** | ¿La enfermedad está en la lista oficial? Si está, enfermedad profesional. Si no, y la causó solo el trabajo, accidente |
-| **Pluriempleo** y **pluriactividad** | Mismo régimen, pluriempleo. Regímenes distintos, pluriactividad |
-| **Delegado de personal** y **sindical** | El de personal representa a toda la plantilla. El sindical, a su sindicato |
-| **Consulta** e __información__ | En la consulta hay que dialogar antes de decidir. En la información basta con contarlo |
-| **Servicios de mantenimiento** y **esenciales** | Los de mantenimiento protegen la instalación. Los esenciales, a la comunidad |
-| **Conflicto jurídico** y **de intereses** | En el jurídico piden que se cumpla una norma. En el de intereses, que se cambie |
-~ Tapa la columna de la derecha y di tú la diferencia. Si te sale, ya sabes distinguirlas.
+Cada pareja tiene una **pregunta** que las separa y un ejemplo de cada una. Tapa el ejemplo e inventa otro: si te sale, ya las distingues.
+### Empresa y contratos
+- **Desistimiento** y **garantía.** ¿Hay un defecto? La cafetera funciona, pero no te gusta el color: desistimiento, si la compraste por internet. La cafetera no calienta: garantía.
+- **Vicio oculto** y **cosa distinta.** ¿Sirve para algo? El motor hace un ruido raro y pierde fuerza: vicio oculto. Pediste cemento y llegó yeso: cosa distinta.
+- **Agente** y **distribuidor.** ¿Compra la mercancía? Quien toma nota de pedidos y cobra comisión es agente. Quien llena su almacén y revende es distribuidor.
+- **Licencia** y **cesión.** ¿El titular sigue siendo el dueño? Te dejan usar la marca tres años: licencia, como un alquiler. Te la venden: cesión.
+- **Engaño** y **confusión.** ¿Sobre qué se miente? «Miel pura» con jarabe: engaño sobre __qué__ es. Una etiqueta copiada de la marca famosa: confusión sobre __de quién__ es.
+- **Patente** y **modelo de utilidad.** ¿Cuánto inventa? Un sistema nuevo para desalar agua: patente, 20 años. Un mango que evita que resbale el cuchillo: modelo de utilidad, 10 años.
+### Sociedades
+- **Diligencia** y **lealtad.** ¿Fue descuido o interés propio? Firmó sin leer el contrato: falló la diligencia. Le dio el contrato a su cuñado: falló la lealtad.
+- **Acción social** y **acción individual.** ¿A quién le falta el dinero? El administrador vendió barato el local de la sociedad: social. Enseñó cuentas falsas a un proveedor para que le fiara: individual.
+- **Separación** y **exclusión.** ¿Quién toma la decisión? El socio se va porque no reparten beneficios: separación. Lo echan por competir con la sociedad: exclusión.
+- **Pérdidas graves** e **insolvencia.** ¿Falta patrimonio o falta dinero para pagar? Capital de 60.000 € y patrimonio neto de 20.000 €, pero paga puntualmente: pérdidas graves. Tiene una nave de un millón y no puede pagar las nóminas: insolvencia.
+### Insolvencia y títulos
+- **Aval** y **fianza.** ¿Qué pasa si la deuda garantizada no era válida? La fianza cae con ella. El aval se mantiene, salvo defecto de forma.
+- **Acción directa** y **acción de regreso.** ¿Contra quién vas? Contra quien aceptó la letra o su avalista: directa, tres años. Contra quien la libró o la endosó: de regreso, un año y con protesto.
+- **Convenio** y **plan de reestructuración.** ¿Ya hay concurso? Con el concurso abierto, los acreedores aceptan cobrar el 70 % en cuatro años: convenio. Antes de llegar a él, negocian algo parecido para evitarlo: plan.
+- **Reducción** y **reintegración** de la masa. ¿El bien sale o vuelve? La empresa tenía una grúa alquilada y se devuelve a su dueño: reducción. Había regalado una furgoneta y la recupera: reintegración.
+### Seguridad Social y derecho colectivo
+- **Accidente de trabajo** y **enfermedad profesional.** ¿La enfermedad está en la lista oficial? Silicosis de un minero: está, enfermedad profesional. Depresión causada solo por el acoso de un jefe: no está, se protege como accidente.
+- **Pluriempleo** y **pluriactividad.** ¿Es el mismo régimen? Camarero por la mañana y dependiente por la tarde: pluriempleo. Camarero contratado y fotógrafo autónomo: pluriactividad.
+- **Delegado de personal** y **delegado sindical.** ¿A quién representa? El de personal, a toda la plantilla, que lo vota. El sindical, a su sindicato: lo eligen los afiliados.
+- **Consulta** e **información.** ¿Hay que dialogar? «Este trimestre hemos hecho doce contratos»: información. «Pensamos despedir a treinta personas, hablemos»: consulta.
+- **Servicios de mantenimiento** y **servicios esenciales.** ¿A quién protegen? Alguien vigila el horno de la fundición para que no se estropee: mantenimiento. Circulan algunos metros para que la gente llegue al hospital: esenciales.
+- **Conflicto jurídico** y **de intereses.** ¿Piden que se cumpla una norma o que se cambie? «El plus del convenio también es para los temporales»: jurídico, puede resolverlo un juez. «Queremos un plus nuevo»: de intereses, hay que negociar.
 
 # 4 | Números que conviene saber
 ## Plazos 1 y 2 | Plazos: empresa y sociedades | 3

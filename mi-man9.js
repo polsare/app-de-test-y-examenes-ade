@@ -33,65 +33,117 @@ Reparto que conoces: 30 % test, 40 % abiertas, 30 % ejercicio. Tiempos orientati
 ! No está confirmado si los errores del test restan. Míralo en las instrucciones antes de contestar al azar.
 
 ## Comprobaciones | Cinco maneras de cazar un error | 3
-| Has calculado… | Comprueba que… |
-| Un equilibrio | P da la **misma Q** en la oferta y en la demanda |
-| Una cesta óptima | Cuesta exactamente la **renta** y RMS = cociente de precios |
-| El mínimo de CMe | CMg vale **lo mismo** en ese punto |
-| Un monopolio | El precio es **mayor** que CMg y la demanda ahí es elástica |
-| Un efecto total | Sustitución __+__ renta = total |
+Cada una tarda menos de medio minuto. Hazlas antes de pasar al siguiente apartado.
+- __Un equilibrio.__ Mete el precio en la oferta **y** en la demanda: tiene que salir la misma cantidad. Con Qd = 60 − 2p, Qs = 4p − 12 y p = 12 salen 36 y 36. Está bien.
+- __Una cesta óptima.__ Calcula lo que cuesta: tiene que dar justo la **renta**. Con precios de 4 € y 2 €, la cesta (10, 20) cuesta 40 + 40 = 80 €. Además, RMS = 20/10 = 2, igual que 4/2.
+- __El mínimo del coste medio.__ Ahí CMg y CMe valen **lo mismo**. Con CT = q² + 4q + 36, el mínimo está en q = 6: CMg = 2·6 + 4 = 16 y CMe = 6 + 4 + 6 = 16.
+- __Un monopolio.__ El precio tiene que ser **mayor** que CMg y la demanda en ese punto, elástica. Con P = 36 y CMg = 12, sí. Si te sale un precio igual a CMg, has resuelto competencia perfecta.
+- __Un efecto total.__ Sustitución __+__ renta tiene que dar el cambio completo. Si pasa de 10 a 40 unidades, los dos efectos suman 30.
 
 ## Errores | Los que más puntos cuestan | 3
-1. Confundir **moverse por** la curva con **desplazar** la curva.
-2. Calcular el ingreso marginal sin despejar antes __P__.
-3. Leer el precio del monopolio en el ingreso marginal y no en la **demanda**.
-4. Sumar demandas individuales sin despejar antes __Q__.
-5. Olvidar los **costes de oportunidad** en el beneficio económico.
-6. Meter el coste **hundido** en una decisión.
-7. Decir que una empresa con pérdidas **siempre** cierra.
-8. Usar un precio máximo **por encima** del equilibrio como si tuviera efecto.
-9. Gráfico sin nombres en ejes y curvas.
-10. Confundir ingreso con **beneficio**.
+Diez fallos, con el ejemplo mal hecho y el bueno.
+1. __Confundir moverse por la curva con desplazarla.__ Sube el precio del café y se compra menos café: te mueves **por** la demanda. Sube el precio del café y se compra más té: la demanda de té se **desplaza**.
+2. __Calcular el ingreso marginal sin despejar antes P.__ Te dan Q = 30 − P/2. Primero, P = 60 − 2Q. Ahora sí: IMg = **60 − 4Q**.
+3. __Leer el precio del monopolio en el ingreso marginal.__ En Q = 12, el IMg vale 12, pero la gente paga lo que dice la **demanda**: 60 − 2·12 = **36 €**.
+4. __Sumar demandas sin despejar antes Q.__ Dos personas con P = 10 − q. Se suman **cantidades**, no precios: cada una pide q = 10 − P y el mercado, **Q = 20 − 2P**.
+5. __Olvidar los costes de oportunidad.__ Tu tienda gana 30.000 € y en otro sitio te pagarían 22.000 €. El beneficio económico no es 30.000 €: es **8.000 €**.
+6. __Meter el coste hundido en una decisión.__ Ya gastaste 40.000 € en un prototipo. Terminarlo cuesta 15.000 € y dará 25.000 €. Se termina: solo cuentan 15.000 y 25.000.
+7. __Decir que con pérdidas siempre se cierra.__ Si cerrando pierdes 256 € de costes fijos y abriendo pierdes 158 €, a corto plazo **abres**.
+8. __Dar efecto a un precio máximo por encima del equilibrio.__ Si el equilibrio es 12 €, prohibir vender a más de 15 € no cambia **nada**. Prohibir vender a más de 8 € sí.
+9. __Dejar el gráfico sin nombres.__ Una cruz sin letras no demuestra nada. Pon P y Q en los ejes, D y S en las curvas y E en el equilibrio.
+10. __Confundir ingreso con beneficio.__ Vender 12 unidades a 36 € son 432 € de **ingreso**. Si producirlas cuesta 244 €, el **beneficio** es 188 €.
 
 # 2 | Qué hago si me piden…
 ## Pistas 1 | Del enunciado al método: mercado y consumidor | 3
-| Si te piden… | Haz | Manual |
-| Equilibrio | Qd = Qs, halla P y sustituye | 11 |
-| Exceso de demanda u oferta a un precio | Sustituye P en las dos y resta | 11 |
-| Elasticidad con una función | Derivada por P/Q | 11 |
-| Elasticidad con dos puntos | Variación porcentual de Q entre la de P | 11 |
-| ¿Conviene subir el precio? | Mira si es elástica (no) o inelástica (sí) | 11 |
-| Excedentes | Triángulos: base por altura entre 2 | 11 |
-| Efecto de un impuesto t | Precio comprador = precio vendedor + t | 11 |
-| Pérdida de eficiencia | Triángulo con base = unidades perdidas | 11 |
-| Recta de balance | px·x + py·y = m y los dos cortes | 12 |
-| Cesta óptima normal | UMx/UMy = px/py y la recta | 12 |
-| U = min(…) | Iguala lo de dentro y la recta | 12 |
-| U = ax + by | Compara a/px con b/py: todo a uno | 12 |
-| Efectos sustitución y renta | Cesta con la utilidad **antigua** y los precios **nuevos** | 12 |
+Cada pista lleva una cuenta pequeña. Casi todas usan el **mismo mercado**, para que veas cómo se encadenan: Qd = 60 − 2p y Qs = 4p − 12.
+### El equilibrio (Manual 1)
+Iguala las dos cantidades, saca el precio y **sustituye** para tener la cantidad.
+> 60 − 2p = 4p − 12, luego 72 = 6p. **p = 12 € y q = 36**.
+### Cuánto falta o sobra a un precio (Manual 1)
+Mete ese precio en las **dos** funciones y resta. Si se pide más de lo que se ofrece, falta producto.
+> A 8 € se piden 44 y se ofrecen 20. Hay un **exceso de demanda de 24**.
+### Elasticidad con una función (Manual 1)
+Deriva la cantidad respecto al precio y multiplica por **P/Q**.
+> En el equilibrio: −2 · 12/36 = **−0,67**. Si el precio sube un 1 %, se compra un 0,67 % menos: inelástica.
+### Elasticidad con dos puntos (Manual 1)
+Divide la variación **porcentual** de la cantidad entre la del precio.
+> El precio pasa de 10 a 11 € (+10 %) y las ventas, de 200 a 170 (−15 %). −15 / 10 = **−1,5**: elástica.
+### ¿Conviene subir el precio? (Manual 1)
+Si la demanda es **inelástica**, sí: pierdes pocos clientes. Si es **elástica**, no: pierdes demasiados.
+> En el caso anterior ingresabas 10 · 200 = 2.000 € y ahora 11 · 170 = 1.870 €. Subir el precio **te ha costado** 130 €.
+### Excedentes (Manual 1)
+Son dos **triángulos**: base por altura entre dos. El del consumidor va arriba y el del productor, abajo.
+> La demanda se anula a 30 € y la oferta, a 3 €. Consumidor: (30 − 12) · 36 / 2 = **324 €**. Productor: (12 − 3) · 36 / 2 = **162 €**.
+### Efecto de un impuesto (Manual 1)
+Quien compra paga el precio del vendedor **más** el impuesto. Sustituye eso en la demanda.
+> Impuesto de 3 €: 60 − 2(p + 3) = 4p − 12, luego p = 11. El vendedor recibe **11 €**, el comprador paga **14 €** y se venden **32**.
+### Pérdida de eficiencia (Manual 1)
+Es un triángulo: impuesto por **unidades que dejan de venderse**, entre dos.
+> Se vendían 36 y ahora 32: 3 · 4 / 2 = **6 €** que no gana nadie, ni siquiera Hacienda, que recauda 3 · 32 = 96 €.
+### Recta de balance (Manual 2)
+Escribe **lo que gastas en cada bien** e iguala a la renta. Los cortes salen de gastarlo todo en uno solo.
+> Bolera a 4 €, refrescos a 2 € y 80 €: 4x + 2y = 80. Solo bolera, **20** partidas. Solo refrescos, **40**.
+### Cesta óptima normal (Manual 2)
+Iguala las utilidades marginales entre sí con los precios, despeja un bien y mételo en la recta.
+> U = xy. y/x = 4/2, así que y = 2x. En la recta: 4x + 4x = 80. **x = 10, y = 20**.
+### U = min(…): van juntos (Manual 2)
+Iguala lo de dentro del paréntesis. O calcula lo que cuesta un **paquete**.
+> U = min(x, y), precios de 3 € y 2 €, renta de 50 €. El paquete cuesta 5 €: **10 y 10**.
+### U = ax + by: da igual uno que otro (Manual 2)
+Divide lo que aporta cada bien entre su precio y gástalo **todo** en el que dé más por euro.
+> U = x + y, precios de 1 € y 2 €, renta de 20 €. x da 1 por euro; y, 0,5. Todo a x: **(20, 0)**.
+### Efectos sustitución y renta (Manual 2)
+Busca una cesta intermedia: utilidad **antigua** y precios **nuevos**. Hasta ella, sustitución. Desde ella, renta.
+> U = xy, 80 €, y a 2 €. La x baja de 4 € a 1 €. Antes: x = 10, con utilidad 200. Después: x = 40.
+> Intermedia: y/x = 1/2 y x·y = 200, luego x = 20. **Sustitución +10** (de 10 a 20), **renta +20** (de 20 a 40), total +30.
 
 ## Pistas 2 | Del enunciado al método: empresa y mercados | 3
-| Si te piden… | Haz | Manual |
-| Beneficio económico | Contable menos sueldo y rendimiento alternativos | 13 |
-| ¿Seguir con un proyecto? | Compara lo que falta con lo que se obtiene | 13 |
-| ¿Método ineficiente? | Busca otro que use menos de algo y no más de lo demás | 13 |
-| Método más barato | CT = rK + wL en cada uno | 13 |
-| Costes a partir de CT | Sin q: CF; con q: CV; divide: medios; deriva: CMg | 13 |
-| ¿Produce o cierra? | Corto: P con CVMe. Largo: P con CMe | 13 |
-| Equilibrio en competencia perfecta | P = CMg | 14 |
-| Precio a largo plazo competitivo | Mínimo del CMe | 14 |
-| Monopolio | IMg = CMg, y el precio en la demanda | 14 |
-| Dos mercados separados | IMg de cada uno = CMg | 14 |
-| Concentración | Suma cuotas (C_k) o sus cuadrados (HHI) | 14 |
-| Poder de mercado | Lerner: (P − CMg)/P | 14 |
+### Beneficio económico (Manual 3)
+Al beneficio contable le restas lo que **dejas de ganar**: tu sueldo en otro sitio y lo que rendiría tu dinero.
+> Contable, 30.000 €. En otro trabajo ganarías 22.000 € y tus ahorros darían 1.500 €. Económico: **6.500 €**.
+### ¿Seguir con un proyecto? (Manual 3)
+Olvida lo gastado. Compara **lo que falta por pagar** con **lo que vas a ingresar**.
+> Llevas 40.000 € gastados. Faltan 15.000 € y ganarás 25.000 €. **Sigues**: parar te deja 10.000 € peor.
+### ¿Un método es ineficiente? (Manual 3)
+Lo es si otro produce lo mismo con **menos de algo** y sin gastar más de lo demás.
+> A usa 5 horas y 3 máquinas; B, 5 horas y 2 máquinas. **A es ineficiente**. Si B necesitara 6 horas, ya no podrías decirlo sin precios.
+### El método más barato (Manual 3)
+Pon precio a cada uno: máquinas por su coste más horas por el salario.
+> Máquina 20 €, hora 10 €. A (2 máquinas, 6 horas) cuesta **100 €**. B (4 y 3), 110 €. Se elige A. Si la hora sube a 20 €, A cuesta 160 € y B, **140 €**: se cambia a B.
+### Todos los costes a partir de CT (Manual 3)
+Lo que no lleva q es **fijo**. Lo que lleva q es **variable**. Divide entre q para los medios y **deriva** para el marginal.
+> CT = q² + 4q + 36. CF = 36, CV = q² + 4q, CVMe = q + 4, CMe = q + 4 + 36/q, **CMg = 2q + 4**.
+### ¿Produce o cierra? (Manual 3)
+A corto plazo, compara el precio con el **CVMe**. A largo plazo, con el **CMe**.
+> Precio 39 €, 7 unidades, CVMe 25 € y fijos 256 €. Cada unidad deja 14 €: 98 € en total. Abriendo pierde 158 €; cerrando, 256 €. A corto plazo **produce**. A largo, si nada cambia, se va.
+### Equilibrio en competencia perfecta (Manual 4)
+El precio viene dado. Iguálalo a **CMg** y despeja q.
+> Con los costes anteriores y P = 20: 2q + 4 = 20, luego **q = 8**. Beneficio: 160 − 132 = 28 €.
+### Precio a largo plazo competitivo (Manual 4)
+Entran empresas hasta que nadie gana de más. El precio acaba en el **mínimo del coste medio**, donde CMg = CMe.
+> 2q + 4 = q + 4 + 36/q, luego q² = 36: q = 6 y **P = 16 €**.
+### Monopolio (Manual 4)
+Tres pasos: ingreso marginal, igualarlo a CMg y **subir a la demanda** para leer el precio.
+> P = 60 − 2Q y CMg = 12. IMg = 60 − 4Q = 12, luego **Q = 12**. En la demanda, **P = 36 €**.
+### Dos mercados separados (Manual 4)
+Resuelve cada mercado como un monopolio aparte, con el **mismo CMg**.
+> Adultos P = 100 − Q, estudiantes P = 60 − Q, CMg = 20. Adultos: 100 − 2Q = 20, Q = 40 y **60 €**. Estudiantes: 60 − 2Q = 20, Q = 20 y **40 €**.
+### Concentración (Manual 4)
+Para $C_k$, **suma** las cuotas de las mayores. Para el HHI, **eleva al cuadrado** todas y súmalas.
+> Cuotas del 50, 30 y 20 %. Las dos mayores: $C_2$ = **80 %**. HHI: 0,25 + 0,09 + 0,04 = **0,38**.
+### Poder de mercado (Manual 4)
+Índice de **Lerner**: qué parte del precio está por encima del coste marginal. Va de 0 (ninguno) a 1.
+> Monopolio anterior: (36 − 12) / 36 = **0,67**. De cada 36 € cobrados, 24 son margen sobre el coste de la última unidad.
 
 ## Estructura | Reconocer el mercado en 10 segundos | 3
-| Pista | Estructura |
-| «Precio dado», «miles de productores», «producto idéntico» | **Competencia perfecta** |
-| «Muchas» y «marca», «estilo», «variedad» | **Competencia monopolística** |
-| «Tres grandes empresas», «reaccionan», «pactan» | **Oligopolio** |
-| «Única», «patente», «concesión» | **Monopolio** |
-| «Único comprador» | **Monopsonio** |
-| «Una sola empresa, pero entrar y salir no cuesta» | **Mercado contestable** |
+Busca dos cosas en el enunciado: **cuántas empresas** hay y si el producto es **igual o distinto**.
+- **Competencia perfecta.** Pistas: «precio dado», «miles de productores», «producto idéntico». Trigo: a nadie le importa de qué finca viene, así que nadie puede cobrar más.
+- **Competencia monopolística.** Pistas: «muchas» junto a «marca», «estilo» o «variedad». Peluquerías: hay muchas, pero la tuya te gusta y pagas algo más por ella.
+- **Oligopolio.** Pistas: «tres grandes empresas», «reaccionan», «pactan». Telefonía: si una baja la tarifa, las otras contestan esa semana.
+- **Monopolio.** Pistas: «única», «patente», «concesión». Un medicamento con patente: o se lo compras a ella o no lo tienes.
+- **Monopsonio.** Pista: «único comprador». Una sola fábrica de conservas en una comarca: quien cultiva tomate solo puede venderle a ella, y ella pone el precio.
+- **Mercado contestable.** Pista: «una sola empresa, pero entrar y salir no cuesta». Una única línea de autobús entre dos pueblos. Si sube mucho el precio, mañana aparece otra con autobuses alquilados.
+! Una sola empresa no siempre es un monopolio que abusa. Mira si **otra puede entrar** sin perder dinero al salir.
 
 # 3 | Todas las fórmulas
 ## Fórmulas 1 | Mercado y elasticidades | 3
@@ -175,37 +227,35 @@ Practícalos en la pizarra, sin ayuda y con tiempo, y compara al terminar.
 ~ Antes de entregar: __E__jes, __C__urvas, __P__untos, __F__lechas. __ECPF__.
 
 ## Parejas 1 | Se parecen, pero no son lo mismo | 3
-| Esto | No es esto | Cómo se separan |
-| **Demanda** | Cantidad demandada | La demanda es toda la curva. La cantidad demandada, un solo punto |
-| **Bien inferior** | Bien Giffen | Los dos se compran menos al subir la renta. El Giffen, además, se compra más cuando sube su precio |
-| **Curva de indiferencia** | Recta de balance | La curva muestra los gustos. La recta, lo que se puede pagar |
-| **Coste fijo** | Coste hundido | El fijo puede evitarse cerrando a largo plazo. El hundido ya no se recupera |
-| **Rendimientos decrecientes** | Deseconomías de escala | Los rendimientos, a corto plazo y con un factor fijo. Las deseconomías, a largo y con todos variables |
-| **Beneficio contable** | Beneficio económico | El económico resta también los costes de oportunidad |
-| **Selección adversa** | Riesgo moral | La selección, antes de firmar. El riesgo moral, después |
+- **Demanda y cantidad demandada.** La demanda es **toda la curva**: cuánto comprarías a cada precio. La cantidad demandada es **un punto**. «A 3 € compro dos cafés a la semana» es un punto.
+- **Bien inferior y bien Giffen.** Los dos se compran menos cuando sube la **renta**. El Giffen, además, se compra más cuando sube **su precio**. La marca blanca suele ser inferior. Giffen sería un alimento básico para alguien muy pobre: si sube, ya no llega a la carne y come aún más de ese alimento.
+- **Curva de indiferencia y recta de balance.** La curva muestra tus **gustos**: cestas que te dan igual. La recta, lo que puedes **pagar**. Si te suben el sueldo se mueve la recta, no tus gustos.
+- **Coste fijo y coste hundido.** El fijo no cambia con la cantidad, pero a largo plazo puede **evitarse**: dejas el local y ya no pagas alquiler. El hundido **no vuelve** pase lo que pase, como la campaña de publicidad del mes pasado.
+- **Rendimientos decrecientes y deseconomías de escala.** En los primeros, **algo está fijo**: más cocineros en la misma cocina. En las segundas **crece todo**: una cadena de 300 restaurantes que ya no se coordina bien.
+- **Beneficio contable y económico.** El económico resta también lo que **dejas de ganar**. Tu bar gana 25.000 € y como empleado ganarías 28.000 €: contable, +25.000 €; económico, **−3.000 €**.
+- **Selección adversa y riesgo moral.** La primera ocurre **antes** de firmar: quien tiene mala salud es quien más busca un seguro médico. El segundo, **después**: ya asegurado contra robo, dejas la bici sin candado.
 
 ## Parejas 2 | Mercados que se confunden | 3
-| Esto | No es esto | Cómo se separan |
-| **Cierre** | Salida | El cierre es a corto plazo (P < CVMe). La salida, a largo (P < CMe) |
-| **Eficiencia técnica** | Eficiencia económica | La técnica no mira precios: no derrocha factores. La económica elige lo más barato |
-| **Cournot** | Bertrand | En Cournot eligen cantidad. En Bertrand, precio |
-| **Segundo grado** | Tercer grado | El segundo depende de cuánto compras. El tercero, del grupo al que perteneces |
-| **Diferenciación vertical** | Horizontal | En la vertical todos coinciden en cuál es mejor. En la horizontal depende del gusto |
-| **Barrera inocente** | Estratégica | La inocente surge sola. La estratégica se pone a propósito |
-| **Oligopolio** | Competencia monopolística | En el oligopolio son pocas y se vigilan. En la monopolística son muchas y no están pendientes unas de otras |
+- **Cierre y salida.** El cierre es a **corto** plazo: bajas la persiana y sigues pagando el alquiler (P < CVMe). La salida es a **largo**: dejas el local y el negocio (P < CMe). Un hotel de playa **cierra** en invierno, pero no **sale**.
+- **Eficiencia técnica y económica.** La técnica no mira precios: solo pide **no derrochar** factores. La económica elige lo **más barato**. Segar a mano y segar con tractor pueden ser técnicamente eficientes. Cuál es la económica depende del salario y de lo que cueste el tractor.
+- **Cournot y Bertrand.** En Cournot, cada empresa elige **cuánto** produce: dos cementeras que fijan toneladas. En Bertrand, elige **qué precio** pone: dos gasolineras una frente a otra.
+- **Segundo y tercer grado.** El segundo depende de **cuánto compras**: el pack de seis sale más barato por unidad. El tercero, del **grupo** al que perteneces: descuento de estudiante.
+- **Diferenciación vertical y horizontal.** Vertical: todos coinciden en cuál es **mejor**. A igual precio, todos querrían el móvil con más batería. Horizontal: depende del **gusto**. Helado de fresa o de limón.
+- **Barrera inocente y estratégica.** La inocente **surge sola**: montar una red de trenes es carísimo. La estratégica se pone **a propósito**: bajar precios para asustar a quien iba a entrar.
+- **Oligopolio y competencia monopolística.** En el oligopolio son **pocas** y se vigilan. En la monopolística son **muchas** y no están pendientes unas de otras. Si una compañía de móvil baja precios, las demás responden. Si lo hace una cafetería entre doscientas, casi nadie se entera.
 
 ## Falsos | Frases que suenan bien y son falsas | 3
-| Frase | Por qué es falsa |
-| «Si sube el precio, baja la demanda» | Baja la **cantidad demandada** |
-| «Un precio máximo siempre crea escasez» | Solo si está **por debajo** del equilibrio |
-| «Todo bien inferior es Giffen» | Hace falta que el efecto renta **supere** al sustitución |
-| «Una empresa con pérdidas debe cerrar» | A corto plazo produce si cubre el **CVMe** |
-| «Más ventas, más beneficio» | Solo mientras **IMg > CMg** |
-| «Un monopolio siempre gana» | Puede tener pérdidas |
-| «En competencia perfecta no se gana nada» | El beneficio **económico** es cero; el contable, no |
-| «Las empresas grandes producen más barato» | Hay **deseconomías** de escala |
-| «El monopolista fija el precio que quiere» | Le limita la **demanda** |
-| «El impuesto lo paga quien lo ingresa en Hacienda» | Lo paga más el lado **menos elástico** |
+Un test suele esconder estas frases dentro de un caso. Aprende **qué palabra** las estropea.
+- __«Si sube el precio, baja la demanda.»__ Baja la **cantidad demandada**. La curva no se mueve: vas a otro punto de la misma.
+- __«Un precio máximo siempre crea escasez.»__ Solo si está **por debajo** del equilibrio. Con equilibrio en 12 €, un máximo de 15 € no hace nada.
+- __«Todo bien inferior es Giffen.»__ Hace falta que el efecto renta **supere** al efecto sustitución. Si sube el arroz de marca blanca, casi todo el mundo compra menos: inferior, pero no Giffen.
+- __«Una empresa con pérdidas debe cerrar.»__ A corto plazo produce si cubre el **CVMe**. Un cine con media sala paga la luz y al personal, y le sobra algo para el alquiler.
+- __«Más ventas, más beneficio.»__ Solo mientras **IMg > CMg**. Si la última unidad ingresa 10 € y cuesta 14 €, venderla te quita 4 €.
+- __«Un monopolio siempre gana.»__ Puede tener **pérdidas**. Si ingresa 432 € y sus costes suman 544 €, pierde 112 € aunque sea el único.
+- __«En competencia perfecta no se gana nada.»__ A largo plazo, el beneficio **económico** es cero. El contable, no: quien lleva la empresa gana lo mismo que ganaría en su mejor alternativa.
+- __«Las empresas grandes producen más barato.»__ Hasta cierto tamaño. Después hay **deseconomías**: más jefes, más reuniones y más errores por unidad.
+- __«El monopolista pone el precio que quiere.»__ Le limita la **demanda**. Con P = 60 − 2Q, a 36 € vende 12 y a 40 € solo 10.
+- __«El impuesto lo paga quien lo ingresa en Hacienda.»__ Lo soporta más el lado **menos elástico**. En el mercado de las pistas, el vendedor ingresa los 3 €, pero 2 salen del comprador (paga 14 € en vez de 12 €).
 
 # 5 | Plan
 ## Plan | De cero al examen | 3
@@ -216,6 +266,6 @@ Practícalos en la pizarra, sin ayuda y con tiempo, y compara al terminar.
 | 4. Mezclar | Global y casos | Reconoces el método en 10 segundos |
 | 5. Simular | Exámenes de una hora, con reloj | Dos seguidos por encima de 8 |
 | 6. La víspera | Esquemas, fórmulas y diez gráficos | |
-+ Orden recomendado: 11, 12, 13, 14. El 14 usa los costes del 13; el 12 usa la demanda del 11.
++ Orden recomendado: manuales 1, 2, 3 y 4. El 4 usa los costes del 3, y el 2 usa la demanda del 1.
 ! Leer un ejercicio resuelto no es saber hacerlo. Tapa la solución y repítelo entero.
 `;

@@ -224,6 +224,7 @@ Si no se cumplen los requisitos, puede haber un **portavoz interno**, pero sin e
 
 ## 3.6 | Plataformas digitales | 1
 La Directiva europea de 2024 refuerza la representación en empresas como las de reparto. Los representantes deben tener **canales privados** para comunicarse con la plantilla, **información sobre los algoritmos** y derecho a pedir **revisión humana**. El plazo para incorporarla terminó el **2 de diciembre de 2026**. En la última información que he encontrado, de otoño de 2026, España aún no había aprobado la ley.
+> Samir reparte comida con una aplicación. No conoce a ningún compañero y nunca ha visto a un jefe. Un martes, el programa le bloquea la cuenta «por bajo rendimiento». Con la directiva tendría tres apoyos. Un **canal privado** para hablar con otros repartidores y con sus representantes sin que la empresa lea los mensajes. **Información** sobre cómo decide el programa: quizá penaliza los días de baja. Y **revisión humana**: que una persona estudie su bloqueo y le conteste.
 ? Una aplicación de reparto desconecta a un repartidor de forma automática. ¿Qué puede pedir, según la directiva europea de trabajo en plataformas? :: Que una persona revise la decisión. Los representantes tienen además derecho a información sobre los algoritmos.
 
 # 4 | El conflicto colectivo

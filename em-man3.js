@@ -131,11 +131,12 @@ El proceso tiene tres pasos que se repiten: **dividir** el trabajo, **jerarquiza
 
 ## 3.1 | Organigramas | 1
 = Organigrama: dibujo de la **estructura formal** de la empresa: quién depende de quién. Debe estar **actualizado** y entenderse bien.
-Se clasifican de cuatro maneras:
-- **Por la forma.** __Vertical:__ de arriba abajo. __Horizontal:__ de izquierda a derecha. __Concéntrico:__ del **centro** hacia fuera.
-- **Por la extensión.** __General:__ **toda** la empresa. __Departamental:__ solo un departamento.
-- **Por la finalidad.** __Informativo:__ **visión rápida**, solo grandes áreas. __Analítico:__ todo, con **detalle**.
-- **Por el contenido.** __Personal:__ **nombres** y puestos. __Estructural:__ grandes **unidades** y sus relaciones. __Funcional:__ las **tareas** de cada departamento.
+Se clasifican de cuatro maneras. Cada una contesta a una pregunta distinta, con un hotel de ejemplo:
+- **Por la forma: ¿cómo se dibuja?** __Vertical:__ la directora arriba y los equipos **debajo**. Es el más usado. __Horizontal:__ la directora a la **izquierda** y los equipos a la derecha. __Concéntrico:__ la directora en el **centro** y los equipos en círculos alrededor.
+- **Por la extensión: ¿cuánto abarca?** __General:__ **todo** el hotel. __Departamental:__ solo la **cocina**.
+- **Por la finalidad: ¿para qué es?** __Informativo:__ da una **visión rápida**, solo con las grandes áreas. Es el que se cuelga en la web. __Analítico:__ lleva todo el **detalle**. Lo usa recursos humanos.
+- **Por el contenido: ¿qué pone en cada casilla?** __Personal:__ **nombres** y puestos: «Olga Ruiz, jefa de sala». __Estructural:__ solo las **unidades** y quién depende de quién: «Restaurante». __Funcional:__ las **tareas**: «Restaurante: atender mesas, controlar la bodega».
+> Un mismo dibujo recibe varios nombres a la vez. El de la cocina del hotel, dibujado de arriba abajo y con los nombres de cada cocinero, es vertical, departamental y personal.
 ! El organigrama no muestra la organización **informal**: con quién toma café cada uno.
 ? Un organigrama con el nombre de cada trabajador, ¿de qué tipo es según el contenido? :: Personal.
 
@@ -183,8 +184,8 @@ El poder **formal** lo da el **cargo**. El **informal** lo da la **persona**. En
 - __De experto:__ por lo que **sabe**. Todos consultan a la cirujana con más experiencia.
 - __Referente:__ por la **admiración** que despierta. Un enfermero al que los nuevos quieren parecerse.
 - __Relacional:__ por sus **contactos**. Conoce a quien decide en la consejería.
-- __Emocional:__ por las **emociones** que provoca, buenas o malas.
-- __De atracción:__ por su **atractivo** físico.
+- __Emocional:__ por las **emociones** que provoca, buenas o malas. Un celador que calma a todo el mundo en un turno difícil, o un compañero de quien todos temen los enfados.
+- __De atracción:__ por su **atractivo** físico. Se le escucha más solo por su presencia.
 El poder se puede usar mal: ocultar información, extender rumores o intercambiar favores.
 ! **Experto** no es lo mismo que **referente**. Al experto le haces caso porque **sabe**. Al referente, porque quieres ser **como él**.
 ? Un jefe amenaza con quitar los turnos buenos. ¿Qué poder usa? :: Coercitivo o de sanción, que es formal.
@@ -207,7 +208,15 @@ Cada enfoque responde a lo que le faltaba al anterior. Míralo como la historia 
 7. **Teoría Z (Ouchi, 1981).** Estilo japonés: **confianza** a largo plazo y participación.
 8. **Gestión por competencias (McClelland, 1973).** Mira lo que la persona **sabe hacer** y demuestra, no solo su título.
 9. **Excelencia (Peters y Waterman, 1982).** Estudian 62 empresas líderes. La clave es **innovar** sin parar y estar cerca del cliente.
-10. **Talento (Jericó, 2001).** Suma de **capacidades**, compromiso y acción.
+10. **Talento (Jericó, 2001).** Suma de **capacidades**, compromiso y acción. Quien sabe hacer galletas estupendas, pero no tiene ganas o no lo pone en práctica, no aporta talento.
+### La misma avería, vista por cada enfoque
+La máquina de envasar rompe muchas galletas. Fíjate en qué mira cada uno:
+- __Taylor__ cronometra el trabajo y busca el **movimiento** que no las rompe.
+- __Fayol__ revisa si alguien **planificó** y controla esa sección, y si hay un solo jefe.
+- __Mayo__ pregunta cómo está el **ambiente** del turno.
+- __Deming__ busca la **causa** del fallo en el proceso, no un culpable.
+- __Drucker__ **pacta** una meta con el equipo y le deja elegir cómo lograrla.
+- __Ouchi__ reúne a la plantilla y **deciden juntos**.
 ~ **T**odo **F**ue **M**ejor **C**uando **D**ieron **M**otivos: Taylor, Fayol, Mayo, Calidad, Drucker, Motivación. Después: Z, Competencias, Excelencia, Talento.
 ? ¿Quién descubrió la importancia de lo informal en la fábrica? :: Elton Mayo.
 ? «Lo importante es el resultado pactado, no la tarea.» ¿Qué enfoque es? :: Dirección por objetivos, de Drucker.
@@ -298,14 +307,14 @@ Una empresa de ascensores:
 Una inmobiliaria evalúa a sus agentes.
 **Mirando al pasado.** Se basa en hechos:
 - __Puntuación de factores:__ pone **nota** a varios aspectos. Trato, 8; puntualidad, 6.
-- __Registro de actuaciones críticas:__ apunta lo más **destacado**, bueno o malo.
-- __Análisis comparado:__ compara con un **estándar**. Diez visitas por semana.
-- __Evaluación comparativa:__ compara con los **compañeros**.
+- __Registro de actuaciones críticas:__ apunta lo más **destacado**, bueno o malo. «El 3 de mayo salvó una venta perdida. El 12 olvidó una cita.»
+- __Análisis comparado:__ compara con un **estándar**. Se esperan diez visitas por semana y hace ocho.
+- __Evaluación comparativa:__ compara con los **compañeros**. Es la tercera de cinco en ventas.
 **Mirando al futuro.** Busca el potencial:
-- __Autoevaluación:__ se valora **a sí mismo**.
-- __Dirección por objetivos:__ participa en fijar sus **metas**.
-- __Evaluación psicológica:__ **entrevistas** en profundidad y pruebas.
-- __Centros de evaluación:__ **simulaciones** y problemas.
+- __Autoevaluación:__ se valora **a sí mismo**. «Cierro bien las ventas, pero me cuesta captar pisos.»
+- __Dirección por objetivos:__ participa en fijar sus **metas**. Acuerda con su jefa captar cinco pisos al mes.
+- __Evaluación psicológica:__ **entrevistas** en profundidad y pruebas, para ver si podría dirigir la oficina.
+- __Centros de evaluación:__ **simulaciones** y problemas. Atiende a un cliente enfadado que en realidad es un evaluador.
 **Retribución.** Dos partes: **salario base** (y prestaciones) e **incentivos** variables. Los incentivos habituales son por unidad producida, comisiones y bonus, participación en beneficios y premios **no monetarios**, como un horario flexible.
 ! «Análisis comparado» es contra un estándar. «Evaluación comparativa» es contra personas.
 ? ¿Un horario flexible puede ser un incentivo? :: Sí, es una recompensa no monetaria.

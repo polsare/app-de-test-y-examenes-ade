@@ -10,6 +10,7 @@ El consumidor reparte su renta entre bienes para estar lo mejor posible. El prob
 1. **No ahorra:** gasta toda su renta.
 2. Elige solo entre **dos bienes**. Así cabe en un gráfico.
 3. Es **precio aceptante:** no puede cambiar los precios; los fija el mercado.
+> Aitana tiene 80 € al mes para ocio. __Quiere:__ le gustan la bolera y los refrescos, y prefiere combinar a tener mucho de uno solo. __Puede:__ la partida cuesta 4 € y el refresco 2 €, así que llega a 20 partidas, a 40 refrescos o a mezclas intermedias. __Elige:__ 10 partidas y 20 refrescos, la mezcla que más le gusta de las que puede pagar. Más adelante verás de dónde sale ese resultado.
 ~ Quiero (curva), puedo (recta), elijo (tangencia).
 ? ¿Qué significa que un consumidor sea precio aceptante? :: Que toma los precios como dados: decide si compra y cuánto, pero no influye en el precio.
 
@@ -185,6 +186,11 @@ Conviene más una ayuda **dirigida** a rentas bajas, junto con control de aforo 
 $$ "1. Tangencia: " RMS=[UMg_x/UMg_y]=[p_x/p_y] ;; "2. Está en la recta: " p_x·x+p_y·y=m
 - La primera dice que la valoración **subjetiva** (RMS) coincide con la **objetiva** del mercado (precios).
 - La primera es necesaria, pero **no suficiente**: hay muchos puntos de tangencia posibles, uno por cada renta. La segunda elige el que agota el dinero.
+### Qué significa, con números
+Partida de bolera (x) a 4 €, refresco (y) a 2 €, 80 € para gastar y $U=xy$. En la tienda, una partida vale **2 refrescos**.
+> __Cesta (5, 30).__ Cuesta 20 + 60 = 80 €: se puede pagar. Su utilidad es 150. Aquí daría hasta 30/5 = 6 refrescos por otra partida, y la tienda solo le pide 2. Le conviene **comprar más bolera**.
+> __Cesta (15, 10).__ También cuesta 80 € y su utilidad es 150. Ahora solo daría 10/15 = 0,67 refrescos por otra partida, y le piden 2. Le conviene **comprar menos bolera**.
+> __Cesta (10, 20).__ Cuesta 80 € y da 200. Daría 20/10 = 2 refrescos por partida, justo lo que le piden. Cambiar ya no mejora nada: es la **óptima**.
 + En el gráfico tienen que verse: los ejes con los dos bienes, la recta con sus cortes, una curva de indiferencia que la **toque sin cortarla** y la cesta óptima con sus dos coordenadas.
 ? ¿Por qué no es óptima una cesta donde la curva de indiferencia corta la recta de balance? :: Porque moviéndose por la recta se llega a una curva más alta con el mismo gasto.
 ? ¿Cuáles son las dos condiciones del equilibrio del consumidor? :: RMS igual al cociente de precios y gastar toda la renta.
@@ -249,6 +255,9 @@ Cuando cambia un precio pasan **dos cosas a la vez**, y el efecto total es su su
 = Efecto sustitución: parte del cambio que se debe a que el bien se ha abaratado o encarecido **respecto a los demás**. Siempre va en sentido contrario al precio.
 = Efecto renta: parte del cambio que se debe a que varía el **poder adquisitivo** (renta real), aunque el dinero sea el mismo.
 = Renta monetaria: el dinero que tienes. La renta real es lo que puedes comprar con él.
+> Diego colecciona coches en miniatura. Bajan de precio y pasa de comprar 5 a comprar 10. ¿Por qué 5 más? Hay dos motivos.
+> __Sustitución.__ Los coches salen ahora más a cuenta que los cromos. Aunque le quitaran el dinero que se ha ahorrado, compraría 8. Son **+3**.
+> __Renta.__ Además, con la misma paga le sobra dinero: es como si fuera un poco más rico. Con ese dinero compra otros **+2**.
 = Criterio de Hicks: para aislar el efecto sustitución, se quita (o se da) renta de forma imaginaria hasta que el consumidor alcance su **utilidad inicial** con los precios **nuevos**.
 @ b-hicks
 ### Cómo se dibuja

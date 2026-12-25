@@ -156,6 +156,14 @@ En cada nudo se escriben dos números:
 **Last: de derecha a izquierda, restando.** El último nudo copia su early. Si salen varias flechas, te quedas con el **menor**.
 > Nudo 2: por C, 16 − 6 = 10; por f1, 14 − 0 = 14. Last = **10**.
 $$ E_{j} = "máx" (E_{i} + d_{ij}) ;; L_{i} = "mín" (L_{j} − d_{ij})
+Los seis nudos del mercadillo, con su cuenta:
+- __Nudo 1, empezar.__ Early **0**. Last: el menor de 10 − 10 = 0 (por A) y 14 − 4 = 10 (por B), o sea **0**.
+- __Nudo 2, permiso conseguido.__ Early: 0 + 10 = **10**. Last **10**, calculado arriba.
+- __Nudo 3, permiso y puestos listos.__ Early **10**. Last: 19 − 5 = **14**.
+- __Nudo 4, cartel diseñado.__ Early: 10 + 6 = **16**. Last: 19 − 3 = **16**.
+- __Nudo 5, carteles repartidos y puestos montados.__ Early **19**. Last: 20 − 1 = **19**.
+- __Nudo 6, mercadillo inaugurado.__ Early: 19 + 1 = **20**. Last: copia el early, **20**.
+Mira el nudo 3: el permiso y los puestos están listos el día 10, pero se puede empezar a montar hasta el día 14 sin retrasar la inauguración. Por eso ese nudo tiene **margen** y los demás no.
 El proyecto dura lo que dice el último nudo: **20 días**.
 ~ **I**da: **s**umo y me quedo el **mayor**. **V**uelta: **r**esto y me quedo el **menor**.
 ? En un nudo entran flechas que dan 12 y 17. ¿Cuál es el early? :: 17: hay que esperar a la que tarda más.

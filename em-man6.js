@@ -17,8 +17,9 @@ El dinero da la vuelta: se consigue, se compra, se fabrica, se vende y se cobra.
 - **Estática:** cómo está la empresa en un **momento**. El resumen a 31 de diciembre.
 - **Dinámica:** cómo **cambia**. Cada compra, cobro o pago.
 **Dos públicos:**
-- **Contabilidad analítica:** para **dentro**, para quien dirige. ¿Cuánto cuesta cada taza?
-- **Contabilidad financiera:** para **fuera**. Socias, banco, Hacienda, sindicatos.
+- **Contabilidad analítica:** para **dentro**, para quien dirige. ¿Cuánto cuesta cada taza? Es **voluntaria** y cada empresa la organiza a su manera.
+- **Contabilidad financiera:** para **fuera**. Socias, banco, Hacienda, sindicatos. Es **obligatoria** y sigue unas normas comunes, para que cualquiera pueda entenderla y comparar.
+> Un taller de cerámica ganó 9.000 € el año pasado. La **financiera** se lo dice al banco. La **analítica** le dice a la dueña que las tazas ganaron 14.000 € y los jarrones perdieron 5.000 €. Con ese dato decide si sigue haciendo jarrones.
 ? ¿Qué contabilidad mira el banco antes de prestar? :: La financiera.
 
 ## 1.1.1 | El Plan General de Contabilidad | 2
@@ -41,6 +42,7 @@ Los documentos que Barro prepara cada año:
 3. **Estado de cambios en el patrimonio neto (ECPN):** cómo ha variado lo que es de las **socias**.
 4. **Estado de flujos de efectivo (EFE):** de dónde ha venido y adónde ha ido el **dinero** de caja.
 5. **Memoria:** **explica** con palabras lo que las otras no cuentan.
+> Barro vende una vajilla de 1.000 € en diciembre y la cobra en febrero. En la **cuenta de pérdidas y ganancias** de este año hay 1.000 € de ingreso. En el **balance** a 31 de diciembre, el cliente le debe 1.000 €. En el **EFE** de este año no aparece nada, porque aún no ha entrado dinero. Si las socias ponen 5.000 € más de capital, lo recoge el **ECPN**. La **memoria** explica por qué lo hicieron.
 Por regla general, las pymes **no** tienen que hacer el ECPN ni el EFE.
 ! Tener beneficio no es tener dinero. Pérdidas y ganancias cuenta **ventas**; el EFE, **cobros**.
 ? ¿Qué cuentas anuales son obligatorias para una pyme? :: Balance, pérdidas y ganancias y memoria, por regla general.
@@ -342,8 +344,9 @@ Barro estudia un horno pequeño de 10.000 €. Dará 7.000 € de cobros y 3.000
 > 2.000 / 4.000 × 12 = 6 meses. Payback: **2 años y 6 meses**.
 Se elige el que **antes** se recupera. Tiene **dos defectos**: ignora que el dinero pierde valor y **no mira** lo que pasa después.
 **Los otros dos** (con el horno de 10.000 €):
-- __Flujo total por euro invertido:__ (4.000 + 4.000 + 5.000) / 10.000 = **1,3**. Cada euro devuelve 1,30 €.
-- __Flujo medio anual por euro:__ lo anterior entre 3 años = **0,43**.
+- __Flujo total por euro invertido:__ (4.000 + 4.000 + 5.000) / 10.000 = **1,3**. Cada euro invertido devuelve 1,30 € en total: lo recuperas y ganas 30 céntimos. Si saliera **menos de 1**, perderías dinero.
+- __Flujo medio anual por euro:__ lo anterior entre 3 años = **0,43**. Cada euro devuelve 43 céntimos **al año**, de media. Sirve para comparar proyectos que duran distinto.
+En los dos se elige el proyecto con el número **más alto**. Tienen el mismo defecto que el payback: suman un euro de hoy con uno de dentro de tres años como si valieran igual.
 ! El payback mide **rapidez**, no ganancia. Un proyecto puede recuperarse antes y ganar menos.
 ? ¿Qué dos críticas tiene el payback? :: No considera la pérdida de valor del dinero en el tiempo ni los flujos posteriores a la recuperación.
 

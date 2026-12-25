@@ -79,50 +79,105 @@ Un reparto posible del tiempo:
 ? Sacas un 9 en el test y un 3,5 en el caso. ¿Superas la prueba? :: No. Hace falta un 4 como mínimo en cada parte.
 
 ## Errores | Los que más puntos cuestan | 3
-1. Poner algo de **fuera** como fortaleza o debilidad.
-2. Confundir PESTEL (todos) con Porter (tu sector).
-3. Escribir la **decisión** en el DAFO en lugar del hecho.
-4. Llamar **sustitutivo** a otra marca del mismo producto.
-5. Calcular la variación dividiendo entre el dato **nuevo**.
-6. En PERT, coger la menor al ir hacia delante. Es la **mayor**.
-7. No **partir** la deuda entre corto y largo plazo.
-8. Restar la amortización en los **flujos de caja**.
-9. Usar el beneficio **neto** en la rentabilidad económica.
-10. Olvidar el **valor residual** o la fianza en el último año.
+Diez fallos con su ejemplo. Tapa lo que va después de «Bien» y corrígelo tú.
+1. __Poner algo de fuera como fortaleza.__ Mal: «fortaleza: cada vez vienen más turistas». Eso pasa **fuera** del hotel. Bien: es una **oportunidad**. Fortaleza sería «estamos en primera línea de playa».
+2. __Confundir PESTEL con Porter.__ Sube la luz: afecta a **todas** las empresas, es PESTEL. Abren otra panadería en tu calle: afecta a **tu sector**, es Porter.
+3. __Escribir la decisión en el DAFO.__ Mal: «debilidad: abrir una tienda en internet». Bien: «no vendemos por internet». El DAFO recoge **hechos**. Lo que harás va en el CAME.
+4. __Llamar sustitutivo a otra marca.__ Para un café, otra marca de café es un **competidor**. El sustitutivo es el té: cubre la misma necesidad con **otro producto**.
+5. __Dividir la variación entre el dato nuevo.__ Pasas de 200 a 250 pedidos. Mal: 50 / 250 = 20 %. Bien: 50 / **200** = 25 %.
+6. __Coger la menor en el PERT al ir hacia delante.__ A un nudo llegan dos tareas: una acaba el día 8 y otra el 12. Hasta el 12 no puedes seguir, así que el early es **12**, el mayor. Hacia atrás, al revés: el menor.
+7. __No partir la deuda.__ Un préstamo de 30.000 € que se devuelve en tres años a partes iguales no va entero a largo plazo: **10.000 €** son pasivo corriente y 20.000 €, no corriente.
+8. __Restar la amortización en los flujos de caja.__ Cobras 20.000 €, pagas 12.000 € y amortizas 3.000 €. El flujo es **8.000 €**: la amortización no sale del banco.
+9. __Usar el beneficio neto en la rentabilidad económica.__ Con BAII de 12.000 €, beneficio neto de 7.000 € y activo de 100.000 €, la económica es **12 %**, no 7 %.
+10. __Olvidar el valor residual o la fianza en el último año.__ Si al terminar vendes la máquina por 2.000 €, el último flujo lleva **2.000 € más**.
 
 # 2 | Qué hago si me piden…
 ## Pistas 1 | Del enunciado al método: teoría | 3
-| Si te piden… | Haz | Manual |
-| Elegir forma jurídica | Socios, riesgo, dinero, impuestos | 21 |
-| Describir el negocio | Canvas: los nueve bloques | 21 |
-| Clasificar situaciones del entorno | General o específico; factor o fuerza; oportunidad o amenaza | 22 |
-| Decir si el sector es atractivo | Cinco fuerzas: alta, media o baja, y conclusión | 22 |
-| Nivel de responsabilidad social | Carroll: ¿ganar, ley, correcto o regalo? | 22 |
-| Misión, visión y valores | Hoy, mañana, cómo | 23 |
-| Corregir un DAFO | ¿Dentro o fuera? ¿Ayuda o perjudica? | 23 |
-| Pasar del DAFO a la acción | CAME: corregir, afrontar, mantener, explotar | 23 |
-| Proponer una estructura | Lineal si es pequeña; funcional si crece; di un inconveniente | 23 |
-| Tipo de proceso | ¿Cuántas iguales seguidas? | 24 |
-| Stock o JIT | Mira cada proveedor por separado | 24 |
-| Crecer | Ansoff: ¿producto nuevo?, ¿mercado nuevo? | 25 |
-| Público objetivo | Tres criterios; usuario y comprador | 25 |
-| Mezcla de promoción | Etapa de compra: antes, durante, después | 25 |
+Cada pista dice qué hacer y termina con una respuesta corta de muestra. En el examen, desarróllala con los datos de tu caso.
+### Elegir forma jurídica (Manual 1)
+Repasa cuatro cosas en este orden: cuántos **socios** hay, cuánto **riesgo** aceptan, cuánto **dinero** tienen e **impuestos**.
+> «Son tres amigas, van a pedir un préstamo y no quieren arriesgar sus casas. Propongo una **SL**: limita la responsabilidad a lo aportado y el capital mínimo es bajo. Aviso: el banco puede pedirles un aval personal.»
+### Describir el negocio (Manual 1)
+Usa el **canvas** y pasa por sus nueve bloques. Empieza por el cliente y por lo que le ofreces: el resto sale de ahí.
+> «Escuela de surf. Clientes: familias en vacaciones. Propuesta de valor: aprender en una semana con grupos de cuatro. Ingresos: cursos y alquiler de tablas. Costes: monitores y seguro.»
+### Clasificar una situación del entorno (Manual 2)
+Haz tres preguntas: ¿afecta a todas las empresas o a mi sector? ¿Qué **factor** o qué **fuerza** es? ¿Me ayuda o me perjudica?
+> «Suben los tipos de interés. Afecta a todas: entorno **general**, factor **económico**. A una constructora le perjudica, porque sus clientes compran con hipoteca: **amenaza**.»
+### Decir si un sector es atractivo (Manual 2)
+Valora las **cinco fuerzas** de Porter con alta, media o baja, y di siempre por qué. Cuanto más fuertes son, menos se gana.
+> «Bares de una calle turística: rivalidad alta (hay veinte), entrada fácil, clientes que cambian sin coste. Con tres fuerzas altas, el sector es **poco atractivo** salvo que el bar se diferencie.»
+### Nivel de responsabilidad social (Manual 2)
+Mira qué mueve la acción según Carroll: **ganar** dinero (económica), cumplir la **ley** (legal), hacer lo **correcto** sin que obligue la ley (ética) o un **regalo** a la sociedad (filantrópica).
+> «La empresa paga a sus proveedores pequeños antes de lo que marca la ley: **ética**. Además dona material a un colegio: **filantrópica**.»
+### Misión, visión y valores (Manual 3)
+La misión es a qué te dedicas **hoy**. La visión, dónde quieres estar **mañana**. Los valores, **cómo** te comportas.
+> «Misión: alquilar bicis a quien visita la ciudad. Visión: ser en cinco años la forma normal de moverse por el centro. Valor: seguridad, ninguna bici sale sin revisar.»
+### Corregir un DAFO (Manual 3)
+Pregunta dos cosas de cada frase: ¿está **dentro** o **fuera** de la empresa? ¿**Ayuda** o **perjudica**?
+> «"Un competidor ha cerrado" estaba en fortalezas. Es de fuera y ayuda: va a **oportunidades**.»
+### Pasar del DAFO a la acción (Manual 3)
+Es el **CAME**: corregir debilidades, afrontar amenazas, mantener fortalezas y explotar oportunidades.
+> «Debilidad: solo una persona sabe usar el horno. **Corregir**: formar a otra este trimestre.»
+### Proponer una estructura (Manual 3)
+Si es pequeña, **lineal**. Si crece y necesita especialistas, **funcional**. Nombra siempre un inconveniente.
+> «Son seis personas y manda la dueña: estructura **lineal**, rápida y clara. Inconveniente: todo depende de ella.»
+### Tipo de proceso productivo (Manual 4)
+Pregunta cuántas unidades **iguales** se hacen **seguidas**.
+> «Muebles a medida, uno distinto cada vez: por lotes, **job-shop**. Camisetas en tres colores, parando la línea para cambiar de color: **flow-shop**. Cemento día y noche: **continua**.»
+### Tener stock o trabajar con JIT (Manual 4)
+Mira **cada proveedor** por separado: ¿está cerca?, ¿cumple?, ¿hay otro que lo sustituya?
+> «La fruta viene de una cooperativa a 5 km cada mañana: **JIT**. Los envases los hace un único fabricante en otro país: mejor un **stock de seguridad**.»
+### Crecer (Manual 5)
+Es la matriz de **Ansoff**. Dos preguntas: ¿el **producto** es nuevo? ¿El **mercado** es nuevo?
+> «Una heladería abre en otra ciudad con los mismos helados: producto actual y mercado nuevo, **desarrollo del mercado**.»
+### Público objetivo (Manual 5)
+Descríbelo con **tres criterios** y distingue a quien **usa** de quien **compra**.
+> «Mochilas escolares. Usan: niños de 6 a 10 años. Compran: familias urbanas, de renta media, que buscan que dure más de un curso.»
+### Elegir la promoción (Manual 5)
+Piensa en qué **etapa** está el cliente: antes de comprar, en el momento o después.
+> «Nadie conoce la marca: **publicidad** en redes. Duda en la tienda: **muestra** gratis. Ya compró: correo con un descuento para que vuelva.»
 
 ## Pistas 2 | Del enunciado al método: cálculos | 3
-| Si te piden… | Haz | Manual |
-| Mejor ubicación | Peso × nota, suma, la mayor | 21 |
-| Productividad y su cambio | Producción / horas; después (nueva − vieja) / vieja | 24 |
-| Cuántas vender para no perder | CF / (P − CVme) | 24 |
-| Beneficio con Q unidades | (P − CVme) × Q − CF | 24 |
-| Duración de un proyecto | PERT: early del último nudo | 24 |
-| ¿Afecta un retraso? | Compáralo con la holgura | 24 |
-| Cantidad de pedido | Raíz de 2Dk/g | 24 |
-| Cuándo pedir | Consumo diario × plazo + seguridad | 24 |
-| ¿Puede pagar a corto? | AC − PC y AC / PC | 26 |
-| ¿Está muy endeudada? | Pasivo / total | 26 |
-| ¿Es rentable? | BAII / activo; BN / neto | 26 |
-| ¿Por qué ha subido la rentabilidad? | DuPont: margen, rotación, apalancamiento | 26 |
-| ¿Invierto? | Flujos, VAN, TIR frente a k | 26 |
+Cada pista lleva una cuenta pequeña. Tápala, hazla y comprueba.
+### Mejor ubicación (Manual 1)
+Multiplica el **peso** de cada factor por la **nota** de cada local, suma y elige el que saque **más**.
+> Pesos: clientes 0,6 y alquiler 0,4. Local A (notas 8 y 5): 4,8 + 2 = 6,8. Local B (6 y 9): 3,6 + 3,6 = **7,2**. Se elige B.
+### Productividad y su cambio (Manual 4)
+Divide lo producido entre las horas. Para el cambio: (nueva − vieja) / **vieja**.
+> 600 panes en 40 horas son 15 por hora. Con 720 panes en 45 horas, 16. Sube (16 − 15) / 15 = **6,7 %**.
+### Cuántas vender para no perder (Manual 4)
+Es el **umbral**: costes fijos entre lo que deja cada unidad, $CF/(P−CV_{me})$.
+> Fijos 9.000 €, precio 50 €, variable 20 €. Cada venta deja 30 €: 9.000 / 30 = **300 unidades**.
+### Beneficio con Q unidades (Manual 4)
+Lo que deja cada unidad por las que vendes, menos los fijos: $(P−CV_{me})·Q−CF$.
+> Con los datos anteriores y 400 unidades: 30 × 400 − 9.000 = **3.000 €**. Son las 100 que pasan del umbral, a 30 € cada una.
+### Duración de un proyecto (Manual 4)
+Haz el PERT hacia delante. La duración es el **early del último nudo**.
+> Dos caminos: uno tarda 14 días y otro 20. El proyecto dura **20**, porque hay que terminar los dos.
+### ¿Afecta un retraso? (Manual 4)
+Compáralo con la **holgura**: last final − early inicial − duración.
+> Last final 14, early inicial 0, duración 10: holgura **4**. Un retraso de 3 días no se nota. Uno de 6 alarga el proyecto **2**.
+### Cantidad de pedido (Manual 4)
+Es la fórmula de Wilson: $√(2·D·k/g)$. D es la demanda del año, k lo que cuesta **hacer** un pedido y g lo que cuesta **guardar** una unidad un año.
+> D = 1.000, k = 20 € y g = 4 €: raíz de 10.000 = **100 unidades**. Son 1.000 / 100 = 10 pedidos al año.
+### Cuándo pedir (Manual 4)
+Lo que gastas mientras **llega** el pedido, más el stock de seguridad.
+> Gastas 20 al día, tarda 5 días y guardas 30 por si acaso: 20 × 5 + 30 = **130**. Cuando queden 130, pides.
+### ¿Puede pagar a corto plazo? (Manual 6)
+Resta y divide: fondo de maniobra **AC − PC** y liquidez **AC / PC**.
+> AC 30.000 € y PC 20.000 €: fondo de maniobra **10.000 €** y liquidez **1,5**. Puede pagar, y está entre 1 y 2.
+### ¿Está muy endeudada? (Manual 6)
+Divide el **pasivo** entre el total de neto y pasivo.
+> 60.000 / 100.000 = **0,6**. De cada 100 €, 60 son prestados. Está en el límite alto de lo recomendado (0,5 a 0,6).
+### ¿Es rentable? (Manual 6)
+Dos miradas. Económica: **BAII / activo**, lo que rinde el negocio. Financiera: **beneficio neto / patrimonio neto**, lo que rinde para los socios.
+> BAII 12.000 €, activo 100.000 €: **12 %**. Beneficio neto 6.000 €, patrimonio neto 40.000 €: **15 %**.
+### ¿Por qué ha subido la rentabilidad? (Manual 6)
+Descomponla con **DuPont**: margen × rotación × apalancamiento, y mira cuál ha cambiado.
+> Con esos datos y ventas de 120.000 €: margen 5 %, rotación 1,2 y apalancamiento 2,5. 5 × 1,2 × 2,5 = **15 %**. Si el año pasado el margen era 4 %, la subida viene de ganar **más en cada venta**.
+### ¿Invierto? (Manual 6)
+Escribe los **flujos**, calcula el **VAN** y compara la **TIR** con k. Se invierte si el VAN es positivo.
+> Inviertes 10.000 € y recibes 4.000, 4.000 y 5.000 €, con k del 5 %. VAN = **1.756,83 €**. TIR = 13,8 %, mayor que 5 %. Se acepta.
 
 # 3 | Fórmulas y cifras
 ## Formulario | Qué te dan en el examen y qué no | 3
@@ -246,57 +301,56 @@ En la respuesta del caso no basta con el resultado. Escribe la **fórmula**, los
 
 # 4 | Lo que se confunde
 ## Parejas 1 | La empresa y la dirección | 3
-| Esto | No es esto | Cómo se separan |
-| **Inventar** | Innovar | La innovación llega al mercado |
-| **Shareholder** | Stakeholder | El primero es accionista. El segundo, cualquiera afectado |
-| **Entorno general** | Específico | El general afecta a todas las empresas. El específico, a tu sector |
-| **Sustitutivo** | Competidor | El sustitutivo cubre la necesidad de otra manera |
-| **Ética** | Filantrópica | La ética es cómo trabajas. La filantrópica, un regalo añadido |
-| **Misión** | Visión | La misión es hoy. La visión, mañana |
-| **Desarrollo** | Formación | La formación sirve para el puesto actual. El desarrollo, para el futuro |
-| **Funcional** | Staff | El jefe funcional manda. El staff aconseja |
-| **Higiénico** | Motivador | El higiénico evita el malestar. El motivador da ganas |
+- __Inventar e innovar.__ Inventar es tener la idea. Innovar es que **llegue al mercado** o se use. Un prototipo de bici plegable en un garaje es un invento. Cuando se vende, es una innovación.
+- __Shareholder y stakeholder.__ El primero es solo el **accionista**. El segundo, **cualquiera a quien afecte** la empresa: plantilla, vecinos, proveedores y también accionistas.
+- __Entorno general y específico.__ El general afecta a **todas** las empresas, como una subida del IVA. El específico, a **tu sector**, como un proveedor de harina que cierra.
+- __Sustitutivo y competidor.__ El competidor vende **lo mismo** que tú. El sustitutivo cubre la necesidad **de otra manera**. Para una línea de autobús, otra compañía de autobús es competidora. El tren es sustitutivo.
+- __Responsabilidad ética y filantrópica.__ La ética es **cómo trabajas**: no comprar a talleres que explotan a la gente. La filantrópica es un **regalo añadido**: pagar una pista deportiva al barrio.
+- __Misión y visión.__ La misión es lo que haces **hoy**: «reparamos móviles en una hora». La visión, lo que quieres ser **mañana**: «ser la cadena de reparación más conocida del país».
+- __Formación y desarrollo.__ La formación sirve para el puesto **actual**: un cajero aprende el nuevo programa de cobro. El desarrollo prepara para el **futuro**: ese cajero aprende a llevar equipos para ser encargado.
+- __Autoridad funcional y staff.__ El jefe funcional **manda** en su especialidad: el de calidad puede parar la línea. El staff solo **aconseja**: la abogada recomienda, pero no decide.
+- __Factor higiénico y motivador.__ El higiénico solo **evita el malestar**: un sueldo correcto o una silla cómoda. El motivador **da ganas** de trabajar: un reto, un reconocimiento.
+~ Lee solo la primera parte de cada línea y di tú la diferencia con otro ejemplo.
 
 ## Parejas 2 | Producción, marketing y finanzas | 3
-| Esto | No es esto | Cómo se separan |
-| **Coste fijo** | Indirecto | Fijo: no cambia con la cantidad. Indirecto: no se sabe a qué producto va |
-| **Job-shop** | Flow-shop | Job-shop: variedad y lotes pequeños. Flow-shop: mucha cantidad y pocos modelos |
-| **Nudo** | Actividad | La actividad es la flecha y gasta tiempo. El nudo solo marca principio o final |
-| **Punto de pedido** | Pedido óptimo | El primero dice cuándo pedir. El segundo, cuánto |
-| **Promoción** | Promoción de ventas | La primera es toda la P. La segunda, solo descuentos y muestras |
-| **Push** | Pull | Push empuja a la tienda. Pull convence al consumidor |
-| **Extensión de línea** | De marca | Línea: producto parecido. Marca: otra categoría |
-| **Gasto** | Pago | El gasto ocurre. El pago mueve dinero |
-| **Externa** | Ajena | El capital es externo, pero propio |
-| **Liquidez** | Solvencia | Liquidez: pagar a corto plazo. Solvencia: poder con todas las deudas |
-| **Leasing** | Renting | El leasing tiene opción de compra |
-| **VAN** | TIR | El VAN son euros. La TIR, un porcentaje |
+- __Coste fijo e indirecto.__ Son dos preguntas distintas. Fijo: ¿**cambia con la cantidad**? No. Indirecto: ¿sé **a qué producto** va? No. El alquiler del obrador es las dos cosas. La luz del horno que hornea de todo es variable e indirecta.
+- __Job-shop y flow-shop.__ Job-shop: mucha **variedad** y lotes pequeños, como una imprenta. Flow-shop: mucha **cantidad** y pocos modelos, como una línea de coches.
+- __Nudo y actividad.__ La actividad es la **flecha** y gasta tiempo: «diseñar el cartel, 6 días». El nudo es el **círculo** y solo marca un momento: «cartel terminado».
+- __Punto de pedido y pedido óptimo.__ El punto de pedido dice **cuándo**: al quedar 130 unidades. El óptimo dice **cuánto**: de 100 en 100.
+- __Promoción y promoción de ventas.__ La primera es **toda** la P de comunicación. La segunda es una parte: **descuentos y muestras** por poco tiempo, como un 2 × 1.
+- __Push y pull.__ Push **empuja a la tienda** para que venda tu producto: le das más margen. Pull **convence al consumidor** para que lo pida: un anuncio en televisión.
+- __Extensión de línea y de marca.__ Línea: un producto **parecido**, como un yogur de sabor nuevo. Marca: **otra categoría**, como una marca de yogures que saca cremas para la piel.
+- __Gasto y pago.__ El gasto se apunta cuando **ocurre**. El pago, cuando **sale el dinero**. Reparas la furgoneta en diciembre y pagas en febrero: gasto de diciembre, pago de febrero.
+- __Financiación externa y ajena.__ Externa: viene **de fuera** de la empresa. Ajena: hay que **devolverla**. Lo que pone un socio nuevo es externo, pero **propio**, porque no se devuelve. Un préstamo es externo y ajeno.
+- __Liquidez y solvencia.__ Liquidez: pagar lo que vence **a corto plazo**. Solvencia: poder con **todas** las deudas. Quien tiene tres pisos y 20 € en el banco es solvente, pero no tiene liquidez.
+- __Leasing y renting.__ En los dos pagas una cuota por usar un bien. El leasing lleva **opción de compra** al final. El renting suele incluir mantenimiento y al acabar se devuelve.
+- __VAN y TIR.__ El VAN son **euros**: cuánto ganas de más, en dinero de hoy. La TIR es un **porcentaje**: qué rentabilidad da el proyecto, para compararla con k.
 
 ## Falsos | Frases que suenan bien y son falsas | 3
-| Frase | Por qué es falsa |
-| «Más producción es más productividad» | Depende de los **recursos** usados |
-| «Con una SL nunca pierdo mi casa» | El banco puede pedir un **aval** personal |
-| «La RSC es cumplir la ley» | Empieza donde **acaba** la ley |
-| «Un sector con fuerzas intensas es muy rentable» | Al revés: cuanto más fuertes, **menos** |
-| «El sueldo siempre motiva» | Para Herzberg solo **evita** la insatisfacción |
-| «La actividad crítica es la más larga» | Es la que tiene holgura **cero** |
-| «El JIT siempre es mejor» | Falla con un proveedor **único** o lejano |
-| «Marketing es publicidad» | La publicidad es una parte de **una** de las P |
-| «El mejor producto siempre gana» | Gana el mejor **percibido** |
-| «Si hay beneficio, hay dinero en el banco» | Puede no haber **cobrado** |
-| «Cuanta más liquidez, mejor» | Por encima de 2 hay dinero **parado** |
-| «La autofinanciación es gratis» | Tiene **coste de oportunidad** |
-| «El proyecto que antes se recupera es el mejor» | El payback **no mira** lo que viene después |
+Un test suele disfrazar estas frases con otros nombres. Fíjate en la palabra que las estropea.
+- __«Más producción es más productividad.»__ Depende de los **recursos** usados. Si haces el doble de sillas con el triple de horas, produces más y tu productividad baja.
+- __«Con una SL nunca pierdo mi casa.»__ El banco puede pedir un **aval** personal. Si lo firmas y la SL no paga, respondes tú.
+- __«La RSC es cumplir la ley.»__ Empieza donde **acaba** la ley. Pagar el salario mínimo es una obligación. Pagar por encima para que nadie viva justo es responsabilidad social.
+- __«Un sector con fuerzas intensas es muy rentable.»__ Al revés: cuanto más fuertes, **menos** se gana. Si hay veinte bares iguales en la calle, todos bajan precios.
+- __«El sueldo siempre motiva.»__ Para Herzberg solo **evita** la insatisfacción. Un sueldo malo enfada, pero uno bueno no basta para que alguien se entusiasme.
+- __«La actividad crítica es la más larga.»__ Es la que tiene holgura **cero**. Una tarea de un día puede ser crítica si todo lo demás espera por ella.
+- __«El JIT siempre es mejor.»__ Falla con un proveedor **único** o lejano. Si un barco se retrasa, la fábrica se para.
+- __«Marketing es publicidad.»__ La publicidad es una parte de **una** de las cuatro P. Elegir el precio o dónde se vende también es marketing.
+- __«El mejor producto siempre gana.»__ Gana el mejor **percibido**. En una cata a ciegas puede ganar una marca que casi nadie compra.
+- __«Si hay beneficio, hay dinero en el banco.»__ Puede no haber **cobrado**. Vendes 10.000 € en diciembre y te pagan en marzo: hay beneficio y la cuenta sigue vacía.
+- __«Cuanta más liquidez, mejor.»__ Por encima de 2 puede haber dinero **parado**, que rendiría más invertido.
+- __«La autofinanciación es gratis.»__ Tiene **coste de oportunidad**: ese beneficio podría haberse repartido o invertido en otra cosa.
+- __«El proyecto que antes se recupera es el mejor.»__ El payback **no mira** lo que viene después. Uno que se recupera en 2 años y no da nada más puede ser peor que otro que tarda 3 y sigue dando dinero hasta el 10.
 
 # 5 | Plan
 ## Plan | De cero al examen | 3
 | Fase | Qué haces | Cuándo pasas a la siguiente |
 | 1. Entender | El resumen de un manual y su explicación donde te pierdas | Puedes contarlo con otro ejemplo tuyo |
 | 2. Fijar | Tarjetas y test de ese manual | 80 % de aciertos |
-| 3. Hacer | Ejercicios del 24 y del 26 con papel | Te salen sin mirar |
+| 3. Hacer | Ejercicios de los manuales 4 y 6 con papel | Te salen sin mirar |
 | 4. Mezclar | Global y casos | Eliges la herramienta en 10 segundos |
 | 5. Simular | Exámenes de 90 minutos con reloj, usando solo el formulario | Dos seguidos con más de 6 en cada parte |
 | 6. La víspera | Esquemas, fórmulas y ratios | |
-+ Orden: 21, 22, 23, 25 y después 24 y 26. Los dos últimos llevan los cálculos: dales más días y repítelos.
++ Orden: manuales 1, 2, 3 y 5, y después 4 y 6. Los dos últimos llevan los cálculos: dales más días y repítelos.
 ! Reconocer una respuesta no es saber escribirla. Contesta las preguntas abiertas **escribiendo**.
 `;

@@ -218,7 +218,9 @@ $$ 3q^2-24q+60=q^2-12q+60 ⟹ 2q^2=12q ⟹ q=6 ;; CMe(6)=36-72+60=24
 1. **Indivisibilidades:** hace falta un mínimo de medios para empezar y se reparte entre más unidades.
 2. **Especialización:** cada persona hace una tarea y la hace mejor.
 3. **Mejor maquinaria:** construir una planta mayor cuesta, en proporción, menos (regla de los dos tercios).
+> Un obrador de pan compra un horno que cuesta 600 € al día, venda lo que venda. Con harina y trabajo, cada barra cuesta 0,30 € más. Con 1.000 barras, el horno sale a 0,60 € por barra: coste medio de **0,90 €**. Con 3.000 barras sale a 0,20 €: coste medio de **0,50 €**. Eso es una **indivisibilidad**: no se puede comprar un tercio de horno.
 Las deseconomías vienen de los problemas de **gestión**: coordinar, controlar e informar a mucha gente.
+> El obrador crece hasta tener 40 locales. Ahora paga a jefes de zona, algunos pedidos se duplican y el pan llega tarde. El coste medio vuelve a **subir**: son deseconomías.
 ! «Las empresas grandes siempre producen más barato» es **falso**: a partir de cierto tamaño aparecen deseconomías.
 ? Al duplicar todos los factores, la producción se triplica. ¿Qué hay? :: Economías de escala: el coste medio baja.
 ? ¿Qué causa las deseconomías de escala? :: Las dificultades de dirigir y coordinar una empresa demasiado grande.
@@ -232,6 +234,10 @@ $$ B=(P-CMe)·q
 | $P > CMe$ | Positivo | Seguir |
 | $P = CMe$ | Cero (beneficio normal) | Seguir: cubre todos los costes |
 | $P < CMe$ | Negativo | **Salir** del mercado |
+> Una tienda de marcos vende 50 al mes. El coste medio es de 26 € e incluye el alquiler y lo que su dueña ganaría en otro trabajo.
+> __A 30 €__ gana 4 € por marco: 200 € por encima de su mejor alternativa. **Sigue**.
+> __A 26 €__ el beneficio económico es cero, pero ya ha cobrado su sueldo normal. **Sigue**: en otro sitio no estaría mejor.
+> __A 22 €__ pierde 200 € al mes. Cuando acabe el contrato del local, **se va**.
 @ c-largo
 = Oferta de la empresa a largo plazo: tramo de su curva de **CMg** por encima del mínimo del **coste medio**, si es precio aceptante.
 La curva de CMg a largo plazo es **menos inclinada** que la de corto: hay más formas de ajustarse.
@@ -244,6 +250,14 @@ La curva de CMg a largo plazo es **menos inclinada** que la de corto: hay más f
 = Productividad marginal: aumento de la producción al añadir **una unidad más** de un factor, con los demás constantes.
 = Ley de los rendimientos decrecientes: si se añade un factor y los demás se quedan **fijos**, a partir de cierto punto cada unidad añade **menos** producción que la anterior.
 @ c-pt
+Una pizzería con un solo horno contrata gente. Cada persona cobra 60 € por turno:
+| Personas | Pizzas por turno | Coste de una pizza más |
+| 1 | 10 | 60 / 10 = 6 € |
+| 2 | 30 (**20** más) | 60 / 20 = 3 € |
+| 3 | 45 (**15** más) | 60 / 15 = 4 € |
+| 4 | 55 (**10** más) | 60 / 10 = 6 € |
+| 5 | 60 (**5** más) | 60 / 5 = 12 € |
+Entre paréntesis están las pizzas que salen gracias a la última persona contratada: es la **productividad marginal**. Su sueldo repartido entre esas pizzas es el coste marginal. La segunda persona añade más que la primera porque se **reparten** la tarea: una amasa y la otra hornea. Desde la tercera, cada una añade **menos**: el horno es el mismo y se estorban. La producción total sigue subiendo; lo que baja es lo que **añade** cada una.
 - **Por qué:** con la misma cocina, cada cocinero nuevo tiene menos espacio y menos herramientas.
 - **Relación con el coste:** si cada trabajador cobra igual y añade menos, cada unidad cuesta **más**. Productividad marginal decreciente equivale a **CMg creciente**.
 $$ CMg=[w/PMg_L]

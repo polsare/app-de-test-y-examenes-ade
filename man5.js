@@ -46,6 +46,10 @@ No basta una factura impagada. Debe acreditar un **hecho externo** que revele la
 El juez dicta un **auto** que dice si el concurso es voluntario o necesario, qué puede hacer el deudor, quién es el administrador concursal y que los acreedores deben comunicar sus créditos. Con él empieza la **fase común**.
 - __Publicidad:__ BOE, Registro Público Concursal, y Registro Civil (persona física) o Mercantil (sociedad).
 - El deudor puede presentar una **oferta vinculante** de compra de una **unidad productiva**. Quien compra debe mantener la actividad al menos **tres años**, y otros interesados pueden ofrecer más.
+> Conservas Levín, S.L. pide el concurso el 3 de marzo. Tiene dos líneas: mermeladas, que ganan dinero, y salsas, que lo pierden. Con la solicitud presenta la oferta de otra empresa para comprar **solo la de mermeladas** y quedarse con sus doce trabajadores.
+> El juez dicta el **auto**. Como lo pidió la propia empresa, el concurso es **voluntario** y sus administradores siguen al frente, pero vigilados. Nombra a la administradora concursal y avisa a los acreedores para que comuniquen lo que se les debe.
+> Se __publica__ en el BOE y en el Registro Público Concursal, y se anota en el Registro __Mercantil__, porque es una sociedad. Un proveedor de azúcar se entera así y reclama su factura.
+> Si la compradora se queda la línea de mermeladas, tiene que mantenerla en marcha al menos **tres años**.
 ? ¿Qué se le exige a quien compra una unidad productiva con una oferta presentada junto a la solicitud de concurso? :: Mantener la actividad al menos tres años. Además, otros interesados pueden ofrecer más.
 
 ## 1.2 | Qué cambia al declararse el concurso | 3 | PEC 3
@@ -102,7 +106,13 @@ Los principales:
 ~ ¿La deuda es de __antes__ del concurso? A la cola. ¿De __después__? Se paga al vencer.
 
 ## 3 | Concurso sin masa | 1
-Se declara cuando el deudor no tiene bienes embargables o su valor no cubre los gastos (art. 37 bis TRLC). Los acreedores con al menos un **5 %** del pasivo tienen **15 días** para pedir un administrador que investigue, cuyo coste pagan ellos. Si nadie lo pide, la persona física puede solicitar la exoneración. Los juzgados discrepan sobre cómo aplicarlo a las microempresas.
+= Concurso sin masa: el que se declara cuando el deudor **no tiene bienes** embargables o lo que tiene no cubre ni los gastos del propio concurso (art. 37 bis TRLC).
+Abrir un concurso cuesta dinero: administrador, inventario, subastas. Si no hay nada que repartir, la ley lo acorta:
+1. El juez lo declara y lo **publica**.
+2. Los acreedores que sumen al menos un **5 %** del pasivo tienen **15 días** para pedir un administrador concursal que investigue. Su coste lo pagan **ellos**.
+3. Si nadie lo pide, la persona física puede solicitar la **exoneración**.
+> Iris trabaja en una tienda y avaló el negocio de su hermano, que quebró. Debe 80.000 € y solo tiene un coche que vale 900 €. El juez declara el concurso sin masa. Un acreedor al que debe 5.000 € sospecha que puso un garaje a nombre de otra persona. Solo tiene el 6,25 % de la deuda, pero basta, porque supera el 5 %. Tiene 15 días para pedir que se investigue, y lo pagará él. Si nadie se mueve, Iris pide la segunda oportunidad.
+! Los juzgados discrepan sobre cómo aplicarlo a las **microempresas**. Si te lo preguntan, cuenta que hay debate.
 ? El juez declara un concurso sin masa. ¿Pueden hacer algo los acreedores que sospechan que se ocultaron bienes? :: Sí. Si reúnen al menos el 5 % del pasivo, tienen 15 días para pedir un administrador concursal que lo investigue.
 
 # 4 y 6 | Las deudas y el orden de cobro
@@ -174,6 +184,12 @@ Las adhesiones se hacen por escrito, sin condiciones, en los **2 meses** siguien
 - El deudor pierde la administración de sus bienes. Si es __sociedad__, se __disuelve__ y cesan sus administradores.
 - Se procura vender la unidad productiva __entera__. Lo que valga más del 5 % del inventario se subasta por vía electrónica, salvo otras reglas del juez.
 - La administración concursal informa cada **3 meses**. Si dura más de **1 año**, puede pedirse que la cambien.
+> Una carpintería con quince empleados, en liquidación. La nave, hipotecada por 50.000 €, se vende por 60.000 €. Las máquinas y la madera, por 40.000 €. ¿Quién cobra?
+> __1. El banco__ cobra sus 50.000 € con el dinero de la nave: tiene privilegio especial. Sobran 10.000 €, que se juntan con los otros 40.000 €. Quedan 50.000 €.
+> __2. Contra la masa:__ 15.000 € de gastos y salarios posteriores al concurso. Quedan 35.000 €.
+> __3. Privilegio general:__ 5.000 € de retenciones a Hacienda. Quedan 30.000 €.
+> __4. Ordinarios:__ los proveedores suman 120.000 €. Cobran 30.000 / 120.000, el **25 %** cada uno.
+> __5. Subordinados:__ el préstamo que hizo un socio. No queda nada.
 ~ Convenio: la empresa __sigue__. Liquidación: la empresa __se vende__.
 
 # 7 y 8 | Responsabilidad y final
@@ -282,8 +298,16 @@ Otras reglas:
 ~ __Menos de 10, y 700 o 350__: trabajadores, miles de euros de negocio o miles de euros de deuda.
 
 ## 11 | Procedimiento y casos internacionales | 1
-- El concurso se organiza en **seis secciones**: declaración, administración concursal, masa activa, masa pasiva, convenio o liquidación y calificación.
-- Las discusiones se resuelven por el **incidente concursal**, que en principio no detiene el concurso.
-- Si hay bienes o procedimientos en otros países, la ley española rige el concurso declarado en España y los administradores __cooperan__.
+El concurso se ordena en **seis secciones**, como seis carpetas de un mismo expediente:
+1. __Declaración:__ la solicitud y el auto que lo abre.
+2. __Administración concursal:__ quién es, qué cobra y sus informes.
+3. __Masa activa:__ lo que hay. El inventario.
+4. __Masa pasiva:__ lo que se debe. La lista de acreedores.
+5. __Convenio o liquidación:__ cómo termina.
+6. __Calificación:__ si alguien tuvo la culpa.
+= Incidente concursal: pequeño juicio **dentro** del concurso para resolver una discusión. En principio no detiene lo demás.
+> Una proveedora aparece como subordinada y cree que es ordinaria. No empieza otro juicio aparte: plantea un incidente. Mientras se decide, el inventario y las ventas siguen.
+**Si hay otro país:** la ley española rige el concurso declarado en España y los administradores de cada país __cooperan__.
+> La empresa tiene su sede en Valencia y un almacén en Lyon, y también se abre un procedimiento en Francia. Los dos administradores se coordinan para que nadie cobre dos veces.
 ? Un acreedor no está conforme con una decisión del concurso. ¿Por qué vía se discute? :: Por el incidente concursal, que en principio no detiene el procedimiento.
 `;

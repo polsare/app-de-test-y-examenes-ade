@@ -64,6 +64,7 @@ Ante dos trabajos, no preguntes primero __cuántos son__, sino **a qué régimen
 - __INGESA:__ lleva la sanidad en Ceuta y Melilla.
 - __ISM:__ se ocupa de los trabajadores del mar.
 La sanidad la gestionan las comunidades autónomas. El Estado conserva la **gestión económica**.
+> La vida laboral de Amparo. En 1985 la contratan en una fábrica y la empresa la da de alta en la **Tesorería**, que cobra sus cuotas cada mes. En 2009 la fábrica cierra y pide el paro en el **SEPE**. En 2026 se jubila: lo pide en el **INSS**, que comprueba sus años y calcula la pensión. El dinero que recibe cada mes sale de la **Tesorería**. Después se apunta a un viaje para mayores del **IMSERSO**. Cuando la operan de la rodilla, la atiende el servicio de salud de su **comunidad autónoma**.
 ~ El __INSS__ reconoce, la __Tesorería__ recauda y el __SEPE__ paga el paro.
 ? ¿A qué entidad acudirías para dar de alta a un trabajador, pedir la jubilación y cobrar el paro? :: El alta, en la Tesorería General. La jubilación, en el INSS. El desempleo, en el SEPE.
 
@@ -266,8 +267,11 @@ __Cómo distinguirlas:__ ¿puede hacer su trabajo? ¿Puede hacer otro? ¿Necesit
 ~ __24 pagas, 55, 100, y 100 con ayuda__: parcial, total, absoluta y gran incapacidad. Ojo con el nombre: la «total» no es total, porque permite trabajar en otra cosa.
 
 ## 9.8 | Lesiones permanentes no invalidantes | 2
-Secuelas **definitivas** por accidente de trabajo o enfermedad profesional que **no reducen la capacidad** hasta el nivel anterior, pero dañan la integridad física. Deben estar en un **baremo**. Dan una **indemnización única** y la persona conserva su puesto.
-> Una cicatriz visible o perder parte de un dedo sin que afecte al trabajo.
+= Lesiones permanentes no invalidantes: secuelas **definitivas** de un accidente de trabajo o una enfermedad profesional que dañan el cuerpo, pero **no impiden trabajar** ni llegan a una incapacidad permanente.
+Tienen que figurar en un **baremo**, una lista oficial que pone una cantidad a cada secuela. Se cobra **una sola vez**, no es una pensión, y la persona conserva su puesto. Son ejemplos una cicatriz visible o perder parte de un dedo.
+> Un mozo de almacén se quema el antebrazo y le queda una cicatriz. Carga y descarga igual que antes. Cobra la cantidad del baremo y vuelve a su puesto.
+> Si por la quemadura rindiera un **33 % menos** o más, aunque siguiera en su oficio, ya sería incapacidad permanente **parcial**: 24 mensualidades. Si no pudiera volver a ese oficio, **total**: una pensión.
+! Solo valen las de origen **profesional**. La misma cicatriz por un accidente de cocina en casa no da derecho a esta indemnización.
 
 # 9.9 | Jubilación
 ## 9.9 | Requisitos, cuantía y modalidades | 2

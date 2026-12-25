@@ -18,6 +18,7 @@ Una __ley__ puede regular estos derechos, pero siempre debe respetar su contenid
 - Antes giraba en torno al comerciante y las mercancías. Hoy se centra en el **mercado**: competencia, marcas, patentes y servicios.
 - También actúan en el mercado las cooperativas, mutuas, fundaciones, asociaciones y sociedades civiles.
 - La **Unión Europea** condiciona gran parte de estas normas para crear un mercado único. La Organización Mundial del Comercio ordena el comercio entre países.
+> Tres vecinos venden aceite. Uno es una **sociedad limitada**. Otro, una **cooperativa** de agricultores. El tercero, una **fundación** que financia con esas ventas un comedor social. Hace un siglo, el derecho mercantil habría mirado sobre todo al primero. Hoy, si cualquiera de los tres copia la etiqueta de otro o anuncia como «virgen extra» un aceite que no lo es, se le aplican las **mismas reglas** de competencia, porque los tres venden en el mismo mercado.
 ? ¿Actúa una fundación en el mercado a efectos del derecho mercantil? :: Puede hacerlo. Hoy regula a todos los que intervienen en el mercado, no solo a los comerciantes.
 
 # 3 | Quién actúa en el mercado
@@ -66,6 +67,8 @@ __Todo empresario__ debe llevar contabilidad ordenada (art. 25 CCom), también e
 - __Libros obligatorios:__ libro **diario** y libro de **inventarios y cuentas anuales**. Las sociedades, además, libro de **actas**.
 - **Cuentas anuales:** balance, cuenta de pérdidas y ganancias, memoria y, cuando la ley lo exige, estado de cambios en el patrimonio neto y estado de flujos de efectivo.
 - Deben ser claras y mostrar la **imagen fiel** del patrimonio, la situación financiera y los resultados.
+> Nerea tiene una floristería ella sola. El 4 de mayo vende un ramo de 40 € y paga 200 € al vivero: lo apunta en el **libro diario**, por orden de fecha. El 31 de diciembre cuenta lo que tiene (flores, furgoneta, dinero en el banco) y lo que debe: va al libro de **inventarios y cuentas anuales**. No lleva libro de **actas**, porque no hay socios que se reúnan.
+> __Imagen fiel:__ si un cliente que le debe 3.000 € ha cerrado y no va a pagar, no puede dejar esos 3.000 € como si los fuera a cobrar.
 ? ¿Puede una florista que trabaja sola no llevar contabilidad porque no es una sociedad? :: No. Todo empresario debe llevarla, también el individual. El libro de actas sí es solo para sociedades.
 
 # 4 | Las reglas del mercado: competencia

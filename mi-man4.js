@@ -113,6 +113,8 @@ $$ IMg=60-4Q ;; CMg=2Q+6 ;; 60-4Q=2Q+6 ⟹ Q=9 ;; P=60-18=42 ;; B=42·9-(81+54+9
 ## 3 b | Elasticidad, cambios y ausencia de curva de oferta | 2 | PEC 3
 @ d-inel
 $$ IMg=P·(1-[1/"|ε|"])
+> Con P = 60 − 2Q y Q = 12, el precio es 36 € y la elasticidad es −0,5 · 36/12 = −1,5. La fórmula da 36 · (1 − 1/1,5) = **12 €**, igual que 60 − 4·12.
+> Con Q = 20 el precio es 20 € y la elasticidad es −0,5. Da 20 · (1 − 1/0,5) = **−20 €**: vender una unidad más hace **perder** ingresos.
 - Un monopolio nunca produce en el tramo **inelástico**: ahí IMg es negativo y el coste marginal no. Reduciendo ventas ingresaría más y gastaría menos.
 Qué pasa si cambia algo:
 - __Suben los costes marginales:__ la última unidad ya no compensa. Vende **menos** y el precio **sube**.
@@ -303,6 +305,8 @@ Si la empresa sube el precio, otra entra, gana dinero un tiempo y **se va** (ent
 
 ## 9 | Estructura, conducta y resultados | 2
 = Paradigma estructura-conducta-resultados: enfoque según el cual la estructura decide cómo se comportan las empresas, y eso decide los resultados (precios, beneficios).
+> Tres operadoras de barcos cubren una isla (**estructura**: pocas empresas). Como se conocen, evitan bajar precios (**conducta**). El billete sale caro y ganan mucho (**resultados**).
+> Al revés: una de ellas compra todos los amarres libres del puerto (**conducta**). Ya no puede entrar nadie más y siguen siendo tres (**estructura**).
 Hoy se sabe que también funciona **al revés**: la conducta de las empresas (barreras, publicidad, marcas) cambia la estructura.
 - El **número** de empresas dice poco si la entrada es fácil: cuenta la competencia **potencial**.
 - Guerras de precios, publicidad, muchas marcas, exceso de capacidad o I+D son formas de competencia **estratégica**: solo funcionan si la amenaza es creíble.

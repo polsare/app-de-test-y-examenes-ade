@@ -87,6 +87,11 @@ Dos pasos: **escritura pública** ante notario e __inscripción__ en el Registro
 - **Sucesiva:** solo en la S.A. Unos promotores buscan inversores ofreciendo acciones al público.
 - **Escritura (art. 22 LSC):** socios, voluntad de constituir un tipo de sociedad, aportaciones, estatutos y primeros administradores.
 - **Estatutos (art. 23 LSC):** denominación, objeto, domicilio, capital y su división, forma de administrar y forma de adoptar acuerdos.
+> Bea y Joel abren una tienda de cómics, Viñeta Doce, S.L.
+> __Van al notario__ y firman la **escritura**. Dice quiénes son, que quieren crear una S.L., que Bea pone 4.000 € y Joel 2.000 €, y que Bea será la primera administradora.
+> __Dentro de la escritura__ van los **estatutos**: el nombre, a qué se dedica (venta de libros y cómics), el domicilio, el capital de 6.000 € dividido en 6.000 participaciones de 1 €, que habrá un administrador único y cómo se vota.
+> __Presentan la escritura en el Registro Mercantil.__ Con la inscripción, Viñeta Doce es ya una S.L. completa.
+> Tres años después, Joel sustituye a Bea en el cargo. No cambian los estatutos: siguen diciendo «un administrador único». Si quisieran __dos__ administradores, sí tendrían que cambiarlos, salvo que ya previeran esa opción.
 ? ¿Qué dos pasos hacen falta para que nazca una S.L. con plena personalidad de ese tipo? :: Escritura pública ante notario e inscripción en el Registro Mercantil. Entre un paso y otro hay una sociedad en formación.
 
 ## 3.3.3 | Las aportaciones de los socios | 3 | PEC 1
@@ -211,6 +216,7 @@ Los modifica la __junta__, con mayoría reforzada, escritura e inscripción. Exc
 - __Aumento de capital:__ se crean nuevas acciones o participaciones, o se eleva el valor de las existentes. Subir el valor exige el consentimiento de **todos los socios**, salvo que se pague con reservas o beneficios (art. 296 LSC). Puede pagarse con dinero, bienes, compensación de créditos o reservas.
 - **Reducción:** para compensar pérdidas, dotar reservas, devolver aportaciones o, en la S.A., perdonar a los socios lo que aún deben aportar.
 - **Operación acordeón:** reducir y aumentar a la vez. Permite bajar del mínimo legal si al mismo tiempo se aumenta hasta alcanzarlo (art. 343 LSC).
+> Una S.L. tiene 40.000 € de capital. __Aumento:__ para comprar un horno, los socios ponen 10.000 € y se crean participaciones nuevas. El capital pasa a 50.000 €. __Reducción:__ dos malos años dejan pérdidas de 30.000 €. La junta baja el capital a 20.000 € para que la cifra se parezca a lo que hay de verdad. Nadie recibe dinero. __Acordeón:__ si las pérdidas se lo hubieran comido todo, reducirían a cero y, en la misma junta, pondrían dinero nuevo.
 
 ## 3.7 | Separación y exclusión de socios | 3 | PEC 1
 = Separación del socio: el socio __decide irse__ por una causa legal o estatutaria.

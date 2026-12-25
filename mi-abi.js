@@ -186,8 +186,8 @@ Baja el precio del transporte público. Explica, para una persona que lo conside
 ¿Puede una curva de demanda ser creciente? Explica las condiciones con los efectos sustitución y renta y distingue el bien inferior del bien Giffen.
 = **Define.** Un bien inferior se compra menos cuando sube la renta. Un bien Giffen se compra más cuando sube su propio precio.
 **Mecanismo.** Si sube el precio, el efecto sustitución siempre reduce el consumo. El efecto renta empobrece al comprador: si el bien es normal, también lo reduce; si es inferior, lo aumenta.
-**Inferior normal y corriente.** El efecto renta es más pequeño que el sustitución: el consumo baja y la demanda es decreciente.
-**Giffen.** El efecto renta supera al sustitución: el consumo sube y la demanda es creciente. Hace falta que el bien sea inferior y pese mucho en el gasto, como un alimento básico en una familia muy pobre.
+**Inferior corriente.** El efecto renta es más pequeño que el efecto sustitución. Al subir el precio, el consumo baja: la demanda es decreciente, como casi todas.
+**Giffen.** El efecto renta supera al efecto sustitución: el consumo sube y la demanda es creciente. Hace falta que el bien sea inferior y pese mucho en el gasto, como un alimento básico en una familia muy pobre.
 **Concluye.** Sí puede, pero es un caso muy raro. Todo Giffen es inferior; casi ningún inferior es Giffen. Un artículo de lujo que se compra por prestigio no es un bien Giffen.
 @b-inf@
 * Dice que sí puede, en el caso Giffen :: giffen
@@ -402,7 +402,7 @@ Dos cadenas de supermercados acuerdan no bajar los precios. Explica con el dilem
 Compara los modelos de Cournot y Bertrand con dos empresas iguales que venden el mismo producto. ¿Por qué el resultado es tan distinto? ¿Qué pasaría si el producto fuera diferenciado?
 = **Cournot.** Cada empresa elige la cantidad suponiendo fija la de la otra. El precio queda entre el de monopolio y el de competencia y las dos ganan.
 **Bertrand.** Cada empresa elige el precio. Con un producto idéntico, quien cobra un céntimo menos se lleva a todos los clientes. Se rebajan hasta que P = CMg y el beneficio es cero, con solo dos empresas.
-**Por qué cambia.** Bajar el precio da mucho más si te llevas todo el mercado. En Cournot la cantidad de la otra ya está decidida y no se puede quitar de golpe.
+**Por qué cambia.** Bajar el precio da mucho más si te llevas todo el mercado. En Cournot, la otra empresa ya ha decidido cuánto va a vender, así que no se le pueden quitar todos los clientes con una rebaja.
 **Con diferenciación.** Si el producto es distinto, una rebaja no se lleva a todos los clientes. La guerra de precios se suaviza y los precios quedan por encima del coste marginal.
 **Concluye.** El número de empresas no basta para saber cómo será la competencia: importa en qué compiten.
 * Cournot: eligen cantidades y el precio es intermedio :: cournot&cantidad

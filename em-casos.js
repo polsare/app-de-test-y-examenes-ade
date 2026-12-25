@@ -76,8 +76,9 @@ Cada bici se vende a 1.500 €. Tiene un coste variable de 1.050 € y la empres
 La fundadora, Olalla, sigue aprobando cada compra y cada turno. El equipo se queja de que las decisiones tardan días. Ahora quiere instalar una segunda línea de montaje.`,String.raw`
 ? 24 2 e
 Calcula la productividad del trabajo de los dos años y su variación. ¿Por qué no coincide con lo que ha crecido la producción?
-= $$ "Año pasado"=[5.440/40·1.700]=[5.440/68.000]=0,08 ;; "Este año"=[6.885/45·1.700]=[6.885/76.500]=0,09
-En bicis por hora trabajada.
+= La productividad del trabajo dice cuántas bicis salen de cada hora. Primero hacen falta las horas de **toda** la plantilla: personas por 1.700.
+$$ "Año pasado"=[5.440/40·1.700]=[5.440/68.000]=0,08 ;; "Este año"=[6.885/45·1.700]=[6.885/76.500]=0,09
+Son bicis por hora trabajada. Es más fácil verlo con cien horas: antes salían 8 bicis y ahora salen 9. La variación compara el cambio con el dato del **año pasado**:
 $$ [0,09-0,08/0,08]·100=12,5 %
 La producción ha crecido (6.885 − 5.440) / 5.440 = 26,56 %. Una parte se debe a que hay más personas (un 12,5 % más de horas) y otra a que cada hora rinde más.
 * Productividades de 0,08 y 0,09 bicis por hora :: #0.08&#0.09
@@ -88,8 +89,9 @@ La producción ha crecido (6.885 − 5.440) / 5.440 = 26,56 %. Una parte se debe
 
 ? 24 8 e
 Calcula el umbral de rentabilidad y el beneficio de los dos años.
-= $$ Q^{*}=[1.800.000/1.500-1.050]=[1.800.000/450]=4.000 "bicis"
-En euros: 4.000 · 1.500 = 6.000.000 €.
+= Cada bici se vende a 1.500 € y gasta 1.050 € en piezas y montaje. Deja 450 € para pagar los costes fijos. El umbral son las bicis que hacen falta para pagarlos todos:
+$$ Q^{*}=[1.800.000/1.500-1.050]=[1.800.000/450]=4.000 "bicis"
+En euros: 4.000 · 1.500 = 6.000.000 €. Con 4.000 bicis no gana ni pierde. El beneficio es lo que dejan todas las bicis menos los costes fijos:
 $$ "Año pasado"=450·5.440-1.800.000=648.000 € ;; "Este año"=450·6.885-1.800.000=1.298.250 €
 Los dos años está por encima del umbral. Las ventas crecen un 26,56 % y el beneficio se duplica, porque los costes fijos ya estaban pagados.
 * Umbral de 4.000 bicis :: #4000
@@ -115,6 +117,7 @@ Solo interesa si espera vender **más de 12.600 bicis**, casi el doble que ahora
 ? 24 9,10,11,12 e
 La instalación tiene estas tareas, en días: A, pedir la licencia (10); B, recibir la máquina (18); C, obras en la nave (12), después de A; D, instalación eléctrica (6), después de A; E, montar la máquina (5), después de B y D; F, señalizar la nave (4), después de C; G, pruebas (3), después de E y F. Calcula la duración y el camino crítico. El proveedor avisa de que la máquina llegará 5 días tarde: ¿qué pasa?
 = @e-nervio@
+**Cómo se hace.** Hacia delante: cada tarea empieza cuando acaba la última de las que necesita. E espera a B (día 18) y a D (día 16), así que empieza el 18. Hacia atrás, desde el día 29, se ve lo más tarde que puede acabar cada una. La holgura es lo más tarde que puede acabar, menos cuándo puede empezar, menos lo que dura. En B: 21 − 0 − 18 = 3.
 | Actividad | Last de llegada | Early de salida | Días | Holgura |
 | A | 10 | 0 | 10 | 0 |
 | B | 21 | 0 | 18 | 3 |
@@ -160,7 +163,7 @@ Los marcos llegan de tres talleres de la comarca. Las baterías, de un único fa
 `],
 ['Sal de Luna',`Una familia recoge sal marina a mano en unas salinas antiguas. Hasta ahora la vendía a granel a una conservera, a 0,60 € el kilo. La nieta, Alba, quiere crear una marca: **Sal de Luna**, tarros de 200 gramos con hierbas de la zona.
 Cada tarro cuesta 1,60 €. En una degustación, las personas a las que les gusta cocinar dijeron que pagarían unos 4,50 €. En el supermercado hay sal en escamas de marca blanca a 1,90 €.
-El producto se acabaría en siete meses si vendiera más de 30.000 tarros: la salina no da para más.`,String.raw`
+La salina es pequeña: no da para más de 30.000 tarros al año.`,String.raw`
 ? 25 2,3 d
 Antes de lanzarlo, Alba solo ha preguntado en la degustación. ¿Qué problema tiene esa información? Diseña una investigación mejor con una fuente secundaria y un experimento.
 = **Problema.** Quien va a una degustación ya está interesado: la muestra no representa a los compradores. Y **decir** que pagarían 4,50 € no es **pagarlo**.
@@ -189,8 +192,8 @@ Sitúa la nueva marca en la matriz de Ansoff. Define un segmento y un posicionam
 
 ? 25 16,17 e
 Calcula el precio sumando un margen del 60 % al coste. Compáralo con un precio según el valor. ¿Penetración o descremación? ¿Cuánto cambia el margen total si vende los 30.000 tarros?
-= **Según el coste:** 1,60 · 1,60 = **2,56 €**. Margen por tarro: 0,96 €.
-**Según el valor:** unos **4,50 €**. Margen por tarro: 2,90 €.
+= **Según el coste.** Un 60 % de 1,60 € son 0,96 €. Precio: 1,60 + 0,96 = **2,56 €**. Margen por tarro: 0,96 €.
+**Según el valor.** Se parte de lo que el cliente está dispuesto a pagar: unos **4,50 €**. Margen por tarro: 4,50 − 1,60 = 2,90 €.
 $$ 0,96·30.000=28.800 € ;; 2,90·30.000=87.000 €
 Con el precio según el valor ganaría **58.200 €** más, si vende lo mismo.
 **Descremación.** La producción es limitada: no puede compensar un precio bajo con más cantidad. Es un producto especial y un precio cercano a la marca blanca diría «sal corriente».
@@ -245,7 +248,8 @@ Prepara la cuenta de pérdidas y ganancias. ¿Por qué incluyes la reparación?
 | **Antes de impuestos** | **25.600** |
 | Impuesto, 25 % | −6.400 |
 | **Resultado del ejercicio** | **19.200** |
-La reparación se incluye por el principio de **devengo**: se hizo este año, aunque se pague en enero.
+**El orden.** Primero, las ventas menos todos los gastos de la actividad: sale el BAII, lo que gana el negocio sin contar la deuda. Después se restan los intereses y, al final, el impuesto.
+La reparación se incluye por el principio de **devengo**: un gasto se apunta cuando ocurre, no cuando se paga. Se hizo este año, aunque se pague en enero.
 * BAII de 28.000 € :: #28000
 * Antes de impuestos: 25.600 € :: #25600
 * Resultado de 19.200 € :: #19200
@@ -266,7 +270,7 @@ Construye el balance y comprueba que cuadra.
 | | | Hacienda | 8.000 |
 | | | Reparación pendiente | 1.000 |
 | **Total** | **120.000** | **Total** | **120.000** |
-El resultado de pérdidas y ganancias entra en el patrimonio neto, y la reparación sin pagar aparece como deuda.
+**Tres puntos donde es fácil fallar.** El resultado de pérdidas y ganancias entra en el patrimonio neto, porque es dinero ganado que pertenece a las socias. El préstamo se parte: los 8.000 € que vencen el año que viene van al pasivo corriente y los otros 32.000 €, al no corriente. Y la reparación sin pagar aparece como deuda.
 * Activo no corriente de 46.000 € y corriente de 74.000 € :: #46000&#74000
 * Patrimonio neto de 54.000 €, con el resultado dentro :: #54000
 * Pasivo no corriente de 32.000 € y corriente de 34.000 € :: #32000&#34000
@@ -275,7 +279,8 @@ El resultado de pérdidas y ganancias entra en el patrimonio neto, y la reparaci
 
 ? 26 12,13,14 e
 Calcula el fondo de maniobra, la liquidez, el endeudamiento, la rentabilidad económica y la financiera. ¿Qué te preocupa y qué no?
-= $$ FM=74.000-34.000=40.000 € ;; "Liquidez"=[74.000/34.000]=2,18 ;; "Endeudamiento"=[66.000/120.000]=0,55
+= El fondo de maniobra (FM) y la liquidez comparan lo que será dinero este año, 74.000 €, con lo que hay que pagar este año, 34.000 €. El endeudamiento divide todo lo que debe (32.000 + 34.000) entre todo lo que tiene. La rentabilidad económica usa el BAII y el activo; la financiera, el resultado final y lo que es de las socias.
+$$ FM=74.000-34.000=40.000 € ;; "Liquidez"=[74.000/34.000]=2,18 ;; "Endeudamiento"=[66.000/120.000]=0,55
 $$ "Económica"=[28.000/120.000]=23,33 % ;; "Financiera"=[19.200/54.000]=35,56 %
 **No preocupa:** paga bien a corto plazo, la deuda está en un nivel razonable y es muy rentable.
 **A vigilar:** la liquidez pasa de 2. No es por tener mucho dinero en el banco, sino por existencias y clientes. Vende a hoteles que tardan en pagar: 34.000 € son más de mes y medio de ventas. Si un hotel grande no paga, el problema aparece rápido.
@@ -289,9 +294,11 @@ $$ "Económica"=[28.000/120.000]=23,33 % ;; "Financiera"=[19.200/54.000]=35,56 %
 
 ? 26 17 e
 ¿Cuánto debe llevar a la reserva legal? Si reparte la mitad de lo que queda, ¿cuánto se autofinancia en total este año, contando también la amortización?
-= Tope: 20 % de 30.000 = 6.000 €. Tiene 3.000 €: faltan 3.000 €. El 10 % del beneficio son 1.920 €, que no llegan al tope. Dota **1.920 €**.
-Quedan 19.200 − 1.920 = 17.280 €. Reparte **8.640 €** y lleva 8.640 € a reservas voluntarias.
-**Enriquecimiento:** 1.920 + 8.640 = 10.560 €. **Mantenimiento:** amortización de 6.000 €. En total: **16.560 €**.
+= **Reserva legal.** Cada año hay que guardar el 10 % del beneficio, hasta que esa reserva llegue al 20 % del capital. El tope es el 20 % de 30.000 = 6.000 €. Tiene 3.000 €, así que faltan otros 3.000 €. El 10 % de 19.200 son 1.920 €, que caben. Guarda **1.920 €**.
+**Reparto.** Quedan 19.200 − 1.920 = 17.280 €. Reparte la mitad, **8.640 €**, y lleva los otros 8.640 € a reservas voluntarias.
+**Autofinanciación de enriquecimiento:** el beneficio que se queda y hace crecer la empresa, 1.920 + 8.640 = **10.560 €**.
+**Autofinanciación de mantenimiento:** la amortización, 6.000 €. Es un gasto que no sale del banco y sirve para reponer las máquinas cuando se gasten.
+En total: 10.560 + 6.000 = **16.560 €**.
 * Reserva legal de 1.920 €, comprobando el tope de 6.000 € :: #1920
 * Dividendo de 8.640 € :: #8640
 * Autofinanciación de enriquecimiento de 10.560 € :: #10560
@@ -300,10 +307,12 @@ Quedan 19.200 − 1.920 = 17.280 €. Reparte **8.640 €** y lleva 8.640 € a 
 
 ? 26 22,25 e
 La cortadora cuesta 30.000 €. Dará 26.000 € de cobros al año durante tres años. Los pagos serán de 14.000 € el primer año y subirán un 5 % anual. Al final se vende por 4.000 €. El dinero cuesta un 6 %. Calcula los flujos y el VAN. ¿Qué pasa si los cobros son un 10 % menores?
-= Pagos: 14.000; 14.700; 15.435 €.
+= **Pagos.** Suben un 5 % cada año, así que se multiplica por 1,05: 14.000; 14.700; 15.435 €.
+**Flujos.** Cada año, cobros menos pagos. En el último se suman los 4.000 € de la venta.
 $$ Q_1=26.000-14.000=12.000 ;; Q_2=26.000-14.700=11.300 ;; Q_3=26.000-15.435+4.000=14.565
+**VAN.** Se trae cada flujo a euros de hoy, dividiendo entre 1,06 una vez por cada año de espera, y se resta la inversión.
 $$ VAN=-30.000+[12.000/1,06]+[11.300/1,06^2]+[14.565/1,06^3]=3.606,77 €
-Positivo: **se acepta**.
+Es positivo: recupera los 30.000 €, paga el 6 % que cuesta el dinero y aún sobran 3.606,77 €. **Se acepta**.
 **Con un 10 % menos de cobros** (23.400 €): los flujos son 9.400, 8.700 y 11.965 €.
 $$ VAN=-30.000+[9.400/1,06]+[8.700/1,06^2]+[11.965/1,06^3]=−3.343,06 €
 Negativo. El proyecto es bueno, pero **depende mucho** de las ventas: antes de comprar convendría tener pedidos firmados.
@@ -318,7 +327,7 @@ Negativo. El proyecto es bueno, pero **depende mucho** de las ventas: antes de c
 = **Préstamo entero:** endeudamiento (66.000 + 30.000) / 150.000 = 0,64. Pasa de 0,6: algo alto.
 **Leasing:** se paga poco a poco y se decide al final si se compra. Encaja con una máquina que puede quedarse anticuada. También es una obligación de pago cada mes, y suele salir algo más caro.
 **Ampliar capital:** el endeudamiento bajaría a 66.000 / 150.000 = 0,44, pero las socias tienen que poner 30.000 € o dejar entrar a otras personas.
-**Recomendación.** Mitad autofinanciación y capital, mitad préstamo a cinco años: (66.000 + 15.000) / 150.000 = **0,54**. La empresa tiene 8.640 € que irían a reservas. **Nunca a corto plazo**, porque la máquina se recupera en casi tres años.
+**Recomendación.** Las socias ponen la mitad, 15.000 €, y la otra mitad es un préstamo a cinco años: (66.000 + 15.000) / 150.000 = **0,54**. El beneficio que no se reparte ayuda a pagar las cuotas. **Nunca a corto plazo**: la máquina tarda unos dos años y medio en recuperar lo que cuesta, y el préstamo vencería antes.
 * Endeudamiento con préstamo entero: 0,64 :: #0.64
 * Explica el leasing con su opción de compra :: leasing&(opcion|comprar|final|alquil)
 * Efecto de ampliar capital :: capital&(#0.44|baj|socias|no se devuelve|dueñ|duen)
@@ -326,12 +335,12 @@ Negativo. El proyecto es bueno, pero **depende mucho** de las ventas: antes de c
 * Usa largo plazo para un bien que dura años :: largo plazo|cinco anos|5 anos
 % ¿Cuánto debería y cuánto tendría después de comprarla?
 `],
-['Lavandería Nube: un caso con los seis módulos',`**Nube** lava ropa de hoteles y restaurantes. Es una sociedad limitada de dos socios con 14 empleados. Lava 14.000 kilos al mes, a 1,20 € el kilo. El coste variable es de 0,40 € por kilo y los costes fijos son de 9.600 € al mes. Puede lavar hasta 20.000 kilos.
-Un gran hotel ofrece 5.000 kilos más al mes, pero solo paga 0,90 € por kilo. Una normativa europea limitará en dos años los microplásticos que salen de las lavadoras. La plantilla, casi toda con contratos temporales, cambia mucho.
+['Lavandería Nube: un caso con los seis módulos',`**Nube** lava ropa de hoteles y restaurantes. Es una sociedad limitada de dos socios con 14 empleados. Lava 140.000 kilos al mes, a 1,20 € el kilo. El coste variable es de 0,40 € por kilo y los costes fijos son de 96.000 € al mes. Puede lavar hasta 200.000 kilos.
+Una cadena de hoteles ofrece 50.000 kilos más al mes, pero solo paga 0,90 € por kilo. Una normativa europea limitará en dos años los microplásticos que salen de las lavadoras. La plantilla, casi toda con contratos temporales, cambia mucho.
 Usa 1.800 garrafas de detergente al año. Cada pedido cuesta 20 € y guardar una garrafa un año, 5 €.`,String.raw`
 ? 21 12,18 d
 Un amigo les dice: «Con 14 empleados ya sois una empresa mediana y, si os endeudáis, os quitarán la casa». Corrige las dos ideas.
-= **Tamaño.** Para la Unión Europea, con 14 empleados y las ventas que se deducen (14.000 · 1,20 · 12 = 201.600 € al año) es una empresa **pequeña**: tiene entre 10 y 49 personas. Mediana sería desde 50.
+= **Tamaño.** Para la Unión Europea, con 14 empleados y las ventas que se deducen (140.000 · 1,20 · 12 = 2.016.000 € al año) es una empresa **pequeña**: tiene entre 10 y 49 personas y no pasa de 10 millones de ventas. Mediana sería desde 50 personas.
 **Responsabilidad.** En una sociedad limitada los socios responden **solo con lo aportado**. Las deudas son de la sociedad. **Excepción práctica:** si firman un aval personal al banco, ese banco sí podría ir contra sus bienes.
 * Es una empresa pequeña, por tener entre 10 y 49 personas :: pequena
 * Usa el límite de 50 o los criterios de la Unión Europea :: 50|union europea|10 millones
@@ -364,25 +373,27 @@ La plantilla cambia mucho. Explica una causa con Maslow y propón una medida de 
 % ¿Qué le preocupa a alguien cuyo contrato acaba en un mes?
 
 ? 24 8 e
-Calcula el umbral de rentabilidad y el beneficio mensual actual. ¿Debe aceptar la oferta del hotel?
-= $$ Q^{*}=[9.600/1,20-0,40]=12.000 "kg" ;; B=0,80·14.000-9.600=1.600 €
-**Oferta.** Puede lavar 6.000 kilos más, así que caben los 5.000. Cada uno deja 0,90 − 0,40 = 0,50 €:
-$$ 0,50·5.000=2.500 € ;; B=1.600+2.500=4.100 €
-**Con los números, conviene**: los costes fijos no cambian y el beneficio pasa a 4.100 €.
-**Riesgos.** Ese cliente sería el 26 % de los kilos (5.000 de 19.000) y tendría poder para pedir más rebajas. Los demás pueden exigir el mismo precio: si todos pagaran 0,90 €, con 19.000 kilos ganaría 0,50 · 19.000 − 9.600 = **−100 €**. Y queda poca capacidad libre.
+Calcula el umbral de rentabilidad y el beneficio mensual actual. ¿Debe aceptar la oferta de la cadena?
+= Cada kilo se cobra a 1,20 € y gasta 0,40 €: deja 0,80 €. Con eso se pagan primero los costes fijos, y lo que sobra es beneficio.
+$$ Q^{*}=[96.000/1,20-0,40]=120.000 "kg" ;; B=0,80·140.000-96.000=16.000 €
+**Oferta.** Puede lavar 60.000 kilos más, así que caben los 50.000. Cada uno deja 0,90 − 0,40 = 0,50 €:
+$$ 0,50·50.000=25.000 € ;; B=16.000+25.000=41.000 €
+**Con los números, conviene**: los costes fijos ya se pagan con los clientes de siempre, y el beneficio pasa a 41.000 € al mes.
+**Riesgos.** Ese cliente sería el 26 % de los kilos (50.000 de 190.000) y tendría poder para pedir más rebajas. Los demás pueden exigir el mismo precio: si todos pagaran 0,90 €, con 190.000 kilos ganaría 0,50 · 190.000 − 96.000 = **−1.000 €**. Y queda poca capacidad libre.
 **Concluye.** Aceptar con contrato de un año y un motivo claro para el descuento: el volumen.
-* Umbral de 12.000 kg :: #12000
-* Beneficio actual de 1.600 € :: #1600
-* La oferta aporta 2.500 € más :: #2500|#4100
-* Comprueba la capacidad :: capacidad|20\.?000|caben|6\.?000
+* Umbral de 120.000 kg :: #120000
+* Beneficio actual de 16.000 € al mes :: #16000
+* La oferta aporta 25.000 € más :: #25000|#41000
+* Comprueba la capacidad :: capacidad|200\.?000|caben|60\.?000
 * Señala el riesgo de depender del cliente o de bajar el precio a todos :: depend|poder|rebaj|otros clientes|mismo precio|demas
-% Los costes fijos ya se pagan con o sin el hotel.
+% Los costes fijos ya se pagan con o sin la cadena.
 
 ? 24 16 e
 Calcula cuántas garrafas debe pedir cada vez, cuántos pedidos hará, cada cuántos días (año de 360) y el coste anual.
-= $$ Q^{*}=√(2·20·1.800/5)=√(14.400)=120 "garrafas"
+= Pedir muchas veces gasta en pedidos; pedir mucho de una vez gasta en almacén. El pedido óptimo es el que hace menor la suma de los dos costes:
+$$ Q^{*}=√(2·20·1.800/5)=√(14.400)=120 "garrafas"
 $$ [1.800/120]=15 "pedidos" ;; [360/15]=24 "días" ;; CT=20·15+5·60=300+300=600 €
-Los dos costes son iguales: está bien calculado.
+En el almacén hay de media la mitad del pedido, 60 garrafas, y por eso se multiplica 5 · 60. **Comprobación:** en el pedido óptimo los dos costes son iguales, 300 € cada uno.
 * Pedido de 120 garrafas :: #120
 * 15 pedidos, uno cada 24 días :: #15&#24
 * Coste de 600 € :: #600
@@ -401,13 +412,13 @@ Nube quiere llegar a clínicas y residencias. ¿Qué tipo de mercado es? Propón
 % ¿Cuántas clínicas hay? ¿Quién decide?
 
 ? 26 22,23,25 e
-Los filtros cuestan 24.000 € y permitirían cobrar 0,06 € más por kilo a los 14.000 kilos actuales. El mantenimiento cuesta 840 € al año. Duran tres años y el dinero cuesta un 5 %. ¿Compensan económicamente? ¿Los pondrías?
-= Cobros extra al año: 0,06 · 14.000 · 12 = **10.080 €**. Flujo anual: 10.080 − 840 = **9.240 €**.
-$$ VAN=-24.000+[9.240/1,05]+[9.240/1,05^2]+[9.240/1,05^3]=1.162,81 €
-**Payback:** 24.000 / 9.240 = 2,6 años, unos 2 años y 7 meses.
-**Sí compensa**, por poco. Además será obligatorio dentro de dos años y da imagen ante los hoteles. El riesgo es que los clientes no acepten pagar esos 6 céntimos: conviene preguntarles antes.
-* Flujo anual de 9.240 € :: #9240
-* VAN de 1.162,81 € :: #1162.81|#1162.8|#1163
+Los filtros cuestan 240.000 € y permitirían cobrar 0,06 € más por kilo a los 140.000 kilos actuales de cada mes. El mantenimiento cuesta 8.400 € al año. Duran tres años y el dinero cuesta un 5 %. ¿Compensan económicamente? ¿Los pondrías?
+= **Flujo anual.** Los kilos son de un mes, así que se multiplica por 12. Cobros extra: 0,06 · 140.000 · 12 = **100.800 €**. Menos el mantenimiento: 100.800 − 8.400 = **92.400 €** al año.
+$$ VAN=-240.000+[92.400/1,05]+[92.400/1,05^2]+[92.400/1,05^3]=11.628,12 €
+**Payback:** 240.000 / 92.400 = 2,6 años, unos 2 años y 7 meses.
+**Sí compensa**, por poco: sobran 11.628 € de hoy sobre una inversión de 240.000 €. Además será obligatorio dentro de dos años y da imagen ante los hoteles. El riesgo es que los clientes no acepten pagar esos 6 céntimos: conviene preguntarles antes.
+* Flujo anual de 92.400 € :: #92400
+* VAN de 11.628,12 € :: #11628.12|#11628.1|#11628
 * Payback de unos 2,6 años (2 años y 7 meses) :: #2.6|#2.59|7 meses
 * Decide y nombra otra razón: la norma, la imagen o el riesgo de precio :: norma|obligat|imagen|clientes|precio|ley
 % Convierte los kilos del mes en kilos del año.
@@ -418,8 +429,10 @@ Compra 24.000 tarros de cristal vacíos al año. Cada pedido cuesta **30 €** y
 Una cadena de supermercados quiere comprar 10.000 tarros al año para venderlos con la marca de la cadena. Pagaría 4 €.`,String.raw`
 ? 24 3,4 e
 Calcula la productividad del trabajo de los dos años y su variación. Calcula también la productividad global de este año. ¿Qué significan los resultados?
-= $$ "Este año"=[24.000/6.400]=3,75 ;; "El año pasado"=[21.000/6.000]=3,5 ;; [3,75-3,5/3,5]·100=7,14 %
+= **Productividad del trabajo:** tarros entre horas trabajadas, cada año con sus datos.
+$$ "Este año"=[24.000/6.400]=3,75 ;; "El año pasado"=[21.000/6.000]=3,5 ;; [3,75-3,5/3,5]·100=7,14 %
 Cada hora de trabajo da **3,75 tarros**. Es un 7,14 % más que el año pasado: la producción ha subido más que las horas.
+**Productividad global:** el valor de todo lo producido entre todo lo que ha costado, con tres costes: variables, fijos y de capital.
 $$ PG=[24.000·6/60.000+52.500+7.500]=[144.000/120.000]=1,2
 El 60.000 es el coste variable total: 2,50 · 24.000. **Cada euro gastado en factores produce 1,20 € de valor.** Como pasa de 1, lo producido vale más de lo que cuesta.
 **Matiz.** La productividad del trabajo sube también si se compra una máquina mejor. No demuestra por sí sola que la plantilla trabaje más.
@@ -431,7 +444,8 @@ El 60.000 es el coste variable total: 2,50 · 24.000. **Cada euro gastado en fac
 
 ? 24 8,6 e
 Calcula el umbral de rentabilidad, el beneficio y el coste medio. ¿Cuántos tarros tendría que vender para ganar 42.000 €? Usa los costes fijos de 52.500 €, sin el coste de capital.
-= $$ Q^{*}=[52.500/6-2,50]=15.000 "tarros"
+= Cada tarro deja 6 − 2,50 = 3,50 €. El umbral dice cuántos hacen falta para pagar los costes fijos. El coste medio reparte **todos** los costes entre los tarros producidos.
+$$ Q^{*}=[52.500/6-2,50]=15.000 "tarros"
 $$ B=IT-CT=144.000-(52.500+60.000)=31.500 € ;; C_{me}=[112.500/24.000]=4,69 €
 **Para ganar 42.000 €** cada tarro deja 3,50 € y hay que cubrir los costes fijos y además ese beneficio:
 $$ Q=[52.500+42.000/3,50]=27.000 "tarros"
@@ -445,7 +459,8 @@ $$ Q=[52.500+42.000/3,50]=27.000 "tarros"
 
 ? 24 16 e
 Calcula el pedido óptimo de tarros vacíos, cuántos pedidos hará, cada cuántos días (año de 360) y cuánto ahorra frente a lo que hace ahora.
-= $$ Q^{*}=√(2·30·24.000/0,16)=√(9.000.000)=3.000 "tarros"
+= Se busca el tamaño de pedido con menos coste entre pedir y almacenar. Después se calcula el coste anual de las dos formas, la óptima y la de ahora, con la misma fórmula: almacén (la mitad del pedido, de media) más pedidos.
+$$ Q^{*}=√(2·30·24.000/0,16)=√(9.000.000)=3.000 "tarros"
 $$ n=[24.000/3.000]=8 "pedidos" ;; [360/8]=45 "días"
 $$ CT_{"óptimo"}=0,16·[3.000/2]+30·8=240+240=480 €
 $$ CT_{"ahora"}=0,16·[6.000/2]+30·4=480+120=600 €
@@ -485,7 +500,7 @@ La empresa quiere que su propia marca valga más. Propón un posicionamiento y u
 * Explica que las cuatro deben ser coherentes :: coheren|encaj|contradi|mism[oa]
 % Primero la idea. Después comprueba cada P: ¿la refuerza o la estropea?
 `]);
-EMCASOS.push(['Imprenta Trazo',String.raw`**Trazo** es una imprenta con ocho personas. Estos son sus datos del año:
+EMCASOS.push(['Imprenta Trazo',String.raw`**Trazo** es una imprenta con tres personas. Estos son sus datos del año:
 Ventas, 240.000 €. Coste del papel y la tinta de lo vendido, 90.000 €. Personal, 84.000 €. Alquiler y suministros, 26.000 €. Amortización de las máquinas, 10.000 €. Intereses de los préstamos, 5.000 €. Impuesto de sociedades, 25 %.
 A final de año tiene máquinas por valor de 110.000 € (ya descontada la amortización), existencias por 14.000 €, facturas por cobrar por 26.000 € y 10.000 € en el banco. Debe 28.000 € a proveedores, 12.000 € de un préstamo que vence en seis meses y 45.000 € de otro a cinco años. El resto lo han puesto los socios o son beneficios.
 Piensa comprar por 40.000 € una máquina para imprimir sobre tela.`,String.raw`
@@ -530,9 +545,11 @@ $$ "Garantía"=[160.000/85.000]=1,88 ;; "Endeudamiento"=[85.000/160.000]=0,53
 
 ? 26 15,16,26 e
 Calcula la rentabilidad económica y la financiera, y descompón la financiera en margen, rotación y apalancamiento. Después calcula el VAN de la máquina de tela con flujos de 16.000, 18.000 y 15.000 € y un coste del dinero del 6 %.
-= $$ ROI=[30.000/160.000]·100=18,75 % ;; ROE=[18.750/75.000]·100=25 %
+= La económica (ROI) compara lo que gana el negocio, el BAII, con todo lo que tiene. La financiera (ROE) compara lo que queda al final con lo que es de los socios. Los datos salen de la cuenta de resultados y del balance anteriores.
+$$ ROI=[30.000/160.000]·100=18,75 % ;; ROE=[18.750/75.000]·100=25 %
 $$ "Rotación"=[240.000/160.000]=1,5 ;; "Apalancamiento"=[160.000/75.000]=2,13
 $$ ROE=7,81 %·1,5·2,13≈25 %
+En palabras: gana 7,81 € por cada 100 € vendidos, vende 1,5 veces al año lo que valen sus bienes y tiene 2,13 € en bienes por cada euro de los socios.
 La financiera es mayor porque Trazo usa dinero prestado que le cuesta menos de lo que gana con él.
 $$ VAN=-40.000+[16.000/1,06]+[18.000/1,06^2]+[15.000/1,06^3]=3.708,56 €
 **El VAN es positivo: conviene comprarla.** Recupera los 40.000 €, paga el 6 % y sobran 3.708,56 € de hoy.
@@ -560,17 +577,17 @@ $$ VAN=-40.000+[16.000/1,06]+[18.000/1,06^2]+[15.000/1,06^3]=3.708,56 €
 
 ? 23 7,3 d
 Las webs de impresión en línea cobran menos por tarjetas y folletos. ¿Qué estrategia competitiva debería seguir Trazo? Escribe también una misión y un objetivo que encajen con ella.
-= **No liderazgo en costes.** Las webs imprimen miles de pedidos iguales y reparten sus costes fijos entre muchísimas unidades. Con ocho personas no se puede ganar esa carrera.
+= **No liderazgo en costes.** Las webs imprimen miles de pedidos iguales y reparten sus costes fijos entre muchísimas unidades. Con tres personas no se puede ganar esa carrera.
 **Enfoque con diferenciación.** Elegir un grupo de clientes y darle algo por lo que pague más: estudios de diseño, museos y marcas de ropa de la zona que necesitan tiradas cortas, telas y papeles especiales, y alguien que revise el archivo con ellos.
 **Misión:** «Ayudamos a quien diseña en nuestra ciudad a ver su idea bien impresa, aunque solo necesite veinte copias».
 **Objetivo:** que la impresión en tela y en papeles especiales sea el 30 % de las ventas en dos años. Tiene cifra y plazo, así que se puede comprobar.
 **Lo que hay que dejar.** Bajar precios en tarjetas corrientes para competir con las webs gastaría dinero y rompería la idea.
-* Descarta el liderazgo en costes con un motivo del caso :: (coste|precio)&(webs?|escala|ocho|volumen|unidades|tamano)
+* Descarta el liderazgo en costes con un motivo del caso :: (coste|precio)&(webs?|escala|tres|volumen|unidades|tamano)
 * Propone diferenciación o enfoque :: diferenci|enfoque|nicho|segment
 * Dice para quién y qué ofrece de distinto :: tela|especial|disen|asesor|tirada|personaliz
 * Misión: qué hace y para quién :: mision|ayudamos|somos
 * Objetivo con cifra y plazo :: %|años|meses|20\d\d
-% ¿Puede una imprenta de ocho personas ser la más barata?
+% ¿Puede una imprenta de tres personas ser la más barata?
 `]);
 EMCASOS.push(['Cafés Altura',String.raw`**Cafés Altura** compra café verde, lo tuesta y lo vende por kilos a cafeterías. Vende **6.000 kilos** al año a **18 €**. Cada kilo le cuesta **10 €** de costes variables y los costes fijos son **36.000 €**.
 Quiere abrir una tienda con tostadora a la vista. Hay que hacer estas tareas (en días): **A**, conseguir la licencia (12); **B**, reformar el local (20), después de A; **C**, encargar y recibir la tostadora (25), que puede empezar ya; **D**, instalarla (5), después de B y de C; **E**, formar al personal con la tostadora de muestra que llega con el pedido (10), después de C; **F**, preparar la apertura (2), después de D y de E.
@@ -578,7 +595,8 @@ La tienda cuesta **30.000 €** y el local se alquila por dos años. Se esperan 
 Hasta ahora la dueña lo decide todo: compras, tueste, precios y ventas.`,String.raw`
 ? 24 6,8 e
 Calcula el umbral de rentabilidad, el beneficio y el coste medio por kilo. Un proveedor propone un café mejor: el coste variable subiría a 12 € y se podría vender a 21 €. ¿Interesa si se venden los mismos kilos?
-= $$ Q^{*}=[36.000/18-10]=4.500 "kg" ;; B=8·6.000-36.000=12.000 €
+= Hoy cada kilo deja 18 − 10 = 8 € para pagar los costes fijos. El umbral divide esos costes entre 8. El coste medio reparte los costes fijos y los variables entre los 6.000 kilos.
+$$ Q^{*}=[36.000/18-10]=4.500 "kg" ;; B=8·6.000-36.000=12.000 €
 $$ C_{me}=[36.000+60.000/6.000]=16 €
 **Con el café mejor**, cada kilo deja 21 − 12 = 9 €:
 $$ Q^{*}=[36.000/9]=4.000 "kg" ;; B=9·6.000-36.000=18.000 €
@@ -609,8 +627,9 @@ Calcula cuántos días tarda el proyecto, el camino crítico y las holguras. ¿Q
 ? 26 24,26,27 e
 Calcula el plazo de recuperación, el VAN y la TIR de la tienda. ¿La abrirías?
 = **Plazo de recuperación.** El primer año entran 18.000 €. Faltan 12.000 €, y el segundo entran 16.500 €: 12.000 / 16.500 = 0,73 años. En total, **1,73 años** (1 año y casi 9 meses).
+**VAN.** Los dos flujos, en euros de hoy, menos los 30.000 €:
 $$ VAN=-30.000+[18.000/1,06]+[16.500/1,06^2]=1.666,07 €
-**TIR**, con x = 1 + r:
+**TIR.** Es el interés que deja el VAN en cero. Se llama x a 1 + r, se multiplica todo por x² y queda una ecuación de segundo grado:
 $$ 30.000x^2-18.000x-16.500=0
 $$ √(18.000^2+4·30.000·16.500)=48.000
 $$ x=[18.000+48.000/60.000]=1,1
@@ -638,8 +657,8 @@ Sitúa la tienda en la matriz de Ansoff. ¿Qué deberían averiguar antes de abr
 % ¿Qué cambia: el producto, el cliente o los dos?
 
 ? 23 12,9,24 d
-Con la tienda serán doce personas en dos sitios. ¿Qué problema tiene la organización actual? Propón una estructura y dos controles.
-= **Problema.** Hoy es una **estructura simple**: todo pasa por la dueña. Con cinco personas es rápida y barata. Con doce y dos locales, las decisiones hacen cola: si la dueña está comprando café, nadie puede arreglar un problema en la tienda.
+Hoy trabajan la dueña y un ayudante. Con la tienda serán seis personas en dos sitios. ¿Qué problema tiene la organización actual? Propón una estructura y dos controles.
+= **Problema.** Hoy es una **estructura simple**: todo pasa por la dueña. Con dos personas es rápida y barata. Con seis y dos locales, las decisiones hacen cola: si la dueña está comprando café, nadie puede arreglar un problema en la tienda.
 **Propuesta: estructura funcional pequeña.** Una persona responsable de **producción** (tueste y almacén), otra de **ventas** (cafeterías) y otra de la **tienda**. La dueña se queda con las compras, el dinero y la estrategia. **Delega** decisiones con un límite: por ejemplo, la tienda puede resolver sola una devolución de hasta 50 €.
 **Riesgo.** Que cada parte mire solo lo suyo: ventas promete un café que producción no ha tostado. Lo evita una reunión corta cada lunes.
 **Controles.** Cada uno necesita un objetivo, una medida y qué hacer si no se cumple:
@@ -652,13 +671,14 @@ Con la tienda serán doce personas en dos sitios. ¿Qué problema tiene la organ
 * Dos controles con un objetivo medible :: (control|indicador|medir|mide)&(%|semana|mes|objetivo|prevision)
 % ¿Qué pasa en la tienda si la dueña está de viaje?
 `]);
-EMCASOS.push(['Residencia canina Huella',String.raw`Marta y Leo cuidan perros mientras sus dueños viajan. **Huella** empezó como comunidad de bienes entre los dos y ya tiene cuatro personas contratadas. Este año ha vendido **4.200 noches** a **25 €**. El coste variable es de **7 €** por noche y los costes fijos son de **63.000 €**. Tiene 20 plazas y abre los 365 días.
+EMCASOS.push(['Residencia canina Huella',String.raw`Marta y Leo cuidan perros mientras sus dueños viajan. **Huella** empezó como comunidad de bienes entre los dos y ya tiene cuatro personas contratadas a media jornada. Este año ha vendido **4.200 noches** a **25 €**. El coste variable es de **7 €** por noche y los costes fijos son de **63.000 €**. Tiene 20 plazas y abre los 365 días.
 A final de año, el activo no corriente es de 71.000 €. Hay 3.000 € en el banco y 6.000 € por cobrar. Debe 12.000 € a corto plazo y 36.000 € a largo. Ha pagado 2.100 € de intereses. Para comparar con otras empresas, calcula el impuesto como si fuera una sociedad: un 25 %.
 Gasta **900 sacos** de pienso al año. Cada pedido cuesta **16 €** y guardar un saco un año, **2 €**. El proveedor tarda **8 días** y quieren tener siempre **15 sacos** de seguridad.
 Dos personas de la plantilla se han ido este año. Cobraban un sueldo normal en el sector, pero cambiaban de turno cada semana y nadie les decía si lo hacían bien.`,String.raw`
 ? 24 8,7 e
 Calcula el umbral de rentabilidad, el beneficio de explotación y el porcentaje de plazas que ocupa. Si el precio sube a 28 €, se calcula que venderá 3.900 noches. ¿Conviene?
-= $$ Q^{*}=[63.000/25-7]=3.500 "noches" ;; B=18·4.200-63.000=12.600 €
+= Cada noche deja 25 − 7 = 18 €. Con eso se pagan primero los 63.000 € fijos.
+$$ Q^{*}=[63.000/25-7]=3.500 "noches" ;; B=18·4.200-63.000=12.600 €
 **Ocupación.** Puede vender 20 · 365 = 7.300 noches. Usa 4.200 / 7.300 = **57,5 %**. Para no perder necesita llenar el 47,9 %.
 **Con el precio a 28 €:**
 $$ Q^{*}=[63.000/28-7]=3.000 "noches" ;; B=21·3.900-63.000=18.900 €

@@ -8,7 +8,7 @@ Una ciudad fija un tope al alquiler por debajo del precio de equilibrio. Explica
 **Quién gana y quién pierde.** Ganan los inquilinos que consiguen piso: pagan menos. Pierden los propietarios y las personas que alquilarían al precio de equilibrio y ahora no encuentran piso. Los contratos que dejan de firmarse son una pérdida irrecuperable de eficiencia.
 **Mercado paralelo.** Hay gente dispuesta a pagar más que el tope, y a algunos propietarios les conviene cobrar pagos en negro o pasar al alquiler turístico.
 **Concluye.** El tope baja el precio, pero también el número de pisos alquilados, tanto más cuanto más elástica es la oferta.
-@a-int@
+@r-a-int@
 * Dice que el tope tiene efecto porque está por debajo del equilibrio :: por debajo|inferior al (precio de )?equilibrio|menor que el (precio de )?equilibrio
 * Baja la cantidad ofrecida y sube la demandada, sin que se muevan las curvas :: ofre&demanda
 * Nombra el exceso de demanda o escasez :: exceso de demanda|escasez|faltan? (pisos|viviendas)
@@ -47,7 +47,7 @@ Durante un verano muy seco sube el precio de la fruta y se vende menos. El año 
 = **Primer año.** La sequía es un factor de la oferta, no el precio de la fruta: la oferta se desplaza a la izquierda. El precio sube y la cantidad baja. La demanda no se mueve: hay un movimiento a lo largo de ella.
 **Segundo año.** Se mueven las dos curvas. La lluvia lleva la oferta a la derecha (baja el precio, sube la cantidad). La campaña cambia los gustos y lleva la demanda a la derecha (sube el precio, sube la cantidad).
 **Concluye.** El segundo año la cantidad sube seguro, porque los dos cambios empujan en el mismo sentido. El precio no se puede saber sin más datos: baja si pesa más la oferta y sube si pesa más la demanda.
-@a-des@
+@r-a-des@
 * Primer año: la oferta va a la izquierda, sube el precio y baja la cantidad :: oferta&izquierda|disminuye|reduce|baja la oferta
 * Dice que ese año la demanda no se desplaza, hay movimiento a lo largo :: a lo largo|no se (mueve|desplaza)|cantidad demandada|sobre la demanda
 * Segundo año: oferta y demanda van a la derecha, con su causa :: derecha|aumenta&demanda&oferta
@@ -60,7 +60,7 @@ Explica qué es el coste de oportunidad y qué relación tiene con la frontera d
 **Relación.** Sobre la frontera todos los recursos están bien usados. Para tener más de un bien hay que producir menos del otro: lo que se pierde es el coste de oportunidad y se lee en la pendiente. Dentro de la frontera hay recursos parados y se puede aumentar un bien sin renunciar al otro.
 **Por qué es curva.** Los recursos no sirven igual para todo. Al principio se dedican a tractores los trabajadores y máquinas que mejor lo hacen y se pierde poco trigo; después hay que mover los que peor se adaptan, y cada tractor más cuesta más trigo. El coste de oportunidad es creciente.
 **Concluye.** Una frontera recta significaría un coste de oportunidad constante.
-@a-fpp@
+@r-a-fpp@
 * Define el coste de oportunidad como la mejor alternativa a la que se renuncia :: alternativa|renunci
 * Define la frontera como combinaciones máximas con los recursos disponibles :: maxim&recurso|tecnolog
 * Explica que sobre la frontera aumentar un bien exige reducir otro :: renunci|menos del otro|dejar de producir|reducir
@@ -98,7 +98,8 @@ El Gobierno pone un impuesto de una cantidad fija por cada litro de refresco y l
 **Mueve.** Como lo ingresan las empresas, cada litro les cuesta más: la oferta sube en vertical la cuantía del impuesto. El precio que paga el comprador sube, pero menos que el impuesto, y el que recibe el vendedor baja. Se vende menos.
 **Quién lo paga.** Los dos, según sus elasticidades. Lo soporta más el lado menos elástico, el que menos puede escapar. Da igual quién lo ingrese en Hacienda.
 **Demanda muy inelástica.** Los compradores apenas reducen el consumo y casi todo el impuesto pasa al precio. Se recauda mucho, se pierde poca eficiencia y, si se buscaba reducir el consumo, se consigue poco.
-@a-dwl@
+**Un ejemplo con números.** La demanda es $P=40-Q$, la oferta es $P=4+0,5Q$ y el impuesto, 6 € por unidad. El comprador paga 4 € más que antes y el vendedor recibe 2 € menos: lo soporta más el comprador, que aquí reacciona menos.
+@x-imp:40:1:4:0.5:6@
 * El impuesto separa el precio del comprador y el del vendedor, o desplaza la oferta hacia arriba :: diferencia|desplaza|sube&oferta|vendedor
 * La carga se reparte entre los dos según las elasticidades :: elastic&reparte|compart|los dos|ambos|parte
 * Con demanda inelástica lo pagan sobre todo los compradores :: comprador|consumidor
@@ -111,7 +112,7 @@ El Gobierno pone un impuesto de una cantidad fija por cada litro de refresco y l
 **Mecanismo.** Hasta la cantidad de equilibrio, la demanda va por encima de la oferta: cada unidad vale para alguien más de lo que cuesta producirla. Hacer ese intercambio aumenta el excedente. Más allá del equilibrio, costaría más de lo que vale.
 **Si se vende menos.** Quedan sin hacer intercambios que convenían a las dos partes. Ese excedente no pasa a nadie: es la pérdida irrecuperable de eficiencia, el triángulo entre la demanda y la oferta.
 **Concluye.** El equilibrio hace máxima la suma de excedentes. Eficiente no quiere decir justo: no dice nada sobre cómo se reparte.
-@a-exc@
+@r-a-exc@
 * Define los dos excedentes :: excedente&(pagado|pagar|dispuest)&(cobra|minimo|vend)
 * En el equilibrio la suma de excedentes es máxima :: maxim|mayor posible
 * Si se vende menos, se pierden intercambios que convenían a los dos :: intercambio|dejan de|triangulo|perdida
@@ -137,7 +138,7 @@ Explica qué es una curva de indiferencia y demuestra por qué dos curvas de la 
 **Demuestra.** Supón que dos curvas se cortan en la cesta A. Toma B en la primera curva y C en la segunda, de forma que B tenga más de los dos bienes que C. A y B dan igual, porque están en la primera curva. A y C dan igual, porque están en la segunda. Entonces B y C también tendrían que dar igual.
 **Contradicción.** Pero B tiene más de los dos bienes y es preferida a C. No puede dar igual y ser mejor a la vez.
 **Concluye.** Las curvas no se cortan: por cada cesta pasa una sola.
-@b-cruce@
+@r-b-cruce@
 * Define la curva como cestas con la misma utilidad :: misma utilidad|igual (de )?(utilidad|satisf)|indiferent
 * Plantea tres cestas, con una en el cruce :: (cruce|corte|cortan)&(b|c)
 * Usa la transitividad: si A = B y A = C, entonces B = C :: entonces|por tanto|transitiv|tendria
@@ -162,7 +163,7 @@ Explica por qué, en la cesta óptima con gustos normales, la relación marginal
 **Si es mayor.** Imagina que cedería 3 de y por una de x y que el mercado solo le pide 2. Le conviene comprar más x y menos y: gana utilidad gastando lo mismo.
 **Hasta cuándo.** Al tener más x y menos y, valora menos cada x adicional: la relación baja. Deja de cambiar cuando las dos cifras coinciden.
 **Concluye.** En el óptimo, la recta de balance es tangente a la curva de indiferencia más alta que se puede pagar. También se dice que el último euro da la misma utilidad en los dos bienes.
-@b-opt@
+@r-b-opt@
 * Define la relación marginal de sustitución como lo que está dispuesto a ceder :: dispuest|ceder|renunci|cambi
 * Interpreta el cociente de precios como lo que pide el mercado :: precio&mercado|cociente|px
 * Si es mayor, compra más x y menos y :: mas (de )?x|mas (unidades )?(de|del)
@@ -175,7 +176,7 @@ Baja el precio del transporte público. Explica, para una persona que lo conside
 **Sustitución.** El transporte público es ahora más barato respecto al coche: hace más viajes en él aunque su utilidad no cambie. En el gráfico va de C (inicial) a S, sobre la misma curva de indiferencia, con una recta auxiliar paralela a la nueva.
 **Renta.** Con el mismo dinero puede comprar más cosas. Como el bien es normal, hace todavía más viajes. En el gráfico va de S a E, con una curva de indiferencia más alta.
 **Concluye.** Los dos efectos van en el mismo sentido y el total, de C a E, es un aumento. Por eso la demanda de un bien normal siempre es decreciente.
-@b-hicks@
+@r-b-hicks@
 * Efecto sustitución: el bien es más barato respecto a los demás :: sustituc&(barat|respecto|comparac|relativ)
 * Efecto renta: aumenta el poder de compra :: renta&(poder|real|mas rico|adquisitiv)
 * La recta auxiliar es paralela a la nueva y toca la curva inicial :: paralela|auxiliar
@@ -189,7 +190,7 @@ Baja el precio del transporte público. Explica, para una persona que lo conside
 **Inferior corriente.** El efecto renta es más pequeño que el efecto sustitución. Al subir el precio, el consumo baja: la demanda es decreciente, como casi todas.
 **Giffen.** El efecto renta supera al efecto sustitución: el consumo sube y la demanda es creciente. Hace falta que el bien sea inferior y pese mucho en el gasto, como un alimento básico en una familia muy pobre.
 **Concluye.** Sí puede, pero es un caso muy raro. Todo Giffen es inferior; casi ningún inferior es Giffen. Un artículo de lujo que se compra por prestigio no es un bien Giffen.
-@b-inf@
+@r-b-inf@
 * Dice que sí puede, en el caso Giffen :: giffen
 * El efecto sustitución siempre va en contra del precio :: sustituc&(siempre|contra|contrario|opuest|reduc)
 * En el bien inferior el efecto renta va en sentido contrario :: inferior&renta
@@ -215,7 +216,7 @@ Un ayuntamiento quiere que la gente use más la bicicleta compartida y duda entr
 **Rebaja.** Cambia el precio de un solo bien: la recta gira hacia fuera sobre el corte del otro. La pendiente cambia y el viaje es más barato en comparación con lo demás. Hay efecto sustitución y efecto renta.
 **Cheque.** Equivale a más renta: la recta se desplaza en paralelo. La pendiente no cambia. Solo hay efecto renta.
 **Concluye.** Si el objetivo es que haya más viajes, la rebaja es más eficaz, porque añade el efecto sustitución. El cheque deja más libertad: la persona estará al menos igual de bien con él, a igual coste, pero gastará una parte en otras cosas.
-@b-desp@
+@r-b-desp@
 * La rebaja gira la recta y cambia la pendiente :: gira|rota|pendiente
 * El cheque desplaza la recta en paralelo :: paralel
 * La rebaja tiene efecto sustitución y el cheque solo efecto renta :: sustituc|relativ|mas barat
@@ -228,7 +229,7 @@ Explica, con un ejemplo propio de cada uno, la diferencia entre sustitutivos per
 **Complementarios perfectos.** Solo sirven juntos y en una proporción fija: el zapato izquierdo y el derecho. Función U = min(x/a, y/b) y curvas en forma de L.
 **Por qué no sirve la tangencia.** En los sustitutivos, la relación marginal es siempre la misma y casi nunca coincide con el cociente de precios. La persona compra solo el que le da más utilidad por euro: el óptimo está en un extremo. Si coinciden, sirve cualquier cesta de la recta.
 En los complementarios, en el vértice de la L no existe pendiente. El óptimo está en el vértice: se cumple la proporción y se gasta toda la renta.
-@b-esp@
+@r-b-esp@
 * Sustitutivos: da igual uno que otro, curvas rectas, con ejemplo :: sustitutiv&rect
 * Complementarios: se usan juntos en proporción fija, curvas en L, con ejemplo :: complementari&(juntos|proporcion|forma de l|angulo|vertice)
 * En los sustitutivos se compra solo el que da más por euro :: solo|todo|extremo|esquina|un unico
@@ -277,7 +278,7 @@ Explica por qué una empresa obtiene el máximo beneficio cuando el ingreso marg
 **Mecanismo.** Si el ingreso marginal es mayor, esa unidad añade beneficio y conviene producirla. Si es menor, lo reduce y conviene no producirla. Por tanto, solo se deja de cambiar cuando son iguales.
 **Ingresos máximos.** Se alcanzan cuando el ingreso marginal es cero. Si producir cuesta algo, el coste marginal es positivo y el máximo beneficio se alcanza antes, con menos cantidad.
 **Concluye.** No es lo mismo. Vender más puede aumentar el ingreso y reducir el beneficio. Por ejemplo, si la unidad siguiente aporta 5 € y cuesta 8, el ingreso sube y el beneficio baja 3.
-@c-img@
+@r-c-img@
 * Define ingreso marginal y coste marginal :: ingreso marginal&coste marginal
 * Si IMg > CMg conviene producir más, y si es menor, menos :: mayor|mas que&(producir|aumentar|unidad)
 * El ingreso máximo está donde IMg = 0 :: (cero|= ?0|#0)
@@ -290,7 +291,7 @@ Distingue eficiencia técnica y eficiencia económica. ¿Puede un método ser ef
 **Relación.** El económicamente eficiente siempre está entre los técnicamente eficientes: quien desperdicia factores paga de más. Al revés no se cumple.
 **Entre países.** La eficiencia técnica es la misma, porque no depende de los precios. La económica puede cambiar: en un país con salarios altos conviene un método con más máquinas; en otro con salarios bajos, uno con más trabajo.
 **Ejemplo.** Recoger aceituna con vibradores mecánicos o a mano. Los dos métodos son técnicamente eficientes; decide el coste del trabajo frente al de las máquinas.
-@c-met@
+@r-c-met@
 * Define la eficiencia técnica: no hay otro método con menos factores :: tecnic&(menos|desperdici|sin gastar mas)
 * Define la eficiencia económica: el más barato con los precios de los factores :: economic&(barat|menor coste|precio)
 * La económica depende de los precios y puede cambiar entre países :: precio|salari
@@ -315,7 +316,7 @@ Distingue los rendimientos decrecientes de las deseconomías de escala. ¿Por qu
 **Ejemplo.** Costes fijos de 1.000 €, ingresos de 3.000 y costes variables de 2.600. Abierta pierde 600; cerrada, 1.000.
 **Largo plazo: sí.** Todos los costes se pueden evitar saliendo del mercado. Si el precio no cubre el coste medio, gana más en otra actividad. El precio mínimo es el mínimo del coste medio a largo plazo.
 **Concluye.** La frase es falsa a corto plazo y verdadera a largo. Y un beneficio económico cero no obliga a cerrar.
-@c-dec@
+@r-c-dec@
 * A corto plazo puede convenir seguir porque los costes fijos se pagan igual :: fijo
 * La condición a corto plazo es cubrir el coste variable medio :: variable
 * A largo plazo sale si el precio no cubre el coste medio :: largo plazo&(coste medio|coste total medio|todos los costes)
@@ -327,7 +328,7 @@ Explica por qué la curva de coste marginal corta a la de coste medio en su punt
 = **Define.** El coste medio es el coste por unidad. El marginal, lo que cuesta una unidad más.
 **Mecanismo.** Funciona como las notas: si el próximo examen está por debajo de tu media, la media baja; si está por encima, sube. Cuando el marginal es menor que el medio, el medio baja. Cuando es mayor, sube. El cambio de bajar a subir, el mínimo, tiene que estar donde son iguales.
 **Corto plazo.** Pasa lo mismo con el coste variable medio y con el total medio: el marginal los corta en sus mínimos. El del total medio está más a la derecha, porque el coste fijo medio sigue bajando. El fijo medio no tiene mínimo.
-@c-corto@
+@r-c-corto@
 * Define los dos costes :: (por unidad|coste medio)&(una unidad mas|marginal)
 * Si el marginal está por debajo, el medio baja :: (debajo|menor)&baja
 * Si está por encima, el medio sube, y el cruce es el mínimo :: (encima|mayor)&sube|minimo
@@ -377,7 +378,7 @@ Explica por qué un monopolio produce menos y cobra más que un mercado competit
 **Monopolio.** Para vender más tiene que bajar el precio de todas las unidades: su ingreso marginal es menor que el precio. Produce hasta que IMg = CMg, una cantidad menor, y cobra lo que marca la demanda, un precio mayor que el coste marginal.
 **Bienestar.** El excedente del consumidor baja. Una parte pasa a la empresa como beneficio: es un traspaso. Otra desaparece: es la pérdida irrecuperable de eficiencia, los intercambios en los que el comprador pagaría más que el coste y que no se hacen.
 **Concluye.** El monopolio es ineficiente porque P > CMg. Puede haber motivos para tolerarlo, como una patente que anima a innovar o un monopolio natural con grandes economías de escala.
-@d-dwl@
+@r-d-dwl@
 * En competencia P = CMg :: competencia&(precio|p) ?(=|igual)|p ?= ?cmg
 * El monopolio iguala IMg y CMg, y el precio sale de la demanda :: img|ingreso marginal
 * Produce menos y cobra más :: menor|menos&(mas|mayor|encarec|sube)
@@ -391,7 +392,7 @@ Dos cadenas de supermercados acuerdan no bajar los precios. Explica con el dilem
 **Aplica.** Si las dos cumplen, ganan mucho. Pero, si la otra cumple, a cada una le conviene bajar un poco el precio y quitarle clientes. Y, si la otra no cumple, también le conviene bajarlo para no quedarse sola con precios altos. Bajar el precio es la estrategia dominante.
 **Resultado.** Las dos lo bajan y ganan menos que con el acuerdo. Es un equilibrio de Nash: ninguna mejora cambiando sola.
 **Más duradero.** Que la relación se repita, que sea fácil ver si la otra incumple y que haya un castigo creíble. Con pocas empresas es más sencillo. Estos acuerdos están prohibidos, y quien los denuncia puede librarse de la multa, lo que los hace aún más inestables.
-@d-oli@
+@r-d-oli@
 * Cada una gana más incumpliendo, haga lo que haga la otra :: incumpl|bajar|dominante|romper|traicion
 * El resultado es peor para las dos que cooperar :: peor|menos que|ambas|las dos
 * Nombra el equilibrio de Nash o explica que ninguna mejora sola :: nash|ninguna (mejora|gana|quiere)
@@ -417,7 +418,7 @@ Una compañía de trenes cobra 30 € a menores de 26 años y 55 € a los demá
 **Condiciones.** Tener poder de mercado, poder identificar a cada grupo e impedir la reventa. Por eso los billetes son nominativos y se pide un documento.
 **Quién paga más.** La empresa iguala el ingreso marginal de cada grupo al coste marginal. Paga más el grupo con la demanda menos elástica: quienes viajan por trabajo tienen pocas alternativas. Los jóvenes son más sensibles al precio.
 **Concluye.** La compañía gana más que con un precio único. Algunos jóvenes viajan gracias al descuento; los demás pierden excedente.
-@d-dis3@
+@r-d-dis3@
 * Identifica el tercer grado: por grupos :: tercer
 * Exige poder de mercado, separar grupos e impedir la reventa :: revent|poder de mercado|identific|separar
 * Paga más el grupo menos elástico, porque tiene menos alternativas :: elastic|sensib|alternativ
@@ -431,7 +432,7 @@ En una industria competitiva las empresas están ganando beneficios extraordinar
 **Largo plazo.** El precio llega al mínimo del coste medio. Cada empresa cumple P = CMg = CMe y su beneficio económico es cero. Si hubiera pérdidas, saldrían empresas y el precio subiría.
 **Por qué siguen.** El beneficio cero es el económico: ya incluye el sueldo de quien dirige y el rendimiento del capital. Ganan lo mismo que en su mejor alternativa.
 **Concluye.** Es eficiente: se produce al menor coste medio posible y el precio es igual al coste marginal.
-@d-lp@
+@r-d-lp@
 * Los beneficios atraen empresas porque hay libre entrada :: entra&(benefici|libre)
 * La oferta se desplaza a la derecha y el precio baja :: oferta&(derecha|aument)&baj
 * A largo plazo el precio es el mínimo del coste medio :: minimo&(coste medio|cme|costes medios)
@@ -445,7 +446,7 @@ En una industria competitiva las empresas están ganando beneficios extraordinar
 **Por qué no hay beneficio.** Si gana, abren otras parecidas y se reparten los clientes: su demanda se desplaza a la izquierda hasta ser tangente al coste medio. Ahí P = CMe y el beneficio económico es cero.
 **Exceso de capacidad.** La tangencia está a la izquierda del mínimo del coste medio. Podría atender a más gente con menos coste por café, pero no le conviene bajar tanto el precio.
 **Concluye.** Hay cierta ineficiencia y, a cambio, más variedad.
-@d-cm@
+@r-d-cm@
 * Identifica la competencia monopolística con sus rasgos :: monopolistica|diferenci
 * P > CMg porque su demanda es decreciente :: decrecient|cliente|poder
 * La entrada libre lleva la demanda a ser tangente al coste medio :: tangen|entra|abren
@@ -459,7 +460,7 @@ En una industria competitiva las empresas están ganando beneficios extraordinar
 **Precio fijo.** Si dos tiendas cobran lo mismo, cada una gana clientes acercándose a la otra: conserva los de su lado y le quita parte de los del medio. Acaban juntas en el centro. Es la mínima diferenciación. Con los partidos pasa algo parecido: buscan al votante del centro.
 **Si compiten en precio.** Estar juntas las convierte en iguales y provoca una guerra de precios. Les conviene separarse para que cada una tenga clientes propios: máxima diferenciación.
 **Concluye.** Hay dos fuerzas: acercarse para ganar clientes y alejarse para poder cobrar más.
-@d-hot@
+@r-d-hot@
 * Explica que cada cliente mira precio y distancia (o gusto) :: distancia|desplaz|lejos|gusto|cerca
 * Con precio fijo acaban juntas en el centro :: centro|mitad|juntas
 * Nombra la mínima diferenciación :: minima diferenci
@@ -498,7 +499,7 @@ Unos viñedos tienen mejor tierra que otros y todos venden la uva al mismo preci
 **Precio.** A largo plazo el precio lo marca la última empresa que hace falta para cubrir la demanda, la que tiene costes más altos entre las que siguen. Es la empresa marginal: P es igual a su coste medio mínimo y su beneficio es cero.
 **Las demás.** Cobran el mismo precio con un coste medio menor. La diferencia es un beneficio extraordinario, o renta, que se debe a su factor especial.
 **Concluye.** La entrada elimina el beneficio de la empresa marginal, no el de las que tienen una ventaja que nadie puede imitar. Si alguien quisiera comprar esa tierra, tendría que pagar más por ella.
-@d-marg@
+@r-d-marg@
 * Los costes son distintos porque la buena tierra no se puede imitar :: coste&(distint|menor|mas baj)|escas
 * El precio lo fija la empresa con costes más altos que sigue en el mercado :: marginal|costes? mas alto
 * La empresa marginal tiene beneficio cero :: cero|cubre

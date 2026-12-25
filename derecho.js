@@ -55,7 +55,7 @@ El administrador debe actuar como un fiel representante y anteponer el interés 
 
 Nora contrató con Mateo sin comunicarlo y pagó un 30 % más que el mercado. Hay conflicto y también daño: la diferencia entre lo pagado y el precio normal. No puede ampararse en la libertad para tomar decisiones de negocio, porque esta exige no tener interés personal en el asunto.
 
-El perjudicado es el patrimonio social, de modo que procede la acción social de responsabilidad (arts. 236 y 238 LSC). La acuerda la junta y supone la destitución de Nora. Si la junta no la ejercita, pueden hacerlo los socios con al menos el 5 % del capital (art. 239 LSC). Nora tendría que indemnizar el daño y devolver el enriquecimiento injusto obtenido.
+El perjudicado es el patrimonio social, de modo que procede la acción social de responsabilidad (arts. 236 y 238 LSC). La acuerda la junta y supone la destitución de Nora. Si la junta no la ejercita, pueden hacerlo los socios con al menos el 5 % del capital. Además, como aquí se ha infringido el deber de lealtad, esos socios pueden demandar directamente, sin esperar a que lo decida la junta (art. 239 LSC). Nora tendría que indemnizar el daño y devolver el enriquecimiento injusto obtenido.
 
 Por tanto, Hugo puede promover esa acción contra Nora. Vera también, si llega a ser socia con al menos el 5 %.`,
 ['Identifica el deber de lealtad y el conflicto de intereses con persona vinculada','Explica qué exige el deber y por qué la vía es la acción social de responsabilidad','Usa los hechos (hermano, 30 % más, sin informar) y concluye qué consigue la sociedad'],'arts. 227 a 229, 236, 238 y 239 LSC',
@@ -249,7 +249,7 @@ La Ley de Patentes distingue tres casos. Si el trabajador fue contratado para in
 
 Irene es operaria de montaje, así que no se le aplica el primer supuesto. Desarrolló el sensor con material y conocimientos del laboratorio, por lo que encaja en el tercero.
 
-A cambio tiene derecho a una compensación económica justa, según la importancia industrial y comercial del invento, los medios de la empresa y su propia aportación. Debe comunicar la invención por escrito, en el plazo de tres meses, para no perder sus derechos (art. 18 LP).
+A cambio tiene derecho a una compensación económica justa, según la importancia industrial y comercial del invento, los medios de la empresa y su propia aportación. Irene debe comunicar la invención por escrito a Arga en el plazo de un mes desde que la termina; si no lo hace, pierde sus derechos. Desde que recibe esa comunicación, Arga tiene tres meses para evaluarla y decir por escrito si la asume. Si deja pasar el plazo, Irene puede pedir la patente (art. 18 LP).
 
 La renuncia anticipada a estos derechos es nula (art. 19 LP).
 

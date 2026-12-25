@@ -8,6 +8,7 @@ Un día normal, ¿cuál es el equilibrio y cuánto valen los excedentes?
 $$ 600-20P=40P-120 ⟹ 720=60P ⟹ P=12 € ;; Q=600-20·12=360 "kg"
 **Excedentes.** Son los dos triángulos que hay entre el precio y cada curva. La demanda corta el eje de precios en 600/20 = 30 €: a ese precio nadie compra. La oferta lo corta en 120/40 = 3 €: a ese precio nadie pesca. La base de los dos triángulos es la cantidad, 360 kg.
 $$ EC=[(30-12)·360/2]=3.240 € ;; EP=[(12-3)·360/2]=1.620 €
+@x-exc:30:0.05:3:0.025@
 El primero es lo que se ahorran los compradores respecto a lo que habrían pagado. El segundo, lo que ganan los pescadores por encima de lo mínimo que habrían aceptado. En total, la lonja genera 4.860 € de bienestar cada día.
 * Equilibrio: P = 12 € y Q = 360 kg :: #12&#360
 * Excedente del consumidor de 3.240 € :: #3240
@@ -19,7 +20,7 @@ Explica con un gráfico qué ocurre durante el temporal con la demanda, la ofert
 = El temporal reduce lo que se puede pescar a cualquier precio. No es un cambio del precio: es otro factor de la oferta. La **oferta se desplaza a la izquierda**.
 A 12 € hay exceso de demanda. Los compradores pujan y el precio sube. La cantidad baja.
 La demanda no se desplaza: al subir el precio, las familias compran menos merluza, un movimiento a lo largo de la curva.
-@a-des@
+@x-tem@
 * La oferta se desplaza a la izquierda :: oferta&(izquierda|disminuy|reduc)
 * Sube el precio y baja la cantidad :: sube&(baja|menos)
 * La demanda no se mueve: hay movimiento a lo largo :: a lo largo|no se (desplaza|mueve)|cantidad demandada
@@ -42,7 +43,7 @@ Durante el temporal, el ayuntamiento fija un tope de 15 €. ¿Qué cantidad se 
 $$ Q_d=600-20·15=300 ;; Q_s=20·15-120=180 ;; 300-180=120
 Se venden solo **180 kg**, los que se ofrecen. Hay un exceso de demanda de **120 kg**.
 Protege a las familias que consiguen merluza: pagan 3 € menos por kilo. Perjudica a las que no la encuentran, que sin tope habrían comprado 60 kg más en conjunto. Puede haber colas y ventas fuera de la lonja.
-@a-int@
+@x-tope:30:0.05:6:0.05:15@
 * A 15 € se demandan 300 kg y se ofrecen 180 :: #300&#180
 * Exceso de demanda de 120 kg; se venden 180 :: #120
 * Valora a quién ayuda y a quién perjudica :: (pagan menos|ayuda|benefici|protege|ganan)|(perjudic|sin merluza|colas|pierden)
@@ -56,7 +57,7 @@ La recaudación es el impuesto por los kilos que **de verdad** se venden. La pé
 $$ "Recaudación: "3·320=960 € ;; PIE=[3·(360-320)/2]=60 €
 Antes pagaban 12 €. El comprador paga 2 € más y el pescador recibe 1 € menos: lo soporta más el **comprador**, porque la demanda reacciona menos al precio que la oferta en este mercado.
 Que haya pérdida de eficiencia supone que no hay otros efectos. Si el caladero está agotándose, pescar menos también tiene un valor que este cálculo no recoge.
-@a-dwl@
+@x-imp:30:0.05:3:0.025:3@
 * Comprador 14 €, pescador 11 € y 320 kg :: #14&#11&#320
 * Recaudación de 960 € :: #960
 * Pérdida de eficiencia de 60 € :: #60
@@ -67,7 +68,7 @@ Que haya pérdida de eficiencia supone que no hay otros efectos. Si el caladero 
 El pollo es un sustitutivo de la merluza. ¿Qué pasa en el mercado del pollo durante el temporal y qué signo tiene la elasticidad cruzada?
 = Al encarecerse la merluza, parte de las familias compra pollo. La demanda de pollo se **desplaza a la derecha**, porque cambia el precio de otro bien, no el del pollo. Suben el precio y la cantidad de pollo.
 La elasticidad cruzada de la demanda de pollo respecto al precio de la merluza es **positiva**: los dos cambian en el mismo sentido.
-@a-cruz@
+@x-pollo@
 * La demanda de pollo se desplaza a la derecha :: derecha|aumenta la demanda|sube la demanda
 * Suben el precio y la cantidad de pollo :: sub(e|en)&precio
 * Elasticidad cruzada positiva :: positiv
@@ -91,7 +92,7 @@ Halla su cesta óptima antes de la rebaja, desarrollando la tangencia, y su util
 = **Paso 1, la tangencia.** En la mejor cesta, lo que Lucía está dispuesta a cambiar (RMS) es igual a lo que pide el mercado (cociente de precios). De ahí sale una relación entre y y x. **Paso 2, el presupuesto.** Se mete esa relación en la recta de balance.
 $$ RMS=[UMg_x/UMg_y]=[y/x]=[6/3]=2 ⟹ y=2x ;; 6x+3·2x=120 ⟹ 12x=120 ⟹ x=10, y=20 ;; U=10·20=200
 Comprobación: 10 menús son 60 € y 20 bocadillos, otros 60 €. Gasta los 120.
-@b-opt@
+@x-opt:1:1:6:3:120@
 * Plantea y/x = 6/3, es decir, y = 2x :: y ?= ?2x|y ?/ ?x
 * Cesta (10, 20) :: #10&#20
 * Utilidad de 200 :: #200
@@ -106,7 +107,7 @@ $$ x·0,5x=200 ⟹ x^2=400 ⟹ x=20, y=10
 **Efectos.** El de sustitución (ES) va de la cesta inicial, con 10 menús, a la auxiliar, con 20. El de renta (ER), de la auxiliar a la final, con 40.
 $$ ES=20-10=10 ;; ER=40-20=20 ;; ET=30
 Toma 10 menús más porque ahora son más baratos que los bocadillos, y otros 20 porque el dinero le cunde más. Los dos efectos van en el mismo sentido: el comedor es para ella un bien normal.
-@b-hicks@
+@x-hicks:6:1.5:3:120@
 * Cesta final: 40 menús y 20 bocadillos :: #40&#20
 * Cesta auxiliar: 20 menús y 10 bocadillos :: #20&#10
 * Sustitución 10, renta 20 y total 30 :: #10&#20&#30
@@ -132,7 +133,7 @@ Con el cheque está mejor (1.250 frente a 800), pero toma **menos** menús (25 f
 Antes: un menú cuesta 6 € y un bocadillo, 3 €. Por euro, el bocadillo da el doble. Compra **40 bocadillos** y ningún menú.
 Después: el menú cuesta 1,50 €. Ahora da más por euro. Compra **80 menús** y ningún bocadillo.
 La tangencia no sirve: siempre elige un extremo. Con el menú a 3 € le daría igual cualquier reparto.
-@b-lim@
+@x-sus:1:1:6:3:120:1.5@
 * U = x + y: sustitutivos perfectos :: sustitutiv|x ?\+ ?y
 * Antes: 40 bocadillos y ningún menú :: #40
 * Después: 80 menús y ningún bocadillo :: #80
@@ -161,7 +162,7 @@ $$ CMg=q+2 ;; CVMe=0,5q+2 ;; CTMe=0,5q+2+[72/q]
 El total medio es mínimo donde su derivada vale cero:
 $$ 0,5-[72/q^2]=0 ⟹ q^2=144 ⟹ q=12 ;; CTMe=6+2+6=14 €
 Comprobación: CMg = 12 + 2 = 14 €. El marginal corta al medio en su mínimo.
-@c-corto@
+@x-cost:0:0.5:2:72@
 * CMg = q + 2 y CVMe = 0,5q + 2 :: q ?\+ ?2&0\.5q ?\+ ?2
 * Mínimo con q = 12 (120 barras) :: #12
 * Coste total medio mínimo de 14 € por decena :: #14
@@ -172,7 +173,7 @@ La decena de barras se paga a 10 €. ¿Cuánto produce Trigal, qué resultado o
 = Trigal no influye en el precio, así que produce hasta que la última decena cuesta lo mismo que cobra: P = CMg. Después se resta el coste total a los ingresos.
 $$ P=CMg ⟹ q+2=10 ⟹ q=8 ;; B=10·8-(32+16+72)=80-120=-40 €
 Pierde 40 € al día. Si cerrara, tendría que pagar el alquiler y perdería 72 €. El precio (10 €) cubre el coste variable medio (6 €). A corto plazo **le conviene abrir**.
-@c-dec@
+@x-cost:0:0.5:2:72:10@
 * Produce 8 decenas, con P = CMg :: #8
 * Pierde 40 € al día :: #40
 * Abre porque cerrando perdería 72 €, o porque cubre el coste variable medio :: #72|variable
@@ -212,7 +213,7 @@ Los vecinos se quejan del precio. La naviera estudia cobrar menos a los resident
 Calcula la cantidad, el precio y el beneficio de Alba si cobra un precio único.
 = **Paso 1.** El ingreso total es P · Q y, al derivarlo, sale el ingreso marginal. **Paso 2.** Se iguala a lo que cuesta un pasajero más, 8 €, y sale la cantidad. **Paso 3.** El precio se lee en la **demanda**, no en el cruce. **Paso 4.** El beneficio es lo que deja cada pasajero, 30 €, por el número de pasajeros, menos el coste fijo.
 $$ IT=68Q-0,1Q^2 ⟹ IMg=68-0,2Q ;; 68-0,2Q=8 ⟹ Q=300 ;; P=68-0,1·300=38 € ;; B=(38-8)·300-5.000=4.000 €
-@d-mono@
+@x-mon:68:0.1:8:0:5000@
 * IMg = 68 − 0,2Q, igualado a 8 :: 0\.2
 * Q = 300 billetes y P = 38 € :: #300&#38
 * Beneficio de 4.000 € al día :: #4000
@@ -224,7 +225,7 @@ Compáralo con un precio igual al coste marginal. Calcula la pérdida irrecupera
 $$ 68-0,1Q=8 ⟹ Q=600 ;; PIE=[(38-8)·(600-300)/2]=4.500 € ;; L=[38-8/38]=0,79
 Con P = 8 € viajarían 600 personas. Hay 300 que pagarían más de lo que cuesta llevarlas y no viajan. El margen es el 79 % del precio: Alba tiene mucho poder de mercado.
 Con P = 8 € la naviera perdería los 5.000 € fijos, así que alguien tendría que cubrirlos.
-@d-dwl@
+@x-dwl:68:0.1:8@
 * Con P = CMg viajarían 600 personas :: #600
 * Pérdida de eficiencia de 4.500 € :: #4500
 * Índice de Lerner de 0,79 :: #0.79|#0.789|#0.8
@@ -238,7 +239,7 @@ $$ "Residentes: "48-0,4Q=8 ⟹ Q=100, P=28 € ;; "Turistas: "88-0,4Q=8 ⟹ Q=20
 $$ B=(28-8)·100+(48-8)·200-5.000=5.000 €
 Gana 1.000 € más que con el precio único. Es discriminación de **tercer grado**. Necesita poder de mercado, comprobar quién es residente e impedir la reventa: billetes con nombre y documento.
 Los residentes pagan 10 € menos que con el precio único y los turistas, 10 € más, porque su demanda es menos elástica.
-@d-dis3@
+@x-dis:48:0.2:88:0.2:8:1@
 * Residentes: 100 billetes a 28 € :: #100&#28
 * Turistas: 200 billetes a 48 € :: #200&#48
 * Tercer grado: hay que identificar al residente e impedir la reventa :: tercer|revent|identific|document
@@ -283,6 +284,7 @@ Calcula cuántos cafés vende Nube, a qué precio y su beneficio diario.
 = Nube tiene su propia demanda decreciente, porque su café no es igual que los demás. Por eso decide como un pequeño monopolio: iguala el ingreso marginal al coste marginal y lee el precio en su demanda.
 $$ IMg=6-0,04Q ;; CMg=0,02Q+0,6 ;; 6-0,04Q=0,02Q+0,6 ⟹ Q=[5,4/0,06]=90 ;; P=6-0,02·90=4,2 €
 $$ B=4,2·90-(81+54+90)=378-225=153 €
+@x-mon:6:0.02:0.6:0.01:90@
 * IMg = 6 − 0,04Q y CMg = 0,02Q + 0,6 :: 0\.04&0\.02
 * Q = 90 cafés y P = 4,20 € :: #90&(#4.2|#4.20)
 * Beneficio de 153 € al día :: #153
@@ -292,7 +294,7 @@ $$ B=4,2·90-(81+54+90)=378-225=153 €
 ¿Qué pasará con Nube a largo plazo si abrir una cafetería es fácil? Dibuja el equilibrio y explica el exceso de capacidad.
 = Los beneficios atraen a otras cafeterías parecidas. Los clientes se reparten: la demanda de Nube se desplaza a la **izquierda** y se vuelve más elástica. El proceso acaba cuando su demanda es **tangente al coste medio**: P = CMe y el beneficio económico es cero.
 La tangencia queda a la izquierda del mínimo del coste medio. Nube podría servir más cafés con menos coste por unidad: es el **exceso de capacidad**. El precio sigue por encima del coste marginal. A cambio, hay variedad.
-@d-cm@
+@x-cml:6:0.02:0.6:0.01:90:3:0.006@
 * Entran cafeterías y la demanda de Nube va a la izquierda :: (entra|abr|atra)&izquierda
 * Demanda tangente al coste medio y beneficio económico cero :: tangen&cero|p ?= ?cme
 * Exceso de capacidad: a la izquierda del mínimo del coste medio :: capacidad&(minimo|izquierda|menos)
@@ -307,6 +309,7 @@ $$ 22-0,06Q=4 ⟹ Q=300 ;; P=22-9=13 €
 $$ 22-0,06q_1-0,03q_2=4 ;; q_1=q_2=q ⟹ 0,09q=18 ⟹ q=200 ;; Q=400 ;; P=22-12=10 €
 **Bertrand.** Compiten en precio con un producto idéntico. Mientras uno cobre más de 4 €, al otro le compensa rebajar un poco y quedarse con todos los clientes. Acaban en P = CMg = 4 €, con Q = 600.
 Cuanto más compiten, menor es el precio: 13 > 10 > 4.
+@x-oli:22:0.03:4@
 * Cartel: 300 kg a 13 € :: #300&#13
 * Cournot: 200 kg cada uno y 10 € :: #200&#10
 * Bertrand: 4 € :: #4
@@ -317,7 +320,6 @@ Aro y Bema pactan en secreto el precio de cartel. ¿Por qué es fácil que el pa
 = Si Bema cumple, Aro gana más bajando un poco el precio y quedándose con casi todos los clientes. Bema piensa lo mismo. Romper el pacto es la **estrategia dominante** y las dos acaban ganando menos: es el **dilema del prisionero**.
 El pacto dura más si se repite durante años, si es fácil vigilar al otro y si hay castigo. Aquí solo son dos y el producto es idéntico, lo que facilita vigilarse y a la vez hace muy tentador rebajar.
 La **ley** prohíbe pactar precios, con multas, y suele perdonar a quien lo denuncia primero. Eso añade otra razón para romperlo.
-@d-oli@
 * Cada uno gana más si rompe el pacto mientras el otro cumple :: romp|rebaj|bajar|incumpl
 * Lo relaciona con el dilema del prisionero :: prisionero|dominante
 * Los pactos de precios están prohibidos :: prohib|ilegal|multa
@@ -356,7 +358,7 @@ $$ 2.000-50P=50P-200 ⟹ P=22 ;; Q=900 ;; q=9 ;; B=22·9-(81+36+36)=198-153=45
 Cada una gana 45.000 € por encima de su alternativa.
 **Largo plazo.** Esos beneficios atraen a otros agricultores. Entran explotaciones hasta que el precio vuelve a 16, el mínimo del coste medio, donde cada una produce otra vez 6. Para saber cuántas caben, se divide la cantidad total entre lo que produce cada una.
 $$ Q=2.000-50·16=1.200 ;; q=6 ;; [1.200/6]=200 "explotaciones"
-@d-lp@
+@x-lp:2000:50:100:4:36@
 * Corto plazo: P = 22, Q = 900 y q = 9 :: #22&#900&#9
 * Beneficio de 45 (miles de euros) por explotación :: #45
 * Largo plazo: P = 16 y Q = 1.200 :: #16&#1200
@@ -365,9 +367,9 @@ $$ Q=2.000-50·16=1.200 ;; q=6 ;; [1.200/6]=200 "explotaciones"
 
 ? 14 8,19 d
 Si la cooperativa consiguiera que todas vendieran como una sola, ¿qué pasaría con el precio, la cantidad y el bienestar? ¿Sería estable?
-= Actuarían como un **monopolio**: reducirían la cantidad hasta que IMg = CMg y subirían el precio. Los agricultores ganarían más, los compradores perderían excedente y habría una pérdida irrecuperable de eficiencia.
+= Actuarían como un **monopolio**: reducirían la cantidad hasta que IMg = CMg y subirían el precio. Los agricultores ganarían más, los compradores perderían excedente y habría una pérdida irrecuperable de eficiencia. Con la demanda nueva y las 100 explotaciones, pasarían de vender 900 a un precio de 22 a vender 600 a 28.
 Sería **poco estable**: con cien explotaciones, a cada una le conviene vender más al precio alto. Además, como la entrada es libre, los beneficios atraerían a nuevos agricultores. Y un acuerdo así puede chocar con las leyes de competencia, aunque las cooperativas agrarias tienen reglas propias.
-@d-dwl@
+@x-dwl:40:0.02:4:0.02@
 * Menos cantidad y más precio, como un monopolio :: monopolio&(menos|reduc)|cartel
 * Pierden los compradores y hay pérdida de eficiencia :: eficiencia|excedente
 * Es inestable: cada una quiere vender más o entran otras :: inestab|poco estable|vender mas|incumpl|entra

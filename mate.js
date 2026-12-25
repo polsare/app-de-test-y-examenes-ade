@@ -41,6 +41,6 @@ const MATE=(()=>{
   f.bloque=t=>`<div class="fo" tabindex="0">${t.split(';;').map(x=>`<div>${corta(x,x.length>30?1:0).map((y,i)=>i?f(y,true).replace(/<mrow><mo[^>]*>/,'<mrow><mo form="infix" lspace=".22em" rspace=".22em">'):f(y,true)).join('')}</div>`).join('')}</div>`;
   // Dentro de una frase, las fórmulas largas también se parten, para que quepan en el móvil.
   const linea=s=>s.length<27?f(s):corta(s,s.length>44?2:1).map((y,i)=>i?f(y).replace(/<mrow><mo[^>]*>/,'<mrow><mo form="infix" lspace=".22em" rspace=".22em">'):f(y)).join('<wbr>');
-  // Texto de las preguntas: fórmulas, bloques de fórmulas, figuras (@clave@) y negritas.
-  f.txt=t=>f.en(t.replace(/^\$\$ (.+)\n?/gm,(_,x)=>f.bloque(x)).replace(/@([\w-]+)@\n?/g,(_,k)=>GR[k]())).replace(/\*\*(.+?)\*\*/g,'<b>$1</b>').replace(/(\d) (?=[%€])/g,'$1\u00a0');
+  // Texto de las preguntas: fórmulas, bloques de fórmulas, figuras (@clave@ o, con datos, @clave:1:2.5@) y negritas.
+  f.txt=t=>f.en(t.replace(/^\$\$ (.+)\n?/gm,(_,x)=>f.bloque(x)).replace(/@([\w-]+)((?::[-.\d]+)*)@\n?/g,(_,k,n)=>GR[k](...n.split(':').slice(1).map(Number)))).replace(/\*\*(.+?)\*\*/g,'<b>$1</b>').replace(/(\d) (?=[%€])/g,'$1\u00a0');
   return f})();

@@ -21,10 +21,12 @@ Comprobación con la oferta: ${c} · ${P} − ${d} = ${n(Q)}.
 **b) Excedentes**
 La demanda corta el eje de precios en ${a}/${b} = ${n(pm)} y la oferta en ${d}/${c} = ${n(pn)}. Cada excedente es un triángulo: su altura va del precio de equilibrio a ese corte, y su base es la cantidad.
 $$ EC=[(${n(pm)}-${P})·${n(Q)}/2]=${n(EC)} € ;; EP=[(${P}-${n(pn)})·${n(Q)}/2]=${n(EP)} €
+@x-exc:${a/b}:${1/b}:${d/c}:${1/c}@
 **c) Precio máximo**
 Está por debajo del equilibrio, así que tiene efecto.
 $$ Q_d=${a}-${b}·${T}=${n(X)} ;; Q_s=${c}·${T}-${d}=${n(O)} ;; ${n(X)}-${n(O)}=${n(X-O)}
 Hay un **exceso de demanda** de ${n(X-O)} unidades. Solo se venden las ${n(O)} que se ofrecen.
+@x-tope:${a/b}:${1/b}:${d/c}:${1/c}:${T}@
 * Equilibrio: P = ${P} € y Q = ${n(Q)} :: ${D(P)}&${D(Q)}
 * Excedente del consumidor de ${n(EC)} € :: ${D(EC)}
 * Excedente del productor de ${n(EP)} €, empezando donde la oferta corta el eje :: ${D(EP)}
@@ -50,7 +52,7 @@ El Gobierno cobra el impuesto en cada unidad que **se vende**. La pérdida de ef
 $$ R=${t}·${Q1}=${n(R)} € ;; PIE=[${t}·(${Q}-${Q1})/2]=${n(L)} €
 **d) Quién lo paga**
 El comprador paga ${Pc-P0} € más que antes y el vendedor recibe ${P0-Pv} € menos. ${b===d?'Se lo reparten a medias, porque las dos curvas tienen la misma pendiente.':(b>d?'Lo soporta más el comprador, porque su curva tiene más pendiente: reacciona menos al precio.':'Lo soporta más el vendedor, porque su curva tiene más pendiente: reacciona menos al precio.')}
-@a-dwl@
+@x-imp:${AA}:${b}:${c}:${d}:${t}@
 * Equilibrio inicial: Q = ${Q} y P = ${P0} € :: ${D(Q)}&${D(P0)}
 * Con impuesto: Q = ${Q1}, el comprador paga ${Pc} € y el vendedor recibe ${Pv} € :: ${D(Q1)}&${D(Pc)}&${D(Pv)}
 * Recaudación de ${n(R)} € :: ${D(R)}
@@ -78,7 +80,7 @@ ${el1?'Conviene **bajar** el precio: la cantidad aumenta más, en porcentaje, de
 El ingreso es precio por cantidad. Es máximo donde su derivada vale cero.
 $$ IT=P·Q=${a}P-${b}P^2 ;; [dIT/dP]=${a}-${2*b}P=0 ⟹ P=${n(PM)} € ;; Q=${n(QM)} ;; IT=${n(PM)}·${n(QM)}=${n(PM*QM)} €
 En ese punto la elasticidad vale 1 en valor absoluto.
-@a-it@
+@x-it:${a}:${b}:${P}@
 * Elasticidad de ${n(e)} con la fórmula y la sustitución :: ${D(e)}
 * La clasifica como ${el1?'elástica':'inelástica'} :: ${el1?'(^|[^n])elastica':'inelastic'}
 * La cantidad baja un ${n(-e*s)} % :: ${D(e*s)}
@@ -138,7 +140,7 @@ $$ q=${n(A/b)}-${n(1/b)}p ⟹ Q_d=${N}·(${n(A/b)}-${n(1/b)}p)=${n(kD)}-${n(sD)}
 $$ ${n(kD)}-${n(sD)}p=${n(sS)}p-${n(kS)} ⟹ p=[${n(kD+kS)}/${n(sD+sS)}]=${Pe} € ;; Q=${n(kD)}-${n(sD)}·${Pe}=${n(Qt)}
 **c) Cada uno**
 $$ "Consumidor: "[${n(Qt)}/${N}]=${n(q)} ;; "Productor: "[${n(Qt)}/${M}]=${n(qs)}
-@a-suma@
+@x-suma:${A}:${b}:${N}:${c}:${d}:${M}@
 * Demanda del mercado: Q = ${n(kD)} − ${n(sD)}p, despejando antes q :: ${D(kD)}&${D(sD)}
 * Oferta del mercado: Q = ${n(sS)}p − ${n(kS)} :: ${D(sS)}&${D(kS)}
 * Equilibrio: p = ${Pe} € y Q = ${n(Qt)} :: ${D(Pe)}&${D(Qt)}
@@ -158,6 +160,7 @@ $$ ${A}-${b===1?'':b}Q=${c}+${d===1?'':d}Q-${s} ⟹ Q=[${A-c+s}/${b+d}]=${Q1} ;;
 **c) Coste y beneficiados**
 $$ ${s} €·${n(Q1*1000)}=${n(s*Q1*1000)} €
 Se benefician los dos: el usuario paga ${P0-Pc} € menos y la piscina recibe ${Pv-P0} € más por clase. Lo financian los contribuyentes, incluidas ${n(k*1000)} clases adicionales cuyo coste es mayor que lo que valoran los usuarios si no hay efectos externos.
+@x-sub:${A}:${b}:${c}:${d}:${s}@
 * Equilibrio inicial: Q = ${Q} (miles) y P = ${P0} € :: ${D(Q)}&${D(P0)}
 * Con subvención se dan ${Q1} mil clases :: ${D(Q1)}
 * El usuario paga ${Pc} € y la piscina recibe ${Pv} € :: ${D(Pc)}&${D(Pv)}
@@ -180,7 +183,7 @@ Son cajas de aceite a las que renuncia por cada caja más de vino.
 El coste de oportunidad es creciente, así que la frontera es curva, abombada hacia fuera. Los recursos no sirven igual para las dos cosas: primero se pasan al vino los que mejor lo hacen.
 **c) Dos puntos**
 (${x}, ${y[1]-8}) está dentro de la frontera: es ineficiente, porque con ${x} de vino puede hacer ${y[1]} de aceite. (${2*x}, ${y[1]}) está fuera: no se puede alcanzar con los recursos y la tecnología actuales.
-@a-fpp@
+@x-fpp:${x}:${y.join(':')}@
 * Costes de oportunidad: ${C.map(v=>n(v/x)).join('; ')} cajas de aceite por caja de vino :: ${C.map(v=>D(v/x)).join('&')}
 * La frontera es curva porque el coste de oportunidad es creciente :: crecient|aumenta|cada vez (mas|mayor)
 * El primer punto es ineficiente :: ineficient|dentro|interior
@@ -201,6 +204,7 @@ La oferta es ${es>1?'elástica':es<1?'inelástica':'unitaria'} en ese punto.
 $$ Q_d=${a+k}-${b}P ;; ${a+k}-${b}P=${c}P${f(d)} ⟹ P=${n(P1)} € ;; Q=${n(Q1)}
 **c) Oferta**
 No se ha desplazado. Los productores venden más porque el precio ha subido: es un movimiento a lo largo de la curva. Lo que se ha desplazado es la demanda, por un cambio de gustos.
+@x-dem2:${a/b}:${(a+k)/b}:${1/b}:${-d/c}:${1/c}@
 * Equilibrio inicial: P = ${P} € y Q = ${Q} :: ${D(P)}&${D(Q)}
 * Elasticidad de la oferta de ${n(es)} :: ${D(es)}
 * Nueva demanda, con ${a+k} como término independiente :: ${D(a+k)}
@@ -219,6 +223,7 @@ El mínimo está por encima, así que sí tiene efecto.
 **b) Con precio mínimo**
 $$ Q_d=${a}-${b}·${M}=${X} ;; Q_s=${c}·${M}${f}=${O} ;; ${O}-${X}=${O-X}
 Hay un **exceso de oferta** de ${O-X} mil litros.
+@x-tope:${a/b}:${1/b}:${d/c}:${1/c}:${M}@
 **c) Gasto**
 $$ ${n((O-X)*1000)} "litros"·${n(M/100)} €=${n(G*10)} €
 * Equilibrio: ${P} céntimos y ${Q} mil litros :: ${D(P)}&${D(Q)}
@@ -244,7 +249,7 @@ Puede comprarla, pero no agota la renta: le sobran ${m-g} €. Está por debajo 
 **c) Nuevo precio**
 $$ ${n(nx)}x+${py}y=${m} ;; "Corte: " x=[${m}/${n(nx)}]=${n(m/nx)}
 La recta **gira** hacia ${nx<px?'fuera':'dentro'} sobre el corte de los cómics, que sigue en ${n(m/py)}. Es ${nx<px?'menos':'más'} inclinada.
-@b-recta@
+@x-recta:${px}:${py}:${m}:${nx}:${c.join(':')}@
 * Escribe ${px}x + ${py}y = ${m}, con cortes en ${n(m/px)} y ${n(m/py)} :: ${D(m/px)}&${D(m/py)}
 * Pendiente de ${n(-px/py)}, interpretada como renuncia :: ${D(px/py)}
 * La cesta cuesta ${g} €: se puede comprar y sobran ${m-g} € :: ${D(g)}|${D(m-g)}
@@ -267,7 +272,7 @@ $$ ${px}x+${py}·${n(co)}x=${n(m)} ⟹ ${n(px+py*co)}x=${n(m)} ⟹ x=${n(x)} ;; 
 **c) Comprobación**
 $$ ${px}·${n(x)}+${py}·${n(y)}=${n(m)} € ;; U=${n(U)}
 En x gasta ${n(px*x)} € y en y, ${n(py*y)} €: el reparto sigue los exponentes.
-@b-opt@
+@x-opt:${a}:${b}:${px}:${py}:${m}@
 * Relación marginal de sustitución, con las dos utilidades marginales :: rms|umg|marginal|y ?/ ?x|y/
 * Iguala la relación marginal al cociente de precios (${n(px/py)}) y relaciona x e y :: ${D(px/py)}|${px} ?/ ?${py}|${D(co)}
 * Cesta óptima: x = ${n(x)}, y = ${n(y)} :: ${D(x)}&${D(y)}
@@ -288,7 +293,7 @@ $$ ${px}·${a}t+${py}·${b}t=${m} ⟹ ${c}t=${m} ⟹ t=${t} ;; x=${a*t}, y=${b*t
 Comprobación: ${px} · ${a*t} + ${py} · ${b*t} = ${m} €.
 **c) Regalo**
 No. Con x = ${sx} e y = ${b*t}, el mínimo sigue siendo ${t}. Las unidades que sobran no sirven sin su complemento. Podría aumentar si vuelve a repartir su dinero.
-@b-esp@
+@x-min:${a}:${b}:${px}:${py}:${m}@
 * Función del mínimo con la proporción correcta :: min
 * Curvas en forma de L o ángulo recto :: (forma de |en )l|angulo|vertice|escuadra
 * Cesta óptima: x = ${a*t}, y = ${b*t} :: ${D(a*t)}&${D(b*t)}
@@ -308,6 +313,7 @@ Es constante: siempre cambiaría ${n(a/b)} de y por una de x. Las curvas de indi
 Se compara la utilidad por euro.
 $$ [UMg_x/p_x]=[${a}/${px}]=${n(a/px)} ;; [UMg_y/p_y]=[${b}/${py}]=${n(b/py)}
 ${g?'x':'y'} da más por euro, así que lo gasta todo en ${g?'x':'y'}: (${g?n(m/px)+', 0':'0, '+n(m/py)}), con U = ${n(Math.max(X,Y))}. Con todo en ${g?'y':'x'} tendría ${n(Math.min(X,Y))}.
+@x-sus:${a}:${b}:${px}:${py}:${m}@
 **c) Precio que lo iguala**
 Le da igual cuando los dos bienes dan lo mismo por euro. Es decir, cuando la relación marginal de sustitución es igual al cociente de precios.
 $$ [${a}/${b}]=[p_x/${py}] ⟹ p_x=${n(np)} €
@@ -333,7 +339,7 @@ $$ [y/x]=[${p1}/${py}] ⟹ y=${n(p1/py)}x ;; x·${n(p1/py)}x=${n(U)} ⟹ x^2=${n
 El efecto sustitución (ES) va de la cesta C a la S. El efecto renta (ER), de la S a la E. El total (ET) es la suma.
 $$ ES=${n(xs)}-${n(x0)}=${n(xs-x0)} ;; ER=${n(x1)}-${n(xs)}=${n(x1-xs)} ;; ET=${n(x1-x0)}
 Los dos efectos van en el mismo sentido: al ganar poder de compra, consume más. x es un bien **normal**.
-@b-hicks@
+@x-hicks:${p0}:${p1}:${py}:${m}@
 * Cesta inicial: (${n(x0)}, ${n(y0)}), con utilidad ${n(U)} :: ${D(x0)}&${D(y0)}
 * Cesta final: x = ${n(x1)} :: ${D(x1)}
 * Cesta auxiliar: x = ${n(xs)}, con la utilidad inicial y los precios nuevos :: ${D(xs)}
@@ -355,7 +361,7 @@ La relación es inversa: es una demanda decreciente.
 **c) Elasticidad**
 $$ [dx/dp_x]=-[${m/2}/p_x^2] ;; ε=-[${m/2}/p_x^2]·[p_x/x]=-1
 La elasticidad es siempre −1: si el precio sube un 1 %, compra un 1 % menos. Su gasto en x no cambia: ${m/2} €.
-@b-dem@
+@x-dem:${m/2}:${p.join(':')}@
 * Función de demanda: x = ${m/2}/p, con su desarrollo :: ${D(m/2)}
 * Cantidades: ${q.map(v=>n(v)).join('; ')} :: ${q.map(D).join('&')}
 * Elasticidad igual a −1 :: ${D(1)}|unitaria
@@ -467,7 +473,7 @@ ${BE>0?`Gana ${n(BE)} € más que en su mejor alternativa: es un beneficio extr
 * Beneficio económico de ${n(BE)} € :: ${D(BE)}
 * Lo interpreta respecto a la mejor alternativa :: alternativ|mas que|menos que|empleo
 % ¿Qué tendría si no hubiera abierto la clínica?`.replace(/^! /m,'**Cuidado.** ')},
-()=>{const b=el([1,2]),d=el([1,2]),q=r(6,14),c=r(4,12),a=c+2*(b+d)*q,F=r(2,8)*10,p=a-b*q,IT=p*q,CT=F+c*q+d*q*q,qi=a/(2*b);
+()=>{const b=el([1,2]),d=el([1,2]),q=r(6,14),c=r(4,12),a=c+2*(b+d)*q,F=r(2,8)*10,p=a-b*q,IT=p*q,CT=F+c*q+d*q*q,qi=a/(2*b);if(IT-CT<35)return MIEJ[i3+1]();
 return`? 13 4,5,6 e
 Un taller de joyas tiene la demanda $p=${a}-${b===1?'':b}q$ y el coste total $CT=${F}+${c}q+${d===1?'':d}q^2$.
 a) Halla el ingreso marginal y el coste marginal.
@@ -486,7 +492,7 @@ $$ IMg=0 ⟹ q=${n(qi)}
 Desde ${q} hasta ${n(qi)}, cada unidad cuesta más de lo que aporta: el ingreso sube, pero el beneficio baja.
 **d) Coste fijo mayor**
 Ni la cantidad ni el precio cambian, porque el coste marginal es el mismo. El beneficio baja 30 €, hasta ${n(IT-CT-30)} €.
-@c-img@
+@x-mon:${a}:${b}:${c}:${d}:${F}@
 * IMg = ${a} − ${2*b}q y CMg = ${c} + ${2*d}q :: ${D(2*b)}q&${D(2*d)}q
 * q = ${q} y p = ${p} € :: ${D(q)}&${D(p)}
 * Beneficio de ${n(IT-CT)} € :: ${D(IT-CT)}
@@ -559,7 +565,7 @@ $$ 2q+${c}=${p1} ⟹ q=${q1} ;; B=${p1}·${q1}-(${q1}^2+${c}·${q1}+${F})=${n(p1
 Pierde ${n(-b1)} €. Si cerrara perdería el coste fijo, ${F} €. El precio cubre el coste variable medio (${q1+c} €), así que le conviene **producir**.
 **d) Largo plazo**
 El precio es menor que el coste medio mínimo (${pm} €). A largo plazo **saldrá** del mercado, suponiendo que sus costes medios mínimos sigan siendo esos.
-@c-dec@
+@x-cost:0:1:${c}:${F}:${p1}@
 * Las funciones de costes son correctas: CMg = 2q + ${c}, CVMe = q + ${c} :: 2q ?\\+ ?${c}&q ?\\+ ?${c}
 * Mínimo del coste total medio: q = ${f}, ${pm} € :: ${D(f)}&${D(pm)}
 * Produce ${q1} unidades y pierde ${n(-b1)} € :: ${D(q1)}&${D(b1)}
@@ -582,7 +588,7 @@ Con q = ${q0}, el coste marginal también vale ${3*q0*q0} − ${2*a*q0} + ${b} =
 **c) Con P = ${p} €**
 $$ CMg(${q})=3·${q*q}-${2*a}·${q}+${b}=${p} € ;; B=${p}·${q}-(${q**3}-${a*q*q}+${b*q}+${F})=${n(p*q)}-${n(p*q-pr)}=${n(pr)} €
 El precio es mayor que ${mi} €, así que produce${pr<0?`: pierde ${n(-pr)} €, menos que los ${F} € del coste fijo`:''}. Está en la parte creciente del coste marginal.
-@c-corto@
+@x-cost:1:${-a}:${b}:${F}:${p}@
 * CVMe = q² − ${a}q + ${b} y CMg = 3q² − ${2*a}q + ${b} :: ${D(a)}q&${D(2*a)}q
 * Mínimo del coste variable medio con q = ${q0} :: ${D(q0)}
 * Precio de cierre: ${mi} € :: ${D(mi)}
@@ -670,7 +676,7 @@ $$ [1.000/200]=5
 Caben hasta cinco: el mercado puede tener varias empresas.
 **d) Planta pequeña**
 Su coste medio es ${c1} € y cobra ${P} €: pierde ${c1-P} € en cada silla. A largo plazo tiene que crecer hasta 200 sillas o salir del mercado.
-@c-esc@
+@x-esc:${c1}:${c2}:${c3}:${c4}:${P}@
 * Economías de 100 a 200, constantes de 200 a 400 y deseconomías de 400 a 800 :: economias&(constante|igual)&deseconom
 * Da una causa razonable :: especializ|maquin|indivis|gestion|coordin|direc|burocra|reparti
 * Escala mínima eficiente: 200 sillas :: ${D(200)}
@@ -700,14 +706,14 @@ Los consumidores pierden ${n(ECc-ECm)} €: ${n(EPm)} pasan a la empresa y ${n(P
 Compara el margen (precio menos coste marginal) con el precio.
 $$ L=[${Pm}-${c}/${Pm}]=${n(L)}
 De cada euro del precio, ${n(L)} € son margen sobre el coste marginal. En competencia sería cero.
-@d-dwl@
+@x-dwl:${a}:${b}:${c}@
 * Competencia: P = ${c} € y Q = ${Qc} :: ${D(c)}&${D(Qc)}
 * Monopolio: Q = ${Qm}, P = ${Pm} € y beneficio de ${n(EPm)} € :: ${D(Qm)}&${D(Pm)}&${D(EPm)}
 * Excedentes del consumidor de ${n(ECc)} € y ${n(ECm)} € :: ${D(ECc)}&${D(ECm)}
 * Pérdida de eficiencia de ${n(PIE)} € :: ${D(PIE)}&(perdida|pie|eficiencia)
 * Índice de Lerner de ${n(L)}, con su significado :: ${D(L)}
 % El precio del monopolio se lee en la demanda.`},
-()=>{const s=el([[2,.5],[4,.25],[1,1],[5,.2]]),b=s[1],e=s[0],d=el([1,.5]),q=r(4,10)*2,c=r(4,12),F=r(2,8)*10,a=c+2*(b+d)*q,A=a/b,P=a-b*q,CT=d*q*q+c*q+F,B=P*q-CT,ep=-e*P/q;
+()=>{const s=el([[2,.5],[4,.25],[1,1],[5,.2]]),b=s[1],e=s[0],d=el([1,.5]),q=r(4,10)*2,c=r(4,12),F=r(2,8)*10,a=c+2*(b+d)*q,A=a/b,P=a-b*q,CT=d*q*q+c*q+F,B=P*q-CT,ep=-e*P/q;if(B<=0)return MIEJ[i4+1]();
 return`? 14 6,7 e
 Una única empresa gestiona el teleférico de una ciudad. Su demanda diaria, en cientos de viajes, es $Q=${n(A)}-${n(e)}P$ y su coste es $CT=${d===1?'':n(d)}Q^2+${c}Q+${F}$, en cientos de euros.
 a) Despeja el precio y halla el ingreso marginal.
@@ -722,7 +728,7 @@ $$ CMg=${n(2*d)}Q+${c} ;; ${n(a)}-${n(2*b)}Q=${n(2*d)}Q+${c} ⟹ Q=[${n(a-c)}/${
 **c) Elasticidad**
 $$ ε=-${n(e)}·[${n(P)}/${q}]=${n(ep)}
 Es lógico: en el tramo inelástico, vender menos aumentaría los ingresos y reduciría los costes. Un monopolio nunca se queda ahí.
-@d-mono@
+@x-mon:${a}:${b}:${c}:${d}:${F}@
 * Despeja P = ${n(a)} − ${n(b)}Q y obtiene IMg = ${n(a)} − ${n(2*b)}Q :: ${D(a)}&${b===.5?'- ?q|− ?q':D(2*b)}
 * Q = ${q} y P = ${n(P)} € :: ${D(q)}&${D(P)}
 * Beneficio de ${n(B)} (en cientos de euros) :: ${D(B)}|${D(B*100)}
@@ -746,7 +752,7 @@ $$ ${n(A)}-${s}P=${n(N/2)}P-${n(N*c/2)} ⟹ P=${P} € ;; Q=${n(Q)} ;; q=[${n(Q)
 Hay beneficios, así que entran empresas hasta que el precio llega al mínimo del coste medio.
 $$ CMe=q+${c}+[${F}/q] ;; 1-[${F}/q^2]=0 ⟹ q=${f} ;; P=${f}+${c}+${f}=${Pl} € ;; Q=${n(A)}-${s}·${Pl}=${n(Ql)} ;; "Empresas: "[${n(Ql)}/${f}]=${n(Nl)}
 El beneficio económico de cada una es cero.
-@d-lp@
+@x-lp:${A}:${s}:${N}:${c}:${F}@
 * Oferta de la industria: Q = ${n(N/2)}P − ${n(N*c/2)} :: ${D(N/2)}p&${D(N*c/2)}
 * Corto plazo: P = ${P} €, Q = ${n(Q)} y q = ${q} :: ${D(P)}&${D(Q)}&${D(q)}
 * Beneficio de ${n(B)} € por empresa :: ${D(B)}
@@ -768,7 +774,7 @@ $$ "Adultos: "${a1}-${2*b1}Q=${c} ⟹ Q=${q1}, P=${p1} € ;; "Estudiantes: "${n
 Primero se despeja Q en cada demanda. El número que acompaña al precio queda como 1 entre la pendiente.
 $$ "Adultos: "-[1/${b1}]·[${p1}/${q1}]=${n(-e1)} ;; "Estudiantes: "-[1/${n(b2)}]·[${n(p2)}/${q2}]=${n(-e2)}
 En valor absoluto, la de los adultos es menor. Reaccionan menos al precio y por eso pagan más.
-@d-dis3@
+@x-dis:${a1}:${b1}:${a2}:${b2}:${c}:0@
 * Tercer grado, e impedir la reventa :: tercer&(revent|carne|identific|hacerse pasar)
 * Adultos: ${q1} entradas a ${p1} € :: ${D(q1)}&${D(p1)}
 * Estudiantes: ${q2} entradas a ${n(p2)} € :: ${D(q2)}&${D(p2)}
@@ -880,13 +886,13 @@ $$ ${p}+${t}x=${pB}+${t}(1-x) ⟹ ${2*t}x=${pB+t-p} ⟹ x=${n(x)}
 Las que están antes de ${n(x)} compran en A: ${n(x*N)} ventas. Las demás, en B: ${n((1-x)*N)}.
 **c) Mismo precio**
 El punto indiferente sería 0,5 y venderían ${N/2} cada uno. Con el precio fijo, cada uno ganaría clientes acercándose al otro, y los dos acabarían en el centro: mínima diferenciación.
-@d-hot@
+@x-hot:${p}:${pB}:${t}:${y}@
 * Precios efectivos de ${n(ea)} € y ${n(eb)} €: compra en ${ea<eb?'A':'B'} :: ${D(ea)}&${D(eb)}
 * Punto indiferente: ${n(x)} :: ${D(x)}
 * Ventas: ${n(x*N)} en A y ${n((1-x)*N)} en B :: ${D(x*N)}&${D((1-x)*N)}
 * Con el mismo precio se repartirían a medias y se irían al centro :: centro|minima
 % Precio efectivo = precio + coste de llegar.`},
-()=>{const k=r(3,7),b=el([1,2]),d=el([1,2]),c=r(4,10),a=c+2*(b+d)*k,F=el([10,20,30]),p=a-b*k,B=p*k-(d*k*k+c*k+F),F0=(b+d)*k*k,cm=d*k+c+F0/k,qe=Math.sqrt(F0/d);
+()=>{const k=r(3,7),b=el([1,2]),d=el([1,2]),c=r(4,10),a=c+2*(b+d)*k,F=el([10,20,30]),p=a-b*k,B=p*k-(d*k*k+c*k+F),F0=(b+d)*k*k,cm=d*k+c+F0/k,qe=Math.sqrt(F0/d);if(B<=0)return MIEJ[i4+9]();
 return`? 14 5,15 e
 Una heladería artesana en competencia monopolística tiene la demanda $P=${a}-${b===1?'':b}q$ y el coste $CT=${d===1?'':d}q^2+${c}q+${F}$, en cientos de unidades y de euros.
 a) Calcula cantidad, precio y beneficio a corto plazo.
@@ -902,7 +908,7 @@ $$ CMe=${d===1?'':d}q+${c}+[${F0}/q] ;; CMe(${k})=${d*k}+${c}+${n(F0/k)}=${n(cm)
 Coincide con el precio, ${p} €: beneficio cero en la cantidad donde IMg = CMg. Esa es la tangencia. El coste medio mínimo está en
 $$ ${d}-[${F0}/q^2]=0 ⟹ q=${n(qe)}
 Produce ${k}, menos que ${n(qe)}: hay **exceso de capacidad**.
-@d-cm@
+@x-cm:${a}:${b}:${c}:${d}:${F}@
 * q = ${k} y P = ${p} € :: ${D(k)}&${D(p)}
 * Beneficio de ${n(B)} :: ${D(B)}
 * A largo plazo entran empresas y el beneficio económico llega a cero :: (entra|abr)&(cero|desaparec|elimin)

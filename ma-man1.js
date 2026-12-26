@@ -152,15 +152,33 @@ Cuando delante de $x^2$ hay un 1, busca dos números que **multiplicados den $c$
 ? ¿Qué soluciones tiene $(x − 4)·(x + 1) = 0$? :: **$x = 4$ y $x = −1$**.
 
 ## 3.3 | Desigualdades y tabla de signos | 3
-Muchas preguntas de funciones acaban en esto: ¿dónde es positiva esta expresión y dónde es negativa? Se contesta con una **tabla de signos**, que es un dibujo muy sencillo.
+Aquí solo quieres saber una cosa: **para qué valores de x sale un resultado positivo y para cuáles sale negativo**. Se contesta con una __tabla de signos__, que es un dibujo muy sencillo.
+Piensa en la temperatura: para pasar de positiva a negativa tiene que cruzar el 0. Con una expresión como $x^2 − x − 6$ ocurre lo mismo. Si encuentras dónde vale 0, sabes dónde puede cambiar de signo.
 @ a1-signos
-1. Busca dónde **vale 0** la expresión (y dónde no existe, si hay un denominador).
-2. Coloca esos puntos en una recta. La parten en tramos.
-3. **Prueba un número cualquiera de cada tramo** y apunta si sale positivo o negativo. Todo el tramo tiene ese signo.
-> ¿Dónde es positiva $x^2 − x − 6$? Se anula en $−2$ y en $3$. Prueba $x = −3$: sale $6$, más. Prueba $x = 0$: sale $−6$, menos. Prueba $x = 4$: sale $6$, más. Es positiva **antes de −2 y después de 3**.
-! Al multiplicar o dividir una desigualdad por un número **negativo**, se da la vuelta: de $−2x < 6$ sale $x > −3$.
+Este dibujo se hace en tres pasos.
+### 1. Busca dónde vale 0
+Igualas la expresión a 0 y resuelves, como en el apartado anterior. Si hay un denominador, apunta también dónde vale 0 el denominador, porque ahí la expresión no existe.
+> $x^2 − x − 6 = 0$. ¿Qué dos números multiplican −6 y suman 1? El 3 y el −2.
+> Compruébalo. Con $x = 3$ sale $9 − 3 − 6 = 0$. Con $x = −2$ sale $4 + 2 − 6 = 0$.
+### 2. Coloca esos puntos en una recta
+Los puntos la cortan en trozos, que se llaman __tramos__.
+> El −2 y el 3 dejan tres tramos: **antes de −2**, **entre −2 y 3** y **después de 3**.
+### 3. Prueba un número de cada tramo
+Elige el que quieras, mételo en la expresión y mira solo el signo. **Basta un número por tramo**: para cambiar de signo dentro de él tendría que pasar por 0, y los ceros ya los has marcado.
+> Antes de −2, prueba $x = −3$: $9 + 3 − 6 = 6$. Sale **positivo (+)**.
+> Entre −2 y 3, prueba $x = 0$: $0 − 0 − 6 = −6$. Sale **negativo (−)**.
+> Después de 3, prueba $x = 4$: $16 − 4 − 6 = 6$. Sale **positivo (+)**.
+> Queda + − +, como en el dibujo. Es positiva **antes de −2 y después de 3**, y negativa en medio.
+### Para qué sirve
+Te lo pedirán sobre todo con la derivada: donde es **positiva, la función sube**; donde es **negativa, la función baja**.
+### Cuando la desigualdad lleva un menos delante de la x
+Esto es otra cosa distinta de la tabla: se trata de despejar.
+! Al multiplicar o dividir una desigualdad por un número **negativo**, el signo se da la vuelta: < pasa a ser >, y al revés.
+> $−2x < 6$. Divides entre −2, giras el signo y queda $x > −3$.
+> Compruébalo con $x = 0$. En la primera, $−2·0 = 0$, que es menor que 6: cumple. Y 0 es mayor que −3: encaja. Sin girar el signo saldría $x < −3$, y el 0 quedaría fuera por error.
 ### Mirando las opciones
 Si las opciones son intervalos, elige **un número que esté en una y no en otra** y pruébalo. Cada prueba descarta al menos una opción.
+? ¿Dónde es negativa $x^2 − 5x + 4$? :: **Entre 1 y 4**. Vale 0 en 1 y en 4, que multiplican 4 y suman 5. Con $x = 0$ sale $4$, positivo; con $x = 2$ sale $4 − 10 + 4 = −2$, negativo; con $x = 5$ sale $4$, positivo.
 ? Resuelve $−3x ≥ 12$. :: **$x ≤ −4$**. Al dividir entre −3 se da la vuelta.
 
 ## 3.4 | Sistemas de dos ecuaciones | 2

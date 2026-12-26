@@ -19,7 +19,8 @@ const ve=h=>{if((location.hash||'#')!==h)history.pushState(null,'',h);ruta();sin
 const A=id=>ASIG.find(a=>a.id===id);
 if(S&&!A(S.a))S=null;
 const niveles=a=>a.niv||NIV;
-const enNivel=(b,t)=>!t||t.includes(b.tema);
+// Un nivel es una lista de temas o, si lleva «pec», las preguntas con la dificultad de las PEC.
+const enNivel=(b,t)=>!t||(t.pec?!!b.pec:t.includes(b.tema)),enTxt=(a,t)=>!t?'Todos los temas mezclados':t.pec||t.map(i=>`${uni(a,i)}: ${a.temas[i-1]}`).join('. ');
 
 // Congela una pregunta del banco dentro de la sesión, con números y orden de opciones ya fijados.
 const fija=(b,pts,pen=0)=>{
@@ -46,8 +47,8 @@ const examen=a=>{const g=a.nuevo&&mix(sinVer(a))[0];if(g){const its=a.banco.filt
   if(a.nuevo)return abre(a,'examen','Simulacro de examen',casoNuevo(a),a.examen.min);const its=[],P=a.examen.partes,mete=(p,l)=>its.push(...l.map(i=>({...i,pa:P.indexOf(p)})));for(const p of P){let b=a.banco.filter(x=>x.tipo===p.tipo);
   // «entero»: un caso completo, y los puntos se reparten entre sus preguntas. «casos»: los que valen para el examen, por orden de uso.
   if(p.entero){const sv=sinVer(a),g=p.casos?p.casos.find(x=>sv.includes(x))||mix(p.casos)[0]:mix(sv)[0]||mix([...new Set(b.map(x=>x.grupo))])[0];b=b.filter(x=>x.grupo===g);mem.vistos[a.id]=[...new Set([...(mem.vistos[a.id]||[]),...b.map(x=>x.id)])];mete(p,b.map(x=>fija(x,p.pts/b.length)));continue}
-  // «con»: una pregunta de cada concepto de la lista, en orden de temario.
-  if(p.con){mete(p,p.con.map(c=>fija(saca(a,b.filter(x=>x.con===c),1)[0],p.pts,p.pen)));continue}
+  // «con»: una pregunta de cada concepto de la lista, en orden de temario. La mitad de las veces, con la dificultad de las PEC.
+  if(p.con){mete(p,p.con.map(c=>{const l=b.filter(x=>x.con===c),d=l.filter(x=>x.pec);return fija(saca(a,d.length&&Math.random()<.5?d:l,1)[0],p.pts,p.pen)}));continue}
   if(p.grupo){const g=mix([...new Set(b.map(x=>x.grupo))])[0];b=b.filter(x=>x.grupo===g)}else b=saca(a,b,p.n);
   mete(p,b.slice(0,p.n).map(x=>fija(x,p.pts,p.pen)))}
   // Con «peso», cada parte tiene su nota sobre 10 y puede tener un mínimo.
@@ -154,13 +155,13 @@ const apuntes=()=>{const a=A(V.a),ch=chu(a),z=MANUAL.lee(ch);app.innerHTML=`${vo
 const practicaMenu=()=>{const a=A(V.a),F=fallos(a).length;app.innerHTML=`${volver('#'+a.id,'Volver a la ruta')}<h1 class="tit">Practicar</h1>
   <label class="row">Preguntas por tanda <select id="cuantas">${[5,10,20,30,50].map(n=>`<option ${n===mem.n?'selected':''}>${n}</option>`).join('')}</select></label>
   <div class="lv" style="margin-top:18px"><h3>Repasar fallos</h3><p>${F?`Tienes ${F} por repasar. Salen de la lista cuando las aciertas.`:'Aquí aparecerán las preguntas que falles.'}</p><button data-f="${a.id}" ${F?'':'disabled'}>Repasar fallos</button></div>
-  ${niveles(a).map(([k,nom,t])=>`<div class="lv"><h3>${nom}</h3><p>${t?t.map(i=>`${uni(a,i)}: ${a.temas[i-1]}`).join('. '):'Todos los temas mezclados'}</p><div class="row">${a.nuevo?`<button data-cn="${a.id},${k}">Caso nuevo de 10 preguntas</button>`:''}${Object.keys(TIPO).map(tp=>{if(a.manuales&&tp==='caso'&&t)return'';const c=a.banco.filter(b=>b.tipo===tp&&enNivel(b,t)).length;const gs=tp==='caso'?[...new Set(a.banco.map(b=>b.grupo).filter(Boolean))]:[];return !c?'':gs.length>1?gs.map((g,j)=>`<button data-p="${a.id},${k},caso" data-gr="${esc(g)}">Caso guiado ${j+1}: ${g} (${a.banco.filter(b=>b.grupo===g&&enNivel(b,t)).length})</button>`).join(''):`<button data-p="${a.id},${k},${tp}">${TIPO[tp]} (${c})</button>`}).join('')}</div></div>`).join('')}`};
+  ${niveles(a).map(([k,nom,t])=>`<div class="lv"><h3>${nom}</h3><p>${enTxt(a,t)}</p><div class="row">${a.nuevo?`<button data-cn="${a.id},${k}">Caso nuevo de 10 preguntas</button>`:''}${Object.keys(TIPO).map(tp=>{if(a.manuales&&tp==='caso'&&t)return'';const c=a.banco.filter(b=>b.tipo===tp&&enNivel(b,t)).length;const gs=tp==='caso'?[...new Set(a.banco.map(b=>b.grupo).filter(Boolean))]:[];return !c?'':gs.length>1?gs.map((g,j)=>`<button data-p="${a.id},${k},caso" data-gr="${esc(g)}">Caso guiado ${j+1}: ${g} (${a.banco.filter(b=>b.grupo===g&&enNivel(b,t)).length})</button>`).join(''):`<button data-p="${a.id},${k},${tp}">${TIPO[tp]} (${c})</button>`}).join('')}</div></div>`).join('')}`};
 
 const historial=a=>{const h=mem.hist[a.id]||[];return h.length?`<div class="tw"><table class="c3"><thead><tr><th scope="col">Fecha</th><th scope="col">Qué hiciste</th><th scope="col">Nota</th></tr></thead><tbody>${h.map(e=>`<tr><th scope="row">${new Date(e.t).toLocaleDateString('es-ES',{day:'numeric',month:'short'})}</th><td>${esc(e.s)}</td><td>${num(e.n)}</td></tr>`).join('')}</tbody></table></div>`:'<p class="mut">Todavía no has hecho ninguna tanda.</p>'};
 const examenes=()=>{const a=A(V.a),E=a.examen,tot=E.partes.reduce((s,p)=>s+p.n*p.pts,0),pc=p=>p.peso?p.peso*100:p.n*p.pts/tot*100;app.innerHTML=`${volver('#'+a.id,'Volver a la ruta')}<h1 class="tit">Exámenes</h1>${S&&S.a===a.id?pend():''}<div class="in"><div class="ex"><h3>Simulacro de examen</h3><div class="bar">${E.partes.map(p=>`<b style="width:${pc(p)}%"></b>`).join('')}</div><ul>${E.partes.map(p=>`<li><span>${p.txt}</span><strong>${num(pc(p))} %</strong></li>`).join('')}</ul>
   <p><strong>Formato:</strong> ${E.dado}</p><p><strong>Por confirmar:</strong> ${E.supuesto}</p><p><strong>Cómo responder:</strong> ${a.criterio}</p>
   <div class="row"><button class="go" data-e="${a.id}">Empezar simulacro</button>${a.corto?`<button data-cs="${a.id}">Examen de ${a.corto.n} supuestos (${a.corto.min/60} h)</button>`:''}</div></div>
-  ${a.manuales?`<div>${niveles(a).map(([k,nom,t])=>`<div class="lv"><h3>Test de 30 preguntas. ${nom}</h3><p>${t?t.map(i=>`${uni(a,i)}: ${a.temas[i-1]}`).join('. '):'Todos los temas mezclados'}. Sin ver las respuestas hasta entregar.</p><button data-ct="${a.id},${k}">Examen de test (30)</button></div>`).join('')}</div>`:''}</div><h2>Tus notas</h2>${historial(a)}`};
+  ${a.manuales?`<div>${niveles(a).map(([k,nom,t])=>`<div class="lv"><h3>Test de 30 preguntas. ${nom}</h3><p>${enTxt(a,t)}. Sin ver las respuestas hasta entregar.</p><button data-ct="${a.id},${k}">Examen de test (30)</button></div>`).join('')}</div>`:''}</div><h2>Tus notas</h2>${historial(a)}`};
 
 const progreso=()=>{const a=A(V.a),ma=a.manuales,F=fallos(a).length,x=exs(a),v=new Set(mem.vistos[a.id]||[]),vi=a.banco.filter(b=>v.has(b.id)).length;
   app.innerHTML=`${volver('#'+a.id,'Volver a la ruta')}<h1 class="tit">Progreso</h1><div class="card row"><span><b>${a.nombre}</b><small>${ma?`Te sabes ${sabes(a.id)} de ${total(a)} apartados. `:''}Has visto ${vi} de ${pregs(a.banco.length)}.</small></span>${ma?anillo(pct(a),'completado'):''}</div>

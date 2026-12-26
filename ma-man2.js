@@ -84,11 +84,33 @@ Solo existe si A es cuadrada y su **determinante no es 0**.
 $$ ⟦a b;c d⟧^{−1} = [1/a·d − b·c]·⟦d −b;−c a⟧
 > $A = ⟦2 1;5 3⟧$. Determinante: $6 − 5 = 1$. Inversa: $⟦3 −1;−5 2⟧$.
 ### Mirando las opciones
-**Multiplica A por cada opción** y mira si sale la identidad. No hace falta el producto entero: la fila 1 de A por la columna 1 de la opción tiene que dar **1**, y la fila 1 por la columna 2 tiene que dar **0**.
-### Si piden un solo elemento de la inversa de una 3 × 3
-Te piden la casilla de la fila $i$, columna $j$. En A, **tacha la fila $j$ y la columna $i$** (al revés de lo que parece), calcula el determinante 2 × 2 que queda, ponle el signo del tablero y divide entre $det(A)$.
+Si las opciones son matrices enteras, no calcules la inversa: **multiplica A por cada opción** y mira si sale la identidad. Basta con la fila 1 de A. Por la columna 1 de la opción tiene que dar **1**; por la columna 2, **0**.
+> «¿Cuál es la inversa de $A = ⟦2 1;5 3⟧$?»
+> a) $⟦−3 1;5 −2⟧$
+> b) $⟦3 −1;−5 2⟧$
+> c) $⟦3 1;5 2⟧$
+> La fila 1 de A es (2, 1). La multiplicas por la columna 1 de cada opción. Tiene que dar 1.
+> a) $2·(−3) + 1·5 = −1$: no.
+> b) $2·3 + 1·(−5) = 1$: sí.
+> c) $2·3 + 1·5 = 11$: no.
+> Es la **b)**. Si dos opciones dieran 1, las separas con la columna 2, que tiene que dar 0. En la b), $2·(−1) + 1·2 = 0$.
+En una 3 × 3 se hace igual, pero sumando tres productos en vez de dos.
+### Si piden un solo número de la inversa de una 3 × 3
+Aquí las opciones son números sueltos y hay que hacer la cuenta. Son cuatro pasos, siempre los mismos:
+1. **Da la vuelta a la posición.** Si piden la fila 1, columna 2, trabajas con la **fila 2, columna 1**.
+2. **Tacha en A** esa fila y esa columna. Queda una 2 × 2: calcula su determinante.
+3. **Pon el signo** que toca en esa posición del tablero. Si es un menos, cambias el signo del número.
+4. **Divide entre $det(A)$**, el determinante de la matriz grande.
 $$ "signos: "⟦+ − +;− + −;+ − +⟧
-> Fila 1, columna 2 de la inversa de $⟦1 2 0;0 1 3;1 0 1⟧$. $det(A) = 1 + 6 + 0 − 0 − 0 − 0 = 7$. Se tachan la fila 2 y la columna 1: queda $⟦2 0;0 1⟧$, que vale 2. Signo de esa posición: menos. Resultado: $−[2/7]$.
+Para saber el signo sin el tablero, suma fila y columna: si sale **par, más; si sale impar, menos**.
+> «¿Qué número hay en la fila 1, columna 2 de la inversa de $A = ⟦1 2 0;0 1 3;1 0 1⟧$?»
+> a) $[2/7]$
+> b) $[3/7]$
+> c) $−[2/7]$
+> Das la vuelta: fila 2, columna 1. Las tachas en A y queda $⟦2 0;0 1⟧$, que vale $2·1 − 0·0 = 2$.
+> Signo: $2 + 1 = 3$, impar, así que menos. Queda $−2$.
+> El determinante de A, con Sarrus: bajan $1 + 6 + 0 = 7$ y suben 0. Vale 7.
+> Divides: $−[2/7]$. Es la **c)**. La a) olvida el signo y la b) no da la vuelta a la posición.
 ! El fallo más común es tachar la fila y la columna que te dicen, sin darles la vuelta.
 ? ¿Para qué valor de $k$ no tiene inversa $⟦k 6;1 3⟧$? :: $3k − 6 = 0$, así que **$k = 2$**.
 

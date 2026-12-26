@@ -223,9 +223,19 @@ $$ S = [a_1/1 − r]
 Se permite una calculadora **científica**: la tuya o la que trae Canvas. También **5 hojas en blanco** y bolígrafos. No se permiten apuntes ni formularios, así que las fórmulas hay que llevarlas sabidas. Practica siempre con la misma calculadora que vayas a usar.
 - Pon **paréntesis** a todo lo negativo y a los numeradores y denominadores largos.
 - Guarda los decimales hasta el final. Redondea **solo el último resultado**.
-- Para comprobar una derivada, calcula $f(x)$ en dos puntos muy juntos: $[f(2,001) − f(2)/0,001]$ tiene que parecerse a $f'(2)$.
 - Para comprobar una integral definida, mira si el tamaño tiene sentido: base por altura media.
-> ¿La derivada de $x^3$ en 2 es 12 o 6? $2,001^3 = 8,012006$. Entonces $[8,012006 − 8/0,001] ≈ 12,006$. Es **12**.
+### Comprobar una derivada
+La derivada se explica en el resumen 5. Para usar este truco te basta con la idea.
+= Derivada en un punto, f′(3): cuánto sube la función por cada unidad que avanza la x, justo cuando x vale 3.
+Piensa en un taxi. Si avanzas 0,001 km y el precio sube 0,004 €, el taxi va a $[0,004/0,001] = 4$ € por kilómetro. Has dividido **lo que sube entre lo que avanzas**. Con una función se hace lo mismo:
+1. Calculas la función en el punto y **un poquito después**: en 2 y en 2,001, por ejemplo.
+2. **Restas** los dos resultados. Eso es lo que ha subido.
+3. **Divides entre 0,001**, que es lo que has avanzado. Sale casi la derivada.
+$$ f'(2) ≈ [f(2,001) − f(2)/0,001]
+> ¿La derivada de $x^3$ en 2 es 12 o 6?
+> En 2 vale $2^3 = 8$. En 2,001 vale $2,001^3 = 8,012006$.
+> Ha subido $8,012006 − 8 = 0,012006$.
+> Divides: $[0,012006/0,001] = 12,006$. Se parece a 12, no a 6: es **12**.
 ! Una comprobación con decimales te dice cuál de las opciones es la buena, pero no sustituye a entender la regla. Úsala para decidir o para repasar.
-? Calculas $f(3)$ y $f(3,001)$ y salen 5 y 5,004. ¿Cuánto vale más o menos $f'(3)$? :: $[0,004/0,001] =$ **4**.
+? Calculas $f(3)$ y $f(3,001)$ y salen 5 y 5,004. ¿Cuánto vale más o menos $f'(3)$? :: **4**. La función ha subido $5,004 − 5 = 0,004$ y la x ha avanzado $3,001 − 3 = 0,001$. Divides lo que sube entre lo que avanza: $[0,004/0,001] = 4$.
 `;

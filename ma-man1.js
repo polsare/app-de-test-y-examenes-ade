@@ -236,6 +236,11 @@ $$ f'(2) ≈ [f(2,001) − f(2)/0,001]
 > En 2 vale $2^3 = 8$. En 2,001 vale $2,001^3 = 8,012006$.
 > Ha subido $8,012006 − 8 = 0,012006$.
 > Divides: $[0,012006/0,001] = 12,006$. Se parece a 12, no a 6: es **12**.
+### ¿De dónde salen los decimales?
+- El de la **x lo eliges tú**: es el punto más un poquito. Aquí se usa siempre 0,001, así que 2 pasa a 2,001 y 3 pasa a 3,001.
+- El de la **función no se elige**: metes 3,001 en la fórmula y copias lo que salga en la calculadora, sin redondear.
+> $f(x) = x^2 − 2x + 2$. En 3 sale $9 − 6 + 2 = 5$. En 3,001 sale $3,001^2 − 2·3,001 + 2 = 5,004001$.
+> Divides $[0,004001/0,001] = 4,001$. La derivada es **4**.
 ! Una comprobación con decimales te dice cuál de las opciones es la buena, pero no sustituye a entender la regla. Úsala para decidir o para repasar.
-? Calculas $f(3)$ y $f(3,001)$ y salen 5 y 5,004. ¿Cuánto vale más o menos $f'(3)$? :: **4**. La función ha subido $5,004 − 5 = 0,004$ y la x ha avanzado $3,001 − 3 = 0,001$. Divides lo que sube entre lo que avanza: $[0,004/0,001] = 4$.
+? De una función te dan ya los dos resultados: $f(3) = 5$ y $f(3,001) = 5,004$. ¿Cuánto vale más o menos $f'(3)$? :: **4**. La función ha subido $5,004 − 5 = 0,004$ y la x ha avanzado $3,001 − 3 = 0,001$. Divides lo que sube entre lo que avanza: $[0,004/0,001] = 4$.
 `;

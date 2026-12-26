@@ -145,7 +145,15 @@ El término sin $λ$ es $det(A)$ cambiado de signo si el polinomio empieza por $
 ### Mirando las opciones: dos pruebas de diez segundos
 1. Los valores propios tienen que **sumar la traza**.
 2. Tienen que **multiplicar el determinante**.
-> $A = ⟦5 −2;4 −1⟧$. Traza 4, determinante $−5 + 8 = 3$. Opciones: {1, 3}, {−1, 5} y {2, 2}. Las tres suman 4, pero solo {1, 3} multiplica 3.
+> «¿Cuáles son los valores propios de $A = ⟦5 −2;4 −1⟧$?»
+> a) 1 y 3
+> b) −1 y 5
+> c) 2 y 2
+> La traza es 4 y las tres opciones suman 4: no las separa. El determinante es $−5 + 8 = 3$: tienen que multiplicar 3.
+> a) $1·3 = 3$: sí.
+> b) $−1·5 = −5$: no.
+> c) $2·2 = 4$: no.
+> Es la **a)**.
 ### Sin ninguna cuenta
 Si la matriz es **triangular o diagonal**, los valores propios son los números de la **diagonal**.
 ### Haciendo la cuenta

@@ -59,7 +59,15 @@ Calcula las dos sumas **por separado** y réstalas al final. Así no se pierde n
 - **«¿Forman una base?»** Pones los vectores en filas. Sí, si no es 0.
 - **«¿Cuántas soluciones tiene el sistema?»** Con tantas ecuaciones como incógnitas, una sola si no es 0.
 - **«¿Para qué valor de $k$…?»** Escribes el determinante con la $k$ y miras qué opción lo hace 0.
-> «¿Para qué $k$ no tiene inversa $⟦k 4;3 6⟧$?». Opciones: 2, 6 y 12. El determinante es $6k − 12$. Con 2 vale 0; con 6, 24; con 12, 60. Es 2.
+> «¿Para qué $k$ no tiene inversa $⟦k 4;3 6⟧$?»
+> a) 2
+> b) 6
+> c) 12
+> No tiene inversa si el determinante, $6k − 12$, vale 0.
+> a) $6·2 − 12 = 0$: sí.
+> b) $6·6 − 12 = 24$: no.
+> c) $6·12 − 12 = 60$: no.
+> Es la **a)**.
 ### Atajos para no calcular
 - Si hay una fila o una columna de ceros, vale **0**.
 - Si dos filas son iguales o una es múltiplo de la otra, vale **0**.

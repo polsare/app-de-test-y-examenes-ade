@@ -20,7 +20,7 @@ const MANUAL=(()=>{
       else if(/^\d+\. /.test(l))lista(/^\d+\. /,'ol');
       else if(c==='|'){const f=[];while(i<L.length&&L[i][0]==='|')f.push(L[i++].trim().slice(1,-1).split('|').map(inl));
         const [t,...r]=f;h+=`<div class="tw" tabindex="0"><table class="c${t.length}"><thead><tr>${t.map(x=>x?`<th scope="col">${x}</th>`:'<td></td>').join('')}</tr></thead><tbody>${r.map(x=>`<tr>${x.map((y,j)=>j?`<td>${y}</td>`:`<th scope="row">${y}</th>`).join('')}</tr>`).join('')}</tbody></table></div>`}
-      else if(CAJA[c]&&l[1]===' '){h+=`<p class="av ${CAJA[c][0]}"><strong>${CAJA[c][1]}.</strong> ${inl(l.slice(2))}`;i++;if(c==='>')while(L[i]?.startsWith('> '))h+=`<br>${inl(L[i++].slice(2))}`;h+='</p>'}
+      else if(CAJA[c]&&l[1]===' '){h+=`<p class="av ${CAJA[c][0]}"><strong>${CAJA[c][1]}.</strong> ${inl(l.slice(2))}`;i++;if(c==='>')for(let op=0;L[i]?.startsWith('> ');i++){const [,a,b]=/^> ([abc]\) )?(.*)/.exec(L[i]);h+=a?`<span class="oab"><b>${a.trim()}</b> ${inl(b)}</span>`:(op?'':'<br>')+inl(b);op=!!a}h+='</p>'}
       else if(l.startsWith('? ')){const [q,r]=l.slice(2).split('::');h+=`<div class="rep"><p><strong>Compruébalo.</strong> ${inl(q)}</p><button data-ver aria-expanded="false">Ver respuesta</button><p hidden>${inl(r)}</p></div>`;i++}
       else{h+=`<p>${inl(l)}</p>`;i++}}
     return h};

@@ -37,9 +37,12 @@ Después aplicas la misma regla. Baja el −2 y multiplica al 3, que da −6. Al
 ! Al quitar uno a un exponente negativo, el número se **aleja** del cero: de −2 se pasa a −3, no a −1.
 ### Mirando las opciones
 **Calcula la derivada en un número** con la calculadora: $[f(1,001) − f(1)/0,001]$. Compara con cada opción en $x = 1$.
-> «¿Cuál es la derivada de $x^3 + 2x$?». Opciones: $3x^2 + 2$, $3x^2 + 2x$ y $x^2 + 2$.
-> $f(1) = 3$ y $f(1,001) = 3,005003$. La diferencia entre 0,001 es 5,003. En $x = 1$ las opciones dan 5, 5 y 3: la tercera, fuera.
-> Con $x = 2$: $f(2) = 12$ y $f(2,001) = 12,014006$. Sale 14,006. Las otras dos dan 14 y 16. Es la primera.
+> «¿Cuál es la derivada de $x^3 + 2x$?»
+> a) $3x^2 + 2$
+> b) $3x^2 + 2x$
+> c) $x^2 + 2$
+> $f(1) = 3$ y $f(1,001) = 3,005003$. La diferencia entre 0,001 es 5,003. En $x = 1$, la **a)** y la **b)** dan 5 y la **c)** da 3: la **c)**, fuera.
+> Con $x = 2$: $f(2) = 12$ y $f(2,001) = 12,014006$. Sale 14,006. La **a)** da 14 y la **b)**, 16. Es la **a)**.
 ! La derivada de $e^x$ no es $x·e^{x−1}$. La regla de las potencias es para la **$x$ en la base**; aquí está en el exponente.
 ? ¿Derivada de $x^4 − 3x + 10$? :: **$4x^3 − 3$**.
 

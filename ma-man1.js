@@ -6,26 +6,56 @@ En este examen la respuesta correcta está escrita delante de ti. Casi nunca hac
 Hay cinco maneras de comprobar. Se explican una a una, con una pregunta de ejemplo.
 ### 1. Sustituir
 Coges una opción, la metes en el enunciado y miras si cuadra. Sirve para ecuaciones, sistemas, parámetros, vectores propios y coordenadas.
-> Pregunta: «¿Cuál es la solución de $⟪3x + y = 11;x − 2y = −1⟫$?». Opciones: (2, 5), (3, 2) y (4, −1).
-> No resuelvas nada. En la primera ecuación, $3·2 + 5 = 11$, $3·3 + 2 = 11$ y $3·4 − 1 = 11$: cumplen las tres. En la segunda, $2 − 10 = −8$, no; $3 − 4 = −1$, sí; $4 + 2 = 6$, no.
-> Es (3, 2).
+> «¿Cuál es la solución de $⟪3x + y = 11;x − 2y = −1⟫$?»
+> a) $x = 2$, $y = 5$
+> b) $x = 3$, $y = 2$
+> c) $x = 4$, $y = −1$
+> No resuelvas nada: mete cada pareja en las dos ecuaciones. En la primera, $3x + y$, las tres dan 11, así que no separa. Prueba la segunda, $x − 2y$, que tiene que dar −1.
+> a) $2 − 2·5 = −8$: no.
+> b) $3 − 2·2 = −1$: sí.
+> c) $4 − 2·(−1) = 6$: no.
+> Es la **b)**.
 ### 2. Deshacer
 Haces la operación contraria a la que te piden y miras si vuelves al principio. Una primitiva se comprueba derivando; una inversa, multiplicando; una combinación lineal, sumando.
-> Pregunta: «¿Cuál es una primitiva de $6x + 2$?». Una primitiva es una función que, al derivarla, da la del enunciado. Opciones: $3x^2 + 2x$, $6$ y $6x^2 + 2x$.
-> Deriva las tres: $6x + 2$, $0$ y $12x + 2$. La que devuelve el enunciado es la primera.
+> «¿Cuál es una primitiva de $6x + 2$?»
+> a) $3x^2 + 2x$
+> b) $6$
+> c) $6x^2 + 2x$
+> Una primitiva es una función que, al derivarla, da la del enunciado. Deriva cada opción: tiene que salir $6x + 2$.
+> a) Su derivada es $6x + 2$: sí.
+> b) Su derivada es $0$, porque 6 es un número solo: no.
+> c) Su derivada es $12x + 2$: no.
+> Es la **a)**.
 ### 3. Probar un número fácil
 Si las opciones son fórmulas, pones un número en el enunciado y en cada opción. La que dé otra cosa está mal.
-> Pregunta: «¿Qué es lo mismo que $(x + 3)^2$?». Opciones: $x^2 + 9$, $x^2 + 6x + 9$ y $x^2 + 3x + 9$.
-> Con $x = 0$, las tres dan 9: ese número no sirve para separarlas. Con $x = 1$, el enunciado da $4^2 = 16$ y las opciones, 10, 16 y 13. Es la segunda.
+> «¿Qué es lo mismo que $(x + 3)^2$?»
+> a) $x^2 + 9$
+> b) $x^2 + 6x + 9$
+> c) $x^2 + 3x + 9$
+> Con $x = 0$, las tres dan 9: ese número no sirve para separarlas. Con $x = 1$, el enunciado da $(1 + 3)^2 = 16$. Pon $x = 1$ en cada opción.
+> a) $1 + 9 = 10$: no.
+> b) $1 + 6 + 9 = 16$: sí.
+> c) $1 + 3 + 9 = 13$: no.
+> Es la **b)**.
 ### 4. Mirar un solo dato
 Si las opciones son matrices o vectores, buscas una casilla en la que no coincidan y calculas solo esa.
-> Pregunta: «¿Cuánto es $2·⟦1 4;3 0⟧ − ⟦5 2;1 6⟧$?». Opciones: $⟦−3 6;5 −6⟧$, $⟦−3 6;5 6⟧$ y $⟦7 10;7 6⟧$.
-> Mira la casilla de abajo a la derecha: vale −6, 6 y 6. En el enunciado es $2·0 − 6 = −6$. Es la primera, y te has ahorrado tres cuentas.
+> «¿Cuánto es $2·⟦1 4;3 0⟧ − ⟦5 2;1 6⟧$?»
+> a) $⟦−3 6;5 −6⟧$
+> b) $⟦−3 6;5 6⟧$
+> c) $⟦7 10;7 6⟧$
+> Mira la casilla de abajo a la derecha. En la **a)** es −6; en las otras dos, 6. Calcula solo esa casilla con el enunciado: $2·0 − 6 = −6$.
+> Es la **a)**, y te has ahorrado tres cuentas.
 ### 5. Mirar el signo, el tamaño o la forma
 Hay respuestas que no pueden ser, y se quitan sin calcular. Un área no es negativa, una probabilidad no pasa de 1 y una función que crece no tiene derivada negativa.
-> Pregunta: «¿Qué área hay entre $4 − x^2$ y el eje, de 0 a 2?». Opciones: $−[16/3]$, $[16/3]$ y 12.
-> La negativa, fuera. La curva nunca pasa de altura 4 y la base mide 2: cabe en un rectángulo de 2 × 4, que tiene área 8. El 12, fuera. Es $[16/3]$.
-! Una opción tiene que cumplir **todas** las condiciones del enunciado. Quien prepara el examen suele poner una opción que cumple la primera y falla en la segunda, como (2, 5) en el ejemplo.
+> «¿Qué área hay entre $4 − x^2$ y el eje, de 0 a 2?»
+> a) $−[16/3]$
+> b) $[16/3]$
+> c) $12$
+> No hace falta calcular el área: basta con quitar las imposibles.
+> a) Es negativa, y un área no puede serlo: fuera.
+> c) La curva nunca pasa de altura 4 y la base mide 2: cabe en un rectángulo de 2 × 4, que tiene área 8. No puede ser 12: fuera.
+> Queda la **b)**, que son unos 5,33.
+! Una opción tiene que cumplir **todas** las condiciones del enunciado. Quien prepara el examen suele poner una opción que cumple la primera y falla en la segunda, como la a) del ejemplo de sustituir.
 + La chuleta tiene un ejemplo resuelto así de **cada uno de los 30 conceptos**, y te dice cuáles salen solo comprobando.
 ? ¿Qué operación sirve para comprobar una primitiva? :: **Derivarla**. Si al derivar sale la función del enunciado, es correcta.
 

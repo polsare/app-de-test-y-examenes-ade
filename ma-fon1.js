@@ -9,8 +9,15 @@ Resolver es partir del enunciado y llegar a la respuesta. Comprobar es partir de
 - Si te piden **una matriz**, calcula una sola casilla, la que más cambie entre opciones.
 - Si te piden **un intervalo**, prueba un número de dentro.
 ### Ejemplo con una fórmula
-«Si $f(x) = x^2 + 1$ y $g(x) = 3x − 2$, ¿cuánto vale $f(g(x))$?». Opciones: $9x^2 − 12x + 5$, $3x^2 + 1$ y $9x^2 + 5$.
-Prueba $x = 1$. En el enunciado, $g(1) = 1$ y $f(1) = 2$. En las opciones salen 2, 4 y 14. Solo la primera da 2. No has desarrollado ningún cuadrado.
+> «Si $f(x) = x^2 + 1$ y $g(x) = 3x − 2$, ¿cuánto vale $f(g(x))$?»
+> a) $9x^2 − 12x + 5$
+> b) $3x^2 + 1$
+> c) $9x^2 + 5$
+> Prueba $x = 1$. En el enunciado, $g(1) = 1$ y $f(1) = 2$. Pon $x = 1$ en cada opción: tiene que salir 2.
+> a) $9 − 12 + 5 = 2$: sí.
+> b) $3 + 1 = 4$: no.
+> c) $9 + 5 = 14$: no.
+> Es la **a)**, y no has desarrollado ningún cuadrado.
 ### Cuándo no basta
 Si al probar un número coinciden dos opciones, prueba con otro. El 0 y el 1 son cómodos, pero a veces dan lo mismo en varias opciones; entonces usa el 2 o el −1.
 Si la pregunta es «¿cuál es falsa?» o «¿cuántas soluciones tiene?», las opciones no se pueden sustituir. Ahí toca saber la regla, y por eso cada apartado explica también cómo se desarrolla.

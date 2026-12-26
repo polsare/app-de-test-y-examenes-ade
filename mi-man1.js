@@ -51,15 +51,17 @@ Para dibujar una recta bastan los dos cortes. En $q_d=60-2p$: si $p=0$, $q=60$; 
 
 ## 2.1.1 b | De la demanda individual a la de mercado | 2
 = Demanda de mercado: suma **horizontal** de las demandas individuales; a cada precio se suman las cantidades.
-Cada persona tiene **su propia demanda**, con sus propios números. La $60-2p$ del apartado anterior era otro ejemplo. Aquí empieza uno nuevo, con dos compradoras: Ana y Berta.
+Cada persona tiene **su propia demanda**, con sus propios números. La $60-2p$ del apartado anterior era otro ejemplo. Aquí empieza uno nuevo, con dos compradoras.
+Estas dos fórmulas son **el dato de partida**. No se calculan: en un ejercicio te las da el enunciado.
+- **Ana:** $q=30-p$. El 30 es lo que se llevaría gratis, con $p=0$. Por cada euro que sube el precio compra 1 menos. A 30 € ya no compra.
+- **Berta:** $q=40-2p$. Gratis se llevaría 40 y por cada euro compra 2 menos. A 20 € ya no compra, porque $40-2·20=0$.
+En el dibujo, esos números son los puntos donde cada recta toca los ejes. Abajo, la cantidad que se llevaría gratis; a la izquierda, el precio al que deja de comprar.
 @ a-suma
 1. Despeja $q$ en cada demanda individual.
 2. Suma las cantidades, nunca los precios.
 3. Comprueba en qué tramo de precios compra cada persona o grupo.
-> Ana: $q=30-p$. Gratis se llevaría 30, y por cada euro que sube el precio compra 1 menos. A 30 € ya no compra.
-> Berta: $q=40-2p$. Gratis se llevaría 40, y por cada euro compra 2 menos. A 20 € ya no compra.
-> A menos de 20 € compran las dos. Sumas los números sueltos, $30+40=70$, y lo que lleva $p$, $-p-2p=-3p$. Queda $Q=70-3p$.
-> Compruébalo a 10 €: Ana compra 20 y Berta, 20. Son 40, y $70-3·10=40$.
+> Ana: $q=30-p$. Berta: $q=40-2p$. A menos de 20 € compran las dos. Sumas los números sueltos, $30+40=70$, y lo que lleva $p$, $-p-2p=-3p$. Queda $Q=70-3p$.
+> Compruébalo a 10 €. Ana compra $30-10=20$ y Berta, $40-2·10=20$. Son 40, y $70-3·10=40$.
 > Entre 20 y 30 € solo compra Ana: $Q=30-p$.
 Cuando hay muchos consumidores **iguales**, en vez de sumar uno a uno se multiplica.
 > Otro mercado: 2.000 consumidores, cada uno con demanda $p=45-10q$.

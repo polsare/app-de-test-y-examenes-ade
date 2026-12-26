@@ -98,6 +98,7 @@ Para ser base de ℝ³ hacen falta dos cosas: que sean **exactamente tres** y qu
 > Bajan $1·k·3 = 3k$, 0 y 0. Suben $2·k·1 = 2k$, $1·1·1 = 1$ y 0.
 > Determinante: $3k − 2k − 1 = k − 1$. Vale 0 si $k = 1$. Forman base si **$k ≠ 1$**.
 ! «$k = 1$» y «$k ≠ 1$» suelen estar las dos entre las opciones. La cuenta da $k = 1$, pero ese es el valor que **no** sirve.
+! A veces el determinante no es 0 con ningún valor. Por ejemplo, $k^2 + 1$: un cuadrado nunca es negativo, así que siempre vale 1 o más. Entonces forman base **para cualquier valor de $k$**.
 ? ¿Forman base de ℝ³ los vectores (1, 0, 0) y (0, 1, 0)? :: **No**. Faltan vectores: tienen que ser tres.
 
 ## 1.6 | Subespacios | 1

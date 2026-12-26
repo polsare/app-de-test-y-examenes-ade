@@ -115,13 +115,28 @@ Para saber el signo sin el tablero, suma fila y columna: si sale **par, más; si
 ? ¿Para qué valor de $k$ no tiene inversa $⟦k 6;1 3⟧$? :: $3k − 6 = 0$, así que **$k = 2$**.
 
 ## 1.7 | Ecuaciones con matrices | 2
-A veces la incógnita es una matriz entera, X. Se despeja como en una ecuación normal, con una diferencia: **no se puede dividir entre una matriz**. Se multiplica por la inversa, y por el lado correcto.
-$$ A·X = B ⟹ X = A^{−1}·B ;; X·A = B ⟹ X = B·A^{−1}
-Si hay algo sumando, primero se pasa restando: de $A·X + C = B$ sale $A·X = B − C$.
+Es una ecuación como $5x = 20$, pero con matrices: conoces A y B, y buscas la matriz X que multiplicada por A da B.
 ### Mirando las opciones
-**Mete la opción en la ecuación**: calcula A por la opción y mira si da B. No necesitas ninguna inversa.
-> $⟦1 1;0 1⟧·X = ⟦3 5;1 2⟧$. ¿Es $X = ⟦2 3;1 2⟧$? Fila 1 por columna 1: $2 + 1 = 3$, bien. Fila 1 por columna 2: $3 + 2 = 5$, bien. La fila 2 se copia: 1 y 2, bien. Es correcta.
-! $A^{−1}·B$ y $B·A^{−1}$ no son iguales. La inversa va **en el mismo lado donde estaba A**.
+Tienes delante tres matrices que podrían ser X. **Pon cada una en el sitio de la X, multiplica y mira si sale B**. No necesitas despejar ni calcular ninguna inversa.
+> «¿Qué matriz X cumple $⟦1 1;0 1⟧·X = ⟦3 5;1 2⟧$?»
+> a) $⟦3 2;1 1⟧$
+> b) $⟦2 3;1 2⟧$
+> c) $⟦4 7;1 2⟧$
+> Empieza por una sola casilla, la de arriba a la izquierda de B, que es 3. Sale de la fila 1 de A, (1, 1), por la columna 1 de la opción.
+> a) $1·3 + 1·1 = 4$: no.
+> b) $1·2 + 1·1 = 3$: sí.
+> c) $1·4 + 1·1 = 5$: no.
+> Es la **b)**. Si dos opciones dieran 3, probarías otra casilla.
+! Respeta el orden del enunciado. Si pone $A·X$, va primero A y después la opción. Si pone $X·A$, va **primero la opción** y después A.
+### Haciendo la cuenta
+En $5x = 20$ divides entre 5, que es lo mismo que multiplicar por $[1/5]$. Con matrices **no se puede dividir**, pero sí multiplicar por la inversa, que hace el mismo papel: $A^{−1}·A$ da la identidad y la A desaparece.
+$$ A·X = B ⟹ X = A^{−1}·B ;; X·A = B ⟹ X = B·A^{−1}
+La única dificultad es el lado, porque en las matrices el orden importa. **La inversa va en el mismo lado donde estaba A**: si A estaba a la izquierda de X, la inversa va a la izquierda de B.
+> Con las matrices de antes: A está a la izquierda, así que $X = A^{−1}·B$.
+> La inversa de $⟦1 1;0 1⟧$ es $⟦1 −1;0 1⟧$, porque el determinante es 1.
+> $X = ⟦1 −1;0 1⟧·⟦3 5;1 2⟧ = ⟦2 3;1 2⟧$. Sale la b), como antes.
+### Si hay otra matriz sumando
+Primero la pasas restando, como en cualquier ecuación: de $A·X + C = B$ sale $A·X = B − C$. Haces esa resta y sigues igual.
 ? ¿Cómo se despeja X en $X·A = B$? :: **$X = B·A^{−1}$**, con la inversa a la derecha.
 
 ## 1.8 | El rango | 3 | PEC de matrices

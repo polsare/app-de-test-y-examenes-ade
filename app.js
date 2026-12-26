@@ -11,9 +11,11 @@ const save=()=>{try{localStorage.setItem('ade1',JSON.stringify(mem))}catch{}};
 let S=mem.ses||null, ia=null, V, avisado=false, vuelta=null;
 // La dirección guarda dónde estás: #derecho es la ruta de la asignatura; #derecho/apuntes, uno de sus menús; #derecho/2/13, el apartado 13 del resumen del manual 2; #derecho/esquemas/2/5, el bloque 5 del esquema 2; #derecho/sesion, la tanda o el examen abierto.
 const MENU=['apuntes','practica','examenes','progreso','graficos','sesion'];
-const ruta=()=>{const [id,n,i,j]=location.hash.slice(1).split('/'),a=ASIG.find(x=>x.id===id),x=i===undefined?null:+i;
+const ruta=()=>{const [id,n,i,j]=location.hash.slice(1).split('/');if(id==='plan'){V={a:'',plan:n||true};return}const a=ASIG.find(x=>x.id===id),x=i===undefined?null:+i;
   V=!a?null:n==='esquemas'&&a.esquemas?{a:id,e:a.esquemas.includes(x)?x:null,i:j===undefined?null:+j}:n==='tarjetas'&&a.manuales?{a:id,t:x||0}:a.manuales?.[n]?{a:id,n:+n,i:x}:{a:id,m:MENU.includes(n)&&(n!=='graficos'||a.graficos||a.lab)?n:'ruta',i:x}};ruta();
-const ve=h=>{if((location.hash||'#')!==h)history.pushState(null,'',h);ruta();if(!V||!('n' in V))vuelta=null;pinta();if(V?.i==null||V.m)scrollTo(0,0)};
+// La vuelta al plan se conserva mientras se hace el test de un apartado; la vuelta a un esquema, no.
+const sinVuelta=()=>{if(!V||!('n' in V)&&!(vuelta==='#plan'&&V.m==='sesion'))vuelta=null};
+const ve=h=>{if((location.hash||'#')!==h)history.pushState(null,'',h);ruta();sinVuelta();pinta();if(V?.i==null||V.m)scrollTo(0,0)};
 const A=id=>ASIG.find(a=>a.id===id);
 if(S&&!A(S.a))S=null;
 const niveles=a=>a.niv||NIV;
@@ -117,10 +119,11 @@ const menu=(k,h,t,sub)=>`<button class="mn" data-ir="${h}">${ico(k)}<span>${t}<s
 // Aviso de la tanda o el examen que se ha dejado a medias. El tiempo de un examen sigue corriendo.
 const pend=()=>{if(!S)return'';const n=S.items.filter(hecha).length;return`<button class="seg" data-ir="#${S.a}/sesion"><span><b>${S.hecho?'Ver resultado':'Continuar'}</b>: ${A(S.a).nombre}, ${S.titulo}<small>${S.hecho?`Nota: ${num(nota())}`:`${n} de ${S.items.length} contestadas${S.fin?`. El tiempo sigue corriendo`:''}`}</small></span></button>`};
 
+const PL=PLAN({mem,save,esc,A,clave,volver});
 // Portada: un botón por asignatura.
 const inicio=()=>{const M=ASIG.filter(a=>a.manuales),sa=M.reduce((s,a)=>s+sabes(a.id),0),to=M.reduce((s,a)=>s+total(a),0);
   app.innerHTML=`<p class="mut sup">Exámenes de ADE, primer semestre</p><h1>Mis asignaturas</h1>
-  <div class="card row"><span><b>Progreso total</b><small>Te sabes ${sa} de ${to} apartados</small></span>${anillo(Math.floor(sa/to*100),'de progreso total')}</div>${pend()}
+  <div class="card row"><span><b>Progreso total</b><small>Te sabes ${sa} de ${to} apartados</small></span>${anillo(Math.floor(sa/to*100),'de progreso total')}</div>${PL.portada()}${pend()}
   <label class="bus">Buscar en todos los apuntes <input type="search" id="bus" data-a="" placeholder="Por ejemplo: elasticidad, aval, oligopolio" autocomplete="off"></label><div id="hal" aria-live="polite"></div>
   <div class="mats">${ASIG.map(a=>`<button class="mat" data-as="${a.id}" data-ir="#${a.id}">${ico(a.id)}<b>${a.nombre}</b><small>${a.manuales?`${pct(a)} % completado`:'De muestra'}</small></button>`).join('')}</div>
   <p class="mut">Tus resultados se guardan solo en este navegador. El porcentaje cuenta los apartados que marcas con «Ya me lo sé». Material propio, no oficial, para estudiar los manuales de cada asignatura.</p>`};
@@ -189,7 +192,7 @@ const practicar=(a,n,i)=>{const b=MANUAL.banco(a,n,i),t=b.filter(x=>x.tipo==='te
 const lector=()=>{
   
   const a=A(V.a),n=V.n,m=MANUAL.lee(n),si=s=>mem.sabe.includes(clave(a.id,n,s));
-  app.innerHTML=`<div class="top row barra"><button class="vol" data-ir="${vuelta||(S&&!S.hecho&&S.a===a.id?`#${a.id}/sesion`:'#'+a.id)}">${vuelta?'Volver<span class="lg"> al esquema</span>':S&&!S.hecho&&S.a===a.id?'<span class="lg">Volver a la </span><span class="sm">P</span><span class="lg">p</span>regunta':'<span class="lg">Volver a la r</span><span class="sm">R</span>uta'}</button><span class="row">${m.fmin?'<button data-fo aria-pressed="false"><span class="lg">Ver e</span><span class="sm">E</span>xplicaciones</button>':''}<button data-oc aria-pressed="false"><span class="lg">Ocultar c</span><span class="sm">C</span>laves</button><button data-pl>Plegar<span class="lg"> todo</span></button></span></div>
+  app.innerHTML=`<div class="top row barra"><button class="vol" data-ir="${vuelta||(S&&!S.hecho&&S.a===a.id?`#${a.id}/sesion`:'#'+a.id)}">${vuelta?vuelta==='#plan'?'Volver al plan':'Volver<span class="lg"> al esquema</span>':S&&!S.hecho&&S.a===a.id?'<span class="lg">Volver a la </span><span class="sm">P</span><span class="lg">p</span>regunta':'<span class="lg">Volver a la r</span><span class="sm">R</span>uta'}</button><span class="row">${m.fmin?'<button data-fo aria-pressed="false"><span class="lg">Ver e</span><span class="sm">E</span>xplicaciones</button>':''}<button data-oc aria-pressed="false"><span class="lg">Ocultar c</span><span class="sm">C</span>laves</button><button data-pl>Plegar<span class="lg"> todo</span></button></span></div>
   <div class="ses lec"><aside class="hoja"><details ${matchMedia('(min-width:761px)').matches?'open':''}><summary>Índice</summary><nav aria-label="Apartados">${m.caps.map(c=>`<strong>${esc(c.tit)}</strong>${c.secs.map(s=>`<button data-is="${s.id}" class="${si(s)?'si':''}"><i></i><span>${esc(s.tit)}</span></button>`).join('')}`).join('')}</nav></details></aside>
   <article><h1>${a.manuales[n]}</h1><p class="mut">${CH(n)?'':`Manual ${nn(n)}. `}${m.secs.length} apartados. ${m.fmin?`Resumen: unos ${m.min} min. Con las explicaciones completas: unos ${m.min+m.fmin} min.`:`Unos ${m.min} min de lectura.`} <span id="cu">Te sabes ${sabes(a.id,n)}.</span></p>
   ${CH(n)?'':`<p><button data-ir="#${a.id}/tarjetas/${n}">Tarjetas de este manual (${MANUAL.tarjetas(n).length})</button></p>`}
@@ -243,6 +246,7 @@ const resultado=()=>{
   ${S.items.map((it,k)=>`<div class="it">${it.ctx&&!k?`<div class="caja ctx" tabindex="0"><h3>Caso práctico</h3>${it.ctx}</div>`:''}<p class="mut">Pregunta ${k+1}. ${uni(A(S.a),it.tema)}: ${A(S.a).temas[it.tema-1]}${it.np?`. Pistas usadas: ${it.np}`:''}</p><div class="q">${it.q}</div>${it.ops?opciones(it,true)+`<div class="caja">${it.r===null?'<strong>En blanco.</strong> ':''}${expli(it)}</div>${alResumen(it)}`:`<div class="caja"><h3>Tu respuesta</h3>${esc(it.txt)||(it.graf?.o.length?'Solo gráfico':'En blanco')}</div>${PIZ.ver(it.graf)}${corr(it,k)}`}</div>`).join('')}</div>`};
 const pinta=()=>{document.documentElement.dataset.as=V?V.a:'';
   if(V?.m==='sesion'&&S?.a!==V.a){history.replaceState(null,'','#'+V.a);ruta()}
+  if(V?.plan){PL.enlace(V.plan);if(V.plan!==true)history.replaceState(null,'','#plan');return PL.pagina(app)}
   !V?inicio():'e' in V?esquemas():'t' in V?tarjetas():'n' in V?lector():({ruta:hub,apuntes:A(V.a).manuales?apuntes:hub,practica:practicaMenu,examenes,progreso,graficos:()=>A(V.a).lab?A(V.a).lab.pagina(app,A(V.a),V.i):PIZ.pagina(app,A(V.a),V.i),sesion:()=>S.hecho?resultado():sesion()})[V.m]()};
 
 const reloj=()=>{if(!S||S.hecho)return;const e=$('#tm');
@@ -264,7 +268,9 @@ app.addEventListener('click',e=>{if(destapa(e))return;
   const b=e.target.closest('button');if(!b||b.disabled||b.closest('.piz,.lab'))return;const d=b.dataset;
   // Empezar otra tanda descarta la abierta. Si es un examen con respuestas, se pide confirmación.
   if((d.p||d.ct||d.cn||d.e||d.cs||d.f||d.mp)&&S&&!S.hecho&&S.modo==='examen'&&S.items.some(hecha)&&!d.si){d.si=1;b.textContent='Tienes un examen a medias. Pulsa otra vez para descartarlo';return}
-  if(d.ir){if(!('t' in (V||{})))T=null;ve(d.ir)}
+  if(d.ir){if(!('t' in (V||{})))T=null;if('vp' in d)vuelta='#plan';else if(V?.m==='sesion'&&S&&!S.hecho)vuelta=null;ve(d.ir)}
+  else if(d.pt){const k=d.pt;mem.sabe=mem.sabe.includes(k)?mem.sabe.filter(x=>x!==k):[...mem.sabe,k];save();pinta();[...app.querySelectorAll('[data-pt]')].find(x=>x.dataset.pt===k)?.focus({preventScroll:true})}
+  else if('pg' in d){PL.guardaIni();pinta();scrollTo(0,0)}
   else if('tv' in d){T.ver=true;pinta();$('[data-tk="2"]').focus({preventScroll:true})}
   else if(d.tk){punto(+d.tk);$('[data-tv],[data-tm]')?.focus({preventScroll:true})}
   else if('tm' in d){T=null;pinta();scrollTo(0,0)}
@@ -294,8 +300,9 @@ app.addEventListener('keydown',e=>{if((e.key==='Enter'||e.key===' ')&&destapa(e)
 app.addEventListener('input',e=>{if(e.target.id==='bus')$('#hal').innerHTML=busca(e.target.dataset.a&&A(e.target.dataset.a),e.target.value);else if(e.target.id==='txt'){const it=S.items[S.i];it.txt=e.target.value;guarda();app.querySelector(`.hoja [data-g="${S.i}"]`).classList.toggle('si',hecha(it))}});
 app.addEventListener('change',e=>{const t=e.target;
   if(t.id==='cuantas'){mem.n=+t.value;save()}
+  else if(t.id==='pl-pri'){mem.plan.pri=+t.value;PL.rehaz();pinta();scrollTo(0,0)}
   else if(t.dataset.c){const [k,j]=t.dataset.c.split(',').map(Number),it=S.items[k];it.chk[j]=t.checked;marca(it);$('#pt'+k).textContent=`${num(puntos(it))} de ${num(it.pts)} puntos`;$('#fa'+k).innerHTML=falta(it);if(S.hecho){$('#nota').textContent=num(nota());if($('#partes'))$('#partes').innerHTML=partes();apunta()}guarda()}});
-addEventListener('hashchange',()=>{ruta();if(!V||!('n' in V))vuelta=null;pinta()});
+addEventListener('hashchange',()=>{ruta();sinVuelta();pinta()});
 pinta();
 // La corrección con Claude es opcional: sin ella todo lo demás funciona igual.
 window.claude?.use?.('sample').then(s=>{ia=s;if(s&&V?.m==='sesion'&&!$('#txt:focus'))pinta()}).catch(()=>{});

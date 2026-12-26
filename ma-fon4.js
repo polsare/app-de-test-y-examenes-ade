@@ -158,7 +158,7 @@ Si una función continua vale negativo en un punto y positivo en otro, en algún
 
 ## 14
 ### Dos puntos de cambio
-$f(x) = ⟪ax + b "  si" x ≤ 0;x^2 + 3 "  si" 0 < x < 2;bx + a^2 "  si" x ≥ 2⟫$.
+$f(x) = ⟪ax + b "  si " x ≤ 0;x^2 + 3 "  si " 0 < x < 2;bx + a^2 "  si " x ≥ 2⟫$.
 En 0: $b = 3$. En 2: $4 + 3 = 2b + a^2$, así que $7 = 6 + a^2$, y $a = 1$ o $a = −1$.
 A veces hay más de un valor correcto. Lee si la opción dice «$a = 1$» o «$a = ±1$».
 ### Con logaritmos y exponenciales

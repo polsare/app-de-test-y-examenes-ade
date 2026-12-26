@@ -142,24 +142,45 @@ Primero la pasas restando, como en cualquier ecuación: de $A·X + C = B$ sale $
 ## 1.8 | El rango | 3 | PEC de matrices
 = Rango: cuántas filas de la matriz aportan información **nueva**. Una fila que se puede obtener sumando o multiplicando otras no cuenta.
 > $⟦1 2 3;2 4 6;0 1 1⟧$. La segunda fila es el doble de la primera: no aporta nada. Quedan dos filas útiles. Rango **2**.
+### Mirando las opciones
+El rango nunca pasa del **menor** de los dos tamaños: una matriz 2 × 3 tiene como mucho rango 2. Antes de calcular, busca filas que sobren: repetidas, una múltiplo de otra, o una que sea la suma o la resta de otras dos.
+> «¿Qué rango tiene $⟦1 2 3;0 1 1;1 3 4⟧$?»
+> a) 1
+> b) 2
+> c) 3
+> La tercera fila es la suma de las otras dos: $1 + 0 = 1$, $2 + 1 = 3$ y $3 + 1 = 4$. Sobra, así que el rango no puede ser 3: la **c)**, fuera.
+> Las otras dos, (1, 2, 3) y (0, 1, 1), no son una múltiplo de la otra. Cuentan las dos. Es la **b)**.
 ### Haciendo la cuenta
-Es el tamaño del **mayor determinante distinto de 0** que puedas encontrar dentro.
+Si no ves ninguna fila que sobre, usa determinantes. El rango es el tamaño del **mayor determinante distinto de 0** que puedas encontrar dentro.
 1. ¿El determinante 3 × 3 no es 0? El rango es **3**.
 2. ¿Es 0? Busca un cuadrado 2 × 2 cuyo determinante no sea 0. Si lo hay, el rango es **2**.
 3. ¿Todos valen 0? El rango es **1**. Solo la matriz de ceros tiene rango 0.
-### Mirando las opciones
-El rango nunca pasa del **menor** de los dos tamaños: una matriz 2 × 3 tiene como mucho rango 2. Antes de calcular, busca filas repetidas, proporcionales o que sean la suma de otras dos.
+> Con la matriz de antes. El determinante 3 × 3: bajan $4 + 2 + 0 = 6$ y suben $3 + 3 + 0 = 6$. Vale $6 − 6 = 0$, así que no es 3.
+> Coges un cuadrado 2 × 2 de dentro, el de la esquina: $⟦1 2;0 1⟧$ vale $1·1 − 2·0 = 1$. No es 0: el rango es **2**.
 ! Una fila no es «sobrante» por tener algún cero. Solo sobra si es toda de ceros o sale de las demás.
 ? ¿Qué rango tiene $⟦1 −2;−3 6⟧$? :: **1**. La segunda fila es la primera por −3.
 
 ## 1.9 | El rango cuando hay un parámetro | 3 | PEC de matrices
-Te dan una matriz con una $k$ dentro y te piden el rango según lo que valga. El método no cambia nunca:
+Te dan una matriz con una $k$ dentro y te piden el rango según lo que valga. La $k$ es un número que todavía no conoces. Con casi todos los valores el rango es el máximo. Solo baja con uno o dos **valores especiales**, y esos son los que buscas.
+### Mirando las opciones
+**Mete cada valor en la matriz.** En una 2 × 2, el rango baja a 1 cuando una fila es múltiplo de la otra. En una 3 × 3, baja cuando el determinante da 0.
+> «¿Para qué valor de $k$ tiene rango 1 la matriz $⟦k 2;3 6⟧$?»
+> a) $k = 3$
+> b) $k = 1$
+> c) $k = 2$
+> Mira la columna sin $k$: para pasar de 2 a 6 se multiplica por 3. La otra columna tiene que hacer lo mismo y pasar de $k$ a 3.
+> a) $3·3 = 9$: no.
+> b) $1·3 = 3$: sí.
+> c) $2·3 = 6$: no.
+> Es la **b)**.
+### Haciendo la cuenta
 1. Calcula el **determinante** con la $k$ dentro.
 2. **Iguálalo a 0** y resuelve. Esos son los valores especiales.
 3. Para cualquier otro valor, el rango es el **máximo**. En los especiales, sustituye y mira cuánto baja.
-> $⟦k 2;3 6⟧$. Determinante: $6k − 6$. Vale 0 si $k = 1$. Si $k ≠ 1$, el rango es 2. Si $k = 1$, la matriz es $⟦1 2;3 6⟧$, con filas proporcionales: rango 1.
-### Mirando las opciones
-Las opciones se diferencian en el valor especial. **Mete cada valor en la matriz** y mira si las filas salen proporcionales (en 2 × 2) o si el determinante da 0 (en 3 × 3). Solo lo hará uno.
+> La misma matriz, $⟦k 2;3 6⟧$. Determinante: $k·6 − 2·3 = 6k − 6$.
+> Lo igualas a 0: $6k − 6 = 0$, así que $k = 1$. Ese es el valor especial.
+> Si $k ≠ 1$, el determinante no es 0 y el rango es 2. Si $k = 1$, la matriz es $⟦1 2;3 6⟧$, con una fila triple de la otra: rango 1.
+A veces las opciones dan la respuesta entera: «rango 1 si $k = 1$ y rango 2 si $k ≠ 1$». El signo $≠$ se lee «distinto de».
 ! Si ya hay dos filas proporcionales **sin la $k$**, el determinante es 0 siempre. El rango no puede llegar a 3 para ningún valor.
 ! Si la matriz no es cuadrada, prueba varios cuadrados. Basta con que **uno** no sea 0.
 ? ¿Para qué $k$ tiene rango 1 la matriz $⟦2 k;4 10⟧$? :: $20 − 4k = 0$, así que **$k = 5$**.
@@ -174,7 +195,16 @@ Te cuentan una historia y te piden qué sistema la representa. No hay que resolv
 > Una floristería prepara 40 ramos, pequeños ($x$), medianos ($y$) y grandes ($z$), con 6, 10 y 15 flores. Usa 365 flores. Hay el triple de pequeños que de grandes.
 > Ramos: $x + y + z = 40$. Flores: $6x + 10y + 15z = 365$. El triple: $x = 3z$, que también se escribe $x − 3z = 0$.
 ### Mirando las opciones
-Las opciones casi siempre cambian la frase de comparación. **Prueba con números**: si hubiera 1 ramo grande, habría 3 pequeños. Mete $x = 3$, $z = 1$ en cada opción. En $x − 3z = 0$ cuadra; en $3x − z = 0$ da 8; en $x − z = 3$ da 2.
+Las opciones casi siempre cambian la frase de comparación. **Inventa números que cumplan la frase** y mételos en cada opción.
+> «Hay el triple de ramos pequeños ($x$) que de grandes ($z$)». ¿Qué ecuación es?
+> a) $3x − z = 0$
+> b) $x − 3z = 0$
+> c) $x − z = 3$
+> Si hubiera 1 grande, habría 3 pequeños: $x = 3$ y $z = 1$.
+> a) $3·3 − 1 = 8$, y tenía que dar 0: no.
+> b) $3 − 3·1 = 0$: sí.
+> c) $3 − 1 = 2$, y tenía que dar 3: no.
+> Es la **b)**.
 ! «Tres veces más pequeños que grandes» es **$x = 3z$**. El número multiplica a la cantidad que es menor. Ponerlo al otro lado es el error más buscado.
 ! Si te dan una tabla de ventas por ciudad y los ingresos de cada ciudad, cada ecuación es **una ciudad**, aunque en la tabla las ciudades vayan en columnas.
 ? «Hay 5 sillas más que mesas». Sillas $s$, mesas $m$. :: **$s = m + 5$**. Aquí se suma, no se multiplica.
@@ -185,47 +215,77 @@ Un sistema puede tener una solución, infinitas o ninguna. Cada caso tiene un no
 = Compatible indeterminado: tiene **infinitas** soluciones.
 = Incompatible: **no tiene** solución. Las ecuaciones se contradicen.
 @ m2-rectas
-### Truco con dos ecuaciones
-Compara los coeficientes:
-- Los de $x$ e $y$ **no son proporcionales**: una solución.
-- Todo es proporcional, **también el término independiente**: infinitas. Es la misma ecuación escrita dos veces.
-- Los de $x$ e $y$ son proporcionales **y el término independiente no**: ninguna.
-> $⟪x + 2y = 5;3x + 6y = 14⟫$. La segunda fila es la primera por 3 en la izquierda, pero $5·3 = 15$, no 14. Es **incompatible**.
+### Mirando las opciones: divide lo de abajo entre lo de arriba
+Con dos ecuaciones basta con tres divisiones: la $x$ de abajo entre la $x$ de arriba, la $y$ entre la $y$ y el número suelto (el __término independiente__) entre el otro número suelto.
+- Los dos primeros resultados son **distintos**: una sola solución.
+- Los **tres son iguales**: infinitas. Es la misma ecuación escrita dos veces.
+- Los dos primeros son **iguales y el tercero no**: ninguna. Las ecuaciones se contradicen.
+> «¿Cómo es el sistema $⟪x + 2y = 5;3x + 6y = 14⟫$?»
+> a) Compatible determinado
+> b) Compatible indeterminado
+> c) Incompatible
+> Divides: $[3/1] = 3$, $[6/2] = 3$ y $[14/5] = 2,8$.
+> Los dos primeros son iguales y el tercero no. No tiene solución: es la **c)**.
 ### Con rangos
+Con tres ecuaciones o más se compara el rango de dos matrices.
 = Matriz ampliada: la de los coeficientes con una columna más, la de los términos independientes. Se escribe $A^*$.
 ¿ ¿Es rg(A) igual a rg(A*)?
 → No: incompatible
 → Sí, y coincide con el número de incógnitas: compatible determinado
 → Sí, pero es menor que el número de incógnitas: compatible indeterminado
 Es el teorema de **Rouché-Frobenius**.
+> Un sistema con 3 incógnitas tiene $rg(A) = 2$ y $rg(A^*) = 2$. Son iguales, así que hay solución. Pero 2 es menor que 3 incógnitas: hay infinitas. Es **compatible indeterminado**.
 ! Tener tantas ecuaciones como incógnitas no garantiza una sola solución. Una ecuación puede repetir a otra.
 ? $rg(A) = 2$, $rg(A^*) = 3$. ¿Cómo es el sistema? :: **Incompatible**. Los rangos no coinciden.
 
 ## 2.3 | Sistemas con un parámetro | 3 | PEC de matrices
-«¿Para qué valor de $m$ el sistema es incompatible?». Es la pregunta de sistemas que más se repite.
+«¿Para qué valor de $m$ el sistema es incompatible?». Es la pregunta de sistemas que más se repite. La $m$ es un número que te falta por conocer.
+### Mirando las opciones
+Mete cada valor en el sistema y usa las divisiones del apartado anterior.
+> «¿Para qué valor de $m$ es incompatible $⟪x + 2y = 3;2x + my = 8⟫$?»
+> a) $m ≠ 4$
+> b) $m = 4$
+> c) $m = 2$
+> Para que sea incompatible, los dos primeros resultados tienen que ser iguales y el tercero, distinto. El de la $x$ es $[2/1] = 2$ y el del número suelto, $[8/3] = 2,67$.
+> b) La $y$ da $[4/2] = 2$. Salen 2, 2 y 2,67: sí.
+> c) La $y$ da $[2/2] = 1$. Salen 2 y 1, distintos: tiene una solución. No.
+> La a) es justo lo contrario: con todos los valores que no son 4, hay una solución. Es la **b)**.
+### Qué forma tiene la respuesta
+- **Compatible determinado** (una solución): suele ser «$m ≠$ …», todos los números menos el que hace **0 el determinante**.
+- **Incompatible o indeterminado:** suele ser un valor suelto, como $m = 4$.
 ### Haciendo la cuenta
 1. Calcula el **determinante de los coeficientes** e iguálalo a 0. Salen los valores especiales.
 2. Para cualquier otro valor, el sistema es **compatible determinado**.
 3. En cada valor especial, sustituye y mira si las ecuaciones **se repiten** (infinitas soluciones) o **se contradicen** (ninguna).
-> $⟪x + 2y = 3;2x + my = 8⟫$. Determinante: $m − 4$. Si $m ≠ 4$, una solución. Si $m = 4$, queda $x + 2y = 3$ y $2x + 4y = 8$. El doble de la primera sería 6, no 8: **incompatible**.
-### Mirando las opciones
-Traduce la pregunta y prueba:
-- **Compatible determinado:** la respuesta suele ser de la forma «$m ≠$ …». Es el valor que hace **0 el determinante**.
-- **Incompatible o indeterminado:** suele ser un valor suelto. Mételo y mira si las ecuaciones se contradicen o se repiten.
+> El mismo sistema. Determinante de $⟦1 2;2 m⟧$: $1·m − 2·2 = m − 4$. Vale 0 si $m = 4$.
+> Si $m ≠ 4$, una solución.
+> Si $m = 4$, queda $x + 2y = 3$ y $2x + 4y = 8$. El doble de la primera sería $2x + 4y = 6$, no 8. Se contradicen: **incompatible**.
 ! Con dos valores especiales, uno puede ser incompatible y el otro indeterminado. No contestes con el primero que salga: **compruébalos por separado**.
 ! El determinante solo usa los coeficientes. Los términos independientes no entran, aunque lleven la $m$.
 ? El determinante es $(m − 1)·(m + 3)$. ¿Para qué valores hay una sola solución? :: Para **$m ≠ 1$ y $m ≠ −3$**.
 
 ## 2.4 | Resolver por Gauss | 3 | PEC de matrices
+Hay que hallar $x$, $y$ y $z$ a la vez. Con las opciones delante casi nunca hace falta resolver.
+### Mirando las opciones
+Si cada opción da los tres valores, **mételos en las ecuaciones**. En cuanto falle una, fuera.
+> «¿Cuál es la solución de $⟪x + y + z = 6;2x + y − z = 1;x − y + 2z = 5⟫$?»
+> a) $x = 1$, $y = 2$, $z = 3$
+> b) $x = 2$, $y = 1$, $z = 3$
+> c) $x = 3$, $y = 2$, $z = 1$
+> En la primera, las tres suman 6: no separa. Prueba la segunda, $2x + y − z$, que tiene que dar 1.
+> a) $2 + 2 − 3 = 1$: sí.
+> b) $4 + 1 − 3 = 2$: no.
+> c) $6 + 2 − 1 = 7$: no.
+> La a) también cumple la tercera: $1 − 2 + 6 = 5$. Es la **a)**.
+Si solo te dan el valor de una letra («¿cuánto vale $y$?»), no puedes sustituir directamente: usa Cramer, que calcula una sola. Está en el apartado siguiente.
+### Haciendo la cuenta
 = Método de Gauss: hacer ceros **por debajo de la diagonal** hasta que la última ecuación tenga una sola incógnita. Luego se resuelve de abajo arriba.
 Está permitido cambiar filas de orden, multiplicar una fila por un número que no sea 0 y sumarle a una fila un múltiplo de otra.
-> $⟪x + y + z = 6;2x + y − z = 1;x − y + 2z = 5⟫$
-> 1. A la fila 2 le quito 2 veces la fila 1: $−y − 3z = −11$.
-> 2. A la fila 3 le quito la fila 1: $−2y + z = −1$.
-> 3. A la nueva fila 3 le quito 2 veces la nueva fila 2: $7z = 21$, así que $z = 3$.
-> 4. Hacia arriba: $−y − 9 = −11$, $y = 2$; $x + 2 + 3 = 6$, $x = 1$.
-### Mirando las opciones
-Si las opciones son ternas, **sustituye en las tres ecuaciones**. Si solo te dan el valor de una incógnita («¿cuánto vale $y$?»), no puedes sustituir directamente: usa Cramer, que calcula una sola.
+> El mismo sistema. Quitas la $x$ de las filas 2 y 3, y después la $y$ de la fila 3.
+> **Fila 2 menos 2 veces la fila 1.** La $x$ se va; $y − 2y = −y$; $−z − 2z = −3z$; $1 − 12 = −11$. Queda $−y − 3z = −11$.
+> **Fila 3 menos la fila 1.** La $x$ se va; $−y − y = −2y$; $2z − z = z$; $5 − 6 = −1$. Queda $−2y + z = −1$.
+> **Nueva fila 3 menos 2 veces la nueva fila 2.** La $y$ se va; $z + 6z = 7z$; $−1 + 22 = 21$. Queda $7z = 21$, así que $z = 3$.
+> **Hacia arriba.** $−y − 9 = −11$, así que $y = 2$. Y $x + 2 + 3 = 6$, así que $x = 1$.
 ### Qué indica la última fila
 - $0 = 5$: contradicción. **Incompatible**.
 - $0 = 0$: ecuación repetida. **Infinitas soluciones**.
@@ -233,10 +293,25 @@ Si las opciones son ternas, **sustituye en las tres ecuaciones**. Si solo te dan
 ? Al hacer Gauss llegas a $0 = 0$. ¿Qué significa? :: Que una ecuación **sobraba**. El sistema tiene infinitas soluciones, si no hay otra que se contradiga.
 
 ## 2.5 | Cramer: calcular una sola incógnita | 2 | PEC de matrices
-Sirve cuando el determinante de los coeficientes no es 0. Para sacar una incógnita, **cambia su columna por la de los términos independientes**, calcula el determinante y divide entre el determinante original.
+Sirve cuando te piden **solo una letra** y el determinante de los coeficientes no es 0.
+### Mirando las opciones
+Con dos incógnitas también puedes probar: metes la opción en la primera ecuación, sacas la otra letra y miras si se cumple la segunda.
+> «¿Cuánto vale $y$ en $⟪2x + y = 4;x − 3y = 9⟫$?»
+> a) 2
+> b) −2
+> c) 3
+> Saco la $x$ de la primera y miro si $x − 3y$ da 9.
+> a) $2x + 2 = 4$, $x = 1$. Entonces $1 − 6 = −5$: no.
+> b) $2x − 2 = 4$, $x = 3$. Entonces $3 + 6 = 9$: sí.
+> c) $2x + 3 = 4$, $x = 0,5$. Entonces $0,5 − 9 = −8,5$: no.
+> Es la **b)**.
+### Haciendo la cuenta
+Son dos determinantes y una división. Para sacar una incógnita, **cambia su columna por la de los términos independientes**, calcula el determinante y divide entre el determinante original.
 $$ x = [det(A_x)/det(A)] ;; y = [det(A_y)/det(A)] ;; z = [det(A_z)/det(A)]
-> $⟪2x + y = 4;x − 3y = 9⟫$. $det(A) = −6 − 1 = −7$. Para $y$, cambio la segunda columna: $det(⟦2 4;1 9⟧) = 18 − 4 = 14$. Entonces $y = [14/−7] = −2$.
-Es el método más corto cuando preguntan **solo por una letra**.
+> El mismo sistema. Los coeficientes son $⟦2 1;1 −3⟧$, que vale $2·(−3) − 1·1 = −7$.
+> Piden la $y$: quitas su columna, (1, −3), y pones los números de la derecha, (4, 9). Queda $⟦2 4;1 9⟧$, que vale $2·9 − 4·1 = 14$.
+> Divides: $y = [14/−7] = −2$.
+Con tres incógnitas es igual, con determinantes 3 × 3.
 ! No cambies la fila: se cambia la **columna** de la incógnita que buscas.
 ### También con la inversa
 Un sistema se escribe $A·X = B$ y se resuelve $X = A^{−1}·B$. Conviene si ya te dan la inversa.
@@ -244,9 +319,21 @@ Un sistema se escribe $A·X = B$ y se resuelve $X = A^{−1}·B$. Conviene si ya
 
 ## 2.6 | Infinitas soluciones y sistemas homogéneos | 3 | PEC de matrices
 Cuando hay infinitas soluciones, no se pueden escribir todas. Se escribe una **receta con una letra**, $t$: cada valor de $t$ da una solución.
-> $⟪x + 2y = 6;2x + 4y = 12⟫$. Es una sola ecuación. Si llamo $t$ a la $y$, entonces $x = 6 − 2t$. Las soluciones son $(6 − 2t, t)$. Con $t = 0$ sale (6, 0) y con $t = 1$, (4, 1).
 ### Mirando las opciones
-**Mete la receta en las ecuaciones** y comprueba que la $t$ desaparece y queda una igualdad cierta. También puedes dar un valor, $t = 1$, y probar el punto que salga. Si las opciones pasan la prueba con $t = 1$, prueba con $t = 0$.
+Dale a la $t$ un valor fácil, $t = 1$, y **mete los números que salgan en la ecuación**. Si dos opciones pasan la prueba, repite con $t = 0$.
+> «¿Cuáles son las soluciones de $⟪x + 2y = 6;2x + 4y = 12⟫$?»
+> a) $(6 − 2t, t)$
+> b) $(2t, t)$
+> c) $(6 + 2t, t)$
+> La segunda ecuación es la primera por 2: basta con probar $x + 2y$, que tiene que dar 6. Con $t = 1$:
+> a) Sale (4, 1): $4 + 2 = 6$, sí.
+> b) Sale (2, 1): $2 + 2 = 4$, no.
+> c) Sale (8, 1): $8 + 2 = 10$, no.
+> Es la **a)**.
+### Haciendo la cuenta
+> Solo hay una ecuación que cuente, $x + 2y = 6$. Dejas libre la $y$ y la llamas $t$.
+> Despejas la otra: $x = 6 − 2t$. Las soluciones son $(6 − 2t, t)$.
+> Con $t = 0$ sale (6, 0) y con $t = 1$, (4, 1). Cada $t$ da una distinta.
 ! La misma recta se puede escribir de varias maneras: $(6 − 2t, t)$ y $(t, 3 − 0,5t)$ son iguales. Si tu resultado no aparece, **no has fallado**: comprueba las opciones una a una.
 = Sistema homogéneo: el que tiene **todos los términos independientes iguales a 0**. Siempre tiene solución, porque (0, 0, 0) cumple. Nunca es incompatible.
 - Determinante distinto de 0: **solo la solución (0, 0, 0)**.
@@ -256,12 +343,23 @@ Cuando hay infinitas soluciones, no se pueden escribir todas. Se escribe una **r
 
 ## 2.7 | Problemas de precios y beneficio | 2
 Estos ejercicios juntan todo: planteas el sistema, lo resuelves y luego usas la solución para calcular un beneficio.
-> Un gimnasio vende bonos básicos y completos. En abril, 20 básicos y 10 completos dieron 1.100 €. En mayo, 15 y 20 dieron 1.450 €. Cada bono le cuesta 12 € y 20 €.
-> Sistema: $⟪20x + 10y = 1.100;15x + 20y = 1.450⟫$. De la primera, $y = 110 − 2x$. En la segunda: $15x + 2.200 − 40x = 1.450$, así que $x = 30$ e $y = 50$.
-> Beneficio por bono: $30 − 12 = 18$ € y $50 − 20 = 30$ €. En los dos meses, 35 básicos y 30 completos: $35·18 + 30·30 = 1.530$ €.
-$$ B = "ingresos" − "costes" = ("precio" − "coste unitario")·"unidades"
 ### Mirando las opciones
-Con los precios de una opción, calcula los ingresos de **un mes**. Si no dan lo que dice el enunciado, fuera. No necesitas resolver el sistema.
+Si te piden los precios, no resuelvas nada. Con los precios de cada opción, calcula los ingresos de **un mes**. Si no dan lo que dice el enunciado, fuera.
+> Un gimnasio vende bonos básicos y completos. En abril, 20 básicos y 10 completos dieron 1.100 €. En mayo, 15 básicos y 20 completos dieron 1.450 €. ¿Cuánto vale cada bono?
+> a) 40 € y 30 €
+> b) 30 € y 50 €
+> c) 50 € y 30 €
+> Abril tiene que dar 1.100. La a) da $20·40 + 10·30 = 1.100$. La b), $600 + 500 = 1.100$. La c), $1.000 + 300 = 1.300$: fuera.
+> Mayo tiene que dar 1.450. La a) da $15·40 + 20·30 = 1.200$: fuera. La b), $450 + 1.000 = 1.450$. Es la **b)**.
+### Haciendo la cuenta
+> El sistema es $⟪20x + 10y = 1.100;15x + 20y = 1.450⟫$.
+> De la primera, dividiendo entre 10: $2x + y = 110$, así que $y = 110 − 2x$.
+> Lo metes en la segunda: $15x + 20·(110 − 2x) = 1.450$. Es decir, $15x + 2.200 − 40x = 1.450$, y $−25x = −750$. Sale $x = 30$ e $y = 50$.
+### Y ahora, el beneficio
+$$ B = "ingresos" − "costes" = ("precio" − "coste unitario")·"unidades"
+> Cada bono básico le cuesta al gimnasio 12 € y cada completo, 20 €. Gana $30 − 12 = 18$ € por básico y $50 − 20 = 30$ € por completo.
+> En los dos meses vende $20 + 15 = 35$ básicos y $10 + 20 = 30$ completos.
+> Beneficio: $35·18 + 30·30 = 630 + 900 = 1.530$ €.
 ! Fíjate en si el coste se paga por unidad **vendida** o por unidad **ofrecida**. En un tren o un hotel, las plazas vacías también cuestan.
 ? Precio 25 €, coste 15 €, 40 unidades vendidas. ¿Beneficio? :: $(25 − 15)·40 =$ **400 €**.
 `;

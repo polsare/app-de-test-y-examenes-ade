@@ -51,12 +51,20 @@ Para dibujar una recta bastan los dos cortes. En $q_d=60-2p$: si $p=0$, $q=60$; 
 
 ## 2.1.1 b | De la demanda individual a la de mercado | 2
 = Demanda de mercado: suma **horizontal** de las demandas individuales; a cada precio se suman las cantidades.
+Cada persona tiene **su propia demanda**, con sus propios números. La $60-2p$ del apartado anterior era otro ejemplo. Aquí empieza uno nuevo, con dos compradoras: Ana y Berta.
 @ a-suma
 1. Despeja $q$ en cada demanda individual.
 2. Suma las cantidades, nunca los precios.
 3. Comprueba en qué tramo de precios compra cada persona o grupo.
-> Ana: $q=30-p$. Berta: $q=40-2p$. A menos de 20 € compran las dos: $Q=70-3p$. Entre 20 y 30 € solo compra Ana: $Q=30-p$.
-> Con 2.000 consumidores iguales de demanda $p=45-10q$: se despeja $q=4,5-0,1p$ y se multiplica: $Q=9.000-200p$.
+> Ana: $q=30-p$. Gratis se llevaría 30, y por cada euro que sube el precio compra 1 menos. A 30 € ya no compra.
+> Berta: $q=40-2p$. Gratis se llevaría 40, y por cada euro compra 2 menos. A 20 € ya no compra.
+> A menos de 20 € compran las dos. Sumas los números sueltos, $30+40=70$, y lo que lleva $p$, $-p-2p=-3p$. Queda $Q=70-3p$.
+> Compruébalo a 10 €: Ana compra 20 y Berta, 20. Son 40, y $70-3·10=40$.
+> Entre 20 y 30 € solo compra Ana: $Q=30-p$.
+Cuando hay muchos consumidores **iguales**, en vez de sumar uno a uno se multiplica.
+> Otro mercado: 2.000 consumidores, cada uno con demanda $p=45-10q$.
+> Despejas $q$: $10q=45-p$. Divides entre 10: $q=4,5-0,1p$. Es lo que compra **uno**.
+> Multiplicas por 2.000: $4,5·2.000=9.000$ y $0,1·2.000=200$. Queda $Q=9.000-200p$.
 ! Si la función está como $p=45-10q$, no multipliques directamente por 2.000: antes hay que despejar $q$.
 ? ¿Se suman precios o cantidades para hallar la demanda de mercado? :: Cantidades, a cada precio (suma horizontal).
 

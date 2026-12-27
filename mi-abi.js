@@ -505,4 +505,16 @@ Unos viñedos tienen mejor tierra que otros y todos venden la uva al mismo preci
 * La empresa marginal tiene beneficio cero :: cero|cubre
 * Las demás ganan la diferencia entre el precio y su coste medio :: diferencia|menor coste|benefici
 % ¿Quién se iría primero si bajara el precio?
+
+? 11 13,14 d
+Una peluquería sube el corte de pelo de 20 a 22 €. Al mes siguiente ingresa menos que antes, sin que haya cambiado nada más. Sin hacer cálculos, ¿qué puedes decir de la elasticidad de la demanda? ¿Y si hubiera ingresado más?
+= **Define.** La elasticidad precio compara dos cambios en porcentaje: cuánto cambia la cantidad que se compra cuando cambia el precio. El ingreso es el precio por la cantidad vendida.
+**Mecanismo.** Al subir el precio pasan dos cosas a la vez. Por cada corte se cobra más, y eso sube el ingreso. Pero vienen menos clientes, y eso lo baja. Si el ingreso total ha bajado, ha pesado más lo segundo: la cantidad ha caído en un porcentaje **mayor** que la subida del precio.
+**Concluye.** La demanda es **elástica**: su elasticidad es mayor que 1 en valor absoluto. Los clientes son sensibles al precio, quizá porque hay otras peluquerías cerca. Para ingresar más, le conviene volver a bajarlo.
+**El caso contrario.** Si hubiera ingresado más, la cantidad habría caído menos que lo que subió el precio. La demanda sería **inelástica**.
+* La demanda es elástica :: (^|[^n])elastica
+* Porque la cantidad cae en mayor porcentaje que la subida del precio :: (porcentaje|proporcion|%)&(mayor|mas)
+* Relaciona el ingreso con el precio por la cantidad :: ingres&cantidad
+* Si el ingreso sube, la demanda es inelástica :: inelastica
+% El ingreso es precio por cantidad. Uno sube y la otra baja: ¿cuál ha ganado?
 `);

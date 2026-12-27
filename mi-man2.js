@@ -210,6 +210,12 @@ $$ x=[a/(a+b)]·[m/p_x] ;; y=[b/(a+b)]·[m/p_y]
 > $U=x^3y$, $p_x=3$, $p_y=2$, $m=40$: en x se gastan 3/4 de 40 = 30 €, o sea x = 10; en y, 10 €, o sea y = 5.
 ### Problema al revés: hallar un precio o la renta
 Si te dan la cesta óptima, usa primero la tangencia para sacar el precio que falta y luego la recta para la renta. Con $U=x^3y$, cesta (10, 5) y $p_x=3$: $RMS=3·5/10=1,5=3/p_y$, luego $p_y=2$ y $m=30+10=40$.
+### Cuando la utilidad lleva una raíz
+A veces la utilidad es una **suma** con una raíz, como $U=6√(x)+y$. El método es el mismo, pero el atajo de antes **no vale**: solo sirve cuando los dos bienes se multiplican.
+> $U=6√(x)+y$, $p_x=0,75$, $p_y=1$, $m=40$. La derivada de √x es 1/(2√x).
+$$ UMg_x=6·[1/2√(x)]=[3/√(x)] ;; UMg_y=1 ;; [3/√(x)]=0,75 ⟹ √(x)=4 ⟹ x=16 ;; y=40-0,75·16=28
+La x sale sola de la tangencia, porque en la RMS no hay ninguna y. La renta solo hace falta para calcular la y.
+> El precio de x baja a 0,5 €. Ahora $3/√(x)=0,5$, así que √x = 6 y x = 36. Quedan 40 − 18 = 22 para y. Compra más x, gasta más en x (18 € en vez de 12) y le queda menos para y.
 ! El atajo sirve para comprobar. En el examen y en las PEC, **desarrolla** la tangencia: sin desarrollo el ejercicio no puntúa.
 ? U = xy, px = 5, py = 10, m = 1.000. ¿Cesta óptima? :: Media renta en cada bien: x = 100, y = 50.
 ? U = x²y, m = 90, px = 6, py = 3. ¿Cesta óptima? :: 2/3 de 90 = 60 en x: x = 10. Quedan 30 para y: y = 10.

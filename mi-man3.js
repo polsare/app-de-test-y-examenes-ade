@@ -121,6 +121,10 @@ Un coste hundido **no debe influir** en la decisión. Solo cuentan los costes y 
 3. Si lo que se obtiene es mayor, sigue; si no, para.
 > Una academia ha gastado 90.000 € en una plataforma y le faltan 25.000 € para terminarla. Terminada valdrá 40.000 €. Hay que **terminarla**: 40.000 > 25.000. Que en total haya costado 115.000 € es una mala noticia, pero ya no se puede evitar. Si valiera 20.000 €, habría que **parar**.
 ! «Hemos gastado tanto que hay que seguir» es la **falacia del coste hundido**. «Hemos gastado demasiado, así que paremos» es el mismo error al revés.
+### Costes que pagas igual, decidas lo que decidas
+Pasa algo parecido con los costes **fijos** que una empresa reparte entre sus actividades. Si el alquiler se paga igual abras o no un día más, no cuenta para decidir si abres ese día.
+> Una tienda estudia abrir los domingos. Al mes ingresaría 4.000 € y gastaría 1.500 € en género y 2.000 € en personal. El contable le carga también 800 € del alquiler, y le sale una pérdida de 300 €. Pero el alquiler ya lo paga: abrir le deja 4.000 − 1.500 − 2.000 = **500 € más** que cerrar. Conviene abrir.
++ Si hay otra opción, como alquilar el local ese día, compara lo que **añade** cada una. Y no olvides el **coste de oportunidad** del dueño si tiene que trabajar él.
 ? Has pagado 60 € por una entrada que no se puede devolver y ahora prefieres quedarte en casa. ¿Qué haces? :: Quedarte: los 60 € están perdidos en los dos casos.
 
 # 3 | Tecnología

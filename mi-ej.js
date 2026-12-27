@@ -915,4 +915,76 @@ Produce ${k}, menos que ${n(qe)}: hay **exceso de capacidad**.
 * Comprueba que el coste medio es igual al precio, ${p} € :: tangen|coste medio|cme
 * Exceso de capacidad: el mínimo está en ${n(qe)} :: ${D(qe)}|capacidad
 % La empresa se comporta como un monopolio a corto plazo.`});
+// ---------- Con la forma del modelo de examen ----------
+E(()=>{const [k,s,t]=el([[2,4,5],[2,4,10],[2,5,8],[3,4,6],[3,5,10],[3,6,12],[4,5,8],[4,8,10],[4,5,10],[6,3,5],[6,4,8],[6,5,10]]),m=k*t+r(3,20),p=k/s,z=k/t,y=m-k*s,w=m-k*t;
+return`? 12 6,13,16 e
+La utilidad de una persona es $U=${2*k}√(x)+y$, donde x son litros de zumo e y, lo que gasta en todo lo demás. Tiene ${m} €, y los precios son $p_x=${n(p)}$ € y $p_y=1$ €.
+a) Calcula la relación marginal de sustitución y la cesta óptima.
+b) El precio del zumo baja a ${n(z)} €. Halla la nueva cesta óptima y explica qué ha cambiado respecto a la anterior.
+= **a) Relación marginal de sustitución y cesta óptima**
+Primero, las utilidades marginales: se deriva U respecto a cada bien. La derivada de √x es 1/(2√x), y la de y es 1.
+$$ UMg_x=${2*k}·[1/2√(x)]=[${k}/√(x)] ;; UMg_y=1 ;; RMS=[UMg_x/UMg_y]=[${k}/√(x)]
+En la cesta óptima, la relación marginal de sustitución es igual al cociente de precios.
+$$ [${k}/√(x)]=[${n(p)}/1] ⟹ √(x)=[${k}/${n(p)}]=${s} ⟹ x=${s}^2=${n(s*s)}
+La y se saca de la recta de balance: lo que queda después de pagar el zumo.
+$$ ${n(p)}·${n(s*s)}+y=${m} ⟹ y=${m}-${n(k*s)}=${n(y)}
+La cesta óptima es (${n(s*s)}, ${n(y)}).
+**b) Con el nuevo precio**
+La relación marginal de sustitución es la misma, porque los gustos no cambian. Solo cambia el precio.
+$$ [${k}/√(x)]=${n(z)} ⟹ √(x)=${t} ⟹ x=${n(t*t)} ;; y=${m}-${n(z)}·${n(t*t)}=${n(w)}
+**Interpretación.** El zumo es más barato y compra mucho más: pasa de ${n(s*s)} a ${n(t*t)} litros. Aunque cada litro cuesta menos, en total gasta más en zumo: de ${n(k*s)} € pasa a ${n(k*t)} €. Por eso le queda menos para lo demás: y baja de ${n(y)} a ${n(w)}.
+* Deriva la utilidad y obtiene la relación marginal de sustitución, ${k}/√x :: rms|umg|marginal
+* Iguala la relación marginal al cociente de precios y halla x = ${n(s*s)} :: ${D(s*s)}
+* Usa la recta de balance y halla y = ${n(y)} :: ${D(y)}
+* Nueva cesta: x = ${n(t*t)}, y = ${n(w)} :: ${D(t*t)}&${D(w)}
+* Explica que compra más x y que le queda menos para y :: (mas barat|baja|reduc|dismin)&(mas|aument|sube|increment)
+% La x sale sola de la tangencia. La renta solo hace falta para la y.`},
+()=>{const [quien,u,us]=el([['Un servicio de patinetes eléctricos','viaje','viajes'],['Una cadena de lavanderías','lavado','lavados'],['Una piscina privada','baño','baños']]),N=el([[10,40,100],[20,50,120],[10,30,80]]),c=el([[2,1.5,1],[2.5,2,1.4],[1.8,1.2,.9],[3,2.2,1.5]]),T=N.map((x,i)=>x*c[i]),L=Math.ceil(T[2]*1.4/5)*5;
+return`? 14 9 e
+${quien} ofrece estos bonos mensuales. Atender cada ${u} cuesta lo mismo con cualquiera de ellos.
+| Bono | Precio |
+| ${N[0]} ${us} | ${n(T[0])} € |
+| ${N[1]} ${us} | ${n(T[1])} € |
+| ${N[2]} ${us} | ${n(T[2])} € |
+| ${us[0].toUpperCase()+us.slice(1)} ilimitados | ${n(L)} € |
+a) ¿Hay discriminación de precios? Si la hay, di de qué tipo es y demuéstralo con números.
+b) El bono ilimitado es personal: está prohibido prestarlo o revender los ${us}. ¿Qué motivos económicos tiene esa prohibición?
+= **a) Tipo de discriminación**
+Se divide el precio de cada bono entre los ${us} que incluye.
+$$ [${n(T[0])}/${N[0]}]=${n(c[0])} € ;; [${n(T[1])}/${N[1]}]=${n(c[1])} € ;; [${n(T[2])}/${N[2]}]=${n(c[2])} €
+El mismo ${u} se paga a precios distintos y a la empresa le cuesta igual: **sí hay discriminación de precios**. Es de **segundo grado**, o por volumen: el precio de cada ${u} depende de **cuántos** compras y baja al comprar más. No es de tercer grado, porque cualquiera puede elegir cualquier bono: no se separa a la gente por edad ni por otro grupo.
+**b) Por qué se prohíbe la reventa**
+Hay dos motivos.
+**Evitar el arbitraje**, que es comprar barato para vender más caro. Una persona podría pagar ${n(L)} € y vender ${us} sueltos a menos de ${n(c[2])} €. Nadie compraría los otros bonos y la empresa perdería la diferencia de precios.
+**Mantener el precio del bono ilimitado.** Ese precio está pensado para el uso normal de **una** persona. Si lo usaran muchas, la empresa tendría que subirlo, y dejaría de interesar a casi todos los clientes.
+* Compara los precios por unidad: ${c.map(x=>n(x)+' €').join('; ')} :: ${D(c[0])}&${D(c[2])}
+* Es de segundo grado: el precio depende de la cantidad :: segundo|volumen
+* La reventa acabaría con la diferencia de precios :: revent|revend|arbitraje|vender
+* El precio ilimitado cuenta con un uso normal y habría que subirlo :: uso|subir|normal|una persona
+% Divide cada precio entre las unidades del bono.`},
+()=>{const [neg,dia,otro]=el([['Una bolera','los lunes','una academia de baile'],['Un gimnasio','los domingos','un club de judo'],['Una cafetería','los domingos','una asociación de vecinos']]),I=r(6,12)*1000,M=I*el([.2,.25,.3]),G=r(4,9)*100,W=I-M-G,F=G+r(3,10)*100,X=F-G,S=r(2,5)*100,N=G+el([-200,-100,0,100,200]),A=N+S,mej=N>G?'alquilar':N<G?'abrir':'da igual';
+return`? 13 1,7,17 e
+${neg} cierra ${dia} y su dueña estudia abrir. Con esos días ingresaría ${n(I)} € al mes. Gastaría ${n(M)} € más en materiales y suministros, y ${n(W)} € en personal para esos días. El contable añade ${n(F)} € al mes: es la parte del alquiler y de la amortización que reparte a esos días. Con esas cuentas, aconseja no abrir.
+a) ¿Tiene razón el contable? Haz los cálculos.
+b) Además, ${otro} ofrece ${n(A)} € al mes por usar el local ${dia}. La dueña tendría que pagar ${n(S)} € de suministros y seguro. Compara tres opciones: cerrar, abrir o alquilar.
+c) Si abre, la dueña trabajaría esos días en persona, y nadie lo ha contado. ¿Cambia eso tu consejo?
+= **a) Abrir o no**
+La cuenta del contable está bien hecha:
+$$ ${n(I)}-${n(M)}-${n(W)}-${n(F)}=-${n(X)} €
+Pero los ${n(F)} € de alquiler y amortización son un **coste fijo**: los paga igual, abra o no abra. No deben influir en esta decisión. Solo cuentan los ingresos y los costes que aparecen **por abrir**:
+$$ ${n(I)}-${n(M)}-${n(W)}=${n(G)} €
+Abrir le deja ${n(G)} € más al mes que cerrar. El contable **no tiene razón**: entre esas dos opciones, conviene abrir.
+**b) Tres opciones**
+Se compara lo que añade cada una respecto a cerrar.
+$$ "Cerrar: "0 € ;; "Abrir: "${n(G)} € ;; "Alquilar: "${n(A)}-${n(S)}=${n(N)} €
+${N>G?`Lo mejor es **alquilar**: deja ${n(N-G)} € más que abrir.`:N<G?`Con estos números, lo mejor es **abrir**: deja ${n(G-N)} € más que alquilar.`:'Abrir y alquilar dejan lo mismo: con estos números, le da igual una opción que otra. Las dos son mejores que cerrar.'}
+**c) El tiempo de la dueña**
+Sus horas tienen un **coste de oportunidad**: lo que valdría para ella ese tiempo en otra cosa, como descansar o cobrar por otro trabajo. Hay que restarlo de la opción de abrir.
+${N>G?'Eso refuerza el consejo: alquilar ya ganaba y, además, le deja los días libres.':N<G?`Abrir solo compensa si valora el trabajo de esos días en menos de ${n(G-N)} € al mes, que es la ventaja sobre alquilar. Es muy poco por varios días de trabajo, así que lo más probable es que prefiera **alquilar**.`:'Eso deshace el empate: abrir le quita esos días y alquilar no. Lo más probable es que prefiera **alquilar**.'}
+* La cuenta del contable da ${n(X)} € de pérdidas :: ${D(X)}
+* El alquiler y la amortización se pagan igual: no cuentan en la decisión :: fij|igual|de todas formas|aunque
+* Abrir añade ${n(G)} € al mes :: ${D(G)}
+* Alquilar añade ${n(N)} €, y compara las tres opciones :: ${D(N)}&alquil
+* El tiempo de la dueña tiene un coste de oportunidad :: oportunidad|tiempo|horas
+% Pregúntate qué costes desaparecerían si no abre.`});
 }

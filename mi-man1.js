@@ -137,6 +137,7 @@ Pasa cuando el precio está por **encima**. A 15 € se traen muchas cajas y poc
 $$ EC=[(p_{"máx"}-p_e)·q_e/2] ;; EP=[(p_e-p_{"mín"})·q_e/2]
 $p_{"máx"}$ es el corte de la demanda con el eje de precios y $p_{"mín"}$ el de la oferta.
 > Demanda $q=19-p$ y oferta $q=2p-5$: equilibrio p = 8 y q = 11. EC = (19 − 8) · 11 / 2 = **60,5**. EP = (8 − 2,5) · 11 / 2 = **30,25**.
+! El excedente del productor **no es siempre la mitad** que el del consumidor: en estos dos ejemplos coincide. Con demanda q = 20 − p y oferta q = p − 4, el equilibrio es p = 12 y q = 8, y los dos valen lo mismo: (20 − 12) · 8 / 2 = 32 y (12 − 4) · 8 / 2 = 32. Calcula cada uno por separado.
 - Si sube el precio, el excedente del consumidor **baja**; si baja, aumenta.
 - Con unidades sueltas se suma una a una. Si por cinco litros pagarías 10, 9, 8, 7 y 6 € y el precio es 6 €, el excedente es 4 + 3 + 2 + 1 + 0 = **10 €**.
 ### Pérdida de eficiencia

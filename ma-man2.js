@@ -345,10 +345,10 @@ Dale a la $t$ un valor fácil, $t = 1$, y **mete los números que salgan en la e
 Estos ejercicios juntan todo: planteas el sistema, lo resuelves y luego usas la solución para calcular un beneficio.
 ### Mirando las opciones
 Si te piden los precios, no resuelvas nada. Con los precios de cada opción, calcula los ingresos de **un mes**. Si no dan lo que dice el enunciado, fuera.
-> Un gimnasio vende bonos básicos y completos. En abril, 20 básicos y 10 completos dieron 1.100 €. En mayo, 15 básicos y 20 completos dieron 1.450 €. ¿Cuánto vale cada bono?
-> a) 40 € y 30 €
-> b) 30 € y 50 €
-> c) 50 € y 30 €
+> Un gimnasio vende bonos básicos y completos. En abril, 20 básicos y 10 completos dieron 1.100 €. En mayo, 15 básicos y 20 completos dieron 1.450 €. ¿Cuánto vale el bono básico y cuánto el completo?
+> a) básico 40 €, completo 30 €
+> b) básico 30 €, completo 50 €
+> c) básico 50 €, completo 30 €
 > Abril tiene que dar 1.100. La a) da $20·40 + 10·30 = 1.100$. La b), $600 + 500 = 1.100$. La c), $1.000 + 300 = 1.300$: fuera.
 > Mayo tiene que dar 1.450. La a) da $15·40 + 20·30 = 1.200$: fuera. La b), $450 + 1.000 = 1.450$. Es la **b)**.
 ### Haciendo la cuenta

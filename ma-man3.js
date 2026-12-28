@@ -19,10 +19,11 @@ La pregunta típica es: «escribe $v$ como combinación lineal de $u_1$ y $u_2$�
 > a) $u_1 + 2u_2$
 > b) $4u_1 + u_2$
 > c) $2u_1 + u_2$
-> La primera componente tiene que dar 7 y la segunda, 1.
-> a) Primera: $1 + 2·3 = 7$, bien. Segunda: $3 − 2·1 = 1$, bien. Sí.
-> b) Primera: $4·1 + 3 = 7$, bien. Segunda: $4·3 − 1 = 11$. No.
-> c) Primera: $2·1 + 3 = 5$. No.
+> Los números de delante de cada letra multiplican a ese vector entero. Si no hay número, es un 1: $u_1$ es $1·u_1$.
+> La primera componente se hace con los **primeros** números, el 1 de $u_1$ y el 3 de $u_2$, y tiene que dar 7. La segunda, con los **segundos**, el 3 y el −1, y tiene que dar 1.
+> a) Primera: $1·1 + 2·3 = 7$, bien. Segunda: $1·3 + 2·(−1) = 1$, bien. Sí.
+> b) Primera: $4·1 + 1·3 = 7$, bien. Segunda: $4·3 + 1·(−1) = 11$. No.
+> c) Primera: $2·1 + 1·3 = 5$. No.
 > Es la **a)**.
 ### Haciendo la cuenta
 > Llama $a$ y $b$ a los números que no sabes: $a·(1, 3) + b·(3, −1) = (7, 1)$.

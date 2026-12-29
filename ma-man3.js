@@ -97,9 +97,21 @@ Para ser base de ℝ³ hacen falta dos cosas: que sean **exactamente tres** y qu
 «¿Para qué valores de $k$ forman base?». Calcula el determinante, iguálalo a 0 y quédate con **todos los demás valores**.
 > $(1, 0, 2)$, $(0, k, 1)$ y $(1, 1, 3)$. Los pones en filas y usas Sarrus.
 > Bajan $1·k·3 = 3k$, 0 y 0. Suben $2·k·1 = 2k$, $1·1·1 = 1$ y 0.
-> Determinante: $3k − 2k − 1 = k − 1$. Vale 0 si $k = 1$. Forman base si **$k ≠ 1$**.
+> Determinante: los que suben se restan **todos**, con paréntesis: $3k − (2k + 1) = 3k − 2k − 1 = k − 1$. Vale 0 si $k = 1$. Forman base si **$k ≠ 1$**.
 ! «$k = 1$» y «$k ≠ 1$» suelen estar las dos entre las opciones. La cuenta da $k = 1$, pero ese es el valor que **no** sirve.
 ! A veces el determinante no es 0 con ningún valor. Por ejemplo, $k^2 + 1$: un cuadrado nunca es negativo, así que siempre vale 1 o más. Entonces forman base **para cualquier valor de $k$**.
+### ¿Me piden $k =$ o $k ≠$?
+El número que sale al igualar a 0 todavía **no es la respuesta**: es el valor que hace que **sobre un vector**. Con ese número en la mano, vuelve a leer la pregunta.
+| Te piden que… | Determinante | Respuesta |
+| Formen base | No es 0 | $k ≠$ tu número |
+| Sean independientes | No es 0 | $k ≠$ tu número |
+| La matriz tenga inversa | No es 0 | $k ≠$ tu número |
+| El sistema tenga una sola solución | No es 0 | $k ≠$ tu número |
+| **No** formen base | Es 0 | $k =$ tu número |
+| Sean **dependientes** | Es 0 | $k =$ tu número |
+| La matriz **no** tenga inversa | Es 0 | $k =$ tu número |
+> Con (1, 2) y (3, k), el determinante es $k − 6$, que vale 0 si $k = 6$. ¿Cuándo forman base? Si $k ≠ 6$. ¿Cuándo son dependientes? Si $k = 6$. La cuenta es la misma; cambia la pregunta.
+Si salen dos números, por ejemplo 2 y −2, cuentan los dos. Forman base si $k ≠ 2$ y $k ≠ −2$. Son dependientes si $k = 2$ o $k = −2$.
 ? ¿Forman base de ℝ³ los vectores (1, 0, 0) y (0, 1, 0)? :: **No**. Faltan vectores: tienen que ser tres.
 
 ## 1.6 | Subespacios | 1

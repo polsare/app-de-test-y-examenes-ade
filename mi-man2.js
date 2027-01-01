@@ -203,6 +203,9 @@ Partida de bolera (x) a 4 €, refresco (y) a 2 €, 80 € para gastar y $U=xy$
 4. Sustituye en la recta de balance y resuelve.
 5. Halla el otro bien, **comprueba el gasto** y calcula U si la piden.
 > $U=xy$, $p_x=4$, $p_y=2$, $m=80$.
+Primero, las utilidades marginales. Al derivar xy respecto a x queda **y**; al derivar respecto a y queda **x**.
+$$ UMg_x=y ;; UMg_y=x ;; RMS=[UMg_x/UMg_y]=[y/x]
+Ahora se iguala a $p_x/p_y$. En los dos lados, **lo de x va arriba**: por eso es 4/2 y no 2/4. La y de arriba no es el precio de y, es la utilidad marginal **de x**.
 $$ [y/x]=[4/2]=2 ⟹ y=2x ;; 4x+2(2x)=80 ⟹ 8x=80 ;; x=10, y=20 ;; "Gasto: " 4·10+2·20=80 ;; U=10·20=200
 ### Atajo para comprobar (Cobb-Douglas)
 Si $U=x^ay^b$, se gasta siempre la misma **parte** de la renta en cada bien:

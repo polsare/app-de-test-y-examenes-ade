@@ -87,7 +87,7 @@ const PRI=['','Prioridad baja','Prioridad media','Prioridad alta'];
 const clave=(a,n,s)=>`${a}|${n}|${s.key}`;
 const sabes=(a,n)=>mem.sabe.filter(k=>k.startsWith(a+'|'+(n?n+'|':''))).length;
 // Los manuales de cada asignatura van de diez en diez: 1 a 8 son de Derecho; 11 a 14, de Microeconomía, 21 a 26, de Introducción a la empresa, y 31 a 36, de Matemáticas. Los acabados en 9 son chuletas.
-const CH=n=>n%10===9,chu=a=>a.manuales.findIndex((x,n)=>x&&n&&CH(n)),nn=n=>n%10,total=a=>a.manuales.reduce((s,_,n)=>n?s+MANUAL.lee(n).secs.length:s,0);
+const CH=n=>n%10===9,chu=a=>a.manuales.findIndex((x,n)=>x&&n&&CH(n)),nn=n=>n===37?0:n%10,total=a=>a.manuales.reduce((s,_,n)=>n?s+MANUAL.lee(n).secs.length:s,0);
 // Tarjetas con repaso espaciado. Cada acierto aleja el siguiente repaso; un fallo devuelve la tarjeta al principio.
 const DIAS=[0,1,3,7,14,30],hoy=()=>Math.floor((Date.now()-new Date().getTimezoneOffset()*6e4)/864e5);
 const mazo=(a,n)=>(n?[n]:a.manuales.map((_,i)=>i).filter(Boolean)).flatMap(MANUAL.tarjetas);
@@ -180,7 +180,7 @@ const esquemas=()=>{const a=A(V.a),n=V.e,base=`#${a.id}/esquemas`;
     <p>Para repasar cuando ya has estudiado los manuales. Recogen todos los apartados de prioridad alta y media, en unos ${E.reduce((s,e)=>s+e.min,0)} minutos de lectura.</p>
     <ol class="uso"><li>Lee un esquema seguido, sin parar a memorizar.</li><li>Vuelve a pasarlo con las claves ocultas y di cada una en voz alta.</li><li>Lo que falles, ábrelo en su manual con el enlace que hay al final de cada bloque.</li></ol>
     <div class="par esqs">${E.map(e=>`<button class="man${nn(e.n)?'':' ancha'}" data-ir="${base}/${e.n}"><b>${nn(e.n)||'★'}</b><span>${e.tit}<small>${e.b.length} bloques, ${e.min} min</small><small>${hace(e.n)}</small></span></button>`).join('')}</div>
-    <p class="mut">La prioridad es una estimación a partir de las PEC. Para no alargarlos, los esquemas dejan fuera los apartados de prioridad baja: ${a.manuales.map((_,k)=>k&&!CH(k)?MANUAL.lee(k).secs.filter(s=>s.pri===1).map(s=>`<a href="#${a.id}/${k}/${s.id}">${s.tit}</a>`).join(', '):'').filter(Boolean).join(', ')}.</p>
+    <p class="mut">La prioridad es una estimación a partir de las PEC. Para no alargarlos, los esquemas de cada manual dejan fuera los apartados de prioridad baja: ${a.manuales.map((_,k)=>k&&!CH(k)?MANUAL.lee(k).secs.filter(s=>s.pri===1).map(s=>`<a href="#${a.id}/${k}/${s.id}">${s.tit}</a>`).join(', '):'').filter(Boolean).join(', ')}.</p>
     <p class="mut">Para ${a.txt.fin}, termina con la <a href="#${a.id}/${chu(a)}">chuleta</a>.</p>`;return}
   const e=MANUAL.esquema(n);
   app.innerHTML=`<div class="top row barra"><button class="vol" data-ir="${base}">Esquemas</button><button data-oc aria-pressed="false"><span class="lg">Ocultar c</span><span class="sm">C</span>laves</button></div>

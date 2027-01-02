@@ -264,3 +264,133 @@ El hilo: la derivada dice si subes o bajas; donde deja de subir está lo mejor.
 ## Leer el dibujo | 2 | 12
 @ m6-lectura
 `;
+// Repaso diario: una fila por cada apartado de los seis resúmenes.
+ESQ[37]=String.raw`
+# Todos los trucos, apartado por apartado
+Un truco para cada uno de los 87 apartados, en el mismo orden que los resúmenes. Cada fila empieza por lo que te preguntan y sigue con lo que haces.
+Para repasar a diario: pulsa «Ocultar claves», lee el principio de cada fila y di el truco antes de destaparlo. Los que falles, ábrelos en su apartado con los enlaces del final de cada bloque.
+## Tema 1. El examen | 3 | 31/0 31/1
+: 1.1 Cualquier pregunta: mira en qué se **diferencian** las opciones. Después elige prueba: **sustituir**, **deshacer**, **probar un número**, **mirar un solo dato** o **descartar lo imposible**.
+: 1.2 Tiempo y puntos: un acierto suma 1 y un fallo resta 0,5. Si no ves el camino, marca la pregunta y sigue. Si has descartado **una** opción, contesta.
+
+## Tema 1. Cuentas sin errores | 3 | 31/2 31/3 31/4 31/5
+: 2.1 Signos: menos por menos, **más**. Un menos delante de un paréntesis cambia el signo de **todo** lo de dentro. __Trampa:__ $(−3)^2 = 9$, pero $−3^2 = −9$.
+: 2.2 Fracciones: para sumar, mismo **denominador**. Para dividir, se multiplica por la segunda dada la **vuelta**. Si las opciones son feas, pásalas a **decimal**.
+: 2.3 Potencias y raíces: $[1/x^n] = x^{−n}$ y $√(x) = x^{1/2}$. Al multiplicar potencias de la misma base, los exponentes se **suman**; al dividir, se **restan**. __Trampa:__ en $(a + b)^2$ no olvides el del medio, **$2ab$**.
+: 2.4 El número e y el logaritmo: uno **deshace** al otro. $ln(1) = 0$ y $e^0 = 1$. $ln(a·b)$ es la **suma** de los dos; en $ln(a^n)$, el exponente **baja multiplicando**. __Trampa:__ $ln(a + b)$ no se puede separar.
+
+## Tema 1. Ecuaciones | 3 | 31/6 31/7 31/8 31/9
+: 3.1 Despejar: mete cada opción en **los dos lados**. Con la cuenta, lo que suma pasa **restando** y lo que multiplica pasa **dividiendo**, con su signo.
+: 3.2 Ecuación con $x^2$: $x = [−b ± √(b^2 − 4ac)/2a]$. Si $x^2$ va solo, busca dos números que multiplicados den $c$ y sumados den **$−b$**. Si falta el número, saca la $x$ y no pierdas el **0**. Si falta la $x$, pon **±**.
+: 3.3 Desigualdades: halla dónde vale 0 y prueba **un número de cada tramo**. Al dividir entre un negativo, el signo **se da la vuelta**.
+: 3.4 Sistema de dos ecuaciones: mete cada pareja en **las dos**. Con la cuenta, multiplica una ecuación para que, al sumarlas, se vaya una letra.
+
+## Tema 1. Entender el enunciado | 3 | 31/10 31/11 31/12
+: 4.1 Palabras que asustan: «Marginal» es **derivada**. «Creciente», derivada **positiva**. «Convexa», **segunda** derivada positiva. «$k ≠ 3$», **todos menos el 3**. El corchete incluye el borde; el paréntesis, no.
+: 4.2 Porcentajes y series: subir un 20 % es multiplicar por **1,20**; bajarlo, por **0,80**. Seguidos, se **multiplican**. Suma infinita con razón $r$ entre −1 y 1: el primer término entre **$1 − r$**.
+: 4.3 Calculadora: para una derivada en 2, $[f(2,001) − f(2)/0,001]$. Para un límite en 3, pon **3,001**; en infinito, **1000**. Paréntesis a todo lo negativo.
+
+## Tema 2. Operar con matrices | 3 | 32/0 32/1 32/2 32/3
+: 1.1 Tamaño y posición: siempre primero la **fila** y después la columna. $a_{23}$ está en la fila 2, columna 3. La identidad tiene **unos** en la diagonal y ceros en lo demás.
+: 1.2 Traspuesta: mira el **tamaño**: una 2 × 3 pasa a 3 × 2. La primera fila tiene que ser la primera **columna**. __Trampa:__ $(A·B)^t = B^t·A^t$, con el orden cambiado.
+: 1.3 Sumar o restar matrices: calcula **una sola casilla** en la que las opciones sean distintas. __Trampa:__ al restar, cambia el signo de todas las casillas.
+: 1.4 Multiplicar matrices: **fila por columna**, y solo la casilla que separe las opciones. Tamaños: los de dentro tienen que **coincidir** y quedan los de **fuera**. __Trampa:__ $A·B$ no es $B·A$.
+
+## Tema 2. Determinante, inversa y rango | 3 | 32/4 32/5 32/6 32/7 32/8
+: 1.5 Determinante: en 2 × 2, **$a·d − b·c$**. En 3 × 3, las tres que bajan **menos** las tres que suben. Con dos filas proporcionales vale **0**. __Trampa:__ en una 3 × 3, $det(2A)$ es **8** veces $det(A)$.
+: 1.6 Inversa: la fila 1 de A por la columna 1 de la opción da **1**; por la columna 2, **0**. Receta en 2 × 2: los de la diagonal **cambian de sitio**, los otros dos **cambian de signo** y se divide entre el **determinante**. Si el determinante es 0, no hay inversa.
+: 1.7 Hallar X en $A·X = B$: multiplica A por cada opción y mira si sale **B**. Basta una casilla. Con la cuenta, $X = A^{−1}·B$: la inversa va en **el mismo lado** en el que estaba A.
+: 1.8 Rango: busca filas que **sobren**: repetidas, múltiplo de otra o suma de otras. El rango son las que quedan. Nunca pasa del **menor** de los dos tamaños.
+: 1.9 Rango con $k$: mete cada valor. En una matriz cuadrada, el rango baja cuando el determinante es **0**. Con los demás valores es el máximo.
+
+## Tema 2. Sistemas | 3 | 32/9 32/10 32/11 32/12 32/13 32/14 32/15
+: 2.1 Del texto a la ecuación: **inventa números** que cumplan la frase y mételos en cada opción. __Trampa:__ «el triple de $x$ que de $z$» es **$x = 3z$**.
+: 2.2 ¿Cuántas soluciones?: divide los números de abajo entre los de arriba. Si los de $x$ e $y$ son distintos, **una**. Si los tres son iguales, **infinitas**. Si solo falla el número suelto, **ninguna**. Con rangos: si son distintos, **ninguna**; si son iguales, una cuando hay tantos como incógnitas, e infinitas cuando son menos.
+: 2.3 Sistema con $m$: mete cada valor y haz las mismas divisiones. «Una solución» suele llevar **≠**; «incompatible» o «infinitas», **=**.
+: 2.4 Tres incógnitas: mete los valores en las ecuaciones; en cuanto falle una, **fuera**. Si haces Gauss, $0 = 0$ es una ecuación que **sobra** y $0 = 5$ es **incompatible**.
+: 2.5 Solo piden una letra: Cramer. Cambia **su columna** por los números de la derecha, calcula el determinante y divídelo entre el **original**.
+: 2.6 Soluciones con $t$: pon **$t = 1$** en cada opción y mete esos números en las ecuaciones. Si quedan dos, prueba $t = 0$. Si todo está igualado a 0, siempre vale la solución **cero**.
+: 2.7 Precios y beneficio: prueba los precios de cada opción con los datos de **un solo mes**. Beneficio: precio **menos** coste, por las unidades. __Trampa:__ mira en qué orden van los precios.
+
+## Tema 3. Vectores | 3 | 33/0 33/1 33/2 33/3 33/4 33/5
+: 1.1 Operar con vectores: se hace **componente a componente**. Si un número multiplica, multiplica a **todas**.
+: 1.2 Combinación lineal: haz la suma que propone cada opción, empezando por la **primera componente**. Al final tienen que cuadrar **todas**.
+: 1.3 ¿Se puede o no, según $k$?: divide las componentes de un vector entre las del otro. El valor de $k$ que los hace **proporcionales** es el que no sirve. «¿Cuándo no se puede?»: ese. «¿Cuándo sí?»: **todos los demás**.
+: 1.4 ¿Dependientes?: busca uno que **sobre**: múltiplo de otro, suma de otros o el vector cero. Con la cuenta, determinante 0 es **dependientes**. Cuatro vectores en ℝ³ lo son siempre.
+: 1.5 ¿Forman base?: primero **cuenta**: dos en ℝ², tres en ℝ³. Después, que el determinante **no sea 0**. Con $k$, iguala a 0 y quédate con **todos los demás** valores.
+: 1.6 ¿Es subespacio?: prueba el vector **cero**: si no cumple, fuera. Desconfía de cuadrados, productos de letras y números sueltos.
+
+## Tema 3. Coordenadas y aplicaciones | 3 | 33/6 33/7 33/8 33/9
+: 2.1 De la base B a la canónica: cada coordenada por **su vector**, y se suma. Calcula primero una sola componente.
+: 2.2 De la canónica a B: haz esa misma cuenta con **cada opción** y mira cuál devuelve el vector del enunciado. __Trampa:__ el orden cuenta.
+: 3.1 Matriz de una aplicación: la primera **fila** son los números de la primera componente. Si falta una letra, va un **0**. __Trampa:__ la traspuesta, con los números en columnas.
+: 3.2 Imagen y núcleo: para la imagen, cambia cada letra por su número. Para el núcleo, mete el vector de cada opción: tiene que salir todo **0**.
+
+## Tema 3. Valores y vectores propios | 3 | 33/10 33/11 33/12 33/13 33/14 33/15
+: 4.1 Valor propio de un vector: multiplica **A por el vector** y divide el resultado **entre el vector**.
+: 4.2 Polinomio característico: en 2 × 2, $λ^2$ **menos** la suma de la diagonal por $λ$, **más** el determinante.
+: 4.3 Valores propios: **suman** la diagonal y **multiplican** el determinante. Si la matriz es triangular, son los de la **diagonal**.
+: 4.4 Vectores propios: multiplica A por cada opción. El bueno sale **multiplicado por un número**. Cualquier múltiplo suyo también vale.
+: 4.5 ¿Diagonalizable?: valores propios distintos o matriz simétrica, **sí**. Con valores repetidos hay que **comprobarlo**: en 2 × 2, solo lo es si ya es diagonal.
+: 4.6 Reparto a largo plazo: la parte de A es lo que **entra** en A, entre lo que entra más lo que **sale**. El reparto inicial **no influye**.
+
+## Tema 4. Leer funciones y dominio | 3 | 34/0 34/1 34/2
+: 1.1 Un dibujo y tres fórmulas: calcula **$f(0)$** en cada una: es la altura a la que corta el eje vertical. Después, otro punto fácil. Los cortes con el eje horizontal salen de **$f(x) = 0$**.
+: 1.2 Dominio: busca los números que dan **error**. Abajo, **distinto de 0**. Dentro de una raíz, **mayor o igual** que 0. Dentro de un logaritmo, **mayor** que 0. Prueba siempre el **borde**.
+: 1.3 Dominio de $f(g(x))$: mete el número primero en **$g$** y el resultado en $f$. Si alguna da error, fuera. Da igual **cuánto** salga. __Trampa:__ no simplifiques antes de mirar.
+
+## Tema 4. Componer e invertir | 3 | 34/3 34/4
+: 2.1 ¿Cuánto es $f(g(x))$?: prueba con **$x = 1$**. Empieza por la que está **pegada a la $x$**. Con la cuenta, cambia la $x$ de $f$ por todo $g(x)$, con paréntesis, y **para ahí**: no se iguala a nada.
+: 2.2 Función inversa: mete un número en $f$ y el resultado en cada opción. La buena **te devuelve** el número. __Trampa:__ $f^{−1}$ no es $[1/f]$.
+
+## Tema 4. Rectas, curvas y empresa | 3 | 34/5 34/6 34/7 34/8 34/9
+: 3.1 Rectas: la pendiente es el número de la $x$, con la **$y$ despejada**. Paralelas: pendientes **iguales**. Perpendiculares: multiplicadas dan **−1**. Con dos puntos, lo que sube **entre** lo que avanza. Si pasa por un punto, mételo.
+: 3.2 Parábolas: vértice en **$x = [−b/2a]$**; mete esa $x$ para saber la altura. Con $x^2$ positivo es una U y el vértice es el **mínimo**.
+: 3.3 La $x$ en el exponente: **sustituye** cada opción con la calculadora. __Trampa:__ $2^{x + 1}$ es **$2·2^x$**, no $2^x + 1$.
+: 3.4 Ecuación con logaritmos: descarta las que dejen **0 o un negativo** dentro de un logaritmo. Las que queden, sustitúyelas.
+: 3.5 Ingreso, coste y beneficio: **inventa** que se vende una unidad, haz la cuenta a mano y mira qué fórmula da lo mismo. Umbral: costes fijos **entre** lo que deja cada unidad. __Trampa:__ el coste fijo también se resta.
+
+## Tema 4. Límites y continuidad | 3 | 34/10 34/11 34/12 34/13 34/14
+: 4.1 Límite en infinito: pon **1000** en la calculadora. O mira los grados: iguales, se **dividen** los números que llevan delante; gana el de abajo, **0**; gana el de arriba, **infinito**.
+: 4.2 Sale 0/0: pon un número muy cercano, como **3,001**. Con la cuenta, factoriza y **simplifica**. Si sale un número distinto de 0 entre 0, se va a **infinito**.
+: 4.3 Límite con raíces: también sale con la **calculadora**. Con la cuenta, multiplica arriba y abajo por el **conjugado**, que es lo mismo con el signo del medio cambiado.
+: 4.4 ¿Es continua?: mete el punto de corte en **los dos trozos**. Tiene que dar **lo mismo**.
+: 4.5 Hallar $a$ y $b$: en cada punto de corte, iguala los dos trozos: sale **una ecuación** por corte. O mete los valores de cada opción y mira si cuadran.
+
+## Tema 5. Derivar | 3 | 35/0 35/1 35/2 35/3 35/4 35/5
+: 1.1 $f(3)$ y $f'(3)$: la primera es la **altura**; la segunda, la **inclinación**. Derivada positiva, **sube**; negativa, **baja**; 0, está plana.
+: 1.2 Reglas básicas: $x^n$ pasa a **$n·x^{n−1}$**. Un número solo, a **0**. $e^x$ se queda **igual**. $ln(x)$ pasa a **$[1/x]$**. Las fracciones y las raíces, antes, como **potencias**. __Trampa:__ el exponente −2 pasa a −3.
+: 1.3 Producto, cociente y cadena: producto, **$f'·g + f·g'$**. Cociente, **$[f'·g − f·g'/g^2]$**. Cadena: multiplica por la derivada de **lo de dentro**; es lo que falta en la opción trampa.
+: 1.4 Derivada en un punto: con la calculadora, $[f(2,001) − f(2)/0,001]$. Con la cuenta, primero **derivas** y después **sustituyes**.
+: 1.5 Derivada con $k$: trata la $k$ como **un número**. Deriva, sustituye la $x$ y compara con lo que piden. __Trampa:__ al dividir entre un negativo, la desigualdad se da la **vuelta**.
+: 1.6 Derivada implícita: deriva los dos lados y añade **$y'$** cada vez que derives una $y$. Después despeja $y'$.
+
+## Tema 5. Tangente, Taylor y elasticidad | 3 | 35/6 35/7 35/8 35/9
+: 2.1 Recta tangente: dos filtros: que **pase por el punto** y que su pendiente sea **$f'(a)$**.
+: 2.2 Taylor de grado 2: el número suelto es $f(a)$; el de $(x − a)$, $f'(a)$; el de $(x − a)^2$, **la mitad** de $f''(a)$.
+: 2.3 Elasticidad: $E = x·[f'(x)/f(x)]$: la derivada, **arriba**; la función, **abajo**. En una demanda sale **negativa**. Sin el signo, mayor que 1 es **elástica**.
+: 2.4 Elasticidad con condición: mete cada valor en la fórmula. «Unitaria» es que, **sin el signo**, valga **1**.
+
+## Tema 5. Integrales | 3 | 35/10 35/11 35/12 35/13
+: 3.1 Primitiva: **deriva cada opción**: tiene que salir la del enunciado. Con la cuenta, suma 1 al exponente y **divide** entre el nuevo. __Trampa:__ $[1/x]$ pasa a **$ln|x|$**.
+: 3.2 Integral con números: primitiva en el de **arriba** menos primitiva en el de **abajo**. Si la segunda es negativa, se **suma**.
+: 3.3 Áreas: negativa, **fuera**; mayor que el rectángulo que la encierra, **fuera**. Una parábola ocupa **dos tercios** de ese rectángulo. Entre dos curvas, la de **arriba** menos la de abajo.
+: 3.4 Del marginal al total: deriva la opción: sale el **marginal**. Mete $x = 0$: sale el **coste fijo**.
+
+## Tema 6. Forma de la función | 3 | 36/0 36/1 36/2 36/3 36/4 36/5
+: 1.1 ¿Dónde crece?: prueba en **$f'$** un número que esté en una opción y no en otra. Positivo, crece. __Trampa:__ mirar el signo de $f$ en vez del de $f'$.
+: 1.2 Puntos de un polinomio: mete cada valor en $f'$: tiene que dar **0**. __Trampa:__ si divides entre $x$, pierdes el **0**.
+: 1.3 Máximo o mínimo local: $f' = 0$ y miras $f''$. Positiva, **mínimo**; negativa, **máximo**. Si da 0, mira los signos de **$f'$** a cada lado.
+: 1.4 Productos con potencias: calcula $f$ en el punto y **un poco a cada lado**. Con la cuenta, saca **factor común**; no desarrolles la potencia.
+: 1.5 Convexa e inflexión: $f''$ positiva es **convexa**, forma de **U**. En la inflexión, $f''$ vale **0** y además **cambia de signo**.
+: 1.6 Parámetro para un extremo o una inflexión: mete el punto. Para un extremo, **$f' = 0$**. Para una inflexión, **$f'' = 0$**.
+
+## Tema 6. Optimizar | 3 | 36/6 36/7 36/8 36/9 36/10 36/11 36/12
+: 2.1 Extremos absolutos: calcula $f$ en **todos los puntos** de las opciones, también en los **bordes**, y compara. __Trampa:__ una cosa es dónde está y otra cuánto vale.
+: 2.2 Beneficio máximo: calcula el **beneficio** con cada opción y elige el mayor. Con la cuenta, ingreso menos coste, derivar e igualar a **0**. __Trampa:__ mira si piden cantidad, precio o beneficio.
+: 2.3 Coste medio mínimo: divide el coste entre la **cantidad** en cada opción y elige el menor. Con la cuenta, se iguala a 0 la **derivada** del coste medio.
+: 2.4 Problema con texto: primero la **condición**: la opción que no la cumpla, fuera. De las demás, calcula lo que piden. Con la cuenta, usa la condición para quedarte con **una sola letra**.
+: 2.5 Repartir un presupuesto: descarta las que no lo gasten **justo** y calcula la producción de las demás. Atajo con $x^a·y^b$: reparte el **dinero** según los exponentes y divide entre el **precio**.
+: 2.6 Hallar la función con pistas: empieza por **$x = 0$**. «Pasa por» es un dato de $f$; «máximo o mínimo», **$f' = 0$**; «inflexión», **$f'' = 0$**.
+: 2.7 Leer el dibujo: donde $f$ tiene un pico o un valle, **$f'$ vale 0**. Donde $f$ sube, $f'$ es **positiva**.
+`;

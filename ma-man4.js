@@ -19,45 +19,77 @@ Si te dan un dibujo y tres fórmulas, usa el corte con el eje vertical: **calcul
 ? ¿Dónde corta al eje vertical $f(x) = 2x^2 − 5x + 7$? :: En **$(0, 7)$**. Es el número que va solo.
 
 ## 1.2 | Dominio: qué números se pueden meter | 3
+Piensa en la función como una **máquina**: metes un número en la $x$ y sale otro. Con algunos números la máquina no puede y la calculadora pone «error». El dominio son **los números que no dan error**.
 = Dominio: todos los valores de $x$ para los que la función se puede calcular.
-Solo hay **tres cosas prohibidas** en este curso. Si no aparece ninguna, el dominio son todos los números, ℝ.
-- **Dividir entre 0**: el denominador tiene que ser **distinto de 0**.
-- **Raíz de un negativo**: lo de dentro tiene que ser **mayor o igual que 0**.
-- **Logaritmo de 0 o de un negativo**: lo de dentro tiene que ser **mayor que 0**.
+> $f(x) = [10/x − 5]$
+> Metes un 7: $[10/7 − 5] = [10/2] = 5$. Funciona: el 7 está en el dominio.
+> Metes un 5: $[10/5 − 5] = [10/0]$. Error, porque no se puede dividir entre 0: el 5 no está.
+> Con cualquier otro número funciona. El dominio son **todos los números menos el 5**.
+### Las tres cosas que dan error
+En este curso solo hay tres. Si no ves ninguna, como en $x^2 − 4x + 1$, vale cualquier número, y el dominio se escribe ℝ, que significa «todos los números».
+- **Dividir entre 0.** Si hay una $x$ abajo en una fracción, lo de abajo tiene que ser **distinto de 0**.
+- **La raíz de un negativo.** $√(9) = 3$ y $√(0) = 0$ se pueden hacer; $√(−4)$ da error. Lo de dentro tiene que ser **mayor o igual que 0**.
+- **El logaritmo de 0 o de un negativo.** $ln(0)$ y $ln(−2)$ dan error. Lo de dentro tiene que ser **mayor que 0**.
 @ m4-dominio
-### Cómo se escribe
-La respuesta suele venir en intervalos. El **corchete** incluye el número y el **paréntesis** lo deja fuera. $[2, 5)$ son los números desde el 2, con el 2 dentro, hasta el 5, sin el 5. El signo $∪$ quiere decir «y también» y $+∞$, que sigue sin parar.
+### Haciendo la cuenta
+1. Busca si hay una $x$ abajo en una fracción, dentro de una raíz o dentro de un logaritmo.
+2. Coge **solo esa parte** y escribe lo que tiene que cumplir.
+3. Despeja la $x$.
+| Función | Lo que tiene que cumplir | Dominio |
+| $[3/x − 4]$ | $x − 4 ≠ 0$ | todos menos el 4 |
+| $√(x − 6)$ | $x − 6 ≥ 0$ | $x ≥ 6$ |
+| $ln(x − 1)$ | $x − 1 > 0$ | $x > 1$ |
+! En la raíz, el borde **entra**, porque la raíz de 0 es 0. En el logaritmo y en el denominador, **no entra**.
+### Cómo se escribe con intervalos
+En el test, la respuesta suele venir así. El **corchete** incluye el número y el **paréntesis** lo deja fuera.
+- $x ≥ 6$ es $[6, +∞)$: del 6 en adelante, con el 6 dentro. El $+∞$ quiere decir que sigue sin parar.
+- $x > 1$ es $(1, +∞)$: del 1 en adelante, sin el 1.
+- Todos menos el 4 es $(−∞, 4) ∪ (4, +∞)$: los de antes del 4 y los de después. El signo $∪$ junta los dos trozos.
 ### Mirando las opciones
 Coge **un número que esté en una opción y no en otra** y mételo en la función con la calculadora. Si sale error, ese número no es del dominio. Prueba siempre el **punto del borde**: decide si va corchete o paréntesis.
 > «¿Cuál es el dominio de $f(x) = [√(x − 2)/x − 5]$?»
 > a) $[2, +∞)$
 > b) $[2, 5) ∪ (5, +∞)$
 > c) $(2, 5) ∪ (5, +∞)$
-> Prueba el 5: abajo queda $5 − 5 = 0$, y no se puede dividir entre 0. El 5 no vale: la **a)**, que lo incluye, fuera.
-> Prueba el 2: $[√(0)/−3] = 0$. Se puede calcular, así que el 2 vale. La c) lo deja fuera: es la **b)**.
-### Haciendo la cuenta
-> La raíz pide que $x − 2$ no sea negativo: $x ≥ 2$. El denominador pide $x ≠ 5$. Juntas las dos: $[2, 5) ∪ (5, +∞)$.
-! En la raíz, el borde **entra** (raíz de 0 es 0). En el logaritmo y en el denominador, **no entra**.
-? ¿Dominio de $ln(x + 3)$? :: $x + 3 > 0$: **$(−3, +∞)$**.
+> Los números que cambian de una opción a otra son el 5 y el 2. Prueba esos dos.
+> El 5: abajo queda $5 − 5 = 0$, y no se puede dividir entre 0. El 5 no vale: la **a)**, que lo incluye, fuera.
+> El 2: $[√(0)/−3] = 0$. Se puede calcular, así que el 2 vale. La c) lo deja fuera: es la **b)**.
+> Con la cuenta sale igual. Aquí hay dos partes que vigilar: la raíz pide $x ≥ 2$ y el denominador pide $x ≠ 5$. Tienen que cumplirse **las dos**: del 2 en adelante, quitando el 5.
+? ¿Dominio de $ln(x + 3)$? :: $x + 3 > 0$, es decir, $x > −3$: **$(−3, +∞)$**.
 
 ## 1.3 | Dominio de una suma, un cociente o una composición | 3
-Cuando juntas dos funciones, un número vale si **cada paso de la cuenta se puede hacer**.
-- **Suma, resta o producto** de $f$ y $g$: $x$ tiene que valer para las dos.
-- **Cociente** $[f/g]$: tiene que valer para las dos y además **$g(x) ≠ 0$**.
-- **Composición** $f(g(x))$: $x$ tiene que valer para $g$, y el resultado $g(x)$ tiene que valer para $f$.
+### Qué son $f$ y $g$
+Son solo **nombres**. Si hay una función, se llama $f$. Si hay dos, la segunda necesita otro nombre para no confundirlas, y se usa la letra siguiente, $g$. Son dos máquinas distintas:
+> $f(x) = √(x)$. La máquina $f$ hace la raíz: $f(9) = 3$.
+> $g(x) = x − 4$. La máquina $g$ resta 4: $g(9) = 5$.
+### Las formas de juntarlas
+- **Suma, resta o producto.** Metes el mismo número en las dos y operas los resultados. Con el 9, la suma es $f(9) + g(9) = 3 + 5 = 8$.
+- **Cociente** $[f/g]$. Igual, pero divides: $[f(9)/g(9)] = [3/5] = 0,6$.
+- **Composición** $f(g(x))$, que se lee «efe de ge de equis». Las pones **en cadena**: metes el número en $g$, y lo que sale lo metes en $f$.
+@ m4-cadena
+> $f(g(13))$. Primero $g$: $13 − 4 = 9$. Después $f$, con ese 9: $√(9) = 3$.
+### Qué números valen
+Un número vale si **cada paso de la cuenta se puede hacer**.
+- **Suma, resta o producto**: $x$ tiene que valer para las dos.
+- **Cociente**: tiene que valer para las dos y, además, la de abajo no puede dar 0: **$g(x) ≠ 0$**.
+- **Composición**: $x$ tiene que valer para $g$, y lo que sale de $g$ tiene que valer para $f$.
+### Haciendo la cuenta
+Con las mismas $f(x) = √(x)$ y $g(x) = x − 4$:
+| Juntas | Queda | Dominio |
+| $f + g$ | $√(x) + x − 4$ | $x ≥ 0$, por la raíz |
+| $[f/g]$ | $[√(x)/x − 4]$ | $x ≥ 0$ y $x ≠ 4$ |
+| $f(g(x))$ | $√(x − 4)$ | $x ≥ 4$ |
+En la composición, dentro de la raíz ya no está la $x$ sola: está **todo lo que sale de $g$**, $x − 4$. Por eso se pide $x − 4 ≥ 0$.
 ### Mirando las opciones
 Mete el número en el **orden de la cuenta**: primero $g$, luego $f$. Si alguna de las dos da error, fuera.
 > «Si $f(x) = √(x)$ y $g(x) = x − 4$, ¿cuál es el dominio de $f(g(x))$?»
 > a) $x ≥ 0$
 > b) $x > 4$
 > c) $x ≥ 4$
-> Prueba el 0: $g(0) = −4$, y la raíz de −4 da error. La **a)** lo incluye: fuera.
-> Prueba el 4: $g(4) = 0$ y $√(0) = 0$. Vale. La b) lo deja fuera: es la **c)**.
-### Haciendo la cuenta
-> $f(g(x)) = √(x − 4)$. Lo de dentro no puede ser negativo: $x ≥ 4$.
-> En cambio, $[f/g] = [√(x)/x − 4]$ pide $x ≥ 0$ por la raíz y $x ≠ 4$ por el denominador.
+> Prueba el 0, que solo está en la a). Primero $g(0) = 0 − 4 = −4$. Después $f(−4) = √(−4)$: error. El 0 no vale: la **a)**, fuera.
+> Prueba el 4, que está en la c) y no en la b). Primero $g(4) = 4 − 4 = 0$. Después $f(0) = √(0) = 0$. Funciona, así que el 4 vale: es la **c)**.
 ! No simplifiques antes de mirar el dominio. $[x^2 − 4/x − 2]$ es igual a $x + 2$, pero en $x = 2$ la función original **no existe**.
-? $f(x) = [1/x]$ y $g(x) = x − 3$. ¿Dominio de $f(g(x))$? :: Todos los números menos el **3**.
+? $f(x) = [1/x]$ y $g(x) = x − 3$. ¿Dominio de $f(g(x))$? :: $f(g(x)) = [1/x − 3]$. Abajo no puede haber 0: todos los números menos el **3**.
 
 # 2 | Operar con funciones
 
